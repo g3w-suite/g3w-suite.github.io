@@ -61,11 +61,15 @@ From territorial planning to network management, with active projects in differe
 - [![Metropolitan Area of Bari](/img/site-bari.avif)]({{#it}}http{{/it}}{{#en}}https{{/en}}://sit.egov.ba.it)
 - [![Metropolitan City of Rome](/img/site-citta-metro-roma.avif)](https://geoportale.cittametropolitanaroma.it/catalogo-cartografico/)
 - [![Friuli Venezia Giulia Landscape Plan](/img/site-fvg.avif)](https://webgiscarnia.regione.fvg.it/it/map/ppr_fvg/)
-- [![City of Trento](/img/site-trento.avif)](https://gis.comune.trento.it/it/#map=groups)
+- [![Renana Land Reclamation Consortium](/img/site-bonifica-renana-logo.avif)](https://webgis.bonificarenana.it/)
+- [![Regional Environmental Protection Agency Liguria](/img/site-arpa-liguria-project.avif)](https://gis3w.arpal.liguria.it/)
+- [![City of Trento](/img/site-trento.avif)](https://gis.comune.trento.it)
+- [![City of Palermo](/img/site-palermo.avif)](https://geout.comune.palermo.it)
 - [![Gran Paradiso National Park](/img/site-pngp.avif)](https://sit.parco.gran-paradiso.g3wsuite.it)
-- [![Suez](/img/site-suez.avif)](https://www.suez.com)
 - [![Planetek Italia](/img/site-planetek-logo.avif)](https://www.planetek.it)
 - [![Politecnico di Torino](/img/site-polito.avif)](https://www.polito.it)
+- [![Locarno Area Water Authority](/img/site-lea-logo.avif)](https://map.geo.lea-ti.ch/)
+
 
 [See all sponsors and contributors](/en/sponsors/ "outline-button")
 
@@ -105,6 +109,7 @@ Field data collection and WebGIS publishing in one workflow, from survey to shar
 An active community keeps G3W-SUITE stable, up to date and continuously evolving.
 
 - Walter Lorenzetti (@wlorenzetti)
+- Leonardo Lami (@leonardolami)
 - Matteo Tosi (@Raruto)
 - Francesco Boccacci (@volterra79)
 - Alessandro Pasotti (@elpaso)
