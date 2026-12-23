@@ -261,7 +261,7 @@ Then('both languages are generated from shared page templates', function () {
     }
     assert.ok(demos('main').text().includes('viewer1'), `${lang} demo page must retain the public login`);
     const versions = readPage(path.join(staticDir, lang, 'docs', 'versions-and-compatibility', 'index.html')).$;
-    assert.equal(versions('main table th').length, 8, `${lang} compatibility page must render its table`);
+    assert.equal(versions('main table th').length, 9, `${lang} compatibility page must render its table`);
     for (const [page, route, label, oldRoute] of [
       [demos, 'demo', 'Demo', 'demo'],
       [versions, 'versions-and-compatibility', lang === 'it' ? 'Versioni e compatibilità' : 'Versions and compatibility', 'versions'],
@@ -271,7 +271,7 @@ Then('both languages are generated from shared page templates', function () {
       assert.equal(link.text(), label);
       assert.ok(!fs.existsSync(path.join(staticDir, lang, 'about', oldRoute)), `${lang} old ${oldRoute} route must be removed`);
     }
-    assert.equal(versions(`main table a[href="${docsRoot}/"]`).length, 1, `${lang} compatibility table must link to the localized manual`);
+    assert.equal(versions('main table a[href="https://g3w-suite.readthedocs.io/en/v3.11.x/index.html"]').length, 1, `${lang} compatibility table must link to the 3.11 manual`);
     assert.equal(versions(`main table a[href="/${lang}/news/v3.11/"]`).length, 1, `${lang} compatibility table must link to localized release notes`);
     const community = readPage(path.join(staticDir, lang, 'community', 'index.html')).$;
     assert.equal(community(`main a[href="/${lang}/about/#governing-board"]`).length, 1, `${lang} community must link to contributor profiles`);

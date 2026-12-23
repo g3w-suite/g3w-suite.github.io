@@ -194,7 +194,7 @@ Then('missing routes preserve their address and select the appropriate language'
       location: { pathname, search: '?example=1', hash: '#details', replace: url => { redirected = url; } },
       document: {
         currentScript: { src: 'https://example.test/app.js' },
-        body: { classList: { contains: () => true } },
+        body: { classList: { contains: name => name === 'page-404' } },
         documentElement: element,
         querySelector: () => null,
         querySelectorAll: selector => selector.startsWith('link[') ? alternates : [],
