@@ -24,3 +24,6 @@ Feature: Site content conventions
 
   Scenario: Project members and article credits
     Then the governing board and team are listed separately and news credits link to the board
+
+  Scenario: People lists are shuffled in each language
+    Then the board and contributors are shuffled independently on localized pages

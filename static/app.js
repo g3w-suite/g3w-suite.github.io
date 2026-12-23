@@ -163,9 +163,10 @@ if (filterBtns.length && demoCards.length) {
 
 // ── Ordine casuale persone (evita il position bias) ───────────────────────
 if (document.body.classList.contains('page-about')) {
-  document.querySelectorAll('h3').forEach(heading => {
-    if (!['governing-board', 'contributors'].includes(heading.id)) return;
-    const list = heading.nextElementSibling;
+  ['governing-board', 'contributors'].forEach(id => {
+    const heading = document.getElementById(id)?.closest('h3');
+    const list = heading?.nextElementSibling;
+
     if (!list?.matches('ul')) return;
     const items = [...list.children];
     for (let i = items.length - 1; i > 0; i--) {

@@ -3,10 +3,45 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const { runInNewContext } = require('node:vm');
 const { Then } = require('@cucumber/cucumber');
 const { load } = require('cheerio');
 const { staticDir, languages, filesIn, htmlFiles, pageSourceFiles, newsSlug, readPage } = require('../support/site');
 const { extractPageMetadata } = require('../../utils/translations');
+
+Then('the board and contributors are shuffled independently on localized pages', async function () {
+  const script = fs.readFileSync(path.join(staticDir, 'app.js'), 'utf8');
+  for (const lang of ['en', 'it', 'fr']) {
+    const $ = readPage(path.join(staticDir, lang, 'about', 'index.html')).$;
+    const groups = ['governing-board', 'contributors'].map(id => $(`#${id}`).closest('h3').next('ul'));
+    const links = group => group.find('li a').map((_, link) => $(link).attr('href')).get();
+    const before = groups.map(links);
+    const random = Object.create(Math);
+    random.random = () => 0;
+    await runInNewContext(script, {
+      Math: random,
+      document: {
+        body: { classList: { contains: name => name === 'page-about' } },
+        getElementById: id => {
+          const heading = $(`#${id}`).closest('h3');
+          if (!heading.length) return null;
+          const list = heading.next('ul');
+          return { closest: () => ({ nextElementSibling: {
+            matches: selector => list.is(selector),
+            children: list.children().get(),
+            append: (...items) => list.append(items),
+          } }) };
+        },
+        querySelector: () => null,
+        querySelectorAll: () => [],
+        addEventListener: () => {},
+      },
+    });
+    groups.forEach((group, index) => {
+      assert.deepEqual(links(group), [...before[index].slice(1), before[index][0]], `${lang}: shuffled group ${index + 1}`);
+    });
+  }
+});
 
 Then('the governing board and team are listed separately and news credits link to the board', function () {
   const groups = {
@@ -226,7 +261,7 @@ Then('both languages are generated from shared page templates', function () {
     }
     assert.ok(demos('main').text().includes('viewer1'), `${lang} demo page must retain the public login`);
     const versions = readPage(path.join(staticDir, lang, 'docs', 'versions-and-compatibility', 'index.html')).$;
-    assert.equal(versions('main table th').length, 8, `${lang} compatibility page must render its table`);
+    assert.equal(versions('main table th').length, 9, `${lang} compatibility page must render its table`);
     for (const [page, route, label, oldRoute] of [
       [demos, 'demo', 'Demo', 'demo'],
       [versions, 'versions-and-compatibility', lang === 'it' ? 'Versioni e compatibilità' : 'Versions and compatibility', 'versions'],
@@ -236,7 +271,7 @@ Then('both languages are generated from shared page templates', function () {
       assert.equal(link.text(), label);
       assert.ok(!fs.existsSync(path.join(staticDir, lang, 'about', oldRoute)), `${lang} old ${oldRoute} route must be removed`);
     }
-    assert.equal(versions(`main table a[href="${docsRoot}/"]`).length, 1, `${lang} compatibility table must link to the localized manual`);
+    assert.equal(versions('main table a[href="https://g3w-suite.readthedocs.io/en/v3.11.x/index.html"]').length, 1, `${lang} compatibility table must link to the 3.11 manual`);
     assert.equal(versions(`main table a[href="/${lang}/news/v3.11/"]`).length, 1, `${lang} compatibility table must link to localized release notes`);
     const community = readPage(path.join(staticDir, lang, 'community', 'index.html')).$;
     assert.equal(community(`main a[href="/${lang}/about/#governing-board"]`).length, 1, `${lang} community must link to contributor profiles`);
