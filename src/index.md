@@ -82,7 +82,7 @@ Integrated map client and admin panel for multi-user projects, editing workflows
 
 Supports digital transition scenarios with dedicated integrations and PDND workflows.
 
-[Public sector solutions](https://gis3w.it/webgis-pubbliche-amministrazioni/ "outline-small-button") [PDND](https://developers.italia.it/it/pdnd/ "outline-small-button")
+[Public sector solutions](https://gis3w.it/webgis-pubbliche-amministrazioni/ "outline-small-button") [PDND](https://www.interop.pagopa.it "outline-small-button")
 
 ### QGIS Processing in the browser
 

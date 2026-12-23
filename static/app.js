@@ -166,6 +166,7 @@ if (document.body.classList.contains('page-about')) {
   ['governing-board', 'contributors'].forEach(id => {
     const heading = document.getElementById(id)?.closest('h3');
     const list = heading?.nextElementSibling;
+
     if (!list?.matches('ul')) return;
     const items = [...list.children];
     for (let i = items.length - 1; i > 0; i--) {
