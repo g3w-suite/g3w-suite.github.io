@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Outils de calque</title>
+<meta name="description" content="Une fois qu&#39;un projet cartographique a été publié, tuez l&#39;icône il est possible d&#39;accéder à la liste des états géographiques qui la composent et de définir certains aspects fonctionnels qui seront activés au niveau des clients cartographiques.">
+  <link rel="alternate" href="/pr/74/it/docs/layer-tools/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/layer-tools/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/layer-tools/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/layer-tools/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/layer-tools/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/layer-tools/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/layer-tools/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/layer-tools/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/layer-tools/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/layer-tools/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/layer-tools/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/layer-tools/" hreflang="uk">
+</head>
+<body class="page-docs-layer-tools">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/fr/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <ul class="nav-list">
+        <li><a href="/pr/74/fr/about/">À propos</a></li>
+        <li><a href="/pr/74/fr/docs/" aria-current="page">Documentation</a></li>
+        <li><a href="/pr/74/fr/sponsors/">Parrains</a></li>
+        <li><a href="/pr/74/fr/news/">Nouvelles</a></li>
+        <li><a href="/pr/74/fr/community/">Communauté</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">French</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Choisir une langue</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr" checked><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Fil d’Ariane"><div class="container"><ol><li><a href="/pr/74/fr/">Accueil</a></li><li><a href="/pr/74/fr/docs/">Documentation</a></li><li aria-current="page">Outils de calque</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/layer-tools.md">Modifier</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="outils-de-calque"><span id="layer-tools"></span>Outils de calque</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="gestion-des-widgets"><a class="docs-heading-link" href="#gestion-des-widgets"><span id="widgets-management"></span>Gestion des widgets</a></h2>
+<p>Une fois qu&#39;un projet cartographique a été publié, tuez l&#39;icône <img src="/pr/74/img/manual-english-iconsmall-layerlist.avif" alt="Capture d'écran : Iconsmall Layerlist" loading="lazy"> il est possible d&#39;accéder à la liste des états géographiques qui la composent et de définir certains aspects fonctionnels qui seront activés au niveau des clients cartographiques.</p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-project-layer-list.avif" alt="Capture d'écran &#160;: G3W-SUITE Liste des calques de projet d'administration" loading="lazy"></p>
+<p>A côté de chaque calque se trouvent une série d&#39;icônes et de cases à cocher :</p>
+<ul>
+<li><p><strong>Étiquette :</strong> alias de la couche appliqué au QGIS niveau du projet</p>
+<ul>
+<li>L&#39;icône de l&#39;œil montre l&#39;ID du calque utilisé dans les URLs paramétrées.</li>
+</ul>
+</li>
+<li><p><strong>Nom:</strong> nom du calque (fichier ou table DB)</p>
+</li>
+<li><p><img src="/pr/74/img/manual-english-icon-layertype.avif" alt="Icône: Type de calque" loading="lazy"> <strong>Type:</strong> illustre le type de données (WMS, PostGis, SpatiaLite, GDAL / OGR ...)</p>
+</li>
+<li><p><strong>Intégré:</strong> Si le calque provient d&#39;un projet intégré, la cellule affiche le nom du projet intégré. Cliquer sur le lien vous emmène à la page de gestion du projet.</p>
+</li>
+<li><p><strong>WMS extérieur:</strong> pour accélérer le chargement, WMS les couches présentes dans une QGIS projet sont gérés directement par Django et non par QGIS- Serveur.</p>
+<ul>
+<li>En cas de non-externe WMS, le service est géré par Django et cela élimine les problèmes de domaine croisé mais le seul type de réponse GetFeatureInfo géré est GGL.</li>
+<li>L&#39;extérieur WMS option permet d&#39;obtenir une réponse à la requête (GetFeatureInfo) même si la réponse n&#39;est pas en GGL mais aussi en format HTML ou texte/plain.</li>
+<li>L&#39;option n&#39;est disponible que si le WMS chargé sur le QGIS Le projet est associé au même système de projection que le projet.</li>
+</ul>
+</li>
+<li><p><strong>WFS:</strong> un coche indique si le calque est publié comme un WFS service ou non</p>
+</li>
+<li><p><strong>Actions:</strong> une série d&#39;icônes dédiées à différentes fonctions</p>
+<ul>
+<li><img src="/pr/74/img/manual-english-icon-cache.avif" alt="Icône: Cache" loading="lazy"> <strong>Cache-couche &#160;:</strong> vous permet d&#39;activer et de gérer le cache du seul calque au niveau du projet</li>
+<li><img src="/pr/74/img/manual-english-icon-editing.avif" alt="Icône: Édition" loading="lazy"> <strong>Modifier le calque &#160;:</strong> montre si la fonction d&#39;édition en ligne est active sur le calque et vous permet de l&#39;activer et de le définir</li>
+<li><img src="/pr/74/img/manual-english-icon-filter-layer.avif" alt="Icône : calque filtre" loading="lazy"> <strong>Cacher le calque par utilisateur/groupes :</strong> masquer les couches spécifiques du COT en fonction des utilisateurs ou groupes d&#39;utilisateurs spécifiques</li>
+<li><img src="/pr/74/img/manual-english-icon-dataplotly.avif" alt="Icône: Données" loading="lazy"> <strong>QPlotly widget &#160;:</strong> ajouter ou gérer les placettes créées avec DataPlotly QGIS plugin</li>
+<li><img src="/pr/74/img/manual-english-icon-geoconstraints.avif" alt="Icône: contraintes géospécifiques" loading="lazy"> <strong>Contraintes géographiques par utilisateur/groupe:</strong> créer ou gérer des contraintes géo-éditables et de visualisation basées sur des couches poligonales</li>
+<li><img src="/pr/74/img/manual-english-icon-alpha-constraints.avif" alt="Icône: Contraintes alpha" loading="lazy"> <strong>Alphanumérique et QGIS contraintes d&#39;expression par l&#39;utilisateur/groupe:</strong> créer ou gérer des contraintes d&#39;édition et de visualisation basées sur le langage SLQ ou QGIS expressions</li>
+<li><img src="/pr/74/img/manual-english-icon-hide-columns.avif" alt="Icône: Cacher les colonnes" loading="lazy"> <strong>Cacher les colonnes par utilisateur/groupes :</strong> créer ou gérer des contraintes sur un ou plusieurs champs d&#39;une couche en fonction d&#39;un utilisateur ou d&#39;un groupe</li>
+<li><img src="/pr/74/img/manual-english-icon-widget.avif" alt="Icône: Widget" loading="lazy"> <strong>Liste des widgets :</strong> montre combien de widgets (par exemple les recherches) sont associés à ce calque et vous permet d&#39;activer de nouveaux</li>
+<li><img src="/pr/74/img/manual-english-icon-styles.avif" alt="Icône: Styles" loading="lazy"> <strong>Gérer les styles de calques &#160;:</strong> gérer la couche multi-style</li>
+<li><img src="/pr/74/img/manual-english-icon-scale-visibility.avif" alt="Icône: Visibilité à l'échelle" loading="lazy"> <strong>Couche de visibilité à l&#39;échelle par les utilisateurs/groupes :</strong> vous permet de définir une échelle de visibilité différenciée par les groupes d&#39;utilisateurs et/ou d&#39;utilisateurs. L&#39;activation de cette option écrasera, pour les couches concernées, toute échelle d&#39;affichage définie à QGIS niveau du projet</li>
+<li><img src="/pr/74/img/manual-english-icon-fields-number.avif" alt="Icône : Numéro de champs" loading="lazy"> <strong>Champs de prévisualisation (max.):</strong> vous permet de définir le nombre de champs affichés dans l&#39;aperçu des résultats d&#39;une recherche et d&#39;une requête. Le formatage HTML et les aperçus d&#39;image sont gérés dans les champs d&#39;aperçu.</li>
+</ul>
+</li>
+<li><p><strong>Capacités de téléchargement :</strong> permet le téléchargement des couches géographiques et non géographiques dans différents formats</p>
+<ul>
+<li><strong>Télécharger comme shp/geotiff:</strong> pour les couches vectorielles et raster</li>
+<li><strong>Télécharger en tant que GPKG (GeoPackage):</strong> pour les couches vectorielles supportées, y compris les couches sans géométrie</li>
+<li><strong>Télécharger sous xls:</strong> pour les couches vectoriels supportées, au format .xls</li>
+<li><strong>Télécharger comme csv:</strong> pour les couches vectoriels supportées, au format .csv</li>
+<li><strong>Télécharger sous gpx:</strong> pour les couches vectorielles compatibles, au format .gpx</li>
+<li><strong>Télécharger en format PDF:</strong> pour les couches vectorielles supportées, en format .pdf (limité aux attributs associés aux caractéristiques individuelles)</li>
+</ul>
+</li>
+<li><p><strong>Capacités de visibilité :</strong> vous permet de définir certains éléments de manière générique, c&#39;est-à-dire sans distinction entre les utilisateurs.</p>
+<ul>
+<li><strong>Masquer le tableau des attributs &#160;:</strong> rendre la table d&#39;attributs impossible à rechercher</li>
+<li><strong>Cacher la légende :</strong> ne pas afficher la légende associée</li>
+<li><strong>Cacher le calque TOC :</strong> cacher la couche dans le TOC</li>
+</ul>
+</li>
+</ul>
+<p><strong>Le nombre au-dessus de chaque icône Action indique si et combien d&#39;objets associés sont présents.</strong></p>
+<p>Les fonctions présentes dans le <strong>Session d &#39; action</strong> sont décrites ci-dessous.</p>
+<h3 id="-couche-de-mise-en-cache"><a class="docs-heading-link" href="#-couche-de-mise-en-cache"><span id="-caching-layer"></span><img src="/pr/74/img/manual-english-icon-cache.avif" alt="Icône: Cache" loading="lazy"> Couche de mise en cache</a></h3>
+<p>Avec cette icône il est possible de <strong>active/gère le cache des couches individuelles</strong> et <strong>créer le calque de carreaux XYZ</strong> que vous pouvez utiliser comme <strong>Couche de base</strong> dans votre WebGis.</p>
+<p>Le formulaire vous permet de :</p>
+<ul>
+<li><strong>Activité</strong>: active le cache sur le calque</li>
+<li><strong>Mesures à prendre</strong>:<ul>
+<li><strong>Réinitialiser le cache &#160;:</strong> limité à la couche spécifique</li>
+<li><strong>Réinitialiser le cache du projet:</strong> réinitialiser le cache de tous les calques du projet</li>
+</ul>
+</li>
+</ul>
+<p>Le cache du calque sélectionné peut être enregistré sous la forme d&#39;un calque de base, y compris lorsque le projet publié contient d&#39;autres calques.</p>
+<p>Pour ce faire, vous devez activer le <strong>Option couche de base</strong> remplir la deuxième partie du formulaire:</p>
+<ul>
+<li>Titre de la couche de base</li>
+<li>Description de la couche de base</li>
+<li>Répartition par couche de base</li>
+</ul>
+<p>La nouvelle couche de base sera disponible pour être associée à celles disponibles pour les différents groupes cartographiques.</p>
+<p>En savoir plus sur la façon de créer une nouvelle couche de base dans la <a href="/pr/74/fr/docs/group-base-layers-and-languages/">Section spécialisée</a>.</p>
+<h3 id="-édition-du-calque"><a class="docs-heading-link" href="#-édition-du-calque"><span id="-editing-layer"></span><img src="/pr/74/img/manual-english-icon-editing.avif" alt="Icône: Édition" loading="lazy"> Édition du calque</a></h3>
+<p>Utilisez cette icône pour activer l&#39;édition sur les différents calques et définir les permissions pour les utilisateurs ou les groupes.</p>
+<p>Voir la section consacrée à la <a href="/pr/74/fr/docs/editing-permissions/"> paramètres d&#39;administration de l&#39;édition</a>.</p>
+<h3 id="-cacher-le-calque-par-utilisateurgroupes"><a class="docs-heading-link" href="#-cacher-le-calque-par-utilisateurgroupes"><span id="-hide-layer-by-usergroups"></span><img src="/pr/74/img/manual-english-icon-filter-layer.avif" alt="Icône : calque filtre" loading="lazy"> Cacher le calque par utilisateur/groupes</a></h3>
+<p>Avec cette icône, il sera possible de définir la liste des utilisateurs (simple et/ou groupe) qui seront autorisés à visualiser ce calque au niveau des COT et de la carte.</p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-hide-layer.avif" alt="Capture d'écran &#160;: G3W-SUITE Administration Masquer le calque" loading="lazy"></p>
+<p><a href="/pr/74/fr/docs/configure-charts/">Configurer les graphiques</a></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigation des documents">
+      <form class="docs-search" role="search" data-index-url="/pr/74/fr/docs/search-index.json"
+        data-searching="Recherche..."
+        data-empty="Aucun résultat trouvé."
+        data-results="Résultats de la recherche"
+        data-error="La recherche n&#39;est pas disponible. Veuillez réessayer.">
+        <label for="docs-search-input" class="sr-only">Rechercher dans la documentation</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Rechercher dans la documentation" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/fr/news/v3.11/">Version 3.11</a><a href="/pr/74/fr/news/v3.10/">Version 3.10</a><a href="/pr/74/fr/news/v3.9/">Version 3.9</a><a href="/pr/74/fr/news/v3.8/">Version 3.8</a><a href="/pr/74/fr/news/v3.7/">Version 3.7</a><a href="/pr/74/fr/news/v3.6/">Version 3.6</a><a href="/pr/74/fr/news/v3.5/">Version 3.5</a><a href="/pr/74/fr/news/v3.4/">Version 3.4</a><a href="/pr/74/fr/news/v3.3/">Version 3.3</a><a href="/pr/74/fr/news/v3.2/">Version 3.2</a><a href="/pr/74/fr/news/v3.1/">Version 3.1</a><a href="/pr/74/fr/news/v3.0/">Version 3.0</a></details>
+      <section><details><summary><h2>Début</h2></summary><a href="/pr/74/fr/docs/">G3W-SUITE 3.11 Manuel</a><a href="/pr/74/fr/docs/quick-start/">Démarrage rapide</a><a href="/pr/74/fr/docs/demo/">Démo</a><a href="/pr/74/fr/docs/publish-a-webgis-service/">Publier un service WebGIS</a><a href="/pr/74/fr/docs/try-layer-tools-in-the-demo/">Essayez les outils de calque dans la démo</a><a href="/pr/74/fr/docs/try-online-editing/">Essayez de modifier en ligne</a><a href="/pr/74/fr/docs/components-of-g3w-suite/">Éléments G3W-SUITE</a><a href="/pr/74/fr/docs/versions-and-compatibility/">Versions et compatibilité</a></details></section><section><details><summary><h2>Installer et entretenir</h2></summary><a href="/pr/74/fr/docs/docker-installation/">Installation Docker</a><a href="/pr/74/fr/docs/manual-installation/">Installation manuelle</a><a href="/pr/74/fr/docs/docker-environment-variables/">Variables d&#39;environnement Docker</a><a href="/pr/74/fr/docs/settings/">Paramètres</a><a href="/pr/74/fr/docs/social-login/">Connexion sociale</a><a href="/pr/74/fr/docs/double-factor-authentication-2fa/">Authentification des facteurs doubles (2FA)</a></details></section><section><details open><summary><h2>Préparer et publier un WebGIS</h2></summary><a href="/pr/74/fr/docs/manage-qgis-data/">Gérer QGIS données</a><a href="/pr/74/fr/docs/qgis-project-settings/">QGIS: paramètres du projet</a><a href="/pr/74/fr/docs/project-properties/">Propriétés du projet</a><a href="/pr/74/fr/docs/layer-properties/">Propriétés des calques</a><a href="/pr/74/fr/docs/webgis-roles-and-organization/">Rôles et organisation du WebGIS</a><a href="/pr/74/fr/docs/access-policy-examples/">Exemples de politiques d&#39;accès</a><a href="/pr/74/fr/docs/administration-panel/">Groupe de l &#39; administration</a><a href="/pr/74/fr/docs/users-and-macro-groups/">Utilisateurs et macrogroupes</a><a href="/pr/74/fr/docs/cartographic-groups/">Groupes cartographiques</a><a href="/pr/74/fr/docs/manage-cartographic-groups/">Gérer les groupes cartographiques</a><a href="/pr/74/fr/docs/publish-and-update-webgis-services/">Publier et mettre à jour les services WebGIS</a><a href="/pr/74/fr/docs/g3w-suite-base-layers/">G3W-SUITE couches de base</a><a href="/pr/74/fr/docs/group-base-layers-and-languages/">Les couches de base et les langues de groupe</a><a href="/pr/74/fr/docs/layer-tools/" aria-current="page">Outils de calque</a><a href="/pr/74/fr/docs/layer-visibility-and-constraints/">Visibilité et contraintes de la couche</a><a href="/pr/74/fr/docs/search-widgets/">Recherche de widgets</a><a href="/pr/74/fr/docs/configure-charts/">Configurer les graphiques</a></details></section><section><details><summary><h2>Utiliser et personnaliser le WebGIS</h2></summary><a href="/pr/74/fr/docs/access-portal/">Portail d&#39;accès</a><a href="/pr/74/fr/docs/map-client/">Client Map</a><a href="/pr/74/fr/docs/map-navigation-and-queries/">Navigation et requêtes de cartes</a><a href="/pr/74/fr/docs/map-queries-and-results/">Demandes de cartes et résultats</a><a href="/pr/74/fr/docs/layers-and-attribute-table/">Calque et tableau d&#39;attributs</a><a href="/pr/74/fr/docs/map-tools/">Outils de cartographie</a><a href="/pr/74/fr/docs/bottom-panel-and-time-series/">Panneau bas et séries chronologiques</a><a href="/pr/74/fr/docs/online-editing/">Édition en ligne</a><a href="/pr/74/fr/docs/prepare-a-project-for-editing/">Préparer un projet de révision</a><a href="/pr/74/fr/docs/editing-permissions/">Modifier les permissions</a><a href="/pr/74/fr/docs/editing-tools/">Édition d&#39;outils</a><a href="/pr/74/fr/docs/editing-related-records/">Édition des dossiers connexes</a><a href="/pr/74/fr/docs/editing-constraints/">Modification des contraintes</a><a href="/pr/74/fr/docs/geocoding/">Codage géographique</a><a href="/pr/74/fr/docs/branding/">Marque</a></details></section><section><details><summary><h2>Intégrer et contribuer</h2></summary><a href="/pr/74/fr/docs/editing-via-iframe/">Édition via IFRAME</a><a href="/pr/74/fr/docs/elasticsearch-integration/">Intégration Elasticsearch</a><a href="/pr/74/fr/docs/translate-g3w-suite/">Traduire G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Besoin d&#39;aide ?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forum communautaire</h3>
+          <p>Posez des questions, rapportez des problèmes et connectez-vous avec d&#39;autres utilisateurs et développeurs, c&#39;est gratuit.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Aller au forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Appui professionnel</h3>
+          <p>Installation, formation et développement personnalisé. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, principal sponsor du projet.</p>
+          <a href="mailto:info@gis3w.it?subject=Appui G3W-SUITE" class="btn btn--outline btn--sm mt-2">Écrivez à info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projet</h5>
+        <nav class="footer-links" aria-label="Liens vers le projet">
+          <a href="/pr/74/fr/about/#open-source-ecosystem">Caractéristiques</a>
+          <a href="/pr/74/fr/about/#g3w-admin">Composantes</a>
+          <a href="/pr/74/fr/news/">Nouvelles</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Appui</h5>
+        <nav class="footer-links" aria-label="Liens de soutien">
+          <a href="/pr/74/fr/docs/">Documentation</a>
+          <a href="/pr/74/fr/docs/quick-start/">Démarrage rapide</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Signaler un problème</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Liens communautaires">
+          <a href="/pr/74/fr/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/fr/community/">Community</a>
+          <a href="/pr/74/fr/sponsors/">Parrains</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Écosystèmes</h5>
+        <nav class="footer-links" aria-label="Liens entre écosystèmes">
+          <a href="/pr/74/fr/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licence MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/fr/" aria-label="G3W-SUITE chez soi">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open source WebGIS pour QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Liens sociaux">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Avis de confidentialité</h2>
+    <p>Il s&#39;agit de contenu externe hébergé sur YouTube. Lorsque vous le jouez, il peut stocker des cookies et traiter vos données. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politique de confidentialité</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Conditions d&#39;utilisation</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accepter et jouer</button>
+      <button type="button" data-youtube-consent="remember">Acceptez et ne demandez plus</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Changelog 3.4 - G3W- Suite</title>
+<meta name="description" content="Wersja 3.4 dodaje wbudowane zarządzanie projektami, formularze kaskadowe, niestandardowe WMS usługi, warstwy czasowe i wielopasmowe działki rastrowe.">
+  <link rel="alternate" href="/pr/74/it/news/v3.4/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/news/v3.4/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/news/v3.4/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/news/v3.4/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/news/v3.4/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/news/v3.4/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/news/v3.4/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/news/v3.4/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/news/v3.4/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/news/v3.4/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/news/v3.4/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/news/v3.4/" hreflang="uk">
+</head>
+<body class="page-news-v3-4">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/pl/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Otwórz menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Nawigacja główna">
+      <ul class="nav-list">
+        <li><a href="/pr/74/pl/about/">O projekcie</a></li>
+        <li><a href="/pr/74/pl/docs/">Dokumentacja</a></li>
+        <li><a href="/pr/74/pl/sponsors/">Sponsorzy</a></li>
+        <li><a href="/pr/74/pl/news/" aria-current="page">Aktualności</a></li>
+        <li><a href="/pr/74/pl/community/">Wspólnota</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Polish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Wybierz język</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl" checked><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main-content"><nav class="site-breadcrumb" aria-label="Ścieżka nawigacji"><div class="container"><ol><li><a href="/pr/74/pl/">Strona główna</a></li><li><a href="/pr/74/pl/news/">Aktualności</a></li><li aria-current="page">Changelog G3W-Apartament 3.4</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/news/2022-04-05-changelog-v3.4.md">Edycja</a></div></nav><div class="page-header"><div class="container"><h1>Changelog G3W-Apartament 3.4</h1>
+<p class="section-intro">Data wydania: <strong>5 kwietnia 2022 r.</strong></p>
+</div></div><section class="section"><div class="container content-page"><div class="changelog"><p>Przez <a href="/pr/74/pl/about/francesco-boccacci/">Francesco Boccaci</a> • <a href="/pr/74/pl/about/leonardo-lami/">Leonardo Lami</a> • <a href="/pr/74/pl/about/matteo-tosi/">Matteo Tosi</a> • <a href="/pr/74/pl/about/walter-lorenzetti/">Przewodniczący</a></p>
+<h2>Changelog G3W-SUITE 3.4</h2>
+<p>G3W-SUITE 3.4 oferuje obszerną listę <strong>nowe i ulepszone funkcje</strong> – najważniejsze pokazane tutaj:</p>
+<ul>
+<li><strong>wbudowane zarządzanie projektami</strong></li>
+<li><strong>kaskadowanie wiertnicze</strong> oraz <strong>Formularze warunkowe</strong> po edycji</li>
+<li>dodaj niestandardowy <strong>wtyczka zewnętrznych usług WMS</strong></li>
+<li><strong>wizualizacja wektorowych i rastrowych szeregów czasowych</strong></li>
+<li><strong>wielopasmowe działki rastrowe</strong></li>
+</ul>
+<h4>Mamy nadzieję, że spodoba wam się ta wspaniała praca!</h4>
+<h4><strong>Szczęśliwego mapowania!</strong></h4>
+<h2>Sponsor i łup</h2>
+<p>G3W-SUITE jest <strong>projekt open source</strong> i jeśli jesteś w stanie, rozważyć wsparcie naszej pracy poprzez darowizny lub wkład do dokumentacji kodu, strony internetowej i tak dalej. Wśród <strong>główny funder tej wersji</strong> Pamiętamy:</p>
+<div class="changelog-sponsors">
+  <div class="changelog-sponsor-card">
+    <img src="/pr/74/img/site-planetek.avif" alt="Planetek Italia" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.planetek.it/" target="_blank" rel="noopener noreferrer">Planetek Italia</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/74/img/site-bonifica-renana-logo.avif" alt="Consorzio della Bonifica Renana" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.bonificarenana.it" target="_blank" rel="noopener noreferrer">Consorzio della Bonifica Renana</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/74/img/site-cnr.avif" alt="CNR – IRPI" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.irpi.cnr.it/" target="_blank" rel="noopener noreferrer">CNR – IRPI</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/74/img/site-trento.avif" alt="Comune di Trento" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.comune.trento.it/" target="_blank" rel="noopener noreferrer">Comune di Trento</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/74/img/site-arpa-piemonte.avif" alt="ARPA Piemonte" loading="lazy">
+    <div class="sponsor-name"><a href="http://www.arpa.piemonte.it/" target="_blank" rel="noopener noreferrer">ARPA Piemonte</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/74/img/site-bari-city-logo.avif" alt="Comune di Bari" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.comune.bari.it/" target="_blank" rel="noopener noreferrer">Comune di Bari</a></div>
+  </div>
+</div>
+
+<h2>Ogólne</h2>
+<h3>Cecha: QGIS 3.22 Wsparcie LTR</h3>
+<p><strong>G3W-SUITE 3.4 jest kompatybilny z nowym LTR QGIS</strong></p>
+<img src="/pr/74/img/site-qgis-322.avif" alt="Screenshot: QGIS 322" loading="lazy">
+
+<h3>Cecha: Projekty wbudowane</h3>
+<h4>Ustawienie odziedziczone od QGIS projekt</h4>
+<p>G3W-SUITE teraz zarządza publikacją projektów <strong>grupy wbudowane/layers z innych projektów.</strong></p>
+<p>Aktualizacja projektu &quot;rodzica&quot; spowoduje aktualizację wszystkich projektów z wbudowanymi warstwami.</p>
+<img src="/pr/74/img/site-embedded-project.avif" alt="Screenshot: Embedded Project" loading="lazy">
+
+<h3>Cecha: Wyszukiwanie: nowe zarządzanie zależnościami między polami</h3>
+<p>Teraz jest to możliwe <strong>określić zależność bardziej lub mniej silną</strong> (ściśle).</p>
+<p>W przypadku <strong>ściśle uzależniona</strong>, wartości pól zależnych zostaną załadowane <strong>tylko po</strong> wybór wartości pola, od którego zależy zależność.</p>
+<p>W przeciwnym razie możliwe będzie swobodne zdefiniowanie wartości poszczególnych pól oraz <strong>bez konkretnego zamówienia</strong>. Wartości dostępne dla innych pól będą w każdym przypadku zależeć od dokonanego wyboru.</p>
+<img src="/pr/74/img/site-search-dependence.avif" alt="Screenshot: Search Dependence" loading="lazy">
+
+<h3>Cecha: Filtr pól opartych na użytkownikach</h3>
+<p>Można zdefiniować <strong>filtry do pojedynczych warstw</strong> projektu (w oparciu o jeden/group użytkowników), <strong>zdefiniować widoczność atrybutów (plików)</strong> samej warstwy.</p>
+<p>Dostępny również dla użytkowników publicznych (AnonymusUser)</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/ZV_Neh4ErcE" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Ogłoszenie o ochronie prywatności</h2>
+    <p>To jest zewnętrzna zawartość, którą hostowano na YouTube. Podczas odtwarzania może ona przechowywać pliki cookie i przetwarzać dane. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Warunki świadczenia usług</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akceptuj i graj</button>
+      <button type="button" data-youtube-consent="remember">Zaakceptuj i nie pytaj ponownie</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Cecha: Parametryczne adresy URL do bezpośredniego powiększenia rozszerzeń / warstw / funkcji**  **</h3>
+<p>Możliwe jest tworzenie parametrycznych adresów URL do bezpośredniego zommingu:</p>
+<ul>
+<li><strong>rozszerzenie geograficzne</strong></li>
+<li><strong>pojedyncza funkcja</strong> według FID</li>
+<li><strong>pojedyncza/list funkcje</strong> według wartości pola</li>
+</ul>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/nZf90YakfAI" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Ogłoszenie o ochronie prywatności</h2>
+    <p>To jest zewnętrzna zawartość, którą hostowano na YouTube. Podczas odtwarzania może ona przechowywać pliki cookie i przetwarzać dane. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Warunki świadczenia usług</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akceptuj i graj</button>
+      <button type="button" data-youtube-consent="remember">Zaakceptuj i nie pytaj ponownie</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2>Klient Cartographic</h2>
+<h3>Cecha: Dodaj zewnętrzne WMS do WebGis</h3>
+<p><strong>Użytkownik może dodać niestandardowe warstwy WMS do usługi WebGis.</strong></p>
+<p>Wykaz WMS usługi i szczególne WMS Warstwy dodane pozostaną dostępne dla użytkownika do czasu wyczyszczenia pamięci podręcznej przeglądarki.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/dnQnMTjXv40" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Ogłoszenie o ochronie prywatności</h2>
+    <p>To jest zewnętrzna zawartość, którą hostowano na YouTube. Podczas odtwarzania może ona przechowywać pliki cookie i przetwarzać dane. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Warunki świadczenia usług</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akceptuj i graj</button>
+      <button type="button" data-youtube-consent="remember">Zaakceptuj i nie pytaj ponownie</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Cecha: Pobieranie danych</h3>
+<p>Teraz jest możliwe, aby umożliwić <strong>pobieranie danych rastrowych w formacie GeoTiff.</strong></p>
+<p>Całe warstwy lub przycięte do zakresu płótna.</p>
+<img src="/pr/74/img/site-download-tiff.avif" alt="Screenshot: Download Tiff" loading="lazy">
+
+<h2>Drukuj</h2>
+<h3>Cecha: Własne tytuły w druku</h3>
+<h4>Ustawienie odziedziczone od QGIS projekt</h4>
+<p>Korzystanie z <strong>ItemID</strong> na poziomie układu drukowania QGIS projekt można umieścić jedną lub więcej etykiet <strong>Dostosowana zawartość w wydruku</strong> z WebGis</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/1yCTnFU2BcM" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Ogłoszenie o ochronie prywatności</h2>
+    <p>To jest zewnętrzna zawartość, którą hostowano na YouTube. Podczas odtwarzania może ona przechowywać pliki cookie i przetwarzać dane. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Warunki świadczenia usług</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akceptuj i graj</button>
+      <button type="button" data-youtube-consent="remember">Zaakceptuj i nie pytaj ponownie</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2>Edycja</h2>
+<h3>Cecha: Formularze wiercenia (kaskadowe)</h3>
+<h4>Ustawienie odziedziczone od QGIS projekt</h4>
+<p>Formularze wiercenia (kaskadowe)** w oparciu o QGIS wyrażenia** są teraz obsługiwane i wdrażane do edycji online.</p>
+<p>Funkcjonalność może być używana do implementacji &quot;wiercenia w dół&quot; w formie edycji, gdzie wartości dostępne w jednym polu zależą od wartości innych pól.</p>
+<p>Funkcja ta zostanie odzwierciedlona w stronie konsultacji.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/CUJcz3iALjk" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Ogłoszenie o ochronie prywatności</h2>
+    <p>To jest zewnętrzna zawartość, którą hostowano na YouTube. Podczas odtwarzania może ona przechowywać pliki cookie i przetwarzać dane. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Warunki świadczenia usług</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akceptuj i graj</button>
+      <button type="button" data-youtube-consent="remember">Zaakceptuj i nie pytaj ponownie</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Cecha: Formularze warunków</h3>
+<h4><strong>Ustawienie odziedziczone od QGIS projekt</strong></h4>
+<p><strong>Formularze warunkowe oparte na: QGIS wyrażenia</strong> są teraz obsługiwane i realizowane do edycji online/consulting.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/IBoCj4boGxc" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Ogłoszenie o ochronie prywatności</h2>
+    <p>To jest zewnętrzna zawartość, którą hostowano na YouTube. Podczas odtwarzania może ona przechowywać pliki cookie i przetwarzać dane. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Warunki świadczenia usług</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akceptuj i graj</button>
+      <button type="button" data-youtube-consent="remember">Zaakceptuj i nie pytaj ponownie</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Cecha: Stowarzyszenie użytkowników</h3>
+<p>Automatyczne kompilowanie pól tabeli atrybutów z użytkownikiem/modifier funkcji.</p>
+<img src="/pr/74/img/site-users.avif" alt="Screenshot: Users" loading="lazy">
+
+<h3>Cecha: Zacznij edytować bezpośrednio z zapytania/search wyniki</h3>
+<p>Można przejść bezpośrednio od przeglądania atrybutów funkcji do jej edycji.  ****</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/kpIvxphd6Eo" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Ogłoszenie o ochronie prywatności</h2>
+    <p>To jest zewnętrzna zawartość, którą hostowano na YouTube. Podczas odtwarzania może ona przechowywać pliki cookie i przetwarzać dane. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Warunki świadczenia usług</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akceptuj i graj</button>
+      <button type="button" data-youtube-consent="remember">Zaakceptuj i nie pytaj ponownie</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Cecha: 1: N relacje bez granic gniazda</h3>
+<h4>Ustawienie odziedziczone od QGIS projekt</h4>
+<p>1: N relacje są zarządzane w kaskady <strong>bez ograniczeń gniazda</strong> (konsultacje i edycja)</p>
+<p>Ulepszone i zmodyfikowane zarządzanie 1: N związane z edycją danych (nie za pośrednictwem TAB)</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/9v68RnRVePc" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Ogłoszenie o ochronie prywatności</h2>
+    <p>To jest zewnętrzna zawartość, którą hostowano na YouTube. Podczas odtwarzania może ona przechowywać pliki cookie i przetwarzać dane. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Warunki świadczenia usług</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akceptuj i graj</button>
+      <button type="button" data-youtube-consent="remember">Zaakceptuj i nie pytaj ponownie</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Cecha: N: Stosunki M</h3>
+<h4>Ustawienie odziedziczone od QGIS projekt</h4>
+<p>Zarządzanie relacjami N: M QGIS projekt jest teraz wspierany.</p>
+<p>Ograniczenie edycji: niebezpośrednie zmiany w tabeli M</p>
+<img src="/pr/74/img/site-nm-relations.avif" alt="Screenshot: Nm Relations" loading="lazy">
+
+<h3>Cecha: Narzędzia pomiarowe do edycji</h3>
+<p>Obecnie możliwe jest przeprowadzenie interaktywnych pomiarów <strong>długość segmentów</strong> oraz <strong>obszar wielokątów</strong> na mapie podczas fazy edycji.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/8Ewql0KhSos" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Ogłoszenie o ochronie prywatności</h2>
+    <p>To jest zewnętrzna zawartość, którą hostowano na YouTube. Podczas odtwarzania może ona przechowywać pliki cookie i przetwarzać dane. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Warunki świadczenia usług</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akceptuj i graj</button>
+      <button type="button" data-youtube-consent="remember">Zaakceptuj i nie pytaj ponownie</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2>Narzędzia analityczne</h2>
+<h3>Cecha: Kontroler temporalny i seria Raster Time</h3>
+<h4>Ustawienie odziedziczone od QGIS projekt</h4>
+<p><strong>Animacja Time Series Data na WebGis!</strong></p>
+<p>W QGIS Funkcje kontrolera czasowego są teraz zarządzane po stronie WebGis.</p>
+<p>Zgodność jest obecnie ważna dla formatów NetCDF.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/1W3VBHu1c2U" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Ogłoszenie o ochronie prywatności</h2>
+    <p>To jest zewnętrzna zawartość, którą hostowano na YouTube. Podczas odtwarzania może ona przechowywać pliki cookie i przetwarzać dane. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Warunki świadczenia usług</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akceptuj i graj</button>
+      <button type="button" data-youtube-consent="remember">Zaakceptuj i nie pytaj ponownie</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Cecha: Kontroler temporalny i seria wektorowa czasu</h3>
+<h4>Ustawienie odziedziczone od QGIS projekt</h4>
+<p><strong>Animacja Time Series Data na WebGis!</strong></p>
+<p>W QGIS Funkcje kontrolera czasowego są teraz zarządzane po stronie WebGis.</p>
+<p>Zgodność jest obecnie ważna dla danych wektorowych (Pojedyncza Filed z opcją Data / Czas).</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/V92u-EBZ6Ic" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Ogłoszenie o ochronie prywatności</h2>
+    <p>To jest zewnętrzna zawartość, którą hostowano na YouTube. Podczas odtwarzania może ona przechowywać pliki cookie i przetwarzać dane. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Warunki świadczenia usług</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akceptuj i graj</button>
+      <button type="button" data-youtube-consent="remember">Zaakceptuj i nie pytaj ponownie</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Cecha: Wielopasmowe działki rastrowe</h3>
+<p><strong>Analizować swoje dane multipasmowe poprzez wykresy czasowe!</strong></p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/0cM_u7__6Ks" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Ogłoszenie o ochronie prywatności</h2>
+    <p>To jest zewnętrzna zawartość, którą hostowano na YouTube. Podczas odtwarzania może ona przechowywać pliki cookie i przetwarzać dane. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Warunki świadczenia usług</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akceptuj i graj</button>
+      <button type="button" data-youtube-consent="remember">Zaakceptuj i nie pytaj ponownie</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Cecha: Analiza geograficzna</h3>
+<p>Wdrożenie <strong>ogólna metoda wykorzystania API przetwarzania do analizy danych geograficznych</strong> bezpośrednio na WebGis.</p>
+<p>Wykorzystanie poszczególnych modułów Porcelacji wymaga wdrożenia dedykowanego klienta/server moduły do użytku po stronie klienta kartograficznego.</p>
+<img src="/pr/74/img/site-geographical-analysis.avif" alt="Screenshot: Geographical Analysis" loading="lazy">
+
+<h2>Nieznaczne ulepszenia</h2>
+<h3>Cecha: Ustaw zamówienie usług WebGis na FrontEnd</h3>
+<p>Korzystanie z przeciągnij i upuść w sesji ADMIN jest teraz możliwe do zdefiniowania kolejności usług WebGis na poziomie FrontEnd.</p>
+<img src="/pr/74/img/site-frontend.avif" alt="Screenshot: Frontend" loading="lazy">
+
+<div class="cta-box">
+  <p>Szczegółowe informacje na ten temat znajdują się w: <a href="https://g3w-suite.readthedocs.io" target="_blank" rel="noopener">oficjalna dokumentacja ReadTheDocs</a>.</p>
+  <div class="btn-group">
+    <a class="btn btn--primary" href="/pr/74/pl/docs/demo/#try-the-live-demo">Spróbuj bieżącego demo</a>
+    <a class="btn btn--outline" href="/pr/74/pl/docs/quick-start/">Szybki start</a>
+  </div>
+</div>
+</div></div></section></main>
+<footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Pomóc ci?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forum Wspólnoty</h3>
+          <p>Zadawanie pytań, składanie raportów i łączenie się z innymi użytkownikami i deweloperami, jest bezpłatne.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Przejdź na forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Wsparcie zawodowe</h3>
+          <p>Instalacja, szkolenie i rozwój na zamówienie. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, główny sponsor projektu.</p>
+          <a href="mailto:info@gis3w.it?subject=Wsparcie G3W-SUITE" class="btn btn--outline btn--sm mt-2">Zapisz do info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projekt</h5>
+        <nav class="footer-links" aria-label="Powiązania projektów">
+          <a href="/pr/74/pl/about/#open-source-ecosystem">Cechy</a>
+          <a href="/pr/74/pl/about/#g3w-admin">Elementy</a>
+          <a href="/pr/74/pl/news/">Aktualności</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Wsparcie</h5>
+        <nav class="footer-links" aria-label="Linki wsparcia">
+          <a href="/pr/74/pl/docs/">Dokumentacja</a>
+          <a href="/pr/74/pl/docs/quick-start/">Szybki start</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Zgłaszanie problemu</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Powiązania wspólnotowe">
+          <a href="/pr/74/pl/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/pl/community/">Community</a>
+          <a href="/pr/74/pl/sponsors/">Sponsorzy</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosystem</h5>
+        <nav class="footer-links" aria-label="Powiązania ekosystemowe">
+          <a href="/pr/74/pl/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licencja MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/pl/" aria-label="G3W-SUITE dom">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS o otwartym kodzie źródłowym dla QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Powiązania społeczne">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

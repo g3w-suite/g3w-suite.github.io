@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Client hartă</title>
+<meta name="description" content="Aplicația are o interfață de răspuns constând în sesiuni de extensie și reducible.">
+  <link rel="alternate" href="/pr/74/it/docs/map-client/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/map-client/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/map-client/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/map-client/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/map-client/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/map-client/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/map-client/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/map-client/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/map-client/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/map-client/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/map-client/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/map-client/" hreflang="uk">
+</head>
+<body class="page-docs-map-client">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/ro/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Deschide meniul">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigare principală">
+      <ul class="nav-list">
+        <li><a href="/pr/74/ro/about/">Despre</a></li>
+        <li><a href="/pr/74/ro/docs/" aria-current="page">Documentație</a></li>
+        <li><a href="/pr/74/ro/sponsors/">Sponsori</a></li>
+        <li><a href="/pr/74/ro/news/">Ştiri</a></li>
+        <li><a href="/pr/74/ro/community/">Comunitate</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Romanian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Alege o limbă</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro" checked><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Traseu de navigare"><div class="container"><ol><li><a href="/pr/74/ro/">Acasă</a></li><li><a href="/pr/74/ro/docs/">Documentație</a></li><li aria-current="page">Client hartă</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/map-client.md">Editare</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="client-hartă"><span id="map-client"></span>Client hartă</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="aspecte-generice"><a class="docs-heading-link" href="#aspecte-generice"><span id="generic-aspects"></span>Aspecte generice</a></h2>
+<p>Aplicația are o interfață de răspuns constând în sesiuni de extensie și reducible.</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-interface.avif" alt="Screenshot: Interfață G3wclient" loading="lazy"></p>
+<h3 id="antet"><a class="docs-heading-link" href="#antet"><span id="header"></span>Antet</a></h3>
+<p><img src="/pr/74/img/manual-english-g3wclient-header.avif" alt="Screenshot: Antet G3wclient" loading="lazy"></p>
+<p>Conținutul antetului diferă pentru utilizatorul public și pentru utilizatorul înregistrat</p>
+<p><strong>Utilizator public (utilizator anonim)</strong></p>
+<ul>
+<li><strong>Logo, titlu şi subtitrare:</strong>, derivat din:<ul>
+<li>titlul principal (setat la nivelul datelor generale) sau denumirea macrogrupului, în funcție de setările</li>
+<li>Denumirea grupului cartografic</li>
+<li>Titlul serviciului WebGis</li>
+</ul>
+</li>
+<li><strong>Alerte:</strong> Mesajele asociate cu serviciile individuale WebGis și afișate la începerea serviciilor pot fi rechemate de către utilizator în orice moment. Mesajul va fi afișat pe un mod de operare resizabil și poate fi consultat pe suprapus în timp ce interacționează cu diferitele elemente ale clientului cartografic.</li>
+<li><strong>Credite:</strong> trimiteri la G3W-SUITE proiect</li>
+<li><strong>Semnează în meniu</strong><ul>
+<li><strong>Semnează în:</strong> Autentificare pentru utilizatorii înregistrați</li>
+<li><strong>Hartă înglobată:</strong> URL cu referințe la extensia afișată în prezent</li>
+<li><strong>Schimbă harta:</strong> comutaţi serviciile WebGIS păstrând în acelaşi timp amploarea şi scara hărţii</li>
+</ul>
+</li>
+<li><strong>Limba:</strong> alegerea limbii se reflecta in meniurile individuale ale clientului harta si pe continutul portalului de acces. Limbile disponibile sunt cele activate de Administratie.</li>
+</ul>
+<p><img src="/pr/74/img/manual-english-g3wclient-header-anonymus.avif" alt="Screenshot: Antet G3wclient Anonymus" loading="lazy"></p>
+<p><strong>Utilizator înregistrat</strong></p>
+<ul>
+<li><strong>Logo, titlu şi subtitrare:</strong>, derivat din:<ul>
+<li>titlul principal (setat la nivelul datelor generale) sau denumirea macrogrupului, în funcție de setările</li>
+<li>Denumirea grupului cartografic</li>
+<li>Titlul serviciului WebGis</li>
+</ul>
+</li>
+<li><strong>Alerte:</strong> Mesajele asociate cu serviciile individuale WebGis și afișate la începerea serviciilor pot fi rechemate de către utilizator în orice moment. Mesajul va fi afișat pe un mod de operare resizabil și poate fi consultat pe suprapus în timp ce interacționează cu diferitele elemente ale clientului cartografic.</li>
+<li><strong>Credite:</strong> trimiteri la G3W-SUITE proiect</li>
+<li><strong>Nume utilizator:</strong> numele utilizatorului înregistrat<ul>
+<li><strong>Admin:</strong> acces la secțiunea administrativă</li>
+<li><strong>Deconectează:</strong> deconectează utilizatorul</li>
+<li><strong>Hartă înglobată:</strong> URL cu referințe la extensia afișată în prezent</li>
+<li><strong>Schimbă harta:</strong> comutaţi serviciile WebGIS păstrând în acelaşi timp amploarea şi scara hărţii</li>
+</ul>
+</li>
+<li><strong>Limba:</strong> alegerea limbii se reflecta in meniurile individuale ale clientului harta si pe continutul portalului de acces. Limbile disponibile sunt cele activate de Administratie.</li>
+</ul>
+<p> <img src="/pr/74/img/manual-english-g3wclient-header-signed.avif" alt="Screenshot: Antet G3wclient semnat" loading="lazy"></p>
+<h3 id="meniul-principal"><a class="docs-heading-link" href="#meniul-principal"><span id="main-menù"></span>Meniul principal</a></h3>
+<p>, <strong><code>Main menù</code></strong> este localizată în stânga.</p>
+<p>Secțiunea superioară care conține:</p>
+<ul>
+<li><strong>Legendă:</strong> afișarea legendei hărții</li>
+<li><strong>Metadate:</strong> orice conținut definit în GetCapabilitățile QGIS Proiect.Dependarea setarilor definite la: QGIS nivelul de publicare a proiectului, această sesiune nu poate fi prezentată utilizatorului.</li>
+<li><strong>Grafice:</strong> vizualizarea parcelelor create pe QGIS cu DataPlotly modul</li>
+<li><strong>Semne de carte:</strong> instrument pentru utilizarea semnelor de carte spațiale asociate cu QGIS proiectează și permite utilizatorului să creeze altele noi pentru utilizarea exclusivă a acestuia.</li>
+<li><strong>Tipărește:</strong> unealta de imprimare pe baza formatelor definite pe QGIS proiect</li>
+<li><strong>Caută:</strong> cu instrumentele de căutare definite în sesiunea de administrare, precum și un gratuit <strong>Constructor de întrebări</strong> ca cel prezent în QGIS</li>
+<li><strong>Straturi de editare:</strong> deschide sesiunea de editare</li>
+<li><strong>Tema:</strong> o sesiune de definire a temei (printre cele definite în QGIS proiect) pentru a activa; utilizatorul (nu anonim) poate crea și salva propriile teme pentru a le rechema după cum este necesar</li>
+</ul>
+<p>Secţiunea de mijloc care conţine lista straturilor de proiect organizate în orice grup ca şi în QGIS Proiect.</p>
+<p>În funcţie de setările definite la QGIS nivelul de publicare a proiectului, legenda poate fi inserată într-o filă dedicată sau integrată în lista de straturi ca în QGIS.</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-tool-panel.avif" alt="Screenshot: Panou de unelte G3wclient" loading="lazy"></p>
+<p>Managementul de bază este acum manipulat de un control hartă la nivel de hartă</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-tool-panel.avif" alt="Screenshot: Panou de unelte G3wclient" loading="lazy"></p>
+<p>Secţiunea inferioară conţinând:</p>
+<ul>
+<li><strong>Adaugă strat:</strong> sesiune pentru a adăuga straturi vectoriale locale sau personalizate WMS servicii pe hartă</li>
+<li><strong>Schimbă harta:</strong> să comutați de la un serviciu WebGis la altul în timp ce mențineți extensie și scară de afișare</li>
+</ul>
+<p>Aceste caracteristici sunt descrise într-un paragraf dedicat de mai jos.</p>
+<h2 id="navigare-și-interacțiune-cu-harta"><a class="docs-heading-link" href="#navigare-și-interacțiune-cu-harta"><span id="navigation-and-interaction-with-the-map"></span>Navigare și interacțiune cu harta</a></h2>
+<ul>
+<li><a href="/pr/74/ro/docs/map-navigation-and-queries/">Navigare pe hartă și întrebări</a></li>
+</ul>
+<h2 id="panou-unelte"><a class="docs-heading-link" href="#panou-unelte"><span id="tools-panel"></span>Panou unelte</a></h2>
+<ul>
+<li><a href="/pr/74/ro/docs/map-tools/">Panou de unelte și tabel de conținut</a></li>
+</ul>
+<h2 id="sesiunea-de-jos"><a class="docs-heading-link" href="#sesiunea-de-jos"><span id="bottom-session"></span>Sesiunea de jos</a></h2>
+<ul>
+<li><a href="/pr/74/ro/docs/bottom-panel-and-time-series/">Panou de jos și serie de timp</a></li>
+</ul>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigare documentație">
+      <form class="docs-search" role="search" data-index-url="/pr/74/ro/docs/search-index.json"
+        data-searching="Caut..."
+        data-empty="Nu s-au găsit rezultate."
+        data-results="Rezultate căutare"
+        data-error="Căutarea nu este disponibilă.">
+        <label for="docs-search-input" class="sr-only">Caută în documentație</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Caută în documentație" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/ro/news/v3.11/">Versiune 3.11</a><a href="/pr/74/ro/news/v3.10/">Versiune 3.10</a><a href="/pr/74/ro/news/v3.9/">Versiune 3.9</a><a href="/pr/74/ro/news/v3.8/">Versiune 3.8</a><a href="/pr/74/ro/news/v3.7/">Versiune 3.7</a><a href="/pr/74/ro/news/v3.6/">Versiune 3.6</a><a href="/pr/74/ro/news/v3.5/">Versiune 3.5</a><a href="/pr/74/ro/news/v3.4/">Versiune 3.4</a><a href="/pr/74/ro/news/v3.3/">Versiune 3.3</a><a href="/pr/74/ro/news/v3.2/">Versiune 3.2</a><a href="/pr/74/ro/news/v3.1/">Versiune 3.1</a><a href="/pr/74/ro/news/v3.0/">Versiune 3.0</a></details>
+      <section><details><summary><h2>Începutul</h2></summary><a href="/pr/74/ro/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/74/ro/docs/quick-start/">Pornire rapidă</a><a href="/pr/74/ro/docs/demo/">DemoName</a><a href="/pr/74/ro/docs/publish-a-webgis-service/">Publică un serviciu WebGIS</a><a href="/pr/74/ro/docs/try-layer-tools-in-the-demo/">Încearcă unelte de strat în demo</a><a href="/pr/74/ro/docs/try-online-editing/">Încercați editarea online</a><a href="/pr/74/ro/docs/components-of-g3w-suite/">Componentele G3W-SUITE</a><a href="/pr/74/ro/docs/versions-and-compatibility/">Variante și compatibilitate</a></details></section><section><details><summary><h2>Instalați și mențineți</h2></summary><a href="/pr/74/ro/docs/docker-installation/">Instalare Docker</a><a href="/pr/74/ro/docs/manual-installation/">Instalare manuală</a><a href="/pr/74/ro/docs/docker-environment-variables/">Variabilele mediului Docker</a><a href="/pr/74/ro/docs/settings/">Configurări</a><a href="/pr/74/ro/docs/social-login/">Autentificare socială</a><a href="/pr/74/ro/docs/double-factor-authentication-2fa/">Autentificare dublă a factorului (2FA)</a></details></section><section><details><summary><h2>Pregătește și publică un WebGIS</h2></summary><a href="/pr/74/ro/docs/manage-qgis-data/">Gestionează QGIS date</a><a href="/pr/74/ro/docs/qgis-project-settings/">QGIS: setările proiectului</a><a href="/pr/74/ro/docs/project-properties/">Proprietățile proiectului</a><a href="/pr/74/ro/docs/layer-properties/">Proprietăți plan</a><a href="/pr/74/ro/docs/webgis-roles-and-organization/">Roluri și organizare WebGIS</a><a href="/pr/74/ro/docs/access-policy-examples/">Exemple de politici de acces</a><a href="/pr/74/ro/docs/administration-panel/">Panou de administrare</a><a href="/pr/74/ro/docs/users-and-macro-groups/">Utilizatori și macrogrupuri</a><a href="/pr/74/ro/docs/cartographic-groups/">Grupuri cartografice</a><a href="/pr/74/ro/docs/manage-cartographic-groups/">Gestionează grupuri cartografice</a><a href="/pr/74/ro/docs/publish-and-update-webgis-services/">Publică și actualizează serviciile WebGIS</a><a href="/pr/74/ro/docs/g3w-suite-base-layers/">G3W-SUITE straturi de bază</a><a href="/pr/74/ro/docs/group-base-layers-and-languages/">Straturi de bază și limbi de grup</a><a href="/pr/74/ro/docs/layer-tools/">Unelte plan</a><a href="/pr/74/ro/docs/layer-visibility-and-constraints/">Vizibilitatea și constrângerile straturilor</a><a href="/pr/74/ro/docs/search-widgets/">Căutare widget-uri</a><a href="/pr/74/ro/docs/configure-charts/">Configurează diagrame</a></details></section><section><details open><summary><h2>Folosirea și personalizarea WebGIS</h2></summary><a href="/pr/74/ro/docs/access-portal/">Portalul de acces</a><a href="/pr/74/ro/docs/map-client/" aria-current="page">Client hartă</a><a href="/pr/74/ro/docs/map-navigation-and-queries/">Navigare pe hartă și întrebări</a><a href="/pr/74/ro/docs/map-queries-and-results/">Interogările și rezultatele hărții</a><a href="/pr/74/ro/docs/layers-and-attribute-table/">Straturi și tabel atribut</a><a href="/pr/74/ro/docs/map-tools/">Unelte de hărți</a><a href="/pr/74/ro/docs/bottom-panel-and-time-series/">Panou de jos și serie de timp</a><a href="/pr/74/ro/docs/online-editing/">Editare online</a><a href="/pr/74/ro/docs/prepare-a-project-for-editing/">Pregătește un proiect de editare</a><a href="/pr/74/ro/docs/editing-permissions/">Editare permisiuni</a><a href="/pr/74/ro/docs/editing-tools/">Unelte de editare</a><a href="/pr/74/ro/docs/editing-related-records/">Editare înregistrări aferente</a><a href="/pr/74/ro/docs/editing-constraints/">Editarea constrângerilor</a><a href="/pr/74/ro/docs/geocoding/">Geocodare</a><a href="/pr/74/ro/docs/branding/">Marcare</a></details></section><section><details><summary><h2>Integrarea și contribuția</h2></summary><a href="/pr/74/ro/docs/editing-via-iframe/">Editare prin intermediul IFRAME</a><a href="/pr/74/ro/docs/elasticsearch-integration/">Integrarea cercetării elastică</a><a href="/pr/74/ro/docs/translate-g3w-suite/">Tradu G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Ai nevoie de ajutor?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forumul comunitar</h3>
+          <p>Pune întrebări, raportează probleme și conectează-te cu alți utilizatori și dezvoltatori, este gratuit.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Du-te la forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Sprijin profesional</h3>
+          <p>Instalare, formare și dezvoltare personalizată. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, sponsor principal al proiectului.</p>
+          <a href="mailto:info@gis3w.it?subject=Sprijin G3W-SUITE" class="btn btn--outline btn--sm mt-2">Scrie info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Proiect</h5>
+        <nav class="footer-links" aria-label="Legături de proiect">
+          <a href="/pr/74/ro/about/#open-source-ecosystem">Caracteristici</a>
+          <a href="/pr/74/ro/about/#g3w-admin">Componente</a>
+          <a href="/pr/74/ro/news/">Ştiri</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Sprijin</h5>
+        <nav class="footer-links" aria-label="Legături de sprijin">
+          <a href="/pr/74/ro/docs/">Documentație</a>
+          <a href="/pr/74/ro/docs/quick-start/">Pornire rapidă</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Raportează o problemă</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Legături comunitare">
+          <a href="/pr/74/ro/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/ro/community/">Community</a>
+          <a href="/pr/74/ro/sponsors/">Sponsori</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistem</h5>
+        <nav class="footer-links" aria-label="Legături ecosistemice">
+          <a href="/pr/74/ro/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licență MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/ro/" aria-label="G3W-SUITE acasă">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS cu sursă deschisă pentru QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Legături sociale">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Anunț de confidențialitate</h2>
+    <p>Acesta este conținutul extern găzduit pe YouTube. Când îl joci, poate stoca cookie-uri și procesa datele. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politica de confidențialitate</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termeni de serviciu</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptă şi joacă</button>
+      <button type="button" data-youtube-consent="remember">Acceptă şi nu mai întreba încă o dată.</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

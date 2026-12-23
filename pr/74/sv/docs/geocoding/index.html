@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Geocoding</title>
+<meta name="description" content="En specifik redigeringsfunktion är associerad med Geocoding-kartkontrollen.">
+  <link rel="alternate" href="/pr/74/it/docs/geocoding/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/geocoding/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/geocoding/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/geocoding/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/geocoding/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/geocoding/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/geocoding/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/geocoding/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/geocoding/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/geocoding/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/geocoding/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/geocoding/" hreflang="uk">
+</head>
+<body class="page-docs-geocoding">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/sv/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Öppna menyn">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Huvudnavigering">
+      <ul class="nav-list">
+        <li><a href="/pr/74/sv/about/">Om</a></li>
+        <li><a href="/pr/74/sv/docs/" aria-current="page">Dokumentation</a></li>
+        <li><a href="/pr/74/sv/sponsors/">Sponsorer</a></li>
+        <li><a href="/pr/74/sv/news/">Nyheter</a></li>
+        <li><a href="/pr/74/sv/community/">Gemenskap</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Swedish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Välj ett språk</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv" checked><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Brödsmulenavigering"><div class="container"><ol><li><a href="/pr/74/sv/">Startsida</a></li><li><a href="/pr/74/sv/docs/">Dokumentation</a></li><li aria-current="page">Geocoding</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/geocoding.md">Redigera</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="geocoding">Geocoding</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="geocoding-map-control-use-case-för-populating-projektlager"><a class="docs-heading-link" href="#geocoding-map-control-use-case-för-populating-projektlager"><span id="geocoding-map-control-use-case-for-populating-project-layers"></span>Geocoding map control use case för populating projektlager</a></h2>
+<p>En specifik redigeringsfunktion är associerad med Geocoding-kartkontrollen.</p>
+<p>För detaljer om klientsidan redigeringsverktyg, se <a href="/pr/74/sv/docs/editing-tools/">Redigera verktyg</a>.</p>
+<p>Använd resultat från de konfigurerade leverantörerna för att fylla punktlager i WebGIS-tjänsten.</p>
+<p>Den stabila klienten inkluderar Nominatim (OSM), Bing Streets, Bing Places och Google-leverantörsgenomföranden; endast leverantörer som är konfigurerade för tjänsten är tillgängliga.</p>
+<p>Nedan finns inställningar och steg att utföra för detta ändamål.</p>
+<h4 id="aktivering-av-geocoding-kartkontroll-på-kartografisk-gruppnivå"><a class="docs-heading-link" href="#aktivering-av-geocoding-kartkontroll-på-kartografisk-gruppnivå"><span id="activation-of-geocoding-map-control-at-cartographic-group-level"></span>Aktivering av geocoding kartkontroll på kartografisk gruppnivå</a></h4>
+<p>Först och främst, <strong>Geocoding</strong> måste vara associerad med kartografiska gruppen genom att välja den på <strong>Base Layers och Map default-funktioner</strong> sessionsnivå. Detta kommer att säkerställa att verktyget finns på alla WebGis-tjänster som publiceras inom koncernen.</p>
+<p><img src="/pr/74/img/manual-english-geocoding-providers.avif" alt="Skärmdump: Geocoding Providers" loading="lazy"></p>
+<h4 id="definition-av-leverantörerna-att-använda-för-varje-webgis-tjänst"><a class="docs-heading-link" href="#definition-av-leverantörerna-att-använda-för-varje-webgis-tjänst"><span id="definition-of-the-providers-to-use-for-each-webgis-service"></span>Definition av leverantörerna att använda för varje WebGis-tjänst</a></h4>
+<p>I publiceringsformen för din QGIS projekt du behöver för att definiera leverantörerna som ska associeras med kontrollen av geocodingkartan:</p>
+<ul>
+<li><strong>Nominatim (OSM):</strong> Adresser baserade på OpenStreetMap</li>
+<li><strong>Bing Streets:</strong> Adresser baserade på Bing kartor</li>
+<li><strong>Bing Places:</strong> platser baserade på Bing maps (endast tillgänglig för USA)</li>
+<li><strong>Google:</strong> adress och placera resultat från Google (kräver en konfigurerad API nyckel)</li>
+</ul>
+<p>Föreningen skapas på <strong>Geocoding leverantörer</strong> sessionsnivå.</p>
+<p>Användningen av Bing Streets och Bing Places kräver en Bing Maps API Nyckeln.</p>
+<p>Se här <a href="/pr/74/sv/docs/settings/">Inställningar</a> sektion för API nyckeldefinition.</p>
+<h4 id="använda-geocoding-kartkontroll-på-webgis-service"><a class="docs-heading-link" href="#använda-geocoding-kartkontroll-på-webgis-service"><span id="using-the-geocoding-map-control-on-the-webgis-service"></span>Använda Geocoding kartkontroll på WebGis service</a></h4>
+<p>Geocoding-verktyget söker adresser och platser genom de aktiva leverantörerna, som visar sin plats på kartan och detaljerna i högerpanelen.</p>
+<p>Det är möjligt att ladda markörer som rör flera sökningar på kartan.</p>
+<p><img src="/pr/74/img/manual-english-geocoding-marker.avif" alt="Skärmdump: Geocoding Marker" loading="lazy"></p>
+<p>På höger om sökverktyget kommer det nu att finnas tre nya ikoner:</p>
+<ul>
+<li><strong>Clear markörer urval:</strong> att radera alla markörer som infogas på kartan</li>
+<li><strong>Toogle markörer synlighet:</strong> aktivera/deaktivera displayen av markörer</li>
+<li><strong>Toogle sidebar panel:</strong> för att visa listan över markörer som laddats i kartan och deras attribut på rätt panel</li>
+</ul>
+<p><img src="/pr/74/img/manual-english-geocoding-icons.avif" alt="Skärmdump: Geocoding Icons" loading="lazy"></p>
+<h4 id="sätt-in-markörerna-som-finns-i-kartan-i-ett-vektorskikt"><a class="docs-heading-link" href="#sätt-in-markörerna-som-finns-i-kartan-i-ett-vektorskikt"><span id="insert-the-markers-present-in-the-map-into-a-vector-layer"></span>Sätt in markörerna som finns i kartan i ett vektorskikt</a></h4>
+<p>Denna funktion gör att du kan infoga resultaten, erhållna genom Geocoding kartkontroll, på nivån av ett eller flera lager, uteslutande pekar-liknande, närvarande i WebGis-tjänsten.</p>
+<p>För att kunna utföra denna operation måste onlineredigeringsfunktionen vara aktiv på dessa lager.</p>
+<p>Endast i detta fall kommer det att finnas en penna ikon på sökresultatnivå.</p>
+<p>Klicka på denna ikon visar listan över punktskikt på vilka online redigering är aktiverad.</p>
+<p>Efter att ha valt lagret för att infoga resultatet, klicka på pennaikonen till höger om lagernamnet för att bestämma införandet av punkten på lagret själv.</p>
+<p><img src="/pr/74/img/manual-english-geocoding-insert.avif" alt="Skärmdump: Geocoding Insert" loading="lazy"></p>
+<p>Till höger öppnar informationspanelen som visar attributen för det självredigerande skiktet fyllt endast på fälten med samma namn som källmarkörerna.</p>
+<p><img src="/pr/74/img/manual-english-geocoding-insert-attributes.avif" alt="Skärmdump: Geocoding Insert Attributes" loading="lazy"></p>
+<p>Genom att klicka på grönt <strong>Infoga/Edit</strong> knappen punkten kommer att sparas permanent på lagret i bruk.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Dokumentationsnavigering">
+      <form class="docs-search" role="search" data-index-url="/pr/74/sv/docs/search-index.json"
+        data-searching="Söker..."
+        data-empty="Inga resultat hittades."
+        data-results="Sökresultat"
+        data-error="Sökningen är inte tillgänglig. Försök igen.">
+        <label for="docs-search-input" class="sr-only">Sök i dokumentationen</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Sök i dokumentationen" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/sv/news/v3.11/">Version 3.11</a><a href="/pr/74/sv/news/v3.10/">Version 3.10</a><a href="/pr/74/sv/news/v3.9/">Version 3.9</a><a href="/pr/74/sv/news/v3.8/">Version 3.8</a><a href="/pr/74/sv/news/v3.7/">Version 3.7</a><a href="/pr/74/sv/news/v3.6/">Version 3.6</a><a href="/pr/74/sv/news/v3.5/">Version 3.5</a><a href="/pr/74/sv/news/v3.4/">Version 3.4</a><a href="/pr/74/sv/news/v3.3/">Version 3.3</a><a href="/pr/74/sv/news/v3.2/">Version 3.2</a><a href="/pr/74/sv/news/v3.1/">Version 3.1</a><a href="/pr/74/sv/news/v3.0/">Version 3.0</a></details>
+      <section><details><summary><h2>Komma igång</h2></summary><a href="/pr/74/sv/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/74/sv/docs/quick-start/">Snabbstart</a><a href="/pr/74/sv/docs/demo/">Demo</a><a href="/pr/74/sv/docs/publish-a-webgis-service/">Publicera en WebGIS-tjänst</a><a href="/pr/74/sv/docs/try-layer-tools-in-the-demo/">Prova lagerverktyg i demo</a><a href="/pr/74/sv/docs/try-online-editing/">Prova online redigering</a><a href="/pr/74/sv/docs/components-of-g3w-suite/">Komponenter av G3W-SUITE</a><a href="/pr/74/sv/docs/versions-and-compatibility/">Versioner och kompatibilitet</a></details></section><section><details><summary><h2>Installera och underhålla</h2></summary><a href="/pr/74/sv/docs/docker-installation/">Docker installation</a><a href="/pr/74/sv/docs/manual-installation/">Manuell installation</a><a href="/pr/74/sv/docs/docker-environment-variables/">Docker miljö variabler</a><a href="/pr/74/sv/docs/settings/">Inställningar</a><a href="/pr/74/sv/docs/social-login/">Social inloggning</a><a href="/pr/74/sv/docs/double-factor-authentication-2fa/">Dubbelfaktorautentisering (2FA)</a></details></section><section><details><summary><h2>Förbered och publicera en WebGIS</h2></summary><a href="/pr/74/sv/docs/manage-qgis-data/">Hantera QGIS Datadata data</a><a href="/pr/74/sv/docs/qgis-project-settings/">QGIS: projektinställningar</a><a href="/pr/74/sv/docs/project-properties/">Projektegenskaper</a><a href="/pr/74/sv/docs/layer-properties/">Layer egenskaper</a><a href="/pr/74/sv/docs/webgis-roles-and-organization/">WebGIS roller och organisation</a><a href="/pr/74/sv/docs/access-policy-examples/">Access policyexempel</a><a href="/pr/74/sv/docs/administration-panel/">Administration panel</a><a href="/pr/74/sv/docs/users-and-macro-groups/">Användare och makrogrupper</a><a href="/pr/74/sv/docs/cartographic-groups/">Kartografiska grupper</a><a href="/pr/74/sv/docs/manage-cartographic-groups/">Hantera kartografiska grupper</a><a href="/pr/74/sv/docs/publish-and-update-webgis-services/">Publicera och uppdatera WebGIS-tjänster</a><a href="/pr/74/sv/docs/g3w-suite-base-layers/">G3W-SUITE Baslager</a><a href="/pr/74/sv/docs/group-base-layers-and-languages/">Gruppbaslager och språk</a><a href="/pr/74/sv/docs/layer-tools/">Layer verktyg</a><a href="/pr/74/sv/docs/layer-visibility-and-constraints/">Layer synlighet och begränsningar</a><a href="/pr/74/sv/docs/search-widgets/">Sök widgets</a><a href="/pr/74/sv/docs/configure-charts/">Konfigurera diagram</a></details></section><section><details open><summary><h2>Använd och anpassa WebGIS</h2></summary><a href="/pr/74/sv/docs/access-portal/">Access Portal</a><a href="/pr/74/sv/docs/map-client/">Karta klient</a><a href="/pr/74/sv/docs/map-navigation-and-queries/">Karta navigering och frågor</a><a href="/pr/74/sv/docs/map-queries-and-results/">Karta frågor och resultat</a><a href="/pr/74/sv/docs/layers-and-attribute-table/">Lager och attributbord</a><a href="/pr/74/sv/docs/map-tools/">Kartverktyg</a><a href="/pr/74/sv/docs/bottom-panel-and-time-series/">Bottom panel och tid serie</a><a href="/pr/74/sv/docs/online-editing/">Online redigering</a><a href="/pr/74/sv/docs/prepare-a-project-for-editing/">Förbered ett projekt för redigering</a><a href="/pr/74/sv/docs/editing-permissions/">Redigera behörigheter</a><a href="/pr/74/sv/docs/editing-tools/">Redigera verktyg</a><a href="/pr/74/sv/docs/editing-related-records/">Redigera relaterade poster</a><a href="/pr/74/sv/docs/editing-constraints/">Redigera begränsningar</a><a href="/pr/74/sv/docs/geocoding/" aria-current="page">Geocoding</a><a href="/pr/74/sv/docs/branding/">Branding</a></details></section><section><details><summary><h2>Integrera och bidra</h2></summary><a href="/pr/74/sv/docs/editing-via-iframe/">Redigering via IFRAME</a><a href="/pr/74/sv/docs/elasticsearch-integration/">Elasticsearch integration</a><a href="/pr/74/sv/docs/translate-g3w-suite/">Översättning G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Behöver du hjälp?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Gemenskapsforum</h3>
+          <p>Ställ frågor, rapportera problem och kom i kontakt med andra användare och utvecklare, helt gratis.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Gå till forumet →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Professionellt stöd</h3>
+          <p>Installation, utbildning och anpassad utveckling. Av <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, projektets huvudsponsor.</p>
+          <a href="mailto:info@gis3w.it?subject=Support för G3W-SUITE" class="btn btn--outline btn--sm mt-2">Skriv till info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projekt</h5>
+        <nav class="footer-links" aria-label="Projektlänkar">
+          <a href="/pr/74/sv/about/#open-source-ecosystem">Funktioner</a>
+          <a href="/pr/74/sv/about/#g3w-admin">Komponenter</a>
+          <a href="/pr/74/sv/news/">Nyheter</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <nav class="footer-links" aria-label="Supportlänkar">
+          <a href="/pr/74/sv/docs/">Dokumentation</a>
+          <a href="/pr/74/sv/docs/quick-start/">Snabbstart</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Rapportera ett problem</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Gemenskapslänkar">
+          <a href="/pr/74/sv/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/sv/community/">Community</a>
+          <a href="/pr/74/sv/sponsors/">Sponsorer</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosystem</h5>
+        <nav class="footer-links" aria-label="Ekosystemlänkar">
+          <a href="/pr/74/sv/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Licens</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/sv/" aria-label="G3W-SUITE:s startsida">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS med öppen källkod för QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Sociala länkar">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

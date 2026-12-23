@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>G3W-Suite</title>
+  </head>
+  <body class="page-redirect">
+    <p>Choose your language:</p>
+    <ul><li><a href="/pr/74/bg/about/matteo-ghetta/" lang="bg" hreflang="bg">български</a></li><li><a href="/pr/74/de/about/matteo-ghetta/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/pr/74/en/about/matteo-ghetta/" lang="en" hreflang="en">English</a></li><li><a href="/pr/74/es/about/matteo-ghetta/" lang="es" hreflang="es">español</a></li><li><a href="/pr/74/fi/about/matteo-ghetta/" lang="fi" hreflang="fi">suomi</a></li><li><a href="/pr/74/fr/about/matteo-ghetta/" lang="fr" hreflang="fr">français</a></li><li><a href="/pr/74/it/about/matteo-ghetta/" lang="it" hreflang="it">italiano</a></li><li><a href="/pr/74/pl/about/matteo-ghetta/" lang="pl" hreflang="pl">polski</a></li><li><a href="/pr/74/pt/about/matteo-ghetta/" lang="pt" hreflang="pt">português</a></li><li><a href="/pr/74/ro/about/matteo-ghetta/" lang="ro" hreflang="ro">română</a></li><li><a href="/pr/74/sv/about/matteo-ghetta/" lang="sv" hreflang="sv">svenska</a></li><li><a href="/pr/74/uk/about/matteo-ghetta/" lang="uk" hreflang="uk">українська</a></li></ul>
+    <script>
+      const links = [...document.querySelectorAll('a[hreflang]')];
+      const preferred = (navigator.languages?.length ? navigator.languages : [navigator.language])
+        .map(tag => tag?.toLowerCase().split('-')[0]);
+      const target = preferred.map(lang => links.find(link => link.hreflang === lang)).find(Boolean)
+        || links.find(link => link.hreflang === 'en');
+      location.replace(target.href + location.search + location.hash);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Componentele G3W-SUITE</title>
+<meta name="description" content="Acest manual urmează: G3W-ADMIN 3.11.4, care se deplasează cu G3W-CLIENT 4.1.5. Pentru desfăşurarea Docker, utilizaţi v3.11.x ramura G3W-SUITE-DOCKER.">
+  <link rel="alternate" href="/pr/74/it/docs/components-of-g3w-suite/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/components-of-g3w-suite/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/components-of-g3w-suite/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/components-of-g3w-suite/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/components-of-g3w-suite/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/components-of-g3w-suite/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/components-of-g3w-suite/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/components-of-g3w-suite/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/components-of-g3w-suite/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/components-of-g3w-suite/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/components-of-g3w-suite/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/components-of-g3w-suite/" hreflang="uk">
+</head>
+<body class="page-docs-components-of-g3w-suite">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/ro/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Deschide meniul">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigare principală">
+      <ul class="nav-list">
+        <li><a href="/pr/74/ro/about/">Despre</a></li>
+        <li><a href="/pr/74/ro/docs/" aria-current="page">Documentație</a></li>
+        <li><a href="/pr/74/ro/sponsors/">Sponsori</a></li>
+        <li><a href="/pr/74/ro/news/">Ştiri</a></li>
+        <li><a href="/pr/74/ro/community/">Comunitate</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Romanian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Alege o limbă</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro" checked><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Traseu de navigare"><div class="container"><ol><li><a href="/pr/74/ro/">Acasă</a></li><li><a href="/pr/74/ro/docs/">Documentație</a></li><li aria-current="page">Componentele G3W-SUITE</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/components-of-g3w-suite.md">Editare</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="componentele-g3w-suite"><span id="components-of-g3w-suite"></span>Componentele G3W-SUITE</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="variante-și-compatibilitate"><a class="docs-heading-link" href="#variante-și-compatibilitate"><span id="versions-and-compatibility"></span>Variante și compatibilitate</a></h2>
+<p>Acest manual urmează: G3W-ADMIN 3.11.4, care se deplasează cu G3W-CLIENT 4.1.5. Pentru desfăşurarea Docker, utilizaţi <code>v3.11.x</code> ramura G3W-SUITE-DOCKER.</p>
+<p><a href="/pr/74/ro/docs/versions-and-compatibility/">Comparați versiunile acceptate și cerințele acestora</a>.</p>
+<p>Pentru fundal tehnic, a se vedea paginile DeepWiki generate pentru <a href="https://deepwiki.com/g3w-suite/g3w-client">G3W-CLIENT</a>, <a href="https://deepwiki.com/g3w-suite/g3w-admin">G3W-ADMIN</a> şi <a href="https://deepwiki.com/g3w-suite/g3w-suite-docker">G3W-SUITE-DOCKER</a>. Ele pot descrie o revizie diferită; urmați acest manual pentru eliberarea stabilă.</p>
+<h2 id="infrastructura-tehnologică"><a class="docs-heading-link" href="#infrastructura-tehnologică"><span id="technological-infrastructure"></span>Infrastructura tehnologică</a></h2>
+<p>Sistemul de publicare se bazează pe o serie de instrumente și software-uri OS</p>
+<ul>
+<li><strong><code>PostgreSQL/PostGis</code></strong>: pentru gestionarea datelor de aplicare</li>
+<li><strong><code>PostgreSQL/PostGis</code> sau <code>SpatiaLite</code></strong>: pentru gestionarea datelor geografice</li>
+<li><strong><code>QGIS Server LTR</code></strong> ca server de servicii OGC</li>
+<li><strong><code>G3W-ADMIN</code> - componenta de administrare</strong>: dezvoltat în <strong><code>Python</code></strong> cu <strong><code>Django</code></strong></li>
+<li><strong><code>G3W-CLIENT</code> - clientul harta</strong>: construit cu <strong>OpenLayers 10</strong> şi <strong>Vue 2</strong></li>
+<li>Bibliotecile principale utilizate pentru gestionarea și vizualizarea părții geografice și interacțiunea cu utilizatorul sunt: <strong><code>OpenLayer, Boostrap, jQuery, Lodash</code> şi <code>Vue.js</code></strong>.</li>
+<li><strong><code>Gulp.js</code></strong> ca alergător de sarcini</li>
+</ul>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="G3W-CLIENT schimbă cererile de REST și OGC cu G3W-ADMIN, care utilizează PostgreSQL; PostGIS şi QGIS Server"><pre class="mermaid" aria-hidden="true">flowchart TB
+  client[&quot;G3W-CLIENT&lt;br/&gt;OpenLayers + Vue.js&quot;]
+  admin[&quot;G3W-ADMIN&lt;br/&gt;Django&quot;]
+  app[(&quot;PostgreSQL&lt;br/&gt;Date privind aplicarea&quot;)]
+  geo[(&quot;PostgreSQL + PostGIS&lt;br/&gt;Date geografice&quot;)]
+  server[&quot;QGIS Server&quot;]
+  client &lt;--&gt;|REST API| admin
+  client &lt;--&gt;|Servicii OGC| admin
+  admin &lt;--&gt; app
+  admin &lt;--&gt; geo
+  admin &lt;--&gt;|OWS proxy| server
+  server &lt;--&gt; geo</pre></figure>
+
+
+
+<p>Mai jos este o diagramă referitoare la fluxul de lucru standard</p>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="Un editor încarcă un QGIS proiect și stabilește permisiunile sale; clientul web inițializează prin G3W-ADMIN, care apoi proxys OGC solicită să QGIS Server"><pre class="mermaid" aria-hidden="true">sequenceDiagram
+  actor Publisher as Editor
+  participant Client as G3W-CLIENT
+  participant Admin as G3W-ADMIN
+  participant Server as QGIS Server
+  Publisher-&gt;&gt;Admin: Încarcă QGIS proiect și configurare permisiuni și opțiuni
+  Note right of Admin: Stochează informaţii despre proiect şi strat în baza de date
+  Client-&gt;&gt;Admin: Solicitați configurarea inițială a proiectului
+  Admin-&gt;&gt;Server: GetProjectSettings
+  Server--&gt;&gt;Admin: Informații suplimentare privind proiectul
+  Admin--&gt;&gt;Client: Configurație de proiect stocată și recuperată
+  Client-&gt;&gt;Admin: Cerere de servicii OGC
+  Admin-&gt;&gt;Server: Cerere OWS forward
+  Server--&gt;&gt;Admin: Răspunsul OWS
+  Admin--&gt;&gt;Client: Răspunsul OWS înainte</pre></figure>
+
+
+
+<h2 id="g3w-admin"><a class="docs-heading-link" href="#g3w-admin">G3W-ADMIN</a></h2>
+<p><img src="/pr/74/img/manual-english-g3wadmin-django-administration.avif" alt="G3W-ADMIN interfață administrativă" loading="lazy"></p>
+<p>G3W-ADMIN este aplicația server Django la miezul G3W-SUITE. Acesta publică hărți web de la QGIS proiecte și furnizează instrumentele de administrare pentru gestionarea acestora.</p>
+<h3 id="publică-și-administrează"><a class="docs-heading-link" href="#publică-și-administrează"><span id="publish-and-administer"></span>Publică și administrează</a></h3>
+<p>Publică QGIS proiecte prin QGIS Server, organizează-le în grupuri cartografice, și gestionează utilizatorii, grupurile, permisiunile și setările de proiect.</p>
+<h3 id="extinde-platforma"><a class="docs-heading-link" href="#extinde-platforma"><span id="extend-the-platform"></span>Extinde platforma</a></h3>
+<p>Modulele opționale adaugă capacități, cum ar fi QGIS Prelucrarea integrării și autentificarea prin intermediul serviciilor din sectorul public.</p>
+<p><a href="https://github.com/g3w-suite/g3w-admin">Vedeți G3W-ADMIN depozit sursă</a> · <a href="/pr/74/ro/docs/publish-and-update-webgis-services/">Citiţi ghidul de administrare</a></p>
+<h2 id="g3w-client"><a class="docs-heading-link" href="#g3w-client">G3W-CLIENT</a></h2>
+<p><img src="/pr/74/img/manual-english-g3wclient-interface.avif" alt="G3W-CLIENT interfață hartă web" loading="lazy"></p>
+<p>G3W-CLIENT este aplicația pe hartă a browser-ului pentru explorarea și lucrul cu datele publicate de G3W-SUITE.</p>
+<h3 id="exploraţi-şi-lucraţi-cu-hărţi"><a class="docs-heading-link" href="#exploraţi-şi-lucraţi-cu-hărţi"><span id="explore-and-work-with-maps"></span>Exploraţi şi lucraţi cu hărţi</a></h3>
+<p>Utilizați instrumente de navigare pe hărți, căutare, identificare și interogare, formate de imprimare, diagrame și tabele de date. Atunci când sunt activate pentru un proiect, utilizatorii pot edita caracteristici și înregistrări conexe direct în browser.</p>
+<h3 id="adaptat-fiecărui-proiect"><a class="docs-heading-link" href="#adaptat-fiecărui-proiect"><span id="adapted-to-each-project"></span>Adaptat fiecărui proiect</a></h3>
+<p>Clientul foloseşte QGIS configurarea proiectului pentru straturi, forme, stiluri și conținut de hartă și suportă utilizarea reactivă pe dispozitive desktop și mobile.</p>
+<p><a href="https://github.com/g3w-suite/g3w-client">Vedeți G3W-CLIENT depozit sursă</a> · <a href="/pr/74/ro/docs/map-client/">Citiți ghidul clientului</a></p>
+<h2 id="g3w-admin-processing"><a class="docs-heading-link" href="#g3w-admin-processing">G3W-ADMIN-PROCESSING</a></h2>
+<p><img src="/pr/74/img/site-g3wsuite-processing.avif" alt="QGIS Procesarea constructorului de modele" loading="lazy"></p>
+<p>G3W-ADMIN-PROCESSING integrează QGIS Prelucrarea modelelor cu G3W-SUITE, punerea la dispozitie a fluxurilor de lucru selectate prin geoprocesare prin intermediul clientului web.</p>
+<h3 id="rulează-modele-de-procesare"><a class="docs-heading-link" href="#rulează-modele-de-procesare"><span id="run-processing-models"></span>Rulează modele de procesare</a></h3>
+<p>Administratorii pot încărca QGIS <code>.model3</code> fișiere și configurați-le pentru execuție. În funcție de model și implementare, locurile de muncă pot rula sincron sau în loturi.</p>
+<p>Modulul este o extensie opţională şi necesită o compatibilitate G3W-SUITE instalare și QGIS Mediu de procesare.</p>
+<p><a href="https://github.com/g3w-suite/g3w-admin-processing">Vedeți G3W-ADMIN-PROCESSING depozit sursă</a> · <a href="/pr/74/ro/docs/">Citiți despre prelucrarea în manual</a></p>
+<h2 id="g3w-suite-docker"><a class="docs-heading-link" href="#g3w-suite-docker">G3W-SUITE-DOCKER</a></h2>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="G3W-SUITE fluxul de publicare: QGIS proiectele sunt încărcate la G3W-ADMIN, care utilizează QGIS Server pentru a servi hărțile G3W-CLIENT"><pre class="mermaid" aria-hidden="true">flowchart LR
+  project[&quot;QGIS proiect&quot;] --&gt;|Încarcă și configurează| admin[&quot;G3W-ADMIN&quot;]
+  admin &lt;--&gt;|GetProjectSettings / OWS| server[&quot;QGIS Server&quot;]
+  admin &lt;--&gt;|REST / OGC| client[&quot;G3W-CLIENT&quot;]</pre></figure>
+
+
+
+<p>G3W-SUITE-DOCKER oferă un stiva de implementare Docker-based pentru rulare G3W-SUITE și serviciile sale de sprijin.</p>
+<h3 id="rulați-platforma-cu-containere"><a class="docs-heading-link" href="#rulați-platforma-cu-containere"><span id="run-the-platform-with-containers"></span>Rulați platforma cu containere</a></h3>
+<p>Stivă aduce împreună aplicația, QGIS Server, NGINX și PostgreSQL/PostGIS servicii. Este un punct de plecare pentru implementarea proprie; mediile de producţie ar trebui configurate şi menţinute pentru propriile cerinţe operaţionale.</p>
+<p>Utilizaţi <a href="/pr/74/ro/docs/quick-start/"> Ghid de pornire rapidă</a> publicarea unui prim proiect și <a href="/pr/74/ro/docs/docker-installation/">Documentație Docker</a> pentru detalii de configurare.</p>
+<p><a href="https://github.com/g3w-suite/g3w-suite-docker">Vedeți G3W-SUITE-DOCKER depozit sursă</a></p>
+<h2 id="g3w-admin-portal"><a class="docs-heading-link" href="#g3w-admin-portal">G3W-ADMIN-PORTAL</a></h2>
+<p><img src="/pr/74/img/manual-english-g3wsuite-portal-frontend.avif" alt="G3W-SUITE portal public" loading="lazy"></p>
+<p>G3W-ADMIN-PORTAL este un portal opţional pentru prezentarea grupurilor cartografice publicate printr-o interfaţă cu vedere la public.</p>
+<h3 id="un-punct-de-intrare-marcat"><a class="docs-heading-link" href="#un-punct-de-intrare-marcat"><span id="a-branded-entry-point"></span>Un punct de intrare marcat</a></h3>
+<p>Frontul poate oferi o pagină separată de aterizare pentru o organizație, ajutând vizitatorii să găsească și să deschidă proiectele WebGIS puse la dispoziția lor.</p>
+<p>Aceasta completează G3W-ADMIN publicarea de instrumente și pot fi adaptate la identitatea și nevoile unei puneri în aplicare.</p>
+<p><a href="https://github.com/g3w-suite/g3w-admin-portal">Vedeți G3W-ADMIN-PORTAL depozit sursă</a></p>
+<h2 id="g3w-admin-pdnd"><a class="docs-heading-link" href="#g3w-admin-pdnd">G3W-ADMIN-PDND</a></h2>
+<p><img src="/pr/74/img/manual-english-socialauth-login-screen.avif" alt="G3W-SUITE ecran de autentificare" loading="lazy"></p>
+<p>G3W-ADMIN-PDND este o integrare opțională pentru conectarea G3W-SUITE serviciilor de autentificare ale Platformei de date digitale publice (PDND) din Italia.</p>
+<h3 id="autentificarea-serviciilor-publice"><a class="docs-heading-link" href="#autentificarea-serviciilor-publice"><span id="authentication-for-public-services"></span>Autentificarea serviciilor publice</a></h3>
+<p>Integrarea sprijină autentificarea prin intermediul jetoanelor de vouchere PDND. Este destinată implementării care trebuie să conecteze G3W-SUITE de exemplu, cu servicii din sectorul public.</p>
+<p>Această componentă este eliberată sub licenţa MIT. Verificaţi depozitul pentru cerinţele de instalare şi detaliile de configurare.</p>
+<p><a href="https://github.com/g3w-suite/g3w-admin-pdnd">Vedeți G3W-ADMIN-PDND depozit sursă</a></p>
+<h2 id="editare-colaborativă"><a class="docs-heading-link" href="#editare-colaborativă"><span id="collaborative-editing"></span>Editare colaborativă</a></h2>
+<p><img src="/pr/74/img/manual-english-editing-client-tool.avif" alt="G3W-CLIENT instrumente de editare" loading="lazy"></p>
+<p>G3W-SUITE Instrumentele de editare permit utilizatorilor autorizaţi să actualizeze caracteristicile geografice şi înregistrările aferente de la clientul web, folosind formulare şi reguli configurate în QGIS.</p>
+<h3 id="colaborarea-pe-baza-datelor-geografice"><a class="docs-heading-link" href="#colaborarea-pe-baza-datelor-geografice"><span id="work-together-on-geographic-data"></span>Colaborarea pe baza datelor geografice</a></h3>
+<p>Editarea poate fi activată pentru straturile selectate și grupurile de utilizatori. Geometria, atributele și relațiile pot fi gestionate în browser, în timp ce încuietorile de caracteristici ajută la prevenirea modificărilor contradictorii de către mai mulți utilizatori.</p>
+<p>Capacitățile de editare sunt menținute în G3W-ADMIN şi G3W-CLIENT proiecte mai degrabă decât într-un depozit separat de module.</p>
+<p><a href="/pr/74/ro/docs/editing-tools/">Citiți ghidul de editare</a></p>
+<h2 id="contribuitorii-principali"><a class="docs-heading-link" href="#contribuitorii-principali"><span id="main-contributors"></span>Contribuitorii principali</a></h2>
+<ul>
+<li>Walter Lorenzetti - Gis3W (<a href="https://github.com/wlorenzetti">@wlorenzetti</a>)</li>
+<li>Leonardo Lami... Gis3W (<a href="https://github.com/leolami/">@leolami</a>)</li>
+<li>Francesco Boccacci - Gis3W (<a href="https://github.com/volterra79">@volterra79</a>)</li>
+<li>Matteo Tosi... Gis3W (<a href="https://github.com/raruto">@raruto</a>)</li>
+<li>Andrea Antonello - Hidrologie (<a href="https://github.com/moovida">@moovida</a>)</li>
+<li>Alessandro Pasotti - QCooperative (<a href="https://github.com/elpaso">@elpaso</a>)</li>
+<li>Luigi Pirelli - QCooperative (<a href="https://github.com/luipir">@luipir</a>)</li>
+<li>Mazano - Kartoza (<a href="https://github.com/NyakudyaA">@NyakudyaA</a>) (Refactorarea dockerizării)</li>
+<li>Tudor Barascu - Sala Motoarelor QTIBIA/QCooperative (<a href="https://github.com/tudorbarascu">@tudorbarascu</a>)</li>
+<li>Alexander Bruy (<a href="https://github.com/alexbruy">@alexbruy</a>)</li>
+<li>David Mariscal Fernández (<a href="mailto:davidxmariscalxfernandez@gmail.com">davidxmariscalxfernandez@gmail.com</a>)</li>
+</ul>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigare documentație">
+      <form class="docs-search" role="search" data-index-url="/pr/74/ro/docs/search-index.json"
+        data-searching="Caut..."
+        data-empty="Nu s-au găsit rezultate."
+        data-results="Rezultate căutare"
+        data-error="Căutarea nu este disponibilă.">
+        <label for="docs-search-input" class="sr-only">Caută în documentație</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Caută în documentație" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/ro/news/v3.11/">Versiune 3.11</a><a href="/pr/74/ro/news/v3.10/">Versiune 3.10</a><a href="/pr/74/ro/news/v3.9/">Versiune 3.9</a><a href="/pr/74/ro/news/v3.8/">Versiune 3.8</a><a href="/pr/74/ro/news/v3.7/">Versiune 3.7</a><a href="/pr/74/ro/news/v3.6/">Versiune 3.6</a><a href="/pr/74/ro/news/v3.5/">Versiune 3.5</a><a href="/pr/74/ro/news/v3.4/">Versiune 3.4</a><a href="/pr/74/ro/news/v3.3/">Versiune 3.3</a><a href="/pr/74/ro/news/v3.2/">Versiune 3.2</a><a href="/pr/74/ro/news/v3.1/">Versiune 3.1</a><a href="/pr/74/ro/news/v3.0/">Versiune 3.0</a></details>
+      <section><details open><summary><h2>Începutul</h2></summary><a href="/pr/74/ro/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/74/ro/docs/quick-start/">Pornire rapidă</a><a href="/pr/74/ro/docs/demo/">DemoName</a><a href="/pr/74/ro/docs/publish-a-webgis-service/">Publică un serviciu WebGIS</a><a href="/pr/74/ro/docs/try-layer-tools-in-the-demo/">Încearcă unelte de strat în demo</a><a href="/pr/74/ro/docs/try-online-editing/">Încercați editarea online</a><a href="/pr/74/ro/docs/components-of-g3w-suite/" aria-current="page">Componentele G3W-SUITE</a><a href="/pr/74/ro/docs/versions-and-compatibility/">Variante și compatibilitate</a></details></section><section><details><summary><h2>Instalați și mențineți</h2></summary><a href="/pr/74/ro/docs/docker-installation/">Instalare Docker</a><a href="/pr/74/ro/docs/manual-installation/">Instalare manuală</a><a href="/pr/74/ro/docs/docker-environment-variables/">Variabilele mediului Docker</a><a href="/pr/74/ro/docs/settings/">Configurări</a><a href="/pr/74/ro/docs/social-login/">Autentificare socială</a><a href="/pr/74/ro/docs/double-factor-authentication-2fa/">Autentificare dublă a factorului (2FA)</a></details></section><section><details><summary><h2>Pregătește și publică un WebGIS</h2></summary><a href="/pr/74/ro/docs/manage-qgis-data/">Gestionează QGIS date</a><a href="/pr/74/ro/docs/qgis-project-settings/">QGIS: setările proiectului</a><a href="/pr/74/ro/docs/project-properties/">Proprietățile proiectului</a><a href="/pr/74/ro/docs/layer-properties/">Proprietăți plan</a><a href="/pr/74/ro/docs/webgis-roles-and-organization/">Roluri și organizare WebGIS</a><a href="/pr/74/ro/docs/access-policy-examples/">Exemple de politici de acces</a><a href="/pr/74/ro/docs/administration-panel/">Panou de administrare</a><a href="/pr/74/ro/docs/users-and-macro-groups/">Utilizatori și macrogrupuri</a><a href="/pr/74/ro/docs/cartographic-groups/">Grupuri cartografice</a><a href="/pr/74/ro/docs/manage-cartographic-groups/">Gestionează grupuri cartografice</a><a href="/pr/74/ro/docs/publish-and-update-webgis-services/">Publică și actualizează serviciile WebGIS</a><a href="/pr/74/ro/docs/g3w-suite-base-layers/">G3W-SUITE straturi de bază</a><a href="/pr/74/ro/docs/group-base-layers-and-languages/">Straturi de bază și limbi de grup</a><a href="/pr/74/ro/docs/layer-tools/">Unelte plan</a><a href="/pr/74/ro/docs/layer-visibility-and-constraints/">Vizibilitatea și constrângerile straturilor</a><a href="/pr/74/ro/docs/search-widgets/">Căutare widget-uri</a><a href="/pr/74/ro/docs/configure-charts/">Configurează diagrame</a></details></section><section><details><summary><h2>Folosirea și personalizarea WebGIS</h2></summary><a href="/pr/74/ro/docs/access-portal/">Portalul de acces</a><a href="/pr/74/ro/docs/map-client/">Client hartă</a><a href="/pr/74/ro/docs/map-navigation-and-queries/">Navigare pe hartă și întrebări</a><a href="/pr/74/ro/docs/map-queries-and-results/">Interogările și rezultatele hărții</a><a href="/pr/74/ro/docs/layers-and-attribute-table/">Straturi și tabel atribut</a><a href="/pr/74/ro/docs/map-tools/">Unelte de hărți</a><a href="/pr/74/ro/docs/bottom-panel-and-time-series/">Panou de jos și serie de timp</a><a href="/pr/74/ro/docs/online-editing/">Editare online</a><a href="/pr/74/ro/docs/prepare-a-project-for-editing/">Pregătește un proiect de editare</a><a href="/pr/74/ro/docs/editing-permissions/">Editare permisiuni</a><a href="/pr/74/ro/docs/editing-tools/">Unelte de editare</a><a href="/pr/74/ro/docs/editing-related-records/">Editare înregistrări aferente</a><a href="/pr/74/ro/docs/editing-constraints/">Editarea constrângerilor</a><a href="/pr/74/ro/docs/geocoding/">Geocodare</a><a href="/pr/74/ro/docs/branding/">Marcare</a></details></section><section><details><summary><h2>Integrarea și contribuția</h2></summary><a href="/pr/74/ro/docs/editing-via-iframe/">Editare prin intermediul IFRAME</a><a href="/pr/74/ro/docs/elasticsearch-integration/">Integrarea cercetării elastică</a><a href="/pr/74/ro/docs/translate-g3w-suite/">Tradu G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Ai nevoie de ajutor?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forumul comunitar</h3>
+          <p>Pune întrebări, raportează probleme și conectează-te cu alți utilizatori și dezvoltatori, este gratuit.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Du-te la forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Sprijin profesional</h3>
+          <p>Instalare, formare și dezvoltare personalizată. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, sponsor principal al proiectului.</p>
+          <a href="mailto:info@gis3w.it?subject=Sprijin G3W-SUITE" class="btn btn--outline btn--sm mt-2">Scrie info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Proiect</h5>
+        <nav class="footer-links" aria-label="Legături de proiect">
+          <a href="/pr/74/ro/about/#open-source-ecosystem">Caracteristici</a>
+          <a href="/pr/74/ro/about/#g3w-admin">Componente</a>
+          <a href="/pr/74/ro/news/">Ştiri</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Sprijin</h5>
+        <nav class="footer-links" aria-label="Legături de sprijin">
+          <a href="/pr/74/ro/docs/">Documentație</a>
+          <a href="/pr/74/ro/docs/quick-start/">Pornire rapidă</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Raportează o problemă</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Legături comunitare">
+          <a href="/pr/74/ro/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/ro/community/">Community</a>
+          <a href="/pr/74/ro/sponsors/">Sponsori</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistem</h5>
+        <nav class="footer-links" aria-label="Legături ecosistemice">
+          <a href="/pr/74/ro/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licență MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/ro/" aria-label="G3W-SUITE acasă">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS cu sursă deschisă pentru QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Legături sociale">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Anunț de confidențialitate</h2>
+    <p>Acesta este conținutul extern găzduit pe YouTube. Când îl joci, poate stoca cookie-uri și procesa datele. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politica de confidențialitate</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termeni de serviciu</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptă şi joacă</button>
+      <button type="button" data-youtube-consent="remember">Acceptă şi nu mai întreba încă o dată.</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

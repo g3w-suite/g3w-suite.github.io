@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Шарні властивості</title>
+<meta name="description" content="Сервіс WebGIS автоматично відтворює стиль кожного шару.">
+  <link rel="alternate" href="/pr/74/it/docs/layer-properties/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/layer-properties/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/layer-properties/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/layer-properties/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/layer-properties/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/layer-properties/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/layer-properties/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/layer-properties/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/layer-properties/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/layer-properties/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/layer-properties/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/layer-properties/" hreflang="uk">
+</head>
+<body class="page-docs-layer-properties">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/uk/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Відкрити меню">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Головна">
+      <ul class="nav-list">
+        <li><a href="/pr/74/uk/about/">Про нас</a></li>
+        <li><a href="/pr/74/uk/docs/" aria-current="page">Документація</a></li>
+        <li><a href="/pr/74/uk/sponsors/">Спонсори</a></li>
+        <li><a href="/pr/74/uk/news/">Новини</a></li>
+        <li><a href="/pr/74/uk/community/">Спільнота</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Ukrainian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Виберіть мову</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk" checked><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Навігаційний шлях"><div class="container"><ol><li><a href="/pr/74/uk/">Головна</a></li><li><a href="/pr/74/uk/docs/">Документація</a></li><li aria-current="page">Шарні властивості</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/layer-properties.md">Редагування</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="шарні-властивості"><span id="layer-properties"></span>Шарні властивості</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="шари-властивості"><a class="docs-heading-link" href="#шари-властивості"><span id="layers-properties"></span>Шари властивості</a></h2>
+<h3 id="симбіологія"><a class="docs-heading-link" href="#симбіологія"><span id="simbology"></span>Симбіологія</a></h3>
+<p>Сервіс WebGIS автоматично відтворює стиль кожного шару.</p>
+<p>Номер дозволяє переключатися/відповідати окремі категорії, пов&#39;язані з різними методами симпозіуму (закінчено, закінчився правилами ...).</p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-simbology-onoff.avif" alt="Знімок екрана: G3W-SUITE Симбіологія" loading="lazy"></p>
+<p>Якщо використовуються зовнішні іконки SVG (докладені до базових) QGIS, через <strong><code>Settings -&gt; Options -&gt; System -&gt; SVG paths</code></strong>), ці дані повинні бути завантажені на сервер (наказом про сервер) <strong><code>File Manager</code></strong> інструмент) для використання QGIS Сервер.</p>
+<h4 id="управління-користувацькими-іконами-svg"><a class="docs-heading-link" href="#управління-користувацькими-іконами-svg"><span id="manage-custom-svg-icons"></span>Управління користувацькими іконами SVG</a></h4>
+<p>У процесі установки G3W-SUITE додаток, <strong><code>svg</code></strong> Ім&#39;я каталогу створюється на сервері.</p>
+<p>Зберігати SVG в цьому каталозі, використовуючи підкатегорії, якщо це необхідно.</p>
+<p>Значок <strong><code>Configurations icon</code></strong> <img src="/pr/74/img/manual-english-iconconfiguration.avif" alt="Значок: налаштування" loading="lazy">, розташований у верхньому правому куті <strong>панелі адміністрування</strong>, відкриває меню з пунктом <strong><code>File Manager</code></strong>.</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-icon-config.avif" alt="Ікона: G3wclient Config" loading="lazy"></p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-configuration-menu.avif" alt="Знімок екрана: G3W-SUITE Меню конфігурації адміністратора" loading="lazy"></p>
+<p>Завдяки цьому інструменті можна керувати значками SVG на сервері простим та зрозумілим способом.</p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-file-manager.avif" alt="Знімок екрана: G3W-SUITE Менеджер по роботі з файлами" loading="lazy"></p>
+<p>У папці SVG на сервері необхідно відображати структуру в будь-яких підпапках, присутніх локально.</p>
+<p><strong>НБ:</strong> Назва цього каталогу визначається базовими налаштуваннями, встановленими при установці люкса.
+<a href="/pr/74/uk/docs/settings/#base-settings">Див. виділений пункт.</a></p>
+<p><strong>ПС:</strong> пам&#39;ятаєте, що <strong><code>File Manager</code></strong> Інструмент також дозволяє керувати синхронізацією географічних даних (у разі використання фізичних файлів) та управління мультимедійними файлами.</p>
+<p>Дивитися також <a href="#viewing-multimedia-content">виділений пункт</a></p>
+<h3 id="мульті-стиль"><a class="docs-heading-link" href="#мульті-стиль"><span id="multi-style-layer"></span>Мульті-стиль</a></h3>
+<p><strong>Номер керує наявністю декількох стилів, пов&#39;язаних з шаром.</strong></p>
+<p>Ви зможете динамічно вибрати стиль на картографічному клієнту.</p>
+<p>Можна керувати стилями, пов&#39;язаними з шаром від компонента Адміністрації, а також за допомогою <strong>завантаження .qml стилів файлів</strong> і <strong>Налаштування стилю за замовчуванням</strong> серед присутніх.</p>
+<h3 id="атрибутовий-стіл"><a class="docs-heading-link" href="#атрибутовий-стіл"><span id="attribute-table"></span>Атрибутовий стіл</a></h3>
+<p>Порядок відображення атрибутів шару по полів у спадок від люкса.</p>
+<p> <img src="/pr/74/img/manual-english-qgis-attribute-table-order.avif" alt="Знімок екрана: QGIS Атрибутовий столик Замовити" loading="lazy"></p>
+<h3 id="визначення-полів-які-можна-консультувати-для-кожного-шару"><a class="docs-heading-link" href="#визначення-полів-які-можна-консультувати-для-кожного-шару"><span id="definition-of-the-fields-that-can-be-consulted-for-each-layer"></span>Визначення полів, які можна консультувати для кожного шару</a></h3>
+<p>В рамках QGIS Проект можна визначити, для кожного шару, які полями доступні наступні запити на сайті WebGis.</p>
+<p>Щоб визначити ці налаштування, ви маєте доступ до властивостей одного з векторів, які раніше визначені як пошук і вибрати <strong><code>Source Fields</code></strong> субмену в <strong><code>Layer Properties</code></strong> вікно.</p>
+<p>Цей підменю списує поля, пов&#39;язані з столом вектора.</p>
+<p>Останній стовпчик (всім)<strong>Конфігурація</strong>) дозволяє визначити:</p>
+<ul>
+<li>чи доступна поле як об&#39;єкт пошуку (це налаштування не встановлено за допомогою параметра) G3W-SUITE)</li>
+<li>чи піддається поле в <strong>WMS</strong> Сервіс та, отже, в сервісі WebGis</li>
+<li>чи піддається поле в <strong>WFS</strong> послуги, якщо ввімкнено
+ <img src="/pr/74/img/manual-english-qgislayerproperties-wmsfields.avif" alt="Знімок екрана: Qgislayerproperties Wmsfields" loading="lazy"></li>
+</ul>
+<h3 id="визначення-форми-відображення-атрибуту"><a class="docs-heading-link" href="#визначення-форми-відображення-атрибуту"><span id="definition-of-the-attribute-display-form"></span>Визначення форми відображення атрибуту</a></h3>
+<p>У <strong>Атрибутова форма</strong> розділ, можливо, для векторних шарів, для визначення структури атрибутів, пов&#39;язаних з відображенням результатів, таких як операція запитів.</p>
+<p>Навігація QGISМи можемо побудувати персоналізовану форму (вартість) шляхом створення тематичних вкладок і груп і визначення розподілу окремих полів і їх алізацій.</p>
+<p>Ця структурна організація буде відреагована безпосередньо на бланку запиту на послугу WebGis.</p>
+<h3 id="основні-відомості"><a class="docs-heading-link" href="#основні-відомості"><span id="layer-basic-information"></span>Основні відомості</a></h3>
+<p>Якщо ви надаєте дескриптивну інформацію в <strong><code>Abstract</code></strong> форма форми <strong><code>QGIS Server</code></strong> сеанс сеансу <strong><code>Layer Properties</code></strong>, ця інформація буде пов&#39;язана з шаром на рівні вебгі.</p>
+<h3 id="редагування"><a class="docs-heading-link" href="#редагування"><span id="editing"></span>Редагування</a></h3>
+<p>Номер у спадкує численні налаштування з QGIS Проект, пов&#39;язаний з функціями редагування атрибутів, які можна визначити в <strong>Атрибутова форма</strong> секція.</p>
+<p>Для отримання додаткової інформації див. інформацію <a href="/pr/74/uk/docs/prepare-a-project-for-editing/">виділена секція по встановленню проекту</a>.</p>
+<h3 id="темпоральні-налаштування"><a class="docs-heading-link" href="#темпоральні-налаштування"><span id="temporal-settings"></span>Темпоральні налаштування</a></h3>
+<p>Функції Тимчасового контролера в QGIS передається на компоненті вебгі</p>
+<p>Функціональність серії Time працює як на векторних, так і растрових даних, навіть в багатошаровому режимі.</p>
+<p>Налаштування часу для векторних даних обмежене варіантом <strong><code>Single Field with Date/Time</code></strong></p>
+<p><img src="/pr/74/img/manual-english-qgislayerproperties-displayform-relations.avif" alt="Знімок екрана: Qgislayerproperties Displayform" loading="lazy"></p>
+<h4 id="перегляд-мультимедійного-вмісту"><a class="docs-heading-link" href="#перегляд-мультимедійного-вмісту"><span id="viewing-multimedia-content"></span>Перегляд мультимедійного вмісту</a></h4>
+<p>Мультимедіа контентів (зображення, pdf, веб-адреса ...) можна переглядати інтерактивно на картковому клієнту, що містить інформацію про інформацію про файли cookie. QGIS проект.</p>
+<p>У разі виникнення посилань, просто вставляйте їх (перекладений префіксом) <strong><code>http://</code></strong> або <strong><code>https://</code></strong>) в межах виділених атрибутів</p>
+<p>У разі мультимедійних файлів необхідно:</p>
+<ul>
+<li><strong>завантажити файл медіа на <code>media_user</code> папка</strong> (знімок, що видається на веб-сайті) доступний через <strong><code>File Manager</code></strong> інструмент в панелі управління люксом</li>
+<li><strong>вставте посилання на цей файл у поле атрибутів</strong></li>
+</ul>
+<p>Посилання на файл можна отримати в наступному вигляді:</p>
+<ul>
+<li><strong><code>application domain + media_user + path of the file + file name</code></strong></li>
+</ul>
+<p>Приклад:</p>
+<ul>
+<li>домен в додатку: <strong><code>https://dev.g3wsuite.it</code></strong></li>
+<li>Контакти <strong><code>file_A.pdf</code></strong> знаходиться в папці <strong><code>/media_user/form/</code></strong></li>
+<li>Веб-посилання: <strong><code>https://dev.g3wsuite.it/media_user/form/file_A.pdf</code></strong></li>
+</ul>
+<p>На прикладі контенту ми будемо мати різні поведінки:</p>
+<ul>
+<li><strong>кицька</strong>: Перегляд показу у вигляді, натисніть на попередній перегляд для відображення зображення в реальному розмірі</li>
+<li><strong>веб-посилання або інший мультимедійний файл</strong>: відображення <strong>Відкрити</strong> помаранчева кнопка, щоб дозволити консультацію змісту</li>
+</ul>
+<p> <img src="/pr/74/img/manual-english-qgis-form-attribute.avif" alt="Знімок екрана: QGIS Форма Атрибут" loading="lazy"></p>
+<p> <img src="/pr/74/img/manual-english-qgislayerproperties-displayform.avif" alt="Знімок екрана: Qgislayerproperties Displayform" loading="lazy"></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Інформаційна підтримка">
+      <form class="docs-search" role="search" data-index-url="/pr/74/uk/docs/search-index.json"
+        data-searching="Пошук"
+        data-empty="Немає результатів, які були знайдені."
+        data-results="Результати пошуку"
+        data-error="Шукаємо ще раз.">
+        <label for="docs-search-input" class="sr-only">Пошук документації</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Пошук док" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/uk/news/v3.11/">верстка 3.11</a><a href="/pr/74/uk/news/v3.10/">верстка 3.10</a><a href="/pr/74/uk/news/v3.9/">верстка 3.9</a><a href="/pr/74/uk/news/v3.8/">верстка 3.8</a><a href="/pr/74/uk/news/v3.7/">верстка 3.7</a><a href="/pr/74/uk/news/v3.6/">верстка 3.6</a><a href="/pr/74/uk/news/v3.5/">верстка 3.5</a><a href="/pr/74/uk/news/v3.4/">верстка 3.4</a><a href="/pr/74/uk/news/v3.3/">верстка 3.3</a><a href="/pr/74/uk/news/v3.2/">верстка 3.2</a><a href="/pr/74/uk/news/v3.1/">верстка 3.1</a><a href="/pr/74/uk/news/v3.0/">верстка 3.0</a></details>
+      <section><details><summary><h2>Початок</h2></summary><a href="/pr/74/uk/docs/">G3W-SUITE 3.11 Керівництво</a><a href="/pr/74/uk/docs/quick-start/">Швидкий старт</a><a href="/pr/74/uk/docs/demo/">Демонстрація</a><a href="/pr/74/uk/docs/publish-a-webgis-service/">Подання послуг WebGIS</a><a href="/pr/74/uk/docs/try-layer-tools-in-the-demo/">Спробуйте інструменти шару в демо</a><a href="/pr/74/uk/docs/try-online-editing/">Спробуйте онлайн-редагування</a><a href="/pr/74/uk/docs/components-of-g3w-suite/">Комплектуючі G3W-SUITE</a><a href="/pr/74/uk/docs/versions-and-compatibility/">Версія та сумісність</a></details></section><section><details><summary><h2>Встановлення та підтримка</h2></summary><a href="/pr/74/uk/docs/docker-installation/">Монтаж керма</a><a href="/pr/74/uk/docs/manual-installation/">Ручна установка</a><a href="/pr/74/uk/docs/docker-environment-variables/">Змінні середовища Docker</a><a href="/pr/74/uk/docs/settings/">Налаштування</a><a href="/pr/74/uk/docs/social-login/">Соціальний логін</a><a href="/pr/74/uk/docs/double-factor-authentication-2fa/">Двохфазна атентитація (2FA)</a></details></section><section><details open><summary><h2>Підготуйтеся до та опублікувати веб-сайт</h2></summary><a href="/pr/74/uk/docs/manage-qgis-data/">Менеджмент QGIS Інформаційна інформація</a><a href="/pr/74/uk/docs/qgis-project-settings/">QGIS: налаштування проекту</a><a href="/pr/74/uk/docs/project-properties/">Проектні властивості</a><a href="/pr/74/uk/docs/layer-properties/" aria-current="page">Шарні властивості</a><a href="/pr/74/uk/docs/webgis-roles-and-organization/">ВебГінтські ролі та організація</a><a href="/pr/74/uk/docs/access-policy-examples/">Приклади політики доступу</a><a href="/pr/74/uk/docs/administration-panel/">Панель управління</a><a href="/pr/74/uk/docs/users-and-macro-groups/">Користувачі та макрогрупи</a><a href="/pr/74/uk/docs/cartographic-groups/">Картографічні групи</a><a href="/pr/74/uk/docs/manage-cartographic-groups/">Керування картографічними групами</a><a href="/pr/74/uk/docs/publish-and-update-webgis-services/">Публікація та оновлення сервісів WebGIS</a><a href="/pr/74/uk/docs/g3w-suite-base-layers/">G3W-SUITE шари</a><a href="/pr/74/uk/docs/group-base-layers-and-languages/">Група базових шарів та мов</a><a href="/pr/74/uk/docs/layer-tools/">Шарові інструменти</a><a href="/pr/74/uk/docs/layer-visibility-and-constraints/">Шар видимості та обмеження</a><a href="/pr/74/uk/docs/search-widgets/">Пошук віджетів</a><a href="/pr/74/uk/docs/configure-charts/">Налаштування графіків</a></details></section><section><details><summary><h2>Використовуйте та налаштуйте вебGIS</h2></summary><a href="/pr/74/uk/docs/access-portal/">Портал доступу</a><a href="/pr/74/uk/docs/map-client/">Карта клієнта</a><a href="/pr/74/uk/docs/map-navigation-and-queries/">Карта навігації і запитів</a><a href="/pr/74/uk/docs/map-queries-and-results/">Запити та результати</a><a href="/pr/74/uk/docs/layers-and-attribute-table/">Шари та атрибути таблиці</a><a href="/pr/74/uk/docs/map-tools/">Мапа сайту</a><a href="/pr/74/uk/docs/bottom-panel-and-time-series/">Підсумок та часовий ряд</a><a href="/pr/74/uk/docs/online-editing/">Онлайн-редагування</a><a href="/pr/74/uk/docs/prepare-a-project-for-editing/">Підготовка проекту для редагування</a><a href="/pr/74/uk/docs/editing-permissions/">Редагування дозволів</a><a href="/pr/74/uk/docs/editing-tools/">Редагування інструментів</a><a href="/pr/74/uk/docs/editing-related-records/">Редагування пов&#39;язаних записів</a><a href="/pr/74/uk/docs/editing-constraints/">Редагування обмежень</a><a href="/pr/74/uk/docs/geocoding/">Геокопка</a><a href="/pr/74/uk/docs/branding/">Брендування</a></details></section><section><details><summary><h2>Інтеграція та сприяння</h2></summary><a href="/pr/74/uk/docs/editing-via-iframe/">Редагування через IFRAME</a><a href="/pr/74/uk/docs/elasticsearch-integration/">Еластична інтеграція</a><a href="/pr/74/uk/docs/translate-g3w-suite/">Контакты G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Потрібні поради?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Форум спільноти</h3>
+          <p>Запитайте питання, звітуйте про проблеми та підключення інших користувачів та розробників, це безкоштовно.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Перейти на форум →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Професійний супровід</h3>
+          <p>Встановлення, навчання та індивідуальний розвиток. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, головний спонсор проекту.</p>
+          <a href="mailto:info@gis3w.it?subject=Підтримка G3W-SUITE" class="btn btn--outline btn--sm mt-2">Написати info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Про проект</h5>
+        <nav class="footer-links" aria-label="Проектні посилання">
+          <a href="/pr/74/uk/about/#open-source-ecosystem">Можливості</a>
+          <a href="/pr/74/uk/about/#g3w-admin">Комплекти</a>
+          <a href="/pr/74/uk/news/">Новини</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Підтримка</h5>
+        <nav class="footer-links" aria-label="Підтримувані посилання">
+          <a href="/pr/74/uk/docs/">Документація</a>
+          <a href="/pr/74/uk/docs/quick-start/">Швидкий старт</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Звіт про проблему</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Контакти">
+          <a href="/pr/74/uk/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/uk/community/">Community</a>
+          <a href="/pr/74/uk/sponsors/">Спонсори</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Екосистема</h5>
+        <nav class="footer-links" aria-label="Екосистемні посилання">
+          <a href="/pr/74/uk/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 ліцензія</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/uk/" aria-label="G3W-SUITE Головна">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS із відкритим вихідним кодом для QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Соціальні посилання">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

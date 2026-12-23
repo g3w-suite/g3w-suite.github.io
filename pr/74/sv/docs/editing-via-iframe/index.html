@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Redigering via IFRAME</title>
+<meta name="description" content="Användning Online redigering När när G3W-SUITE är inbäddad i en &lt;iframe&gt; värd av en extern förälder ansökan.">
+  <link rel="alternate" href="/pr/74/it/docs/editing-via-iframe/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/editing-via-iframe/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/editing-via-iframe/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/editing-via-iframe/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/editing-via-iframe/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/editing-via-iframe/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/editing-via-iframe/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/editing-via-iframe/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/editing-via-iframe/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/editing-via-iframe/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/editing-via-iframe/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/editing-via-iframe/" hreflang="uk">
+</head>
+<body class="page-docs-editing-via-iframe">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/sv/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Öppna menyn">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Huvudnavigering">
+      <ul class="nav-list">
+        <li><a href="/pr/74/sv/about/">Om</a></li>
+        <li><a href="/pr/74/sv/docs/" aria-current="page">Dokumentation</a></li>
+        <li><a href="/pr/74/sv/sponsors/">Sponsorer</a></li>
+        <li><a href="/pr/74/sv/news/">Nyheter</a></li>
+        <li><a href="/pr/74/sv/community/">Gemenskap</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Swedish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Välj ett språk</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv" checked><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Brödsmulenavigering"><div class="container"><ol><li><a href="/pr/74/sv/">Startsida</a></li><li><a href="/pr/74/sv/docs/">Dokumentation</a></li><li aria-current="page">Redigering via IFRAME</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/editing-via-iframe.md">Redigera</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="redigering-via-iframe"><span id="editing-via-iframe"></span>Redigering via IFRAME</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="översikt"><a class="docs-heading-link" href="#översikt"><span id="overview"></span>Översikt</a></h2>
+<p>Användning <strong>Online redigering</strong> När när G3W-SUITE är inbäddad i en <code>&lt;iframe&gt;</code> värd av en extern förälder ansökan.</p>
+<p>I detta integrationsscenario kommunicerar den överordnade applikationen och den inbäddade G3W-SUITE-klienten via webbläsarens <code>postMessage</code>-API genom att utbyta strukturerade JSON-meddelanden. Denna kanal gör det möjligt för den överordnade applikationen att programmatiskt styra de vanliga redigeringsåtgärder som G3W-SUITE tillhandahåller — <strong>lägga till</strong>, <strong>uppdatera</strong>, <strong>ta bort</strong> och <strong>rita</strong> objekt — i de lager som publicerats i QGIS-projektet, och ta emot resultaten (lyckade åtgärder, fel eller GeoJSON för de berörda objekten).</p>
+<p>Följande avsnitt täcker meddelandeformatet, initial handskakning och nyttolast för varje stödd redigering.</p>
+<p>Innan du skickar redigeringsförfrågningar, vänta på att iframe ska skicka en <code>app:ready</code> meddelande. Det inkluderar projektskikten och förälderapplikationen kan sedan skicka redigeringsförfrågningar med hjälp av <code>postMessage</code>.</p>
+<h3 id="initial-handshake-postmessage"><a class="docs-heading-link" href="#initial-handshake-postmessage">Initial Handshake (postMessage)</a></h3>
+<p>Detta exempel väntar på iframes färdiga meddelande, sedan startar ritverktyget. Det validerar inte meddelandet ursprung och använder <code>&quot;*&quot;</code> som <code>targetOrigin</code>.</p>
+<pre><code class="language-javascript">const iframe = document.querySelector(&#39;iframe&#39;);
+
+window.addEventListener(&#39;message&#39;, (event) =&gt; {
+  if (event.data?.action !== &#39;app:ready&#39;) return;
+
+  const layers = event.data.response?.data?.layers ?? [];
+  console.log(layers);
+
+  iframe.contentWindow.postMessage({
+    id: &#39;draw-request-1&#39;,
+    action: &#39;editing:json&#39;,
+    data: {
+      qgs_layer_id: &#39;QGIS_LAYER_ID&#39;,
+      method: &#39;draw&#39;
+    }
+  }, &#39;*&#39;);
+});
+</code></pre>
+<blockquote>
+<p><strong>Varning:</strong> Använda <code>&quot;*&quot;</code> godkänner/sänder meddelanden oavsett ursprung. Använd endast detta i kontrollerade miljöer. I produktionen validerar avsändarens ursprung och begränsar <code>targetOrigin</code> uttryckligen.</p>
+</blockquote>
+<hr>
+<h2 id="meddelande-format"><a class="docs-heading-link" href="#meddelande-format"><span id="message-format"></span>Meddelande Format</a></h2>
+<h3 id="applikation--iframe-begäran"><a class="docs-heading-link" href="#applikation--iframe-begäran"><span id="application--iframe-request"></span>Applikation → Iframe (begäran)</a></h3>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;...&quot;,              // unique string identifying the request
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;...&quot;,  // QGIS layer ID
+    &quot;method&quot;: &quot;...&quot;,         // method to execute: &quot;add&quot; | &quot;delete&quot; | &quot;update&quot; | &quot;draw&quot;
+    &quot;geojson&quot;: {}            // GeoJSON object of the target feature
+  }
+}
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Fält</th>
+<th>Beskrivning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>id</code></td>
+<td>En unik sträng som identifierar begäran</td>
+</tr>
+<tr>
+<td><code>action</code></td>
+<td>Alltid <code>&quot;editing:json&quot;</code> — identifierar detta som ett redigeringsmeddelande</td>
+</tr>
+<tr>
+<td><code>data.qgs_layer_id</code></td>
+<td>Den som QGIS Lager ID</td>
+</tr>
+<tr>
+<td><code>data.method</code></td>
+<td>Metoden/åtgärden för att utföra (se nedan)</td>
+</tr>
+<tr>
+<td><code>data.geojson</code></td>
+<td>GeoJSON objekt för funktionen att agera på; krävs för <code>add</code>, <code>update</code> och <code>delete</code>valfritt när du startar en ny <code>draw</code></td>
+</tr>
+</tbody></table>
+<p><strong>Tillgängliga metoder:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Metod</th>
+<th>Beskrivning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>add</code></td>
+<td>Lägg till en ny funktion</td>
+</tr>
+<tr>
+<td><code>delete</code></td>
+<td>Ta bort en befintlig funktion från databasen</td>
+</tr>
+<tr>
+<td><code>update</code></td>
+<td>Uppdatera en befintlig funktion</td>
+</tr>
+<tr>
+<td><code>draw</code></td>
+<td>Rita en ny funktion eller ändra geometrin för en befintlig</td>
+</tr>
+<tr>
+<td><code>save</code></td>
+<td>Stoppa den aktiva ritnings-/modifieringsinteraktionen och returnera den nuvarande GeoJSON; den begår inte funktionen.</td>
+</tr>
+</tbody></table>
+<hr>
+<h3 id="iframe--applikation-response"><a class="docs-heading-link" href="#iframe--applikation-response"><span id="iframe--application-response"></span>Iframe → Applikation (Response)</a></h3>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;...&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;response&quot;: {
+    &quot;result&quot;: true,      // boolean: true on success, false on failure
+    &quot;data&quot;: {
+      &quot;method&quot;: &quot;...&quot;,   // executed method name
+      &quot;geojson&quot;: {}      // GeoJSON of the affected feature
+    }
+  }
+}
+</code></pre>
+<p>Svaret <code>id</code> matchar begäran. Vid ritning eller ändring av slutar skickar iframe också en separat <code>editing:json</code> meddelande som innehåller den resulterande GeoJSON; den händelsen omfattar inte en begäran <code>id</code>.</p>
+<hr>
+<p>Se här <a href="#message-examples">Meddelande exempel</a> för fullständiga förfrågningar och svar.</p>
+<h2 id="meddelande-exempel"><a class="docs-heading-link" href="#meddelande-exempel"><span id="message-examples"></span>Meddelande exempel</a></h2>
+<h3 id="draw--ändra-en-funktion-aktivera-karta-ritning"><a class="docs-heading-link" href="#draw--ändra-en-funktion-aktivera-karta-ritning"><span id="draw--modify-a-feature-activate-map-drawing"></span>Draw / Ändra en funktion (Aktivera karta ritning)</a></h3>
+<p>Aktiverar ritverktyget på kartan för ett geometriskt lager.</p>
+<p><strong>Begäran:</strong></p>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;1784642571309&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;buildings_2f43dc1d_6725_42d2_a09b_dd446220104a&quot;,
+    &quot;method&quot;: &quot;draw&quot;
+  }
+}
+</code></pre>
+<p>När du ändrar en befintlig funktion, inkludera dess GeoJSON (med dess funktion ID) på begäran. Omit <code>geojson</code> När du ritar en ny funktion. När ritningen avslutas skickar iframe förälderapplikationen funktionens GeoJSON - utan attribut, som programmet kan lägga till innan du ringer <code>add</code> för att spara den till databasen.</p>
+<p><strong>Svarsexempel (Polygon):</strong></p>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;response&quot;: {
+    &quot;result&quot;: true,
+    &quot;data&quot;: {
+      &quot;method&quot;: &quot;draw&quot;,
+      &quot;geojson&quot;: {
+        &quot;type&quot;: &quot;Feature&quot;,
+        &quot;geometry&quot;: {
+          &quot;type&quot;: &quot;MultiPolygon&quot;,
+          &quot;coordinates&quot;: [
+            [
+              [
+                [1252200.7608101263, 5433648.920573661],
+                [1252036.0663704963, 5433472.356264507],
+                [1252331.329374878,  5433291.340754284],
+                [1252460.4142059393, 5433509.449606767],
+                [1252200.7608101263, 5433648.920573661]
+              ]
+            ]
+          ]
+        },
+        &quot;properties&quot;: null,
+        &quot;id&quot;: &quot;_new_1784646052597&quot;
+      }
+    }
+  }
+}
+</code></pre>
+<blockquote>
+<p><strong>Obs:</strong> Var uppmärksam på <code>&quot;id&quot;: &quot;_new_1784646052597&quot;</code> värde - särskilt <code>_new_</code> prefix, som krävs för att generera ett nytt ID när funktionen ID lagras i databasen är auto-ökning.</p>
+</blockquote>
+<hr>
+<h3 id="lägg-till-en-funktion-till-en-lager"><a class="docs-heading-link" href="#lägg-till-en-funktion-till-en-lager"><span id="add-a-feature-to-a-layer"></span>Lägg till en funktion till en lager</a></h3>
+<p><strong>Begäran:</strong></p>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;1784642571309&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;buildings_2f43dc1d_6725_42d2_a09b_dd446220104a&quot;,
+    &quot;method&quot;: &quot;add&quot;,
+    &quot;geojson&quot;: {
+      &quot;type&quot;: &quot;Feature&quot;,
+      &quot;geometry&quot;: {
+        &quot;type&quot;: &quot;MultiPolygon&quot;,
+        &quot;coordinates&quot;: [
+          [
+            [
+              [1252200.7608101263, 5433648.920573661],
+              [1252036.0663704963, 5433472.356264507],
+              [1252331.329374878,  5433291.340754284],
+              [1252460.4142059393, 5433509.449606767],
+              [1252200.7608101263, 5433648.920573661]
+            ]
+          ]
+        ]
+      },
+      &quot;properties&quot;: null,
+      &quot;id&quot;: &quot;_new_1784646052598&quot;
+    }
+  }
+}
+</code></pre>
+<p><strong>Framgångsrespons:</strong></p>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;1784647113405&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;response&quot;: {
+    &quot;result&quot;: true,
+    &quot;data&quot;: {
+      &quot;method&quot;: &quot;add&quot;,
+      &quot;fid&quot;: &quot;70&quot;,
+      &quot;geojson&quot;: {}  // GeoJSON of the newly created and saved feature
+    }
+  }
+}
+</code></pre>
+<p><strong>Felrespons:</strong></p>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;1784647182919&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;response&quot;: {
+    &quot;result&quot;: false,
+    &quot;data&quot;: {
+      &quot;buildings&quot;: {
+        &quot;add&quot;: {
+          &quot;id&quot;: &quot;_new_1784647180034&quot;,
+          &quot;fields&quot;: {
+            &quot;year&quot;: [&quot;Field value must be NOT NULL&quot;],
+            &quot;high&quot;:  [&quot;Field value must be NOT NULL&quot;],
+            &quot;type&quot;:  [&quot;Field value must be NOT NULL&quot;]
+          }
+        }
+      }
+    }
+  }
+}
+</code></pre>
+<hr>
+<h3 id="uppdatera-en-funktion"><a class="docs-heading-link" href="#uppdatera-en-funktion"><span id="update-a-feature"></span>Uppdatera en funktion</a></h3>
+<p><strong>Begäran:</strong></p>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;1784642571309&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;buildings_2f43dc1d_6725_42d2_a09b_dd446220104a&quot;,
+    &quot;method&quot;: &quot;update&quot;,
+    &quot;geojson&quot;: {}  // GeoJSON of the feature to update (attributes and/or geometry)
+  }
+}
+</code></pre>
+<hr>
+<h3 id="ta-bort-en-funktion"><a class="docs-heading-link" href="#ta-bort-en-funktion"><span id="delete-a-feature"></span>Ta bort en funktion</a></h3>
+<p><strong>Begäran:</strong></p>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;1784642571309&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;buildings_2f43dc1d_6725_42d2_a09b_dd446220104a&quot;,
+    &quot;method&quot;: &quot;delete&quot;,
+    &quot;geojson&quot;: {
+      &quot;id&quot;: &quot;...&quot;  // ID of the feature to delete
+    }
+  }
+}
+</code></pre>
+
+    </div>
+    <nav class="docs-nav" aria-label="Dokumentationsnavigering">
+      <form class="docs-search" role="search" data-index-url="/pr/74/sv/docs/search-index.json"
+        data-searching="Söker..."
+        data-empty="Inga resultat hittades."
+        data-results="Sökresultat"
+        data-error="Sökningen är inte tillgänglig. Försök igen.">
+        <label for="docs-search-input" class="sr-only">Sök i dokumentationen</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Sök i dokumentationen" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/sv/news/v3.11/">Version 3.11</a><a href="/pr/74/sv/news/v3.10/">Version 3.10</a><a href="/pr/74/sv/news/v3.9/">Version 3.9</a><a href="/pr/74/sv/news/v3.8/">Version 3.8</a><a href="/pr/74/sv/news/v3.7/">Version 3.7</a><a href="/pr/74/sv/news/v3.6/">Version 3.6</a><a href="/pr/74/sv/news/v3.5/">Version 3.5</a><a href="/pr/74/sv/news/v3.4/">Version 3.4</a><a href="/pr/74/sv/news/v3.3/">Version 3.3</a><a href="/pr/74/sv/news/v3.2/">Version 3.2</a><a href="/pr/74/sv/news/v3.1/">Version 3.1</a><a href="/pr/74/sv/news/v3.0/">Version 3.0</a></details>
+      <section><details><summary><h2>Komma igång</h2></summary><a href="/pr/74/sv/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/74/sv/docs/quick-start/">Snabbstart</a><a href="/pr/74/sv/docs/demo/">Demo</a><a href="/pr/74/sv/docs/publish-a-webgis-service/">Publicera en WebGIS-tjänst</a><a href="/pr/74/sv/docs/try-layer-tools-in-the-demo/">Prova lagerverktyg i demo</a><a href="/pr/74/sv/docs/try-online-editing/">Prova online redigering</a><a href="/pr/74/sv/docs/components-of-g3w-suite/">Komponenter av G3W-SUITE</a><a href="/pr/74/sv/docs/versions-and-compatibility/">Versioner och kompatibilitet</a></details></section><section><details><summary><h2>Installera och underhålla</h2></summary><a href="/pr/74/sv/docs/docker-installation/">Docker installation</a><a href="/pr/74/sv/docs/manual-installation/">Manuell installation</a><a href="/pr/74/sv/docs/docker-environment-variables/">Docker miljö variabler</a><a href="/pr/74/sv/docs/settings/">Inställningar</a><a href="/pr/74/sv/docs/social-login/">Social inloggning</a><a href="/pr/74/sv/docs/double-factor-authentication-2fa/">Dubbelfaktorautentisering (2FA)</a></details></section><section><details><summary><h2>Förbered och publicera en WebGIS</h2></summary><a href="/pr/74/sv/docs/manage-qgis-data/">Hantera QGIS Datadata data</a><a href="/pr/74/sv/docs/qgis-project-settings/">QGIS: projektinställningar</a><a href="/pr/74/sv/docs/project-properties/">Projektegenskaper</a><a href="/pr/74/sv/docs/layer-properties/">Layer egenskaper</a><a href="/pr/74/sv/docs/webgis-roles-and-organization/">WebGIS roller och organisation</a><a href="/pr/74/sv/docs/access-policy-examples/">Access policyexempel</a><a href="/pr/74/sv/docs/administration-panel/">Administration panel</a><a href="/pr/74/sv/docs/users-and-macro-groups/">Användare och makrogrupper</a><a href="/pr/74/sv/docs/cartographic-groups/">Kartografiska grupper</a><a href="/pr/74/sv/docs/manage-cartographic-groups/">Hantera kartografiska grupper</a><a href="/pr/74/sv/docs/publish-and-update-webgis-services/">Publicera och uppdatera WebGIS-tjänster</a><a href="/pr/74/sv/docs/g3w-suite-base-layers/">G3W-SUITE Baslager</a><a href="/pr/74/sv/docs/group-base-layers-and-languages/">Gruppbaslager och språk</a><a href="/pr/74/sv/docs/layer-tools/">Layer verktyg</a><a href="/pr/74/sv/docs/layer-visibility-and-constraints/">Layer synlighet och begränsningar</a><a href="/pr/74/sv/docs/search-widgets/">Sök widgets</a><a href="/pr/74/sv/docs/configure-charts/">Konfigurera diagram</a></details></section><section><details><summary><h2>Använd och anpassa WebGIS</h2></summary><a href="/pr/74/sv/docs/access-portal/">Access Portal</a><a href="/pr/74/sv/docs/map-client/">Karta klient</a><a href="/pr/74/sv/docs/map-navigation-and-queries/">Karta navigering och frågor</a><a href="/pr/74/sv/docs/map-queries-and-results/">Karta frågor och resultat</a><a href="/pr/74/sv/docs/layers-and-attribute-table/">Lager och attributbord</a><a href="/pr/74/sv/docs/map-tools/">Kartverktyg</a><a href="/pr/74/sv/docs/bottom-panel-and-time-series/">Bottom panel och tid serie</a><a href="/pr/74/sv/docs/online-editing/">Online redigering</a><a href="/pr/74/sv/docs/prepare-a-project-for-editing/">Förbered ett projekt för redigering</a><a href="/pr/74/sv/docs/editing-permissions/">Redigera behörigheter</a><a href="/pr/74/sv/docs/editing-tools/">Redigera verktyg</a><a href="/pr/74/sv/docs/editing-related-records/">Redigera relaterade poster</a><a href="/pr/74/sv/docs/editing-constraints/">Redigera begränsningar</a><a href="/pr/74/sv/docs/geocoding/">Geocoding</a><a href="/pr/74/sv/docs/branding/">Branding</a></details></section><section><details open><summary><h2>Integrera och bidra</h2></summary><a href="/pr/74/sv/docs/editing-via-iframe/" aria-current="page">Redigering via IFRAME</a><a href="/pr/74/sv/docs/elasticsearch-integration/">Elasticsearch integration</a><a href="/pr/74/sv/docs/translate-g3w-suite/">Översättning G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Behöver du hjälp?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Gemenskapsforum</h3>
+          <p>Ställ frågor, rapportera problem och kom i kontakt med andra användare och utvecklare, helt gratis.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Gå till forumet →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Professionellt stöd</h3>
+          <p>Installation, utbildning och anpassad utveckling. Av <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, projektets huvudsponsor.</p>
+          <a href="mailto:info@gis3w.it?subject=Support för G3W-SUITE" class="btn btn--outline btn--sm mt-2">Skriv till info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projekt</h5>
+        <nav class="footer-links" aria-label="Projektlänkar">
+          <a href="/pr/74/sv/about/#open-source-ecosystem">Funktioner</a>
+          <a href="/pr/74/sv/about/#g3w-admin">Komponenter</a>
+          <a href="/pr/74/sv/news/">Nyheter</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <nav class="footer-links" aria-label="Supportlänkar">
+          <a href="/pr/74/sv/docs/">Dokumentation</a>
+          <a href="/pr/74/sv/docs/quick-start/">Snabbstart</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Rapportera ett problem</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Gemenskapslänkar">
+          <a href="/pr/74/sv/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/sv/community/">Community</a>
+          <a href="/pr/74/sv/sponsors/">Sponsorer</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosystem</h5>
+        <nav class="footer-links" aria-label="Ekosystemlänkar">
+          <a href="/pr/74/sv/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Licens</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/sv/" aria-label="G3W-SUITE:s startsida">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS med öppen källkod för QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Sociala länkar">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

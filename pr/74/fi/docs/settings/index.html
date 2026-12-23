@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Asetukset</title>
+<meta name="description" content="Seuraavat muuttujat voidaan lisätä tai muokata hankkeessa local_settings.py:">
+  <link rel="alternate" href="/pr/74/it/docs/settings/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/settings/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/settings/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/settings/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/settings/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/settings/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/settings/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/settings/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/settings/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/settings/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/settings/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/settings/" hreflang="uk">
+</head>
+<body class="page-docs-settings">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/fi/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Avaa valikko">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Päänavigointi">
+      <ul class="nav-list">
+        <li><a href="/pr/74/fi/about/">Tietoja</a></li>
+        <li><a href="/pr/74/fi/docs/" aria-current="page">Asiakirjat</a></li>
+        <li><a href="/pr/74/fi/sponsors/">Sponsorit</a></li>
+        <li><a href="/pr/74/fi/news/">Uutiset</a></li>
+        <li><a href="/pr/74/fi/community/">Yhteisö</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Finnish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Valitse kieli</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi" checked><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Murupolku"><div class="container"><ol><li><a href="/pr/74/fi/">Etusivu</a></li><li><a href="/pr/74/fi/docs/">Asiakirjat</a></li><li aria-current="page">Asetukset</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/settings.md">Muokkaa</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="asetukset"><span id="settings"></span>Asetukset</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p>Seuraavat muuttujat voidaan lisätä tai muokata hankkeessa <code>local_settings.py</code>:</p>
+<p><strong>Tällä sivulla</strong></p>
+<ul>
+<li><a href="#base-settings">Perusasetukset</a></li>
+<li><a href="#database-logging">Tietokannan kirjautuminen</a></li>
+<li><a href="#frontend-portal-setting">Etusivun portaalin asetus</a></li>
+<li><a href="#map-client-settings">Kartta-asiakasasetukset</a></li>
+<li><a href="#editing-settings">Muokkaaminen</a></li>
+<li><a href="#caching-settings">Välimuistin asetukset</a></li>
+<li><a href="#file-manager-settings">Tiedostohallinan asetukset</a></li>
+<li><a href="#qplotly-settings">Qplotly- asetukset</a></li>
+<li><a href="#openrouteservice-settings">Openrouteservice-asetukset</a></li>
+<li><a href="#vendors-settings">Valmistajat</a></li>
+<li><a href="#google-recaptcha">Google reCAPTCHA</a></li>
+<li><a href="#registration">Rekisteröinti</a></li>
+</ul>
+<h2 id="perusasetukset"><a class="docs-heading-link" href="#perusasetukset"><span id="base-settings"></span>Perusasetukset</a></h2>
+<h3 id="g3wadmin_project_apps"><a class="docs-heading-link" href="#g3wadmin_project_apps"><code>G3WADMIN_PROJECT_APPS</code></a></h3>
+<p>Oma django-karttapalvelimen moduuli, muu kuin <code>qdjango</code> (QGIS-Server-palveluntarjoaja.</p>
+<h3 id="g3wadmin_local_more_apps"><a class="docs-heading-link" href="#g3wadmin_local_more_apps"><code>G3WADMIN_LOCAL_MORE_APPS</code></a></h3>
+<p>Mukautettu django-moduuli, joka voidaan lisätä, ts. <code>g3w-admin-portal</code> (<a href="https://github.com/g3w-suite/g3w-admin-portal">https://github.com/g3w-suite/g3w-admin-portal</a>) moduuli ja muut kolmannen osan django moduulit.
+G3W-SUITE Lisätarvikkeet:</p>
+<ul>
+<li><code>g3w-admin-portal</code> (<a href="https://github.com/g3w-suite/g3w-admin-portal">https://github.com/g3w-suite/g3w-admin-portal</a>)</li>
+<li><code>caching</code></li>
+<li><code>filemanager</code></li>
+<li><code>editing</code></li>
+</ul>
+<h3 id="datasource_path"><a class="docs-heading-link" href="#datasource_path"><code>DATASOURCE_PATH</code></a></h3>
+<p>Polku geotietohakemistoon (shp, Spatialite, raster jne.).</p>
+<blockquote>
+<p><strong>Tärkeää</strong>
+Polun viimeinen osa voi olla yhteinen QGIS projektin datalähdepolku. Eli:</p>
+<p><em>QGIS hanke</em>:
+<code>&lt;datasource&gt;/&lt;path&gt;/&lt;to&gt;/project_data/&lt;geodata&gt;.shp</code></p>
+<p><em>local_settings.py</em>:
+<code>DATASOURCE_PATH = /&lt;local_server_&lt;path&gt;/&lt;to&gt;/project_data</code></p>
+</blockquote>
+<p>Pakollinen.</p>
+<h3 id="g3wfile_form_upload_formats"><a class="docs-heading-link" href="#g3wfile_form_upload_formats"><code>G3WFILE_FORM_UPLOAD_FORMATS</code></a></h3>
+<p>Luettelo tiedostoista, jotka <code>file form ajax uploader</code> Selviää maailmanlaajuisesti.
+Oletus on <code>[&#39;qgs&#39;, &#39;qgz&#39;, &#39;png&#39;, &#39;jpg&#39;, &#39;jpeg&#39;, &#39;pdf&#39;, &#39;doc&#39;, &#39;docx&#39;, &#39;xls&#39;, &#39;xlsx&#39;, &#39;ods&#39;]</code></p>
+<h3 id="g3wadmin_vector_layer_download_formats"><a class="docs-heading-link" href="#g3wadmin_vector_layer_download_formats"><code>G3WADMIN_VECTOR_LAYER_DOWNLOAD_FORMATS</code></a></h3>
+<p>Oletus on <code>[&#39;shp&#39;, &#39;xls&#39;, &#39;csv&#39;, &#39;gpkg&#39;, &#39;pdf&#39;]</code>, aseta latausdatamuoto. Arvot mahdollisia:</p>
+<ul>
+<li><em>shp</em>: lataa Esri Shape-formaattiin.</li>
+<li><em>xls</em>: lataa Excel- muotoon</li>
+<li><em>gpx</em>: ladataan GPS-muotoon (ainoastaan Point and Line -kerroksille)</li>
+<li><em>csv</em>: lataa CSV:nä</li>
+<li><em>gpkg</em>: lataa nimellä GeoPackage</li>
+<li><em>pdf</em>: lataa PDF:nä</li>
+</ul>
+<h3 id="reset_user_password"><a class="docs-heading-link" href="#reset_user_password"><code>RESET_USER_PASSWORD</code></a></h3>
+<p>Oletus on <code>False</code>, set tot <code>True</code> aktivoida nollaus käyttäjän salasana sähköpostitse työnkulku.
+Jos valittu Todella Muista asettaa Django sähköpostiasetukset (<a href="https://docs.djangoproject.com/en/2.2/topics/email/">https://docs.djangoproject.com/en/2.2/topics/email/</a>).</p>
+<h3 id="client_ows_method"><a class="docs-heading-link" href="#client_ows_method"><code>CLIENT_OWS_METHOD</code></a></h3>
+<p>Oletus on <code>&#39;GET&#39;</code>, asetettu <code>&#39;POST&#39;</code> muuttaa oletus Oletusarvo: https-puhelumenetelmä.</p>
+<h2 id="tietokannan-kirjautuminen"><a class="docs-heading-link" href="#tietokannan-kirjautuminen"><span id="database-logging"></span>Tietokannan kirjautuminen</a></h2>
+<p>V3.6.x-versiolla G3W-SUITE voi tallentaa viestilokit tietokantaan.
+Aktivoi se riittää lisätä uusi loki <code>handler</code> sisällä Django <code>LOGGING</code> asetukset ja käyttää sitä <code>logger</code>:</p>
+<pre><code>LOGGING = {
+    ...
+    &#39;handlers&#39;: {
+        ...
+        &#39;db_log&#39;: {
+            &#39;level&#39;: &#39;DEBUG&#39;,
+            &#39;class&#39;: &#39;core.utils.logs.db_handler.DatabaseLogHandler&#39;
+            },
+        ...
+    }
+    ...
+    &#39;loggers&#39;: {
+        ...
+        &#39;&#39;: {
+            &#39;handlers&#39;: [&#39;db_log&#39;],
+            &#39;level&#39;: &#39;DEBUG&#39;,
+        },
+        ...
+    }
+}
+</code></pre>
+<blockquote>
+<p><strong>Tärkeää</strong>
+Tämä hakkuujärjestelmä tallentaa edelleen lokitietoja ilman ylärajaa. Jotta taulukko ei saa liian suuri, on olemassa <code>django command</code> joka poistaa tietueita, jotka ovat vanhempia kuin tietty määrä päiviä.
+Onko mahdollista asettaa cronjob kanssa seuraavan komennon:</p>
+<p><code>python3 manage.py clear_db_logs --days 30</code></p>
+<p>Tässä tapauksessa yli 30 päivän ikäiset tietueet poistetaan.</p>
+</blockquote>
+<h2 id="etusivun-portaalin-asetus"><a class="docs-heading-link" href="#etusivun-portaalin-asetus"><span id="frontend-portal-setting"></span>Etusivun portaalin asetus</a></h2>
+<h3 id="frontend"><a class="docs-heading-link" href="#frontend"><code>FRONTEND</code></a></h3>
+<p>Oletus on <code>False</code>, asetettu <code>True</code> aktivointi <strong>G3W-SUITE</strong> etusivun portaali <code>g3w-admin-portal</code>.
+Jos se on asetettu <code>True</code> pohjauurl polku G3W-SUITE admin- osiosta <code>/admin/</code>.</p>
+<h3 id="frontend_app"><a class="docs-heading-link" href="#frontend_app"><code>FRONTEND_APP</code></a></h3>
+<p>Moduulin nimi lisätty <code>G3WADMIN_LOCAL_MORE_APPS</code> käyttää <code>portal-frontend</code>. I.e.</p>
+<pre><code>G3WADMIN_LOCAL_MORE_APPS = [
+    ...
+    &#39;frontend&#39;,
+    ...
+]
+
+FRONTEND = True
+FRONTEND_APP = &#39;frontend&#39;
+</code></pre>
+<p>Katso <a href="/pr/74/fi/docs/branding/"> Merkki</a> logot, tyylit, ja asiakkaan ulkoasu.</p>
+<h2 id="kartta-asiakasasetukset"><a class="docs-heading-link" href="#kartta-asiakasasetukset"><span id="map-client-settings"></span>Kartta-asiakasasetukset</a></h2>
+<h3 id="g3w_client_search_endpoint"><a class="docs-heading-link" href="#g3w_client_search_endpoint"><code>G3W_CLIENT_SEARCH_ENDPOINT</code></a></h3>
+<p>Häipyi 3.8. 3.11:ssä hakupiste on pakotettu <code>api</code>.</p>
+<h3 id="g3w_client_not_show_empty_vectorlayer"><a class="docs-heading-link" href="#g3w_client_not_show_empty_vectorlayer"><code>G3W_CLIENT_NOT_SHOW_EMPTY_VECTORLAYER</code></a></h3>
+<p>Oletus on <code>False</code>. Aseta <code>True</code> poistaa webgis TOC vektori kerros tyhjä, ilman tietoja.</p>
+<h3 id="geocoding_providers"><a class="docs-heading-link" href="#geocoding_providers"><code>GEOCODING_PROVIDERS</code></a></h3>
+<p>Aseta www-palvelujen geokoodauspalvelut:</p>
+<pre><code>GEOCODING_PROVIDERS = {
+  &quot;nominatim&quot;: {
+    &quot;label&quot;: &quot;Nominatim (OSM)&quot;,
+    &quot;url&quot;: &quot;https://nominatim.openstreetmap.org/search&quot;
+  },
+}
+</code></pre>
+<p>Voit myös lisätä mukautettuja tarjoajia (tai muokata olemassa olevia <code>static/client/geocoding-providers</code> kansio), muista käyttää Javascript- tiedostonimeä &quot;palveluntarjoajan&quot; tunnisteena:</p>
+<pre><code>https://dev.g3wsuite.it/static/client/geocoding-providers/nominatim.js
+https://dev.g3wsuite.it/static/client/geocoding-providers/bing_streets.js
+https://dev.g3wsuite.it/static/client/geocoding-providers/bing_places.js
+https://dev.g3wsuite.it/static/client/geocoding-providers/your_custom_provider.js
+</code></pre>
+<pre><code>VENDOR_KEYS[&#39;bing&#39;] = &#39;bing.secret.key&#39;
+
+GEOCODING_PROVIDERS = {
+ &quot;nominatim&quot;: {
+   &quot;label&quot;: &quot;Nominatim (OSM)&quot;,
+   &quot;url&quot;: &quot;https://nominatim.openstreetmap.org/search&quot;,
+   # &quot;icon&quot;: &quot;road&quot;,
+ },
+ &quot;bing_streets&quot;: {
+    &quot;label&quot;: &quot;Bing Streets&quot;,
+    &quot;url&quot;: &quot;https://dev.virtualearth.net/REST/v1/Locations/?key=&quot; + VENDOR_KEYS[&#39;bing&#39;],
+    # &quot;icon&quot;: &quot;road&quot;,
+  },
+ &quot;bing_places&quot;: {
+    &quot;label&quot;: &quot;Bing Places&quot;,
+    &quot;url&quot;: &quot;https://dev.virtualearth.net/REST/v1/LocalSearch/?key=&quot; + VENDOR_KEYS[&#39;bing&#39;],
+    # &quot;icon&quot;: &quot;poi&quot;,
+  },
+  &quot;your_custom_provider&quot;: {
+    &quot;label&quot;: &quot;Custom Provider&quot;,
+    &quot;url&quot;: &quot;https://your-custom-server.com/Search/?key=example&quot;,
+    &quot;icon&quot;: &quot;poi&quot;,
+  },
+}
+</code></pre>
+<p>Lisätietoja: <code>Getting a Bing maps key &lt;https://learn.microsoft.com/en-us/bingmaps/getting-started/bing-maps-dev-center-help/getting-a-bing-maps-key&gt;</code></p>
+<h2 id="muokkaaminen"><a class="docs-heading-link" href="#muokkaaminen"><span id="editing-settings"></span>Muokkaaminen</a></h2>
+<p>Asetukset paraateille <code>editing</code> moduuli.</p>
+<h3 id="editing_show_active_button"><a class="docs-heading-link" href="#editing_show_active_button"><code>EDITING_SHOW_ACTIVE_BUTTON</code></a></h3>
+<p>Oletus on <code>True</code>. Aseta <code>False</code> kun et näytä muokkauspainiketta aktivoida / deaktivoida kerroksiin projektiluettelo.</p>
+<h3 id="editing_anonymous"><a class="docs-heading-link" href="#editing_anonymous"><code>EDITING_ANONYMOUS</code></a></h3>
+<p>Oletus on <code>False</code>. Aseta <code>True</code> antaa <code>anonymous user</code> editointioikeudet.</p>
+<h3 id="editing_logging"><a class="docs-heading-link" href="#editing_logging"><code>EDITING_LOGGING</code></a></h3>
+<p>Oletus on <code>False</code>. Aseta <code>True</code> käyttäjälle, joka muokkaa toimintaa tietokantaan.</p>
+<h2 id="välimuistin-asetukset"><a class="docs-heading-link" href="#välimuistin-asetukset"><span id="caching-settings"></span>Välimuistin asetukset</a></h2>
+<h3 id="projektin-asetusvälimuisti"><a class="docs-heading-link" href="#projektin-asetusvälimuisti"><span id="project-configuration-cache"></span>Projektin asetusvälimuisti</a></h3>
+<p>• <code>/api/config</code> Vastaus välimuistiin on tallennettu karttalaattojen, projektin ja käyttäjän välillä. Projekti ja siihen liittyvät asetukset muuttuvat mitätöivät kyseessä olevan välimuistin.</p>
+<p><code>QDJANGO_PRJ_CACHE</code> mahdollistaa tämän välimuistin ja oletusikkunan <code>True</code>; aseta se <code>False</code> Docker määrittää Redisin taustaosaksi.</p>
+<h3 id="säikeen-välimuisti"><a class="docs-heading-link" href="#säikeen-välimuisti"><span id="tile-cache"></span>Säikeen välimuisti</a></h3>
+<p>Asetukset paraateille <code>caching</code> moduuli</p>
+<h3 id="tilestache_cache_name"><a class="docs-heading-link" href="#tilestache_cache_name"><code>TILESTACHE_CACHE_NAME</code></a></h3>
+<p>Nimi, jolla tunnistat välimuistin.</p>
+<h3 id="tilestache_cache_type"><a class="docs-heading-link" href="#tilestache_cache_type"><code>TILESTACHE_CACHE_TYPE</code></a></h3>
+<p>Oletus on <code>Disk</code> tallentaaksesi levyn laatan levylle. <code>Memcache</code> käytettäväksi <em>näppäimistöt</em> välimuisti (<a href="https://www.memcached.org/">https://www.memcached.org/</a>)</p>
+<h3 id="tilestache_cache_disk_path"><a class="docs-heading-link" href="#tilestache_cache_disk_path"><code>TILESTACHE_CACHE_DISK_PATH</code></a></h3>
+<p>Polku levytilaan, jossa tallentaa laattoja luotu laatatache jos <code>TILESTACHE_CACHE_TYPE</code> on asetettu <code>Disk</code>.</p>
+<h3 id="tilestache_cache_token"><a class="docs-heading-link" href="#tilestache_cache_token"><code>TILESTACHE_CACHE_TOKEN</code></a></h3>
+<p>Pakollinen, striptiä käyttää rahakkeeksi sisäiset WMS - Kutsu välimuistimoduuli.</p>
+<h2 id="tiedostohallinan-asetukset"><a class="docs-heading-link" href="#tiedostohallinan-asetukset"><span id="file-manager-settings"></span>Tiedostohallinan asetukset</a></h2>
+<p>Asetukset paraateille <code>filemanager</code> moduuli.</p>
+<h3 id="filemanager_root_path"><a class="docs-heading-link" href="#filemanager_root_path"><code>FILEMANAGER_ROOT_PATH</code></a></h3>
+<p>Pakollinen polku levytilaan, jossa CRUD-geo-tiedostot, esim. Shp Raster, jne.</p>
+<h3 id="filemanager_max_upload_n_files"><a class="docs-heading-link" href="#filemanager_max_upload_n_files"><code>FILEMANAGER_MAX_UPLOAD_N_FILES</code></a></h3>
+<p>Oletus on 10, maksimilukutiedostot ladataan samanaikaisesti.</p>
+<h2 id="qplotly--asetukset"><a class="docs-heading-link" href="#qplotly--asetukset"><span id="qplotly-settings"></span>Qplotly- asetukset</a></h2>
+<h3 id="load_qplotly_from_project"><a class="docs-heading-link" href="#load_qplotly_from_project"><code>LOAD_QPLOTLY_FROM_PROJECT</code></a></h3>
+<p>Oletus on <code>False</code>, asetettu <code>True</code> tuonti DataPlotly asetukset QGIS Projekti.</p>
+<h2 id="openrouteservice-asetukset"><a class="docs-heading-link" href="#openrouteservice-asetukset"><span id="openrouteservice-settings"></span>Openrouteservice-asetukset</a></h2>
+<h3 id="ors_api_endpoint"><a class="docs-heading-link" href="#ors_api_endpoint"><code>ORS_API_ENDPOINT</code></a></h3>
+<p>Esimerkki paikallisista asetuksista <code>http://localhost:8080/ors/v2/</code> Openroute-palveluna API päätetapahtuma.</p>
+<h3 id="ors_api_key"><a class="docs-heading-link" href="#ors_api_key"><code>ORS_API_KEY</code></a></h3>
+<p>Openrouute-palvelu API avain, valinnainen, voi olla tyhjä, jos avainta ei tarvita päätepiste.</p>
+<h3 id="ors_profiles"><a class="docs-heading-link" href="#ors_profiles"><code>ORS_PROFILES</code></a></h3>
+<p>The example local settings define a dictionary of Openrouteservice profiles: <code>{&quot;driving-car&quot;: {&quot;name&quot;: &quot;Car&quot;}, &quot;driving-hgv&quot;: {&quot;name&quot;: &quot;Heavy Goods Vehicle&quot;}}</code>.</p>
+<h2 id="valmistajat"><a class="docs-heading-link" href="#valmistajat"><span id="vendors-settings"></span>Valmistajat</a></h2>
+<p>Asetukset muuttujat kolmannen osan palveluista, eli Google API jne.</p>
+<h3 id="vendor_keys"><a class="docs-heading-link" href="#vendor_keys"><code>VENDOR_KEYS</code></a></h3>
+<p>Luettelo palveluista API Avaimet.
+I.e.</p>
+<pre><code>VENDOR_KEYS = {
+ &#39;google&#39;: &#39;fhgnrjwipòflsjhjjdhjdhashhabs&#39;,
+ &#39;bing&#39;: &#39;agbsgtrkADgstejaaklkklkds8irncdfk&#39;
+}
+</code></pre>
+<p>Vain tällä hetkellä <code>Google</code> sekä <code>Bing</code> Palvelut ovat tuettuja, taustapohjan kartta ja Google geoconding
+palvelu + <code>Nominatim</code> Oletuspalvelu.</p>
+<h2 id="google-recaptcha"><a class="docs-heading-link" href="#google-recaptcha">Google reCAPTCHA</a></h2>
+<p>Google reCAPTHA-järjestelmään voi lisätä <em>kirjautumislomake</em> ja <em>salasanan palautuslomake</em> ((on aktivoitu)) ja <em>rekisteröintilomake</em> ( aktivoitu)</p>
+<h3 id="recaptcha"><a class="docs-heading-link" href="#recaptcha"><code>RECAPTCHA</code></a></h3>
+<p>Oletus on <em>Väärä</em>, aktiivinen tai deactive Google reCAPTHA valintaruutu.</p>
+<h3 id="recaptcha_version"><a class="docs-heading-link" href="#recaptcha_version"><code>RECAPTCHA_VERSION</code></a></h3>
+<p>Oletus on <code>&#39;3&#39;</code>, reCAPTCHA-versio <code>&#39;2&#39;</code> tai <code>&#39;3&#39;</code>.</p>
+<h3 id="recaptcha_public_key"><a class="docs-heading-link" href="#recaptcha_public_key"><code>RECAPTCHA_PUBLIC_KEY</code></a></h3>
+<p>Vaaditaan, jos REFAPTCHA on totta, Google RecopackA julkinen avain.</p>
+<h3 id="recaptcha_private_key"><a class="docs-heading-link" href="#recaptcha_private_key"><code>RECAPTCHA_PRIVATE_KEY</code></a></h3>
+<p>Vaaditaan, jos REFAPTCHA on totta, Google RECAPATCHA yksityinen avain.</p>
+<h2 id="rekisteröinti"><a class="docs-heading-link" href="#rekisteröinti"><span id="registration"></span>Rekisteröinti</a></h2>
+<p>Asetukset muuttujat käyttäjärekisteröintijärjestelmä.</p>
+<h3 id="registration_open"><a class="docs-heading-link" href="#registration_open"><code>REGISTRATION_OPEN</code></a></h3>
+<p>Oletus on <em>Väärä</em>, aktivoida / poistaa käyttäjän rekisteröintijärjestelmä.</p>
+<h3 id="registration_active_by_admin"><a class="docs-heading-link" href="#registration_active_by_admin"><code>REGISTRATION_ACTIVE_BY_ADMIN</code></a></h3>
+<p>Oletus on <em>Väärä</em>, jos <em>Totta.</em> ylläpitäjän on aktivoitava itse allekirjoitettu käyttäjä.</p>
+<h3 id="account_activation_days"><a class="docs-heading-link" href="#account_activation_days"><code>ACCOUNT_ACTIVATION_DAYS</code></a></h3>
+<p>Oletus on <em>2</em>, Tämä on määrä päiviä käyttäjät joutuvat aktivoimaan tilinsä rekisteröinnin jälkeen. Jos käyttäjä ei aktivoi kyseisen ajanjakson kuluessa, tili pysyy pysyvästi poissa, ellei sivuston ylläpitäjä manuaalisesti aktivoi sitä.</p>
+<h3 id="registration_email_subject_prefix"><a class="docs-heading-link" href="#registration_email_subject_prefix"><code>REGISTRATION_EMAIL_SUBJECT_PREFIX</code></a></h3>
+<p>Oletus <em>[G3W-SUITE]</em>, Etuliite sähköpostin kohteita Registration työnkulku: aktivointi, aktivoitu ja aktivointi admin sähköposti.</p>
+<h3 id="registration_email_body_sign"><a class="docs-heading-link" href="#registration_email_body_sign"><code>REGISTRATION_EMAIL_BODY_SIGN</code></a></h3>
+<p>Oletus <em>g3wsuite.it</em>, Sähköpostin merkki sähköpostit Registration työnkulku: aktivointi, aktivoitu ja aktivointi admin sähköposti.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Dokumentaationavigointi">
+      <form class="docs-search" role="search" data-index-url="/pr/74/fi/docs/search-index.json"
+        data-searching="Etsitään..."
+        data-empty="Tuloksia ei löytynyt."
+        data-results="Hakutulokset"
+        data-error="Etsikää uudestaan.">
+        <label for="docs-search-input" class="sr-only">Hakuasiakirjat</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Hakuasiakirjat" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/fi/news/v3.11/">Versio 3.11</a><a href="/pr/74/fi/news/v3.10/">Versio 3.10</a><a href="/pr/74/fi/news/v3.9/">Versio 3.9</a><a href="/pr/74/fi/news/v3.8/">Versio 3.8</a><a href="/pr/74/fi/news/v3.7/">Versio 3.7</a><a href="/pr/74/fi/news/v3.6/">Versio 3.6</a><a href="/pr/74/fi/news/v3.5/">Versio 3.5</a><a href="/pr/74/fi/news/v3.4/">Versio 3.4</a><a href="/pr/74/fi/news/v3.3/">Versio 3.3</a><a href="/pr/74/fi/news/v3.2/">Versio 3.2</a><a href="/pr/74/fi/news/v3.1/">Versio 3.1</a><a href="/pr/74/fi/news/v3.0/">Versio 3.0</a></details>
+      <section><details><summary><h2>Aloittaminen</h2></summary><a href="/pr/74/fi/docs/">G3W-SUITE 3.11 Käsikirja</a><a href="/pr/74/fi/docs/quick-start/">Pikaopas</a><a href="/pr/74/fi/docs/demo/">Demo</a><a href="/pr/74/fi/docs/publish-a-webgis-service/">Julkaise WebGIS-palvelu</a><a href="/pr/74/fi/docs/try-layer-tools-in-the-demo/">Kokeile demossa olevia kerrostyökaluja</a><a href="/pr/74/fi/docs/try-online-editing/">Kokeile online-muokkausta</a><a href="/pr/74/fi/docs/components-of-g3w-suite/">Osat G3W-SUITE</a><a href="/pr/74/fi/docs/versions-and-compatibility/">Versiot ja yhteensopivuus</a></details></section><section><details open><summary><h2>Asenna ja ylläpidä</h2></summary><a href="/pr/74/fi/docs/docker-installation/">Docker-asennus</a><a href="/pr/74/fi/docs/manual-installation/">Manuaalinen asennus</a><a href="/pr/74/fi/docs/docker-environment-variables/">Docker-ympäristömuuttujat</a><a href="/pr/74/fi/docs/settings/" aria-current="page">Asetukset</a><a href="/pr/74/fi/docs/social-login/">Sosiaalinen kirjautuminen</a><a href="/pr/74/fi/docs/double-factor-authentication-2fa/">Kaksinkertainen faktan todennus (2FA)</a></details></section><section><details><summary><h2>Valmistellaan ja julkaistaan WebGIS</h2></summary><a href="/pr/74/fi/docs/manage-qgis-data/">Hallitse QGIS tiedot</a><a href="/pr/74/fi/docs/qgis-project-settings/">QGIS: projektin asetukset</a><a href="/pr/74/fi/docs/project-properties/">Projektin ominaisuudet</a><a href="/pr/74/fi/docs/layer-properties/">Tason ominaisuudet</a><a href="/pr/74/fi/docs/webgis-roles-and-organization/">WebGIS-järjestelmän roolit ja organisaatio</a><a href="/pr/74/fi/docs/access-policy-examples/">Käyttömahdollisuuksia koskevat esimerkit</a><a href="/pr/74/fi/docs/administration-panel/">Hallintopaneeli</a><a href="/pr/74/fi/docs/users-and-macro-groups/">Käyttäjät ja makroryhmät</a><a href="/pr/74/fi/docs/cartographic-groups/">Kartografiset ryhmät</a><a href="/pr/74/fi/docs/manage-cartographic-groups/">Hallitse kartografisia ryhmiä</a><a href="/pr/74/fi/docs/publish-and-update-webgis-services/">Julkaise ja päivitä WebGIS-palvelut</a><a href="/pr/74/fi/docs/g3w-suite-base-layers/">G3W-SUITE pohjakerrokset</a><a href="/pr/74/fi/docs/group-base-layers-and-languages/">Ryhmäpohjatasot ja kielet</a><a href="/pr/74/fi/docs/layer-tools/">Tasotyökalut</a><a href="/pr/74/fi/docs/layer-visibility-and-constraints/">Tason näkyvyys ja rajoitukset</a><a href="/pr/74/fi/docs/search-widgets/">Etsi elementtejä</a><a href="/pr/74/fi/docs/configure-charts/">Määrittele kaaviot</a></details></section><section><details><summary><h2>Käytä ja muokkaa WebGIS-järjestelmää</h2></summary><a href="/pr/74/fi/docs/access-portal/">Pääsyportaali</a><a href="/pr/74/fi/docs/map-client/">Karttaohjelma</a><a href="/pr/74/fi/docs/map-navigation-and-queries/">Karttanavigointi ja kyselyt</a><a href="/pr/74/fi/docs/map-queries-and-results/">Karttakyselyt ja tulokset</a><a href="/pr/74/fi/docs/layers-and-attribute-table/">Tasot ja ominaisuustaulukko</a><a href="/pr/74/fi/docs/map-tools/">Karttatyökalut</a><a href="/pr/74/fi/docs/bottom-panel-and-time-series/">Alapaneeli ja aikasarjat</a><a href="/pr/74/fi/docs/online-editing/">Online-muokkaus</a><a href="/pr/74/fi/docs/prepare-a-project-for-editing/">Valmistele projekti muokkaukseen</a><a href="/pr/74/fi/docs/editing-permissions/">Muokkausoikeudet</a><a href="/pr/74/fi/docs/editing-tools/">Muokkaustyökalut</a><a href="/pr/74/fi/docs/editing-related-records/">Muokkaa siihen liittyviä tietueita</a><a href="/pr/74/fi/docs/editing-constraints/">Muokkaamiseen liittyvät rajoitukset</a><a href="/pr/74/fi/docs/geocoding/">Geokoodaus</a><a href="/pr/74/fi/docs/branding/">Merkki</a></details></section><section><details><summary><h2>Integroi ja edistä</h2></summary><a href="/pr/74/fi/docs/editing-via-iframe/">Editointi IFRAME-järjestelmän kautta</a><a href="/pr/74/fi/docs/elasticsearch-integration/">Elasticsearch-integrointi</a><a href="/pr/74/fi/docs/translate-g3w-suite/">Käännä G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Tarvitsetko apua?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Yhteisön foorumi</h3>
+          <p>Kysy kysymyksiä, raportoi ongelmia ja yhteyden muiden käyttäjien ja kehittäjien, se on ilmainen.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Mene foorumille →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Ammattimainen tuki</h3>
+          <p>Asennus, koulutus ja räätälöity kehitys. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, hankkeen pääsponsori.</p>
+          <a href="mailto:info@gis3w.it?subject=Tuki G3W-SUITE" class="btn btn--outline btn--sm mt-2">Kirjoita info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Hanke</h5>
+        <nav class="footer-links" aria-label="Projektilinkit">
+          <a href="/pr/74/fi/about/#open-source-ecosystem">Ominaisuudet</a>
+          <a href="/pr/74/fi/about/#g3w-admin">Osat</a>
+          <a href="/pr/74/fi/news/">Uutiset</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Tuki</h5>
+        <nav class="footer-links" aria-label="Tukilinkit">
+          <a href="/pr/74/fi/docs/">Asiakirjat</a>
+          <a href="/pr/74/fi/docs/quick-start/">Pikaopas</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Raportoi asia</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Yhteisön yhteydet">
+          <a href="/pr/74/fi/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/fi/community/">Community</a>
+          <a href="/pr/74/fi/sponsors/">Sponsorit</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosysteemi</h5>
+        <nav class="footer-links" aria-label="Ekosysteemin yhteydet">
+          <a href="/pr/74/fi/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 lisenssi</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/fi/" aria-label="G3W-SUITE koti">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Avoimen lähdekoodin WebGIS-järjestelmä QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Sosiaaliset yhteydet">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Tietosuojailmoitus</h2>
+    <p>Tämä on ulkoista sisältöä, joka on isännöity YouTubessa. Kun soitat sitä, se voi tallentaa evästeitä ja käsitellä tietojasi. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Yksityisyyden suoja</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Työehdot</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Hyväksy ja leiki</button>
+      <button type="button" data-youtube-consent="remember">Hyväksy ja älä kysy uudestaan</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

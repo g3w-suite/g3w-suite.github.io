@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Interogările și rezultatele hărții</title>
+<meta name="description" content="Clic dreapta pe hartă interoghează harta folosind metoda de eșantionare a miezului, afișează rezultate pentru toate straturile de sub punctul click.">
+  <link rel="alternate" href="/pr/74/it/docs/map-queries-and-results/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/map-queries-and-results/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/map-queries-and-results/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/map-queries-and-results/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/map-queries-and-results/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/map-queries-and-results/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/map-queries-and-results/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/map-queries-and-results/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/map-queries-and-results/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/map-queries-and-results/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/map-queries-and-results/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/map-queries-and-results/" hreflang="uk">
+</head>
+<body class="page-docs-map-queries-and-results">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/ro/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Deschide meniul">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigare principală">
+      <ul class="nav-list">
+        <li><a href="/pr/74/ro/about/">Despre</a></li>
+        <li><a href="/pr/74/ro/docs/" aria-current="page">Documentație</a></li>
+        <li><a href="/pr/74/ro/sponsors/">Sponsori</a></li>
+        <li><a href="/pr/74/ro/news/">Ştiri</a></li>
+        <li><a href="/pr/74/ro/community/">Comunitate</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Romanian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Alege o limbă</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro" checked><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Traseu de navigare"><div class="container"><ol><li><a href="/pr/74/ro/">Acasă</a></li><li><a href="/pr/74/ro/docs/">Documentație</a></li><li aria-current="page">Interogările și rezultatele hărții</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/map-queries-and-results.md">Editare</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="interogările-și-rezultatele-hărții"><span id="map-queries-and-results"></span>Interogările și rezultatele hărții</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="interogare-hartă"><a class="docs-heading-link" href="#interogare-hartă"><span id="map-query"></span>Interogare hartă</a></h2>
+<p>Clic dreapta pe hartă interoghează harta folosind metoda de eșantionare a miezului, afișează rezultate pentru toate straturile de sub punctul click.</p>
+<p>Dacă în COT este selectat un anumit strat, rezultatele sunt limitate la acest strat.</p>
+<p>Faceţi clic dreapta pe hartă pentru a accesa funcţiile pentru punctul selectat şi alte acţiuni.</p>
+<p><img src="/pr/74/img/manual-english-right-click.avif" alt="Captura de ecran: clic dreapta" loading="lazy"></p>
+<h3 id="tip-de-întrebare"><a class="docs-heading-link" href="#tip-de-întrebare"><span id="query-type"></span>Tip de întrebare</a></h3>
+<p><img src="/pr/74/img/manual-english-icon-navigation-querylayer.avif" alt=" Pictogramă: Interogare de navigaţie" loading="lazy"> <strong>Interogare punct</strong></p>
+<p>Punctul quey acţionează, implicit, cu metoda coring, oferind informaţii referitoare la toate straturile (setate ca querabile în QGIS proiect) care stă la baza punctului în care faci clic pe mouse sau desena o cutie.</p>
+<p>Pentru a interoga un singur strat, acesta trebuie selectat anterior la nivelul TOC.</p>
+<p><img src="/pr/74/img/manual-english-icon-navigation-query-area-icon.avif" alt=" Pictogramă: Zona de interogare a navigației" loading="lazy"> <strong>Interogare zonă</strong></p>
+<p>Utilizați o interogare zonă pentru a căuta straturi de proiect cu un poligon:</p>
+<ul>
+<li>remiză: dreptunghiuri, cercuri sau poligoni cu formă liberă</li>
+<li>derivat dintr-o caracteristică a unui strat poligonal prezent în proiect sau adăugat de utilizator</li>
+</ul>
+<p>Rezultatul acestor tipuri de interogare se poate baza pe intersecţia şi izolarea operaţiunilor geometrice.</p>
+<p>Alegerea făcută prin meniul drop-down vă permite să treceți de la un rezultat la altul dinamic.</p>
+<p><img src="/pr/74/img/manual-english-query-intersect-within.avif" alt="Intersectează-te cu o intersecţie de ecran" loading="lazy"></p>
+<p>Instrumentul de zonă de întrebări funcționează, de asemenea, pe straturile adăugate folosind instrumentul AddLayer</p>
+<p><strong>NB:</strong> va fi posibilă zoom pe caracteristica asociată cu rezultatele individuale numai dacă opțiunea <strong><code>Add geometry to object response</code></strong> a fost activată la QGIS nivelul proiectului (<strong><code>Project → Properties, QGIS Server session</code></strong>).</p>
+<h2 id="vizualizarea-rezultatelor-interogării"><a class="docs-heading-link" href="#vizualizarea-rezultatelor-interogării"><span id="viewing-query-results"></span>Vizualizarea rezultatelor interogării</a></h2>
+<p>Afișarea atributelor geometriilor interogate este structurată implicit pe o singură coloană, dar în QGIS proiect (<strong><code>Vector properties → Attributes Form</code></strong>), puteți crea formulare de atribut personalizate (tab-uri, grupuri ...)</p>
+<p>La interogarea unei geometrii, structura formei va fi replicată la nivelul clientului.</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-attribute-view.avif" alt="Screenshot: G3wclient Atribute View" loading="lazy"></p>
+<p>Orice linkuri către fotografii vor determina afișarea unei previzualizare clickable, orice linkuri către link-uri sau alte conținut multimedia va determina afișarea butonului Open, care va permite consultarea link-ului.</p>
+<p>Pentru informaţii suplimentare privind acest punct, a se vedea <a href="/pr/74/ro/docs/layer-properties/#viewing-multimedia-content"><strong>paragraf dedicat</strong></a>.</p>
+<h3 id="rezultatul-unic"><a class="docs-heading-link" href="#rezultatul-unic"><span id="single-result"></span>Rezultatul unic</a></h3>
+<p>În cazul în care interogarea oferă un singur rezultat, atributele vor fi afișate în conformitate cu formularul definit în QGIS proiect sau ca listă de coloane</p>
+<p> <img src="/pr/74/img/manual-english-g3wclient-fomr-1-n-plots.avif" alt="Captura de ecran: Fomr 1 N F3wclient" loading="lazy"></p>
+<p>Bara de mai sus rezultatele interogării arată următoarele icoane:
+<img src="/pr/74/img/manual-english-g3wclient-attribute-icons.avif" alt="Screenshot: Atribute icoane G3wclient" loading="lazy"></p>
+<ul>
+<li><strong>Zoom de marcat:</strong> dacă funcția este activată pe Proprietățile QGIS proiect</li>
+<li><strong>Arată relațiile (1: N):</strong> dacă este prezent pe QGIS proiect</li>
+<li><strong>Arată diagramele relației:</strong> afisarea parcelelor legate de datele legate de 1: N. Doar daca 1: N relatiile sunt asociate cu stratul interogat si parcelele au fost activate pe tabelele de referinta.</li>
+<li><strong>Tipărește Atlas:</strong> imprima rapoartele (atlas) (dacă sunt stabilite pe QGIS proiect) legate de caracteristica interogată</li>
+<li><strong>Elimină funcția din rezultat:</strong> elimina caracteristica din lista curentă de rezultate (util pentru a alege manual lista de obiecte pentru a selecta / descărca)</li>
+<li><strong>Adaugă/Eliberează selecția:</strong> adăuga/retrage caracteristicile la selecția curentă</li>
+<li><strong>Copiază URL- ul hărții care indică geometria:</strong> pentru a crea un URL parametrizat care indică aceste caracteristici</li>
+<li><strong>Editare:</strong> pentru a începe editarea direct pe această caracteristică</li>
+<li><strong>Descărcați rezultate unice (Shapefile, GPK, GPX, CSV, XLS):</strong> dacă este activat în sesiunea de administrare</li>
+</ul>
+<h3 id="rezultate-multiple"><a class="docs-heading-link" href="#rezultate-multiple"><span id="multiple-results"></span>Rezultate multiple</a></h3>
+<p>În cazul în care interogarea oferă mai multe rezultate, acestea vor fi enumerate ca o listă cu posibilitatea de a extinde informațiile detaliate.</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-attribute-list.avif" alt="Screenshot: G3wclient Atribute List" loading="lazy"></p>
+<p>O serie de icoane, referitoare la lista caracteristicilor rezultate, vă vor permite:
+ <img src="/pr/74/img/manual-english-g3wclient-attribute-list-icons.avif" alt="Screenshot: Atribute de utilizator G3w" loading="lazy"></p>
+<ul>
+<li><strong>Mărește la caracteristicile de rezultat:</strong> dacă funcția este activată pe Proprietățile QGIS proiect</li>
+<li><strong>Tipărește Atlas:</strong> imprima rapoartele (atlas) (dacă sunt stabilite pe QGIS proiect) legate de toate caracteristicile rezultate</li>
+<li><strong>Descărcaţi toate rezultatele caracteristicilor (Shapefile, GPK, GPX, CSV, XLS):</strong> dacă este activat în sesiunea de administrare</li>
+<li><strong>Adaugă caracteristică la rezultat:</strong> adăuga caracteristici (click pe hartă) la lista curentă de rezultate (util pentru a alege manual lista de obiecte pentru a selecta / descărca)</li>
+<li><strong>Adaugă/Eliberează selecția:</strong> adăuga/elimina lista caracteristicilor rezultate la selecția curentă</li>
+</ul>
+<h2 id="afișează-datele-referitoare-la-11-asociere-și-1n"><a class="docs-heading-link" href="#afișează-datele-referitoare-la-11-asociere-și-1n"><span id="display-11-join-and-1n-relation-data"></span>Afișează datele referitoare la 1:1 (asociere) și 1:N</a></h2>
+<h3 id="unește-datele"><a class="docs-heading-link" href="#unește-datele"><span id="join-data"></span>Unește datele</a></h3>
+<p>Câmpurile rezultate dintr-o alăturare (create în QGIS) cu un al treilea strat va fi vizibil automat la capătul câmpurilor stratului părinte sau, dacă este definită o formă personalizată, în forma în conformitate cu specificaţiile definite.</p>
+<h3 id="date-referitoare-la-relația-1n"><a class="docs-heading-link" href="#date-referitoare-la-relația-1n"><span id="1n-relation-data"></span>Date referitoare la relația 1:N</a></h3>
+<p>În cazul în care, la QGIS nivelul proiectului; <strong>unul sau mai multe tipuri de relații 1:n</strong> au fost asociate cu un strat, pictograma <strong>Arată relațiile</strong> va fi afișat în formularul atributului.</p>
+<p><img src="/pr/74/img/manual-english-icon-relations.avif" alt="Pictogramă: Relaţii" loading="lazy"></p>
+<p>Prin click pe pictogramă veți accesa <strong>lista de relații 1:N</strong> prezent și, din acestea, lista de înregistrări ale copiilor asociate cu relațiile individuale. </p>
+<p>Dacă relaţiile sunt introduse într-o formă personalizată dedicată afişării atributelor (QGIS Formate de Atribute), apoi link-ul către acestea va fi afișat direct în forma atributelor părinte.</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-relations-records-view.avif" alt="Screenshot: G3wclient Relations Records View" loading="lazy"></p>
+<p>După accesarea uneia dintre relaţiile existente, înregistrările copiilor vor fi afişate în format tabular.</p>
+<p>Deasupra tabelului, o secțiune dedicată va raporta principalele informații ale funcției părinte (fresh Crumps).</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-relations-records-view.avif" alt="Screenshot: G3wclient Relations Records View" loading="lazy"></p>
+<p>Un filtru, aplicat generic pe conţinutul tuturor câmpurilor, vă va permite să filtraţi lista de înregistrări ale copiilor.</p>
+<p>Pictograma din stânga fiecărei înregistrări vă permite să treceți de la vizualizarea clasică a mesei la cea bazată pe orice formă definită pe QGIS proiect</p>
+<p>În cazul <strong>link-uri către conținut multimedia</strong>, previzualizările imaginilor și/sau <strong><code>Open</code> buton</strong> vor fi afișate pentru consultarea diferitelor tipuri de conținut.</p>
+<p>În cazul în care <strong>parcele active</strong> pe tabelul aferent, acestea vor fi afișate prin <strong><code>Show charts</code></strong> În dreapta sus.</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-relations-view.avif" alt="Screenshot: G3wclient Relations View" loading="lazy"></p>
+<h2 id="url--uri-parametrizate"><a class="docs-heading-link" href="#url--uri-parametrizate"><span id="parameterized-urls"></span>URL- uri parametrizate</a></h2>
+<p>Adaugă parametri la un URL pentru a deschide o anumită măsură, caracteristică sau hartă tematică:</p>
+<ul>
+<li><code>map_extent</code>: setează dimensiunea inițială în SIR-ul proiectului: <code>&lt;project_url&gt;?map_extent=Xmin,Ymin,Xmax,Ymax</code>.</li>
+<li><code>zoom_to_fid</code>: zoom la o caracteristică pe strat ID și FID: <code>&lt;project_url&gt;?zoom_to_fid=&lt;layer_id&gt;|&lt;fid&gt;</code>.</li>
+<li><code>ztf</code>: zoom la caracteristici prin valoare atribut, folosind ID-ul strat sau nume: <code>&lt;project_url&gt;?ztf=&lt;layer_id_or_name&gt;:&lt;field&gt;=&lt;value&gt;</code>.</li>
+<li><code>map_theme</code>: se aplică o temă definită în QGIS proiect: <code>&lt;project_url&gt;?map_theme=&lt;theme_name&gt;</code>.</li>
+</ul>
+<p>Pentru <code>ztf</code>, combina conditiile cu <code>AND</code> sau <code>OR</code>, de exemplu: <code>&lt;project_url&gt;?ztf=roads:type=primaryANDstatus=open</code>.</p>
+<p>Codifică caractere speciale în valorile parametrilor și utilizează <code>&amp;</code> pentru a separa mai mulți parametri.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigare documentație">
+      <form class="docs-search" role="search" data-index-url="/pr/74/ro/docs/search-index.json"
+        data-searching="Caut..."
+        data-empty="Nu s-au găsit rezultate."
+        data-results="Rezultate căutare"
+        data-error="Căutarea nu este disponibilă.">
+        <label for="docs-search-input" class="sr-only">Caută în documentație</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Caută în documentație" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/ro/news/v3.11/">Versiune 3.11</a><a href="/pr/74/ro/news/v3.10/">Versiune 3.10</a><a href="/pr/74/ro/news/v3.9/">Versiune 3.9</a><a href="/pr/74/ro/news/v3.8/">Versiune 3.8</a><a href="/pr/74/ro/news/v3.7/">Versiune 3.7</a><a href="/pr/74/ro/news/v3.6/">Versiune 3.6</a><a href="/pr/74/ro/news/v3.5/">Versiune 3.5</a><a href="/pr/74/ro/news/v3.4/">Versiune 3.4</a><a href="/pr/74/ro/news/v3.3/">Versiune 3.3</a><a href="/pr/74/ro/news/v3.2/">Versiune 3.2</a><a href="/pr/74/ro/news/v3.1/">Versiune 3.1</a><a href="/pr/74/ro/news/v3.0/">Versiune 3.0</a></details>
+      <section><details><summary><h2>Începutul</h2></summary><a href="/pr/74/ro/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/74/ro/docs/quick-start/">Pornire rapidă</a><a href="/pr/74/ro/docs/demo/">DemoName</a><a href="/pr/74/ro/docs/publish-a-webgis-service/">Publică un serviciu WebGIS</a><a href="/pr/74/ro/docs/try-layer-tools-in-the-demo/">Încearcă unelte de strat în demo</a><a href="/pr/74/ro/docs/try-online-editing/">Încercați editarea online</a><a href="/pr/74/ro/docs/components-of-g3w-suite/">Componentele G3W-SUITE</a><a href="/pr/74/ro/docs/versions-and-compatibility/">Variante și compatibilitate</a></details></section><section><details><summary><h2>Instalați și mențineți</h2></summary><a href="/pr/74/ro/docs/docker-installation/">Instalare Docker</a><a href="/pr/74/ro/docs/manual-installation/">Instalare manuală</a><a href="/pr/74/ro/docs/docker-environment-variables/">Variabilele mediului Docker</a><a href="/pr/74/ro/docs/settings/">Configurări</a><a href="/pr/74/ro/docs/social-login/">Autentificare socială</a><a href="/pr/74/ro/docs/double-factor-authentication-2fa/">Autentificare dublă a factorului (2FA)</a></details></section><section><details><summary><h2>Pregătește și publică un WebGIS</h2></summary><a href="/pr/74/ro/docs/manage-qgis-data/">Gestionează QGIS date</a><a href="/pr/74/ro/docs/qgis-project-settings/">QGIS: setările proiectului</a><a href="/pr/74/ro/docs/project-properties/">Proprietățile proiectului</a><a href="/pr/74/ro/docs/layer-properties/">Proprietăți plan</a><a href="/pr/74/ro/docs/webgis-roles-and-organization/">Roluri și organizare WebGIS</a><a href="/pr/74/ro/docs/access-policy-examples/">Exemple de politici de acces</a><a href="/pr/74/ro/docs/administration-panel/">Panou de administrare</a><a href="/pr/74/ro/docs/users-and-macro-groups/">Utilizatori și macrogrupuri</a><a href="/pr/74/ro/docs/cartographic-groups/">Grupuri cartografice</a><a href="/pr/74/ro/docs/manage-cartographic-groups/">Gestionează grupuri cartografice</a><a href="/pr/74/ro/docs/publish-and-update-webgis-services/">Publică și actualizează serviciile WebGIS</a><a href="/pr/74/ro/docs/g3w-suite-base-layers/">G3W-SUITE straturi de bază</a><a href="/pr/74/ro/docs/group-base-layers-and-languages/">Straturi de bază și limbi de grup</a><a href="/pr/74/ro/docs/layer-tools/">Unelte plan</a><a href="/pr/74/ro/docs/layer-visibility-and-constraints/">Vizibilitatea și constrângerile straturilor</a><a href="/pr/74/ro/docs/search-widgets/">Căutare widget-uri</a><a href="/pr/74/ro/docs/configure-charts/">Configurează diagrame</a></details></section><section><details open><summary><h2>Folosirea și personalizarea WebGIS</h2></summary><a href="/pr/74/ro/docs/access-portal/">Portalul de acces</a><a href="/pr/74/ro/docs/map-client/">Client hartă</a><a href="/pr/74/ro/docs/map-navigation-and-queries/">Navigare pe hartă și întrebări</a><a href="/pr/74/ro/docs/map-queries-and-results/" aria-current="page">Interogările și rezultatele hărții</a><a href="/pr/74/ro/docs/layers-and-attribute-table/">Straturi și tabel atribut</a><a href="/pr/74/ro/docs/map-tools/">Unelte de hărți</a><a href="/pr/74/ro/docs/bottom-panel-and-time-series/">Panou de jos și serie de timp</a><a href="/pr/74/ro/docs/online-editing/">Editare online</a><a href="/pr/74/ro/docs/prepare-a-project-for-editing/">Pregătește un proiect de editare</a><a href="/pr/74/ro/docs/editing-permissions/">Editare permisiuni</a><a href="/pr/74/ro/docs/editing-tools/">Unelte de editare</a><a href="/pr/74/ro/docs/editing-related-records/">Editare înregistrări aferente</a><a href="/pr/74/ro/docs/editing-constraints/">Editarea constrângerilor</a><a href="/pr/74/ro/docs/geocoding/">Geocodare</a><a href="/pr/74/ro/docs/branding/">Marcare</a></details></section><section><details><summary><h2>Integrarea și contribuția</h2></summary><a href="/pr/74/ro/docs/editing-via-iframe/">Editare prin intermediul IFRAME</a><a href="/pr/74/ro/docs/elasticsearch-integration/">Integrarea cercetării elastică</a><a href="/pr/74/ro/docs/translate-g3w-suite/">Tradu G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Ai nevoie de ajutor?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forumul comunitar</h3>
+          <p>Pune întrebări, raportează probleme și conectează-te cu alți utilizatori și dezvoltatori, este gratuit.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Du-te la forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Sprijin profesional</h3>
+          <p>Instalare, formare și dezvoltare personalizată. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, sponsor principal al proiectului.</p>
+          <a href="mailto:info@gis3w.it?subject=Sprijin G3W-SUITE" class="btn btn--outline btn--sm mt-2">Scrie info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Proiect</h5>
+        <nav class="footer-links" aria-label="Legături de proiect">
+          <a href="/pr/74/ro/about/#open-source-ecosystem">Caracteristici</a>
+          <a href="/pr/74/ro/about/#g3w-admin">Componente</a>
+          <a href="/pr/74/ro/news/">Ştiri</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Sprijin</h5>
+        <nav class="footer-links" aria-label="Legături de sprijin">
+          <a href="/pr/74/ro/docs/">Documentație</a>
+          <a href="/pr/74/ro/docs/quick-start/">Pornire rapidă</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Raportează o problemă</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Legături comunitare">
+          <a href="/pr/74/ro/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/ro/community/">Community</a>
+          <a href="/pr/74/ro/sponsors/">Sponsori</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistem</h5>
+        <nav class="footer-links" aria-label="Legături ecosistemice">
+          <a href="/pr/74/ro/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licență MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/ro/" aria-label="G3W-SUITE acasă">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS cu sursă deschisă pentru QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Legături sociale">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Anunț de confidențialitate</h2>
+    <p>Acesta este conținutul extern găzduit pe YouTube. Când îl joci, poate stoca cookie-uri și procesa datele. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politica de confidențialitate</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termeni de serviciu</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptă şi joacă</button>
+      <button type="button" data-youtube-consent="remember">Acceptă şi nu mai întreba încă o dată.</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

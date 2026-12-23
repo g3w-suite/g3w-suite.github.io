@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Instalacja dokująca</title>
+<meta name="description" content="Repozytorium zawiera skrypty i przepisy dotyczące wdrożenia G3W-SUITE Aplikacja web- gis z komponowaniem Docker i Docker.">
+  <link rel="alternate" href="/pr/74/it/docs/docker-installation/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/docker-installation/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/docker-installation/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/docker-installation/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/docker-installation/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/docker-installation/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/docker-installation/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/docker-installation/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/docker-installation/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/docker-installation/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/docker-installation/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/docker-installation/" hreflang="uk">
+</head>
+<body class="page-docs-docker-installation">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/pl/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Otwórz menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Nawigacja główna">
+      <ul class="nav-list">
+        <li><a href="/pr/74/pl/about/">O projekcie</a></li>
+        <li><a href="/pr/74/pl/docs/" aria-current="page">Dokumentacja</a></li>
+        <li><a href="/pr/74/pl/sponsors/">Sponsorzy</a></li>
+        <li><a href="/pr/74/pl/news/">Aktualności</a></li>
+        <li><a href="/pr/74/pl/community/">Wspólnota</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Polish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Wybierz język</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl" checked><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Ścieżka nawigacji"><div class="container"><ol><li><a href="/pr/74/pl/">Strona główna</a></li><li><a href="/pr/74/pl/docs/">Dokumentacja</a></li><li aria-current="page">Instalacja dokująca</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/docker-installation.md">Edycja</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="instalacja-dokująca"><span id="docker-installation"></span>Instalacja dokująca</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p>Repozytorium zawiera skrypty i przepisy dotyczące wdrożenia G3W-SUITE Aplikacja web- gis z komponowaniem Docker i Docker.</p>
+<h2 id="rozmiar-serwera"><a class="docs-heading-link" href="#rozmiar-serwera"><span id="server-sizing"></span>Rozmiar serwera</a></h2>
+<p>CPU, potrzeby pamięci i pamięci masowej zależą od liczby użytkowników, złożoności map, danych i usług, które umożliwiły. Niniejszy przewodnik nie określa uniwersalnego minimum: przetestować wdrożenie z reprezentatywnych projektów i jednocześnie użytkowników przed wyborem zdolności produkcyjnych.</p>
+<p>Monitoruj procesor kontenera i wykorzystanie pamięci z <code>docker stats</code>Sprawdź wolne miejsce na dzielonej głośności z <code>df -h &lt;shared-volume-path&gt;</code>; pozwolić na miejsce dla bazy danych, danych projektu, wysyłania, pamięci podręcznej i kopii zapasowych płytek.</p>
+<p>Dla zastosowania w chmurze wybierz host Linux, który obsługuje wymagane obrazy Docker i komponować Docker. Użyj stałej pamięci masowej, zaplanować kopie zapasowe i zapewnić domenę i HTTPS dla publicznego dostępu.</p>
+<h2 id="uruchom"><a class="docs-heading-link" href="#uruchom"><span id="deploy"></span>Uruchom</a></h2>
+<p>Stosowanie <code>docker-compose.yml</code> do standardowej instalacji G3W-SUITE 3.11.</p>
+<p>Klonuj stabilną gałąź Docker i wprowadź jej katalog:</p>
+<pre><code class="language-bash">git clone --branch v3.11.x https://github.com/g3w-suite/g3w-suite-docker.git
+cd g3w-suite-docker
+</code></pre>
+<h3 id="konfiguracja"><a class="docs-heading-link" href="#konfiguracja"><span id="configuration"></span>Konfiguracja</a></h3>
+<p>Utwórz plik <code>.env</code> (lub kopia <code>.env.example</code> i zmienić nazwę <code>.env</code>) i umieścić go w głównym katalogu, pliku
+będzie zawierać dane uwierzytelniające bazy danych (zmiana <code>&lt;your password&gt;</code>) i inne ustawienia:</p>
+<pre><code class="language-bash"># External hostname, for docker internal network aliases
+WEBGIS_PUBLIC_HOSTNAME=demo.g3wsuite.it
+
+# This volume is persistent and mounted by all
+# containers as /shared-volume
+WEBGIS_DOCKER_SHARED_VOLUME=./shared-volume
+
+# Super User account
+G3WSUITE_ADMIN_USERNAME=admin
+G3WSUITE_ADMIN_PASSWORD=&lt;your_password&gt;
+
+# DB setup
+G3WSUITE_POSTGRES_USER_LOCAL=g3wsuite
+G3WSUITE_POSTGRES_PASS=&lt;your_password&gt;
+G3WSUITE_POSTGRES_DBNAME=g3wsuite
+G3WSUITE_POSTGRES_HOST=postgis
+G3WSUITE_POSTGRES_PORT=5432
+
+PGSERVICEFILE=/pg_service/pg_service.conf
+</code></pre>
+<p>Opis innych <em>zmienne środowiskowe</em> które mogą być używane, są dostępne na <a href="/pr/74/pl/docs/docker-environment-variables/">Zmienne środowiska dokerów</a></p>
+<h3 id="biegnij"><a class="docs-heading-link" href="#biegnij"><span id="run"></span>Biegnij</a></h3>
+<p>Przed pierwszym uruchomieniem, sprawdź <code>services.g3w-suite.environment</code> w <code>docker-compose.yml</code>Jeśli jest na liście <code>G3WSUITE_ADMIN_PASS</code>, zastąpić ten wpis <code>G3WSUITE_ADMIN_PASSWORD</code> więc skrypt konfiguracji otrzymuje hasło z <code>.env</code>.</p>
+<pre><code class="language-bash">docker compose up -d
+</code></pre>
+<p>Otwórz <a href="http://localhost:8080">http://localhost:8080</a>. Jeśli strona nie odpowiada, sprawdź status usługi i dzienniki startowe:</p>
+<pre><code class="language-bash">docker compose ps -a
+docker compose logs --tail=100 g3w-suite postgis
+</code></pre>
+<p><img src="/pr/74/img/installation-english-login-page.avif" alt="Zaloguj się" loading="lazy"></p>
+<h2 id="opcjonalny-pracownik-huey"><a class="docs-heading-link" href="#opcjonalny-pracownik-huey"><span id="optional-huey-worker"></span>Opcjonalny pracownik Huey</a></h2>
+<p>Użyj alternatywy <code>docker-compose-consumer.yml</code> Tylko jeśli potrzebujesz Huey pracownika do pracy w tle. Określa kompletny stos, a nie nadrabianie. Jeśli go wybrać, przekazać <code>-f docker-compose-consumer.yml</code> do kolejnych komend Komponowania.</p>
+<pre><code class="language-bash">docker compose -f docker-compose-consumer.yml up -d
+</code></pre>
+<h2 id="budownictwo"><a class="docs-heading-link" href="#budownictwo"><span id="builds"></span>Budownictwo</a></h2>
+<p>Docker komponuje będzie pobierać obrazy z piasty dockera (<a href="https://hub.docker.com/u/g3wsuite">https://hub.docker.com/u/g3wsuite</a>), 
+ale jest również możliwe zbudować główny obraz G3W-SUITE i innych obrazów komponujących docker-. </p>
+<h4 id="g3w-suite"><a class="docs-heading-link" href="#g3w-suite">G3W-SUITE</a></h4>
+<p>Główny apartament docker obraz można zbudować z:</p>
+<pre><code class="language-bash">docker build --build-arg G3W_SUITE_BRANCH=v.3.11.x -f Dockerfile.g3wsuite.dockerfile -t g3wsuite/g3w-suite:local-v3.11 .
+</code></pre>
+<p>Argument build wybiera stabilną gałąź administracyjną. Bez niej klony skryptu konfiguracyjnego <code>dev</code>, nawet przy użyciu stabilnego Docker checkout. Dockerfile używa <code>g3wsuite/g3w-suite-deps-ltr:v3.11.x</code> obraz bazowy.</p>
+<p>Aby uruchomić lokalnie zbudowany obraz, zmień znacznik obrazka dla <code>g3w-suite</code> oraz, jeśli używasz opcjonalnego pracownika, dla <code>g3w-suite-consumer</code> - I dobrze.</p>
+<h4 id="postgis"><a class="docs-heading-link" href="#postgis">Postgis</a></h4>
+<p>Stabilne pliki komponujące używają <code>kartoza/postgis:16-3.4</code>.</p>
+<h2 id="ustawienia"><a class="docs-heading-link" href="#ustawienia"><span id="setups"></span>Ustawienia</a></h2>
+<h3 id="pg_usługi"><a class="docs-heading-link" href="#pg_usługi"><span id="pg_service"></span>PG_USŁUGI</a></h3>
+<p>Aby korzystać z usługi PostgreSql, umieścić swoje ustawienia usługi w <code>./secrets/pg_service.conf</code>,
+plik conf zostanie zamontowany w kontenerze dokującym w czasie pracy do pozycji ścieżki PGSERVICEFILE.</p>
+<h3 id="dodatkowe-ustawienia-https"><a class="docs-heading-link" href="#dodatkowe-ustawienia-https"><span id="https-additional-setup"></span>Dodatkowe ustawienia HTTPS</a></h3>
+<p>Dla HTTPS skonfigurować nazwę hosta w <code>.env</code> oraz <code>config/nginx/nginx.conf</code>, w tym e-mail administratora w tym ostatnim. Upewnij się, że domena rozwiązuje do serwera i HTTP port 80 osiąga port 8080 Nginx dla wyzwania ACME; pod warunkiem, że plik Composte publikuje 8080, nie 80.</p>
+<p>Z uruchomioną konfiguracją HTTP, przed przełączeniem się na incluses w <code>config/nginx/nginx.conf</code> od <code>django</code> do <code>django_ssl</code> i ponownie uruchamia wybrany stos. Repozytorium <code>run_certbot.sh</code> powołuje interaktywny pojemnik i odtwarza domyślny stos komponowania, a nie stos konsumencki; dostosowuje i testować wydanie certyfikatu i odnowienie dla Twojego wdrożenia zamiast zakładając, że działa bez nadzoru w cron.</p>
+<h3 id="wielkość"><a class="docs-heading-link" href="#wielkość"><span id="volumes"></span>Wielkość</a></h3>
+<p>Dane, projekty, pliki do przesyłania danych i baza danych są przechowywane w wspólnej montowanej objętości <code>shared-volume</code>, objętość powinna być na trwałym urządzeniu pamięci masowej i kopii zapasowej
+polityka musi być egzekwowana.</p>
+<p>Stajnia <code>.env.example</code> zastosowania <code>./shared-volume</code>. <code>WEBGIS_DOCKER_SHARED_VOLUME</code> w <code>.env</code> do trwałego miejsca odpowiedniego do produkcji.</p>
+<h3 id="pierwszy-raz-ustawiony"><a class="docs-heading-link" href="#pierwszy-raz-ustawiony"><span id="first-time-setup"></span>Pierwszy raz ustawiony</a></h3>
+<p>Ustaw silne hasło administratora w <code>.env</code> przed rozpoczęciem nowej instalacji. <code>.env.example</code> plik zawiera przykładowe referencje, które muszą być zmienione.</p>
+<p>Zaloguj się do panelu administracyjnego <code>G3WSUITE_ADMIN_USERNAME</code> oraz <code>G3WSUITE_ADMIN_PASSWORD</code>. Konfiguracja działa tylko raz na jeden wolumin współdzielonego i ustawia hasła na istniejących użytkowników, a także używa świeżej bazy danych i wolumenu dla nowej instalacji. Po inicjalizacji, zmienić hasła w interfejsie administracyjnym, nie poprzez edycję <code>.env</code>.</p>
+<h3 id="kasownictwo"><a class="docs-heading-link" href="#kasownictwo"><span id="caching"></span>Kasownictwo</a></h3>
+<p>Kafelki mogą być konfigurowane i oczyszczone przez panel administracyjny webgis i trwać wiecznie aż do wyłączenia lub wyczyszczenia.</p>
+<blockquote>
+<p>Wskazówka: włączyć cache na linestring i wielogonowych warstw.</p>
+</blockquote>
+<h3 id="edycja"><a class="docs-heading-link" href="#edycja"><span id="editing"></span>Edycja</a></h3>
+<p>Moduł edycji domyślnie działa, aby uniknąć jednoczesnej edycji funkcji przez dwóch lub więcej użytkowników, moduł edycji działa z systemem blokady funkcji.
+Bez pracownika Huey, terminarz zamykania sprzątania na komputerze. Polecenie usuwa zamki starsze niż cztery godziny domyślnie. Z włączonym Huey, moduł edycji już zaplanował to sprzątanie okresowo.</p>
+<pre><code>0 * * * * cd /path/to/g3w-suite-docker &amp;&amp; docker compose exec -T g3w-suite python3 /code/g3w-admin/manage.py check_features_locked
+</code></pre>
+<h2 id="aplikacja-front--end"><a class="docs-heading-link" href="#aplikacja-front--end"><span id="front-end-app"></span>Aplikacja Front- end</a></h2>
+<p>Ustaw zmienną środowiskową</p>
+<pre><code>FRONTEND=True
+</code></pre>
+<p>To ustawi aplikację na początku jako domyślną aplikację</p>
+<h2 id="dostosowanie-stylu"><a class="docs-heading-link" href="#dostosowanie-stylu"><span id="style-customization"></span>Dostosowanie stylu</a></h2>
+<p>Szablony można teraz nadrobić umieszczając nadjazdy w <code>config/g3w-suite/overrides/templates</code>, Restart usługi Docker jest wymagany, aby zmiany były skuteczne.</p>
+<p>Logo jest również nadane (poprzez <code>config/g3w-suite/settings_docker.py</code> które jest montowane jako objętość), zmiany w pliku ustawień wymagają ponownego uruchomienia usługi Docker.</p>
+<p>Do stron dodawany jest niestandardowy CSS, plik znajduje się w <code>config/g3w-suite/overrides/static/style.css</code> i może być bezpośrednio modyfikowany, zmiany są skuteczne natychmiast.</p>
+<h2 id="optymalizacja-wydajności"><a class="docs-heading-link" href="#optymalizacja-wydajności"><span id="performances-optimization"></span>Optymalizacja wydajności</a></h2>
+<p>Zasady ogólne (w żadnym przypadku nie są obowiązkowe):</p>
+<ol>
+<li>ustawiona widoczność zależna od skali dla całej warstwy lub dla niektórych funkcji filtrowanych (przykład: pokaż tylko główne drogi do skali 1: 1E + 6)</li>
+<li>przy użyciu klasyfikacji opartej na regułach / kategoryzacji lub widoczności zależnej od skali tworzyć indeksy na kolumnie (kolumnach) zaangażowanej w wyrażenie reguły (przykład: &quot;create index idx _ elec _ penwell _ ous on elec _ penwell _ ous (właściciel);&quot;)</li>
+<li>rozpocząć projekt tylko kilka warstw włączonych domyślnie</li>
+<li>nie włączaj domyślnych warstw bazowych XYZ takich jak (Mapy bazowe Google)</li>
+<li>nie używać układu / kategoryzacji renderowania na warstwach z zbyt dużą liczbą kategorii (np.: electal _ penwell _ public _ power), są one i tak nieczytelne</li>
+<li>umożliwia upraszczenie dla warstw niepunktowych, ustaw na <code>Distance</code> <code>1.2</code> i sprawdzić <code>Enable provider simplification if available</code></li>
+</ol>
+<h2 id="administracja-postgresql"><a class="docs-heading-link" href="#administracja-postgresql"><span id="postgresql-administration"></span>Administracja PostgreSQL</a></h2>
+<p>PostgreSQL działa w kontenerze Docker. Z zameldowania Docker, podłącz się jako skonfigurowany użytkownik bazy danych:</p>
+<pre><code class="language-bash">docker compose exec postgis sh -c &#39;psql -U &quot;$POSTGRES_USER&quot; -d &quot;${POSTGRES_DBNAME%%,*}&quot;&#39;
+</code></pre>
+<h3 id="bazy-danych"><a class="docs-heading-link" href="#bazy-danych"><span id="database-backups"></span>Bazy danych</a></h3>
+<p>Z standardowym układem stosu i zainstalowanym GNU Make, uruchom stabilny cel zapasowy Docker z jego roota:</p>
+<pre><code class="language-bash">make db-backup ENV=prod ID=before-upgrade
+</code></pre>
+<p>Scenariusz próbuje wyrzucić <code>G3WSUITE_POSTGRES_DBNAME</code>, <code>data_production</code> oraz <code>data_testing</code> do <code>backup/&lt;ID&gt;/</code> poniżej <code>WEBGIS_DOCKER_SHARED_VOLUME</code>. Sprawdź wyjście na błędy i sprawdź, czy każdy oczekiwany <code>.bck</code> plik został utworzony przed poleceniem na kopii zapasowej.</p>
+<p>Są to wysypiska baz danych, a nie pełne kopie zapasowe instalacji. Kopia zapasowa projektów, dane oparte na plikach, pliki do pobrania, konfiguracja zamontowana i wszelkie bazy danych nie objęte skryptem. <code>db-restore</code> docelowy zastępuje bazy danych: testować odzysk w oddzielnej instalacji przed użyciem go na żywo danych.</p>
+<h2 id="wykorzystanie-portera"><a class="docs-heading-link" href="#wykorzystanie-portera"><span id="portainer-usage"></span>Wykorzystanie portera</a></h2>
+<p>Portainer (<a href="https://www.portainer.io">https://www.portainer.io</a>) jest aplikacją internetową opartą na dockerowskich aplikacjach internetowych, używaną do edycji i zarządzania aplikacjami Docker w prosty i intuicyjny sposób.</p>
+<p>Patrz <a href="https://docs.portainer.io/user/docker/stacks/add">Dodaj nowy stos</a> dla jak wdrożyć standardowy plik komponowania z Portainer.</p>
+<h3 id="uczestnicy"><a class="docs-heading-link" href="#uczestnicy"><span id="contributors"></span>Uczestnicy</a></h3>
+<ul>
+<li>Walter Lorenzetti - Gis3W (<a href="https://github.com/wlorenzetti">@wlorenzetti</a>)</li>
+<li>Alessandro Pasotti - ItOpen (<a href="https://github.com/elpaso">@elpaso</a>)</li>
+<li>Mazano - Kartoza (<a href="https://github.com/NyakudyaA">@Nyakudya</a>)</li>
+<li>Matteo Tosi... Gis3w (<a href="https://github.com/Raruto">@Raruto</a>)</li>
+</ul>
+
+    </div>
+    <nav class="docs-nav" aria-label="Nawigacja dokumentacji">
+      <form class="docs-search" role="search" data-index-url="/pr/74/pl/docs/search-index.json"
+        data-searching="Szukając..."
+        data-empty="Nie znaleziono żadnych wyników."
+        data-results="Wyniki wyszukiwania"
+        data-error="Szukaj jest niedostępny. Proszę spróbować ponownie.">
+        <label for="docs-search-input" class="sr-only">Dokumentacja wyszukiwania</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Dokumenty wyszukiwania" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/pl/news/v3.11/">Wersja 3.11</a><a href="/pr/74/pl/news/v3.10/">Wersja 3.10</a><a href="/pr/74/pl/news/v3.9/">Wersja 3.9</a><a href="/pr/74/pl/news/v3.8/">Wersja 3.8</a><a href="/pr/74/pl/news/v3.7/">Wersja 3.7</a><a href="/pr/74/pl/news/v3.6/">Wersja 3.6</a><a href="/pr/74/pl/news/v3.5/">Wersja 3.5</a><a href="/pr/74/pl/news/v3.4/">Wersja 3.4</a><a href="/pr/74/pl/news/v3.3/">Wersja 3.3</a><a href="/pr/74/pl/news/v3.2/">Wersja 3.2</a><a href="/pr/74/pl/news/v3.1/">Wersja 3.1</a><a href="/pr/74/pl/news/v3.0/">Wersja 3.0</a></details>
+      <section><details><summary><h2>Rozpoczynanie</h2></summary><a href="/pr/74/pl/docs/">G3W-SUITE 3.11 Podręcznik</a><a href="/pr/74/pl/docs/quick-start/">Szybki start</a><a href="/pr/74/pl/docs/demo/">Demo</a><a href="/pr/74/pl/docs/publish-a-webgis-service/">Publikuj serwis WebGIS</a><a href="/pr/74/pl/docs/try-layer-tools-in-the-demo/">Spróbuj narzędzi warstw w demo</a><a href="/pr/74/pl/docs/try-online-editing/">Spróbuj edycji online</a><a href="/pr/74/pl/docs/components-of-g3w-suite/">Składniki G3W-SUITE</a><a href="/pr/74/pl/docs/versions-and-compatibility/">Wersje i zgodność</a></details></section><section><details open><summary><h2>Instaluj i utrzymaj</h2></summary><a href="/pr/74/pl/docs/docker-installation/" aria-current="page">Instalacja dokująca</a><a href="/pr/74/pl/docs/manual-installation/">Instalacja ręczna</a><a href="/pr/74/pl/docs/docker-environment-variables/">Zmienne środowiska dokerów</a><a href="/pr/74/pl/docs/settings/">Ustawienia</a><a href="/pr/74/pl/docs/social-login/">Logowanie społeczne</a><a href="/pr/74/pl/docs/double-factor-authentication-2fa/">Podwójne uwierzytelnienie czynnika (2FA)</a></details></section><section><details><summary><h2>Przygotowanie i opublikowanie WebGIS</h2></summary><a href="/pr/74/pl/docs/manage-qgis-data/">Zarządzanie QGIS dane</a><a href="/pr/74/pl/docs/qgis-project-settings/">QGIS: ustawienia projektu</a><a href="/pr/74/pl/docs/project-properties/">Właściwości projektu</a><a href="/pr/74/pl/docs/layer-properties/">Właściwości warstwy</a><a href="/pr/74/pl/docs/webgis-roles-and-organization/">Role i organizacja WebGIS</a><a href="/pr/74/pl/docs/access-policy-examples/">Przykłady polityki dostępu</a><a href="/pr/74/pl/docs/administration-panel/">Panel administracyjny</a><a href="/pr/74/pl/docs/users-and-macro-groups/">Użytkownicy i grupy makro-</a><a href="/pr/74/pl/docs/cartographic-groups/">Grupy Cartograficzne</a><a href="/pr/74/pl/docs/manage-cartographic-groups/">Zarządzanie grupami kartograficznymi</a><a href="/pr/74/pl/docs/publish-and-update-webgis-services/">Publikowanie i aktualizacja usług WebGIS</a><a href="/pr/74/pl/docs/g3w-suite-base-layers/">G3W-SUITE Warstwy podstawowe</a><a href="/pr/74/pl/docs/group-base-layers-and-languages/">Warstwy i języki bazowe grup</a><a href="/pr/74/pl/docs/layer-tools/">Narzędzia warstwowe</a><a href="/pr/74/pl/docs/layer-visibility-and-constraints/">Widoczność warstwy i ograniczenia</a><a href="/pr/74/pl/docs/search-widgets/">Szukaj widżetów</a><a href="/pr/74/pl/docs/configure-charts/">Konfiguracja wykresów</a></details></section><section><details><summary><h2>Użyj i dostosuj WebGIS</h2></summary><a href="/pr/74/pl/docs/access-portal/">Portal dostępu</a><a href="/pr/74/pl/docs/map-client/">Mapa klienta</a><a href="/pr/74/pl/docs/map-navigation-and-queries/">Mapa nawigacja i zapytania</a><a href="/pr/74/pl/docs/map-queries-and-results/">Mapa zapytań i wyników</a><a href="/pr/74/pl/docs/layers-and-attribute-table/">Warstwy i tabela atrybutów</a><a href="/pr/74/pl/docs/map-tools/">Narzędzia do mapowania</a><a href="/pr/74/pl/docs/bottom-panel-and-time-series/">Panel dolny i szeregi czasowe</a><a href="/pr/74/pl/docs/online-editing/">Edycja online</a><a href="/pr/74/pl/docs/prepare-a-project-for-editing/">Przygotowanie projektu do edycji</a><a href="/pr/74/pl/docs/editing-permissions/">Edycja uprawnień</a><a href="/pr/74/pl/docs/editing-tools/">Narzędzia edycyjne</a><a href="/pr/74/pl/docs/editing-related-records/">Edycja powiązanych zapisów</a><a href="/pr/74/pl/docs/editing-constraints/">Ograniczenia w zakresie edycji</a><a href="/pr/74/pl/docs/geocoding/">Geokodowanie</a><a href="/pr/74/pl/docs/branding/">Znakowanie</a></details></section><section><details><summary><h2>Integracja i wkład</h2></summary><a href="/pr/74/pl/docs/editing-via-iframe/">Edycja za pośrednictwem IFRAME</a><a href="/pr/74/pl/docs/elasticsearch-integration/">Integracja Elasticsearch</a><a href="/pr/74/pl/docs/translate-g3w-suite/">Przetłumacz G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Pomóc ci?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forum Wspólnoty</h3>
+          <p>Zadawanie pytań, składanie raportów i łączenie się z innymi użytkownikami i deweloperami, jest bezpłatne.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Przejdź na forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Wsparcie zawodowe</h3>
+          <p>Instalacja, szkolenie i rozwój na zamówienie. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, główny sponsor projektu.</p>
+          <a href="mailto:info@gis3w.it?subject=Wsparcie G3W-SUITE" class="btn btn--outline btn--sm mt-2">Zapisz do info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projekt</h5>
+        <nav class="footer-links" aria-label="Powiązania projektów">
+          <a href="/pr/74/pl/about/#open-source-ecosystem">Cechy</a>
+          <a href="/pr/74/pl/about/#g3w-admin">Elementy</a>
+          <a href="/pr/74/pl/news/">Aktualności</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Wsparcie</h5>
+        <nav class="footer-links" aria-label="Linki wsparcia">
+          <a href="/pr/74/pl/docs/">Dokumentacja</a>
+          <a href="/pr/74/pl/docs/quick-start/">Szybki start</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Zgłaszanie problemu</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Powiązania wspólnotowe">
+          <a href="/pr/74/pl/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/pl/community/">Community</a>
+          <a href="/pr/74/pl/sponsors/">Sponsorzy</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosystem</h5>
+        <nav class="footer-links" aria-label="Powiązania ekosystemowe">
+          <a href="/pr/74/pl/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licencja MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/pl/" aria-label="G3W-SUITE dom">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS o otwartym kodzie źródłowym dla QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Powiązania społeczne">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Ogłoszenie o ochronie prywatności</h2>
+    <p>To jest zewnętrzna zawartość, którą hostowano na YouTube. Podczas odtwarzania może ona przechowywać pliki cookie i przetwarzać dane. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Warunki świadczenia usług</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akceptuj i graj</button>
+      <button type="button" data-youtube-consent="remember">Zaakceptuj i nie pytaj ponownie</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

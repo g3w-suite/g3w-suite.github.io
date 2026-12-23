@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Приклади політики доступу</title>
+<meta name="description" content="У таблиці підведено дозволи за роллю.">
+  <link rel="alternate" href="/pr/74/it/docs/access-policy-examples/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/access-policy-examples/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/access-policy-examples/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/access-policy-examples/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/access-policy-examples/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/access-policy-examples/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/access-policy-examples/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/access-policy-examples/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/access-policy-examples/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/access-policy-examples/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/access-policy-examples/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/access-policy-examples/" hreflang="uk">
+</head>
+<body class="page-docs-access-policy-examples">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/uk/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Відкрити меню">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Головна">
+      <ul class="nav-list">
+        <li><a href="/pr/74/uk/about/">Про нас</a></li>
+        <li><a href="/pr/74/uk/docs/" aria-current="page">Документація</a></li>
+        <li><a href="/pr/74/uk/sponsors/">Спонсори</a></li>
+        <li><a href="/pr/74/uk/news/">Новини</a></li>
+        <li><a href="/pr/74/uk/community/">Спільнота</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Ukrainian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Виберіть мову</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk" checked><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Навігаційний шлях"><div class="container"><ol><li><a href="/pr/74/uk/">Головна</a></li><li><a href="/pr/74/uk/docs/">Документація</a></li><li aria-current="page">Приклади політики доступу</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/access-policy-examples.md">Редагування</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="приклади-політики-доступу"><span id="access-policy-examples"></span>Приклади політики доступу</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="резюме-таблиця-політики-доступуадміністрації"><a class="docs-heading-link" href="#резюме-таблиця-політики-доступуадміністрації"><span id="summary-table-of-accessadministration-policies"></span>Резюме таблиця політики доступу/адміністрації</a></h2>
+<p>У таблиці підведено дозволи за роллю.</p>
+<table>
+<thead>
+<tr>
+<th>Роль</th>
+<th>Admin1</th>
+<th>Admin2</th>
+<th>Editor1</th>
+<th>Editor2</th>
+<th>Viewer</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Опис</strong></td>
+<td>Поглиблений адміністратор з доступом до адміністрації Джанго.</td>
+<td>Базовий адміністратор.</td>
+<td>Менеджер з розвитку макро-групи.</td>
+<td>Менеджер групи.</td>
+<td>Перегляд.</td>
+</tr>
+<tr>
+<td><strong>Користувачі</strong></td>
+<td>Керування редакторами1, редактор2 та Перегляд користувачів.</td>
+<td>Керування редакторами1, редактор2 та Перегляд користувачів.</td>
+<td>Керування користувачами, які не можуть керувати користувачами, що вони працюють у цьому розділі «Редастр» (Revision) та «Пошукові користувачі».</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Картографічні макро-групи</strong></td>
+<td>Створення та управління макро-групами та їх привласненням для користувачів редактора1.</td>
+<td>Створення та управління макро-групами та їх привласненням для користувачів редактора1.</td>
+<td>Управління контентом у призначених макрогрупах.</td>
+<td>—</td>
+<td>Перегляд макро-групи у передній частині за їх обліковими даними.</td>
+</tr>
+<tr>
+<td><strong>Картографічні групи</strong></td>
+<td>Створення та управління групами та налагоджує їх доступ та дозволи на управління.</td>
+<td>Створення та управління групами та налагоджує їх доступ та дозволи на управління.</td>
+<td>Створення та управління групами в призначених макрогрупах.</td>
+<td>Управління призначеними групами.</td>
+<td>Перегляд груп у передній частині за їх обліковими даними.</td>
+</tr>
+<tr>
+<td><strong>Послуги WebGIS</strong></td>
+<td>Публікації та управління послугами та налагоджує їх доступ та дозволи на управління.</td>
+<td>Публікації та управління послугами та налагоджує їх доступ та дозволи на управління.</td>
+<td>Публікації та управління послугами в групах, які вони керує.</td>
+<td>Публікації та управління послугами в межах призначених груп.</td>
+<td>Перегляд послуг за їх обліковими даними.</td>
+</tr>
+<tr>
+<td><strong>Редагування</strong></td>
+<td>Може редагувати всі шари з ввімкненим редагуванням.</td>
+<td>Може редагувати всі шари з ввімкненим редагуванням.</td>
+<td>Чи можна редагувати шари з редагуванням, ввімкненими в проектах, які вони керують.</td>
+<td>Може редагувати шари з редагуванням, введених груп.</td>
+<td>Чи можна редагувати шари з редагуванням, якщо їх значення дозволяють.</td>
+</tr>
+</tbody></table>
+<h2 id="приклади-організації"><a class="docs-heading-link" href="#приклади-організації"><span id="examples-of-organization"></span>Приклади організації</a></h2>
+<h3 id="базова-організація"><a class="docs-heading-link" href="#базова-організація"><span id="basic-organization"></span>Базова організація</a></h3>
+<p>У цьому випадку головний адміністратор (<strong>Роль адміністратора</strong>) керувати користувачами, контейнерами та усіма сервісами WebGis
+Доступ до картографічних груп та окремих сервісів WebGis може обмежуватися користувачам системи (<strong>Молода</strong> роль) або безкоштовному доступі (<strong>Анонімний користувач</strong>)</p>
+<p><strong>Контенти, організовані на рівні один (Картографічні групи)</strong></p>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="Основна організація на одному рівні: Адміністратор керує картографічними групами безпосередньо, а також переглядачі можуть отримати доступ до послуг WebGIS"><pre class="mermaid" aria-hidden="true">flowchart TB
+  admin[&quot;Admin&quot;] --&gt; groups[&quot;Картографічні групи&quot;]
+  groups --&gt; a1[&quot;Сервіс A&quot;] &amp; a2[&quot;Сервіс B&quot;] &amp; a3[&quot;Сервіс C&quot;] &amp; b1[&quot;Сервіс A&quot;] &amp; b2[&quot;Сервіс B&quot;] &amp; b3[&quot;Сервіс C&quot;]
+  a2 --&gt; a2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; a2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]
+  a3 --&gt; a3w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a3w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;]
+  b2 --&gt; b2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; b2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; b2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]</pre></figure>
+
+
+
+<p><strong>Контенти, організовані на двох рівнях (Картографічні макро-групи та картографічні групи)</strong></p>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="Основна організація на двох рівнях: Адміністратор керує макро-групами та їх картографічними групами, а також глядачі можуть отримати доступ до уповноважених служб WebGIS"><pre class="mermaid" aria-hidden="true">flowchart TB
+  admin[&quot;Admin&quot;] --&gt; a[&quot;Макро-група: Адміністрування A&quot;] &amp; b[&quot;Макро-група: Адміністрування B&quot;]
+  a --&gt; a1[&quot;Сервіс A&quot;] &amp; a2[&quot;Сервіс B&quot;] &amp; a3[&quot;Сервіс C&quot;]
+  b --&gt; b1[&quot;Сервіс A&quot;] &amp; b2[&quot;Сервіс B&quot;] &amp; b3[&quot;Сервіс C&quot;]
+  a2 --&gt; a2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; a2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]
+  a3 --&gt; a3w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a3w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;]
+  b2 --&gt; b2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; b2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; b2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]</pre></figure>
+
+
+
+<h3 id="середня-організація"><a class="docs-heading-link" href="#середня-організація"><span id="medium-organization"></span>Середня організація</a></h3>
+<p>У цьому випадку головний адміністратор (<strong>Роль адміністратора</strong>) хоче делегувати деякі вторинні адміністратори (<strong>Редакція</strong> роль) в управлінні змістом (WebGis) окремих картографічних груп.</p>
+<p>Керування користувачами залишиться доступним лише головному адміністратору (роль <strong>Admin</strong>)</p>
+<p>Доступ до картографічних груп та окремих сервісів WebGis може обмежуватися користувачам системи (<strong>Молода</strong> роль) або безкоштовному доступі (<strong>Анонімний користувач</strong>)</p>
+<p><strong>Контенти, організовані на рівні один (Картографічні групи)</strong></p>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="Проміжна організація на одному рівні: Управління контентом адміністратора для картографічних груп до редакції 2, а також глядачі можуть отримати доступ до уповноважених служб WebGIS"><pre class="mermaid" aria-hidden="true">flowchart TB
+  admin[&quot;Admin&quot;] --&gt; groups[&quot;Картографічні групи&lt;br/&gt;Editor2&quot;]
+  groups --&gt; a1[&quot;Сервіс A&quot;] &amp; a2[&quot;Сервіс B&quot;] &amp; a3[&quot;Сервіс C&quot;] &amp; b1[&quot;Сервіс A&quot;] &amp; b2[&quot;Сервіс B&quot;] &amp; b3[&quot;Сервіс C&quot;]
+  a2 --&gt; a2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; a2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]
+  a3 --&gt; a3w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a3w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;]
+  b2 --&gt; b2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; b2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; b2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]</pre></figure>
+
+
+
+<p><strong>Контенти, організовані на двох рівнях (Картографічні макро-групи та картографічні групи)</strong></p>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="Проміжна організація на двох рівнях: Адміністратор керує макро-групами, Editor2 керує контентом картографічної групи, а також глядачі можуть отримати доступ до уповноважених служб WebGIS"><pre class="mermaid" aria-hidden="true">flowchart TB
+  admin[&quot;Admin&quot;] --&gt; a[&quot;Макро-група: Адміністрування A&quot;] &amp; b[&quot;Макро-група: Адміністрування B&quot;]
+  a --&gt; a1[&quot;Сервіс A&lt;br/&gt;Editor2&quot;] &amp; a2[&quot;Сервіс B&lt;br/&gt;Editor2&quot;] &amp; a3[&quot;Сервіс C&lt;br/&gt;Editor2&quot;]
+  b --&gt; b1[&quot;Сервіс A&lt;br/&gt;Editor2&quot;] &amp; b2[&quot;Сервіс B&lt;br/&gt;Editor2&quot;] &amp; b3[&quot;Сервіс C&lt;br/&gt;Editor2&quot;]
+  a2 --&gt; a2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; a2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]
+  a3 --&gt; a3w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a3w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;]
+  b2 --&gt; b2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; b2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; b2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]</pre></figure>
+
+
+
+<h3 id="проведення-розширеної-організації"><a class="docs-heading-link" href="#проведення-розширеної-організації"><span id="advanced-organization"></span>Проведення розширеної організації</a></h3>
+<p>У цьому прикладі, <strong>укр</strong> призначає <strong>Редакція1</strong> до кожної картографічної макрогрупи для управління контентом.</p>
+<p><strong>Редакція1</strong> користувачі можуть в свою чергу делегувати деякі вторинні адміністратори (<strong>Редакція</strong> роль) в управлінні змістом окремих картографічних груп.</p>
+<p><strong>Редакція1</strong> Користувачі можуть керувати обліковими записами, делеговані до них. Відправлення рахунків та внесення макро-групи є окремими; макро-групи не забезпечують тенантну ізоляцію.</p>
+<p>Доступ до картографічних груп та окремих сервісів WebGIS можна обмежити користувачами системи (роль <strong>Viewer</strong>) або відкрити для всіх (<strong>анонімний користувач</strong>).</p>
+<p>У цьому випадку, як правило, головний адміністратор (<strong>укр</strong> роль) лише піклується про створення макрогруп, <strong>Редакція1</strong> користувачів і засвідчуючи їх правильно</p>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="Розширена організація: Адміністратор призначає редактор1 для кожної незалежної макрогрупи; кожен редактор1 керує власними користувачами та може делегувати вміст груп до редактора2"><pre class="mermaid" aria-hidden="true">flowchart TB
+  admin[&quot;Admin&quot;] --&gt; a[&quot;Макро-група: Адміністрування A&lt;br/&gt;Editor1&quot;] &amp; b[&quot;Макро-група: Адміністрування B&lt;br/&gt;Editor1&quot;]
+  a --&gt; a1[&quot;Сервіс A&lt;br/&gt;Editor2&quot;] &amp; a2[&quot;Сервіс B&lt;br/&gt;Editor2&quot;] &amp; a3[&quot;Сервіс C&lt;br/&gt;Editor2&quot;]
+  b --&gt; b1[&quot;Сервіс A&lt;br/&gt;Editor2&quot;] &amp; b2[&quot;Сервіс B&lt;br/&gt;Editor2&quot;] &amp; b3[&quot;Сервіс C&lt;br/&gt;Editor2&quot;]
+  a2 --&gt; a2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; a2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]
+  a3 --&gt; a3w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a3w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;]
+  b2 --&gt; b2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; b2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; b2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]</pre></figure>
+
+
+    </div>
+    <nav class="docs-nav" aria-label="Інформаційна підтримка">
+      <form class="docs-search" role="search" data-index-url="/pr/74/uk/docs/search-index.json"
+        data-searching="Пошук"
+        data-empty="Немає результатів, які були знайдені."
+        data-results="Результати пошуку"
+        data-error="Шукаємо ще раз.">
+        <label for="docs-search-input" class="sr-only">Пошук документації</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Пошук док" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/uk/news/v3.11/">верстка 3.11</a><a href="/pr/74/uk/news/v3.10/">верстка 3.10</a><a href="/pr/74/uk/news/v3.9/">верстка 3.9</a><a href="/pr/74/uk/news/v3.8/">верстка 3.8</a><a href="/pr/74/uk/news/v3.7/">верстка 3.7</a><a href="/pr/74/uk/news/v3.6/">верстка 3.6</a><a href="/pr/74/uk/news/v3.5/">верстка 3.5</a><a href="/pr/74/uk/news/v3.4/">верстка 3.4</a><a href="/pr/74/uk/news/v3.3/">верстка 3.3</a><a href="/pr/74/uk/news/v3.2/">верстка 3.2</a><a href="/pr/74/uk/news/v3.1/">верстка 3.1</a><a href="/pr/74/uk/news/v3.0/">верстка 3.0</a></details>
+      <section><details><summary><h2>Початок</h2></summary><a href="/pr/74/uk/docs/">G3W-SUITE 3.11 Керівництво</a><a href="/pr/74/uk/docs/quick-start/">Швидкий старт</a><a href="/pr/74/uk/docs/demo/">Демонстрація</a><a href="/pr/74/uk/docs/publish-a-webgis-service/">Подання послуг WebGIS</a><a href="/pr/74/uk/docs/try-layer-tools-in-the-demo/">Спробуйте інструменти шару в демо</a><a href="/pr/74/uk/docs/try-online-editing/">Спробуйте онлайн-редагування</a><a href="/pr/74/uk/docs/components-of-g3w-suite/">Комплектуючі G3W-SUITE</a><a href="/pr/74/uk/docs/versions-and-compatibility/">Версія та сумісність</a></details></section><section><details><summary><h2>Встановлення та підтримка</h2></summary><a href="/pr/74/uk/docs/docker-installation/">Монтаж керма</a><a href="/pr/74/uk/docs/manual-installation/">Ручна установка</a><a href="/pr/74/uk/docs/docker-environment-variables/">Змінні середовища Docker</a><a href="/pr/74/uk/docs/settings/">Налаштування</a><a href="/pr/74/uk/docs/social-login/">Соціальний логін</a><a href="/pr/74/uk/docs/double-factor-authentication-2fa/">Двохфазна атентитація (2FA)</a></details></section><section><details open><summary><h2>Підготуйтеся до та опублікувати веб-сайт</h2></summary><a href="/pr/74/uk/docs/manage-qgis-data/">Менеджмент QGIS Інформаційна інформація</a><a href="/pr/74/uk/docs/qgis-project-settings/">QGIS: налаштування проекту</a><a href="/pr/74/uk/docs/project-properties/">Проектні властивості</a><a href="/pr/74/uk/docs/layer-properties/">Шарні властивості</a><a href="/pr/74/uk/docs/webgis-roles-and-organization/">ВебГінтські ролі та організація</a><a href="/pr/74/uk/docs/access-policy-examples/" aria-current="page">Приклади політики доступу</a><a href="/pr/74/uk/docs/administration-panel/">Панель управління</a><a href="/pr/74/uk/docs/users-and-macro-groups/">Користувачі та макрогрупи</a><a href="/pr/74/uk/docs/cartographic-groups/">Картографічні групи</a><a href="/pr/74/uk/docs/manage-cartographic-groups/">Керування картографічними групами</a><a href="/pr/74/uk/docs/publish-and-update-webgis-services/">Публікація та оновлення сервісів WebGIS</a><a href="/pr/74/uk/docs/g3w-suite-base-layers/">G3W-SUITE шари</a><a href="/pr/74/uk/docs/group-base-layers-and-languages/">Група базових шарів та мов</a><a href="/pr/74/uk/docs/layer-tools/">Шарові інструменти</a><a href="/pr/74/uk/docs/layer-visibility-and-constraints/">Шар видимості та обмеження</a><a href="/pr/74/uk/docs/search-widgets/">Пошук віджетів</a><a href="/pr/74/uk/docs/configure-charts/">Налаштування графіків</a></details></section><section><details><summary><h2>Використовуйте та налаштуйте вебGIS</h2></summary><a href="/pr/74/uk/docs/access-portal/">Портал доступу</a><a href="/pr/74/uk/docs/map-client/">Карта клієнта</a><a href="/pr/74/uk/docs/map-navigation-and-queries/">Карта навігації і запитів</a><a href="/pr/74/uk/docs/map-queries-and-results/">Запити та результати</a><a href="/pr/74/uk/docs/layers-and-attribute-table/">Шари та атрибути таблиці</a><a href="/pr/74/uk/docs/map-tools/">Мапа сайту</a><a href="/pr/74/uk/docs/bottom-panel-and-time-series/">Підсумок та часовий ряд</a><a href="/pr/74/uk/docs/online-editing/">Онлайн-редагування</a><a href="/pr/74/uk/docs/prepare-a-project-for-editing/">Підготовка проекту для редагування</a><a href="/pr/74/uk/docs/editing-permissions/">Редагування дозволів</a><a href="/pr/74/uk/docs/editing-tools/">Редагування інструментів</a><a href="/pr/74/uk/docs/editing-related-records/">Редагування пов&#39;язаних записів</a><a href="/pr/74/uk/docs/editing-constraints/">Редагування обмежень</a><a href="/pr/74/uk/docs/geocoding/">Геокопка</a><a href="/pr/74/uk/docs/branding/">Брендування</a></details></section><section><details><summary><h2>Інтеграція та сприяння</h2></summary><a href="/pr/74/uk/docs/editing-via-iframe/">Редагування через IFRAME</a><a href="/pr/74/uk/docs/elasticsearch-integration/">Еластична інтеграція</a><a href="/pr/74/uk/docs/translate-g3w-suite/">Контакты G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Потрібні поради?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Форум спільноти</h3>
+          <p>Запитайте питання, звітуйте про проблеми та підключення інших користувачів та розробників, це безкоштовно.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Перейти на форум →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Професійний супровід</h3>
+          <p>Встановлення, навчання та індивідуальний розвиток. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, головний спонсор проекту.</p>
+          <a href="mailto:info@gis3w.it?subject=Підтримка G3W-SUITE" class="btn btn--outline btn--sm mt-2">Написати info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Про проект</h5>
+        <nav class="footer-links" aria-label="Проектні посилання">
+          <a href="/pr/74/uk/about/#open-source-ecosystem">Можливості</a>
+          <a href="/pr/74/uk/about/#g3w-admin">Комплекти</a>
+          <a href="/pr/74/uk/news/">Новини</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Підтримка</h5>
+        <nav class="footer-links" aria-label="Підтримувані посилання">
+          <a href="/pr/74/uk/docs/">Документація</a>
+          <a href="/pr/74/uk/docs/quick-start/">Швидкий старт</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Звіт про проблему</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Контакти">
+          <a href="/pr/74/uk/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/uk/community/">Community</a>
+          <a href="/pr/74/uk/sponsors/">Спонсори</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Екосистема</h5>
+        <nav class="footer-links" aria-label="Екосистемні посилання">
+          <a href="/pr/74/uk/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 ліцензія</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/uk/" aria-label="G3W-SUITE Головна">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS із відкритим вихідним кодом для QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Соціальні посилання">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

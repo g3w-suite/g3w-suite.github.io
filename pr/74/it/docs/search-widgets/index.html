@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Widget di ricerca</title>
+<meta name="description" content="Usa questa icona per aggiungere widget al layer. Il widget di base definisce gli strumenti di ricerca disponibili nel WebGIS.">
+  <link rel="alternate" href="/pr/74/it/docs/search-widgets/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/search-widgets/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/search-widgets/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/search-widgets/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/search-widgets/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/search-widgets/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/search-widgets/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/search-widgets/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/search-widgets/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/search-widgets/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/search-widgets/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/search-widgets/" hreflang="uk">
+</head>
+<body class="page-docs-search-widgets">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/it/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Apri menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigazione principale">
+      <ul class="nav-list">
+        <li><a href="/pr/74/it/about/">Il progetto</a></li>
+        <li><a href="/pr/74/it/docs/" aria-current="page">Documentazione</a></li>
+        <li><a href="/pr/74/it/sponsors/">Sponsor</a></li>
+        <li><a href="/pr/74/it/news/">Novità</a></li>
+        <li><a href="/pr/74/it/community/">Community</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Italian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Scegli una lingua</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it" checked><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Percorso di navigazione"><div class="container"><ol><li><a href="/pr/74/it/">Home</a></li><li><a href="/pr/74/it/docs/">Documentazione</a></li><li aria-current="page">Widget di ricerca</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/search-widgets.md">Modifica</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="widget-di-ricerca"><span id="search-widgets"></span>Widget di ricerca</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="-impostazioni-dei-widget---strumenti-di-ricerca"><a class="docs-heading-link" href="#-impostazioni-dei-widget---strumenti-di-ricerca"><span id="-widget-setting---search-tools"></span><img src="/pr/74/img/manual-english-icon-widget.avif" alt="Icona: widget" loading="lazy"> Impostazioni dei widget - strumenti di ricerca</a></h2>
+<p><strong>Usa questa icona per aggiungere widget al layer. Il widget di base definisce gli strumenti di ricerca disponibili nel WebGIS.</strong></p>
+<h3 id="impostazioni-di-base"><a class="docs-heading-link" href="#impostazioni-di-base"><span id="basic-settings"></span>Impostazioni di base</a></h3>
+<p>Crea widget di ricerca in G3W-SUITE.</p>
+<p>Per impostazione predefinita, è possibile creare ricerche sui singoli layer vettoriali basandosi sui campi della tabella associata al layer.</p>
+<p>Ogni widget di ricerca viene salvato facendo riferimento agli identificatori del layer (ad esempio, i parametri del DB: IP, nome del DB, schema e nome del layer).</p>
+<p>In questo modo, una volta creato un widget di ricerca per un layer, sarà disponibile in tutti i progetti in cui è presente il layer, senza doverlo ricreare ogni volta.</p>
+<p>Nell&#39;elenco dei layer del progetto, <strong>individuare il layer a cui associare il widget di ricerca</strong> e fare clic sull&#39;icona <img src="/pr/74/img/manual-english-icon-widget.avif" alt="Icon: Widget" loading="lazy"></p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-project-widget-list.avif" alt="Schermata: elenco dei widget del progetto nell'amministrazione di G3W-SUITE" loading="lazy"></p>
+<p>Facendo clic sull&#39;icona viene mostrato l&#39;elenco dei widget già attivi o attivabili associati al layer.</p>
+<p>Questi widget possono essere <strong>modificati, eliminati o scollegati</strong> usando le icone corrispondenti.</p>
+<p><strong>ATTENZIONE: eliminando una ricerca</strong> la si rimuove da tutti i progetti in cui è attiva.</p>
+<p>Per <strong>disattivare una ricerca</strong> in un progetto, è sufficiente scollegarla tramite la casella di controllo a destra.</p>
+<p>Per <strong>creare una nuova ricerca</strong>, fare clic sul link <strong><code>New widget</code></strong>.</p>
+<p>Nella finestra popup visualizzata, scegliere il tipo <strong><code>Search</code></strong>.</p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-project-widget-choose.avif" alt="Schermata: scelta del widget del progetto nell'amministrazione di G3W-SUITE" loading="lazy"></p>
+<p>Nel modulo corrispondente è possibile definire:</p>
+<ul>
+<li><strong>Titolo del modulo</strong><ul>
+<li><strong><code>Type</code>:</strong> &quot;Search&quot;</li>
+<li><strong><code>Name</code>:</strong> nome usato da G3W-SUITE per registrare internamente il widget di ricerca.</li>
+</ul>
+</li>
+<li><strong>Configurazione generale della ricerca e dei risultati</strong><ul>
+<li><strong><code>Search title</code>:</strong> titolo visualizzato nel pannello <strong>&#39;Research&#39;</strong> dell&#39;interfaccia WebGis</li>
+<li><strong><code>Paginate results</code>:</strong> suddividi i risultati in pagine per evitare timeout quando sono numerosi</li>
+</ul>
+</li>
+<li><strong>Impostazioni dei campi di ricerca</strong><ul>
+<li><strong><code>Field</code>:</strong> campo su cui eseguire la ricerca</li>
+<li><strong><code>Widget</code>:</strong> modalità di inserimento del valore da cercare<ul>
+<li><code>InputBox</code>: inserimento manuale</li>
+<li><code>SelectBox</code>: valori mostrati in un menu a discesa</li>
+<li><code>AutoCompleteBox</code>: valori mostrati tramite completamento automatico</li>
+<li><code>DateTimeBox</code>: widget da usare esclusivamente per campi di tipo data. Nel client l&#39;utente imposta la data/ora da cercare tramite il widget calendario/orologio.</li>
+</ul>
+</li>
+<li><strong><code>Alias</code>:</strong> alias assegnato al campo e visualizzato nel modulo di ricerca</li>
+<li><strong><code>Description</code>:</strong> descrizione assegnata al campo</li>
+<li><strong><code>Comparison operator</code>:</strong> operatore usato per la ricerca (<strong>=, &lt;, &gt;, &lt;&gt;, &gt;=, &lt;=, IN, LIKE, ILIKE</strong>). <strong>IN</strong> seleziona i record in cui il campo corrisponde a uno qualsiasi dei valori indicati.</li>
+<li><strong><code>Use alternative unique values</code></strong> (per il widget SelectBox): possibilità di associare un layer del progetto QGIS che fornisce l&#39;elenco dei valori univoci da mostrare nel campo di ricerca. Il campo che riporta i valori univoci deve avere lo stesso nome del campo impostato per la ricerca. Questo accelera notevolmente il caricamento del modulo di ricerca lato utente e migliora l&#39;usabilità dello strumento, soprattutto quando sono presenti molti record con pochi valori univoci.</li>
+<li><strong><code>Dependency</code>:</strong> questo parametro facoltativo consente, solo per i widget <strong>SelectBox</strong> o <strong>AutoCompleteBox</strong>, di mostrare i valori di un campo filtrati in base al valore impostato nei campi precedenti.</li>
+</ul>
+</li>
+</ul>
+<p>Il pulsante <img src="/pr/74/img/manual-english-button-add.avif" alt="Button: Add" loading="lazy"> consente di aggiungere altri campi alla query di ricerca, attualmente gestibile tramite operatori <strong>AND/OR</strong>.</p>
+<p>L&#39;esempio seguente mostra la compilazione del modulo per creare un widget di ricerca con diverse opzioni.
+<img src="/pr/74/img/manual-english-g3wsuite-administration-project-search-form.avif" alt="Schermata: modulo di ricerca del progetto nell'amministrazione di G3W-SUITE" loading="lazy"></p>
+<p>Dopo aver compilato il modulo, fare clic sul pulsante <strong>OK</strong> per salvare le impostazioni.</p>
+<p>Dopo aver salvato le impostazioni, il widget creato apparirà nell&#39;elenco dei widget associati al layer.</p>
+<p>Il widget sarà già <strong><code>connected</code></strong> e quindi <strong>disponibile nell&#39;interfaccia WebGis</strong>.</p>
+<p><img src="/pr/74/img/manual-english-demo-search-result.avif" alt="Schermata: risultato di ricerca demo" loading="lazy"></p>
+<p><strong>IMPORTANTE:</strong> il widget di ricerca creato sarà disponibile (scollegato) in tutti i progetti che contengono il layer a cui è stato associato.</p>
+<p><strong>In questo modo non sarà necessario ricreare più volte il widget e si potrà decidere in quali progetti attivare la ricerca.</strong></p>
+<h4 id="dipendenza"><a class="docs-heading-link" href="#dipendenza"><span id="dependency"></span>Dipendenza</a></h4>
+<p>Imposta il <strong>grado di dipendenza</strong> (stretta o meno).</p>
+<p>In caso di <strong>dipendenza stretta</strong>, i valori dei campi dipendenti verranno caricati <strong>solo dopo</strong> aver scelto il valore del campo da cui dipendono.</p>
+<p>Altrimenti sarà possibile impostare liberamente i valori dei singoli campi e <strong>senza un ordine specifico</strong>. I valori disponibili per gli altri campi dipenderanno comunque dalla scelta effettuata.</p>
+<h4 id="suggerimento"><a class="docs-heading-link" href="#suggerimento"><span id="tip"></span>Suggerimento</a></h4>
+<p>Se a livello di progetto QGIS a un campo sono associati i seguenti widget di modifica:</p>
+<ul>
+<li>Value relations</li>
+<li>Value maps</li>
+<li>Relation reference</li>
+</ul>
+<p>I valori mostrati nello strumento di ricerca saranno quelli definiti in base alle tabelle correlate tramite widget.</p>
+<p><strong>Suggerimento:</strong> usa <code>AutoCompleteBox</code> per i campi con molti valori distinti, così chi cerca può digitare per restringere i suggerimenti anziché scorrere un lungo elenco.</p>
+<h3 id="ricerca-su-più-layer"><a class="docs-heading-link" href="#ricerca-su-più-layer"><span id="multiple-layers-search"></span>Ricerca su più layer</a></h3>
+<p>L&#39;opzione <strong>Other searching layers</strong> consente di estendere la ricerca ad altri layer.</p>
+<p>Se i layer aggiuntivi hanno campi omologhi (stesso nome e tipo), la ricerca verrà estesa anche a essi.</p>
+<p>I risultati saranno distinti in base al layer corrispondente.</p>
+<p>Particolarmente utile nel caso di layer con geometrie multiple.</p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-project-search-multilayers.avif" alt="Schermata: ricerca su più layer nell'amministrazione di G3W-SUITE" loading="lazy"></p>
+<h3 id="ricerca-basata-sui-dati-di-una-relazione-1n"><a class="docs-heading-link" href="#ricerca-basata-sui-dati-di-una-relazione-1n"><span id="search-based-on-1n-relation-data"></span>Ricerca basata sui dati di una relazione 1:N</a></h3>
+<p>L&#39;opzione consente di creare una ricerca basata sui campi di una tabella (figlia in una relazione 1:N) e ottenere risultati relativi al layer padre della relazione.</p>
+<p>L&#39;opzione <strong>Relations</strong> consente di definire la relazione da usare (se presente) per individuare il layer padre di cui mostrare i risultati.</p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-project-search-1-n.avif" alt="Schermata: ricerca 1:N nell'amministrazione di G3W-SUITE" loading="lazy"></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigazione della documentazione">
+      <form class="docs-search" role="search" data-index-url="/pr/74/it/docs/search-index.json"
+        data-searching="Ricerca in corso..."
+        data-empty="Nessun risultato."
+        data-results="Risultati della ricerca"
+        data-error="Ricerca non disponibile. Riprova.">
+        <label for="docs-search-input" class="sr-only">Cerca nella documentazione</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Cerca nella documentazione" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/it/news/v3.11/">Versione 3.11</a><a href="/pr/74/it/news/v3.10/">Versione 3.10</a><a href="/pr/74/it/news/v3.9/">Versione 3.9</a><a href="/pr/74/it/news/v3.8/">Versione 3.8</a><a href="/pr/74/it/news/v3.7/">Versione 3.7</a><a href="/pr/74/it/news/v3.6/">Versione 3.6</a><a href="/pr/74/it/news/v3.5/">Versione 3.5</a><a href="/pr/74/it/news/v3.4/">Versione 3.4</a><a href="/pr/74/it/news/v3.3/">Versione 3.3</a><a href="/pr/74/it/news/v3.2/">Versione 3.2</a><a href="/pr/74/it/news/v3.1/">Versione 3.1</a><a href="/pr/74/it/news/v3.0/">Versione 3.0</a></details>
+      <section><details><summary><h2>Per iniziare</h2></summary><a href="/pr/74/it/docs/">Manuale G3W-SUITE 3.11</a><a href="/pr/74/it/docs/quick-start/">Guida rapida</a><a href="/pr/74/it/docs/demo/">Demo</a><a href="/pr/74/it/docs/publish-a-webgis-service/">Pubblicare un servizio WebGIS</a><a href="/pr/74/it/docs/try-layer-tools-in-the-demo/">Provare gli strumenti dei layer nella demo</a><a href="/pr/74/it/docs/try-online-editing/">Provare la modifica online</a><a href="/pr/74/it/docs/components-of-g3w-suite/">Componenti di G3W-SUITE</a><a href="/pr/74/it/docs/versions-and-compatibility/">Versioni e compatibilità</a></details></section><section><details><summary><h2>Installare e mantenere</h2></summary><a href="/pr/74/it/docs/docker-installation/">Installazione con Docker</a><a href="/pr/74/it/docs/manual-installation/">Installazione manuale</a><a href="/pr/74/it/docs/docker-environment-variables/">Variabili d&#39;ambiente di Docker</a><a href="/pr/74/it/docs/settings/">Impostazioni</a><a href="/pr/74/it/docs/social-login/">Accesso con account social</a><a href="/pr/74/it/docs/double-factor-authentication-2fa/">Autenticazione a due fattori (2FA)</a></details></section><section><details open><summary><h2>Preparare e pubblicare un WebGIS</h2></summary><a href="/pr/74/it/docs/manage-qgis-data/">Gestire i dati QGIS</a><a href="/pr/74/it/docs/qgis-project-settings/">QGIS: impostazioni del progetto</a><a href="/pr/74/it/docs/project-properties/">Proprietà del progetto</a><a href="/pr/74/it/docs/layer-properties/">Proprietà dei layer</a><a href="/pr/74/it/docs/webgis-roles-and-organization/">Ruoli e organizzazione WebGIS</a><a href="/pr/74/it/docs/access-policy-examples/">Esempi di criteri di accesso</a><a href="/pr/74/it/docs/administration-panel/">Pannello di amministrazione</a><a href="/pr/74/it/docs/users-and-macro-groups/">Utenti e macrogruppi</a><a href="/pr/74/it/docs/cartographic-groups/">Gruppi cartografici</a><a href="/pr/74/it/docs/manage-cartographic-groups/">Gestire i gruppi cartografici</a><a href="/pr/74/it/docs/publish-and-update-webgis-services/">Pubblicare e aggiornare i servizi WebGIS</a><a href="/pr/74/it/docs/g3w-suite-base-layers/">Livelli di base di G3W-SUITE</a><a href="/pr/74/it/docs/group-base-layers-and-languages/">Layer di base e lingue dei gruppi</a><a href="/pr/74/it/docs/layer-tools/">Strumenti dei layer</a><a href="/pr/74/it/docs/layer-visibility-and-constraints/">Visibilità e vincoli dei layer</a><a href="/pr/74/it/docs/search-widgets/" aria-current="page">Widget di ricerca</a><a href="/pr/74/it/docs/configure-charts/">Configurare i grafici</a></details></section><section><details><summary><h2>Usare e personalizzare il WebGIS</h2></summary><a href="/pr/74/it/docs/access-portal/">Portale di accesso</a><a href="/pr/74/it/docs/map-client/">Client cartografico</a><a href="/pr/74/it/docs/map-navigation-and-queries/">Navigazione e interrogazione della mappa</a><a href="/pr/74/it/docs/map-queries-and-results/">Interrogazioni e risultati della mappa</a><a href="/pr/74/it/docs/layers-and-attribute-table/">Layer e tabella degli attributi</a><a href="/pr/74/it/docs/map-tools/">Strumenti della mappa</a><a href="/pr/74/it/docs/bottom-panel-and-time-series/">Pannello inferiore e serie temporali</a><a href="/pr/74/it/docs/online-editing/">Modifica online</a><a href="/pr/74/it/docs/prepare-a-project-for-editing/">Preparare un progetto per la modifica</a><a href="/pr/74/it/docs/editing-permissions/">Permessi di modifica</a><a href="/pr/74/it/docs/editing-tools/">Strumenti di modifica</a><a href="/pr/74/it/docs/editing-related-records/">Modificare i record correlati</a><a href="/pr/74/it/docs/editing-constraints/">Vincoli per la modifica</a><a href="/pr/74/it/docs/geocoding/">Geocodifica</a><a href="/pr/74/it/docs/branding/">Personalizzazione del marchio</a></details></section><section><details><summary><h2>Integrare e contribuire</h2></summary><a href="/pr/74/it/docs/editing-via-iframe/">Modifica tramite IFRAME</a><a href="/pr/74/it/docs/elasticsearch-integration/">Integrazione Elasticsearch</a><a href="/pr/74/it/docs/translate-g3w-suite/">Tradurre G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Hai bisogno di aiuto?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forum della comunità</h3>
+          <p>Fai domande, segnala problemi e confrontati con altri utenti e sviluppatori: è gratuito.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Vai al forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Assistenza professionale</h3>
+          <p>Installazione, formazione e sviluppo su misura. A cura di <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, main sponsor del progetto.</p>
+          <a href="mailto:info@gis3w.it?subject=Supporto G3W-SUITE" class="btn btn--outline btn--sm mt-2">Scrivi a info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Progetto</h5>
+        <nav class="footer-links" aria-label="Link progetto">
+          <a href="/pr/74/it/about/#open-source-ecosystem">Funzionalità</a>
+          <a href="/pr/74/it/about/#g3w-admin">Componenti</a>
+          <a href="/pr/74/it/news/">Novità</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Supporto</h5>
+        <nav class="footer-links" aria-label="Link supporto">
+          <a href="/pr/74/it/docs/">Documentazione</a>
+          <a href="/pr/74/it/docs/quick-start/">Guida rapida</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Segnala un problema</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Link community">
+          <a href="/pr/74/it/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/it/community/">Community</a>
+          <a href="/pr/74/it/sponsors/">Sponsor</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistema</h5>
+        <nav class="footer-links" aria-label="Link ecosistema">
+          <a href="/pr/74/it/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licenza MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/it/" aria-label="Home G3W-SUITE">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open source WebGIS per QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Link social">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Avviso privacy</h2>
+    <p>Questo è un contenuto esterno ospitato su YouTube. Quando lo riproduci, può memorizzare cookie e trattare i tuoi dati. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Informativa privacy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termini di servizio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accetta e riproduci</button>
+      <button type="button" data-youtube-consent="remember">Accetta e non chiedere più</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

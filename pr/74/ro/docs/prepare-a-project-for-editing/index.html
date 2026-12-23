@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Pregătește un proiect de editare</title>
+<meta name="description" content="În QGIS proiect; ** definește structura formularului de afișare a atributului** pentru fiecare strat.">
+  <link rel="alternate" href="/pr/74/it/docs/prepare-a-project-for-editing/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/prepare-a-project-for-editing/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/prepare-a-project-for-editing/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/prepare-a-project-for-editing/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/prepare-a-project-for-editing/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/prepare-a-project-for-editing/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/prepare-a-project-for-editing/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/prepare-a-project-for-editing/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/prepare-a-project-for-editing/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/prepare-a-project-for-editing/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/prepare-a-project-for-editing/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/prepare-a-project-for-editing/" hreflang="uk">
+</head>
+<body class="page-docs-prepare-a-project-for-editing">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/ro/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Deschide meniul">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigare principală">
+      <ul class="nav-list">
+        <li><a href="/pr/74/ro/about/">Despre</a></li>
+        <li><a href="/pr/74/ro/docs/" aria-current="page">Documentație</a></li>
+        <li><a href="/pr/74/ro/sponsors/">Sponsori</a></li>
+        <li><a href="/pr/74/ro/news/">Ştiri</a></li>
+        <li><a href="/pr/74/ro/community/">Comunitate</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Romanian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Alege o limbă</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro" checked><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Traseu de navigare"><div class="container"><ol><li><a href="/pr/74/ro/">Acasă</a></li><li><a href="/pr/74/ro/docs/">Documentație</a></li><li aria-current="page">Pregătește un proiect de editare</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/prepare-a-project-for-editing.md">Editare</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="pregătește-un-proiect-de-editare"><span id="prepare-a-project-for-editing"></span>Pregătește un proiect de editare</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="activare-și-configurare"><a class="docs-heading-link" href="#activare-și-configurare"><span id="activation-and-configuration"></span>Activare și configurare</a></h2>
+<h3 id="qgis-configurări-proiect"><a class="docs-heading-link" href="#qgis-configurări-proiect"><span id="qgis-project-settings"></span>QGIS configurări proiect</a></h3>
+<h4 id="definiţia-widget-urilor-de-editare-asociate-atributelor-individuale"><a class="docs-heading-link" href="#definiţia-widget-urilor-de-editare-asociate-atributelor-individuale"><span id="definition-of-editing-widgets-associated-with-individual-attributes"></span>Definiţia widget-urilor de editare asociate atributelor individuale</a></h4>
+<p>În QGIS proiect; <strong>definește structura formularului de afișare a atributului</strong> pentru fiecare strat.</p>
+<p>Aceeaşi structură va fi folosită în clientul cartografic la editarea atributelor.</p>
+<p>Definitia structurii formei poate fi gestionata, la QGIS, de la <strong><code>Properties of the vector</code>, în <code>Attributes Form section</code></strong>.</p>
+<p><img src="/pr/74/img/manual-english-editing-qgis-form-widget.avif" alt="Captura de ecran: Editare QGIS Control formă" loading="lazy"></p>
+<h5 id="formulare-condiționate-pe-baza-qgis-expresii"><a class="docs-heading-link" href="#formulare-condiționate-pe-baza-qgis-expresii"><span id="conditionals-forms-based-on-qgis-expressions"></span>Formulare condiționate pe baza QGIS expresii</a></h5>
+<p>Formulare condiționate bazate pe QGIS expresiile sunt susținute și implementate pentru editarea/consultarea online.</p>
+<p>Prin urmare, este posibil să se definească vizibilitatea formelor (forma sau grupul) și a câmpurilor pe care le conține, pe baza valorilor definite pe câmpuri suplimentare atunci când completează atributele.</p>
+<h5 id="formulare-de-forare-cascading"><a class="docs-heading-link" href="#formulare-de-forare-cascading"><span id="drill-down-cascading-forms"></span>Formulare de forare (cascading)</a></h5>
+<p>Formulare de forare (cascading) <strong>pe baza QGIS expresii</strong> sunt sprijinite și implementate pentru editarea online.</p>
+<p>Funcţionalitatea poate fi utilizată pentru a implementa</p>
+<p>Această funcție se va reflecta în partea de consultare.</p>
+<h4 id="definiţia-widget-urilor-de-editare-asociate-atributelor-individuale-1"><a class="docs-heading-link" href="#definiţia-widget-urilor-de-editare-asociate-atributelor-individuale-1"><span id="definition-of-editing-widgets-associated-with-individual-attributes-1"></span>Definiţia widget-urilor de editare asociate atributelor individuale</a></h4>
+<p>În QGIS Proiecte <strong><code>Vector Properties</code></strong> → <strong><code>Attribute Form</code></strong>, definesc un alias și editarea widget pentru fiecare atribut.</p>
+<p>Anume și widget-uri de editare definite la nivelul proiectului va fi disponibil în timpul editării web cu unele limitări.</p>
+<p>Mai jos sunt widget-urile disponibile și orice limitări:</p>
+<ul>
+<li><strong><code>Relation reference:</code></strong> cu o anumită limitare a opțiunii</li>
+<li><strong><code>Checkbox</code></strong></li>
+<li><strong><code>Date/time</code>:</strong> cu suport de format de afișare</li>
+<li><strong><code>Attachment</code></strong></li>
+<li><strong><code>Range</code>:</strong> cu valori implicite, minime și maxime suportate</li>
+<li><strong><code>Text edit</code>:</strong> multiline și html incluse</li>
+<li><strong><code>Unique values</code>:</strong>: acest widget va fi echipat cu un <strong>strat de alegere</strong> instrument la nivelul clientului cartografic</li>
+<li><strong><code>Value map</code></strong></li>
+<li><strong><code>Value relations</code>:</strong><ul>
+<li>Opțiunea valorii comenzii susținută</li>
+<li>Permite mai multe selecţii acceptate</li>
+<li>QGIS expresie filtrabilă susținută</li>
+<li>widget-ul va fi echipat cu un instrument de pick strat la nivelul clientului cartografic</li>
+</ul>
+</li>
+</ul>
+<p> <strong>Filtrul bazat pe expresie poate fi, de asemenea, dependent de valorile altor câmpuri pe forma și util pentru a crea burghiu cascada în jos.</strong></p>
+<p>În ceea ce priveşte <strong><code>Attachment widget</code></strong>, este necesar să se specifice că asocierea unui fișier multimedia cu o caracteristică necesită ca acest fișier să fie încărcat într-un spațiu dedicat (expus pe web) pe server și că asociația are loc printr-un URL care se referă la acel fișier.</p>
+<p>Această soluție vă permite să consultați atașamentele asociate, de asemenea, de la QGIS sau de la alte programe GIS.</p>
+<p><strong>Setări suplimentare la nivel de un singur strat</strong></p>
+<p>În <strong><code>Attribute Form</code></strong> secţiunea <strong><code>Layer Properties</code></strong> este posibilă definirea pentru fiecare domeniu:</p>
+<ul>
+<li><strong>cca. editabil sau nu</strong></li>
+<li><strong>constrângeri obligatorii</strong></li>
+<li><strong>constrângeri unice</strong></li>
+<li><strong>valori implicite:</strong> de asemenea, pe baza QGIS expresie și cu <strong>Aplică valoarea implicită</strong> privind opțiunea actualizată susținută</li>
+<li><strong>forme condiționate</strong></li>
+</ul>
+<h4 id="qgis-expresii-și-valori-implicite"><a class="docs-heading-link" href="#qgis-expresii-și-valori-implicite"><span id="qgis-expressions-and-default-values"></span>QGIS expresii și valori implicite</a></h4>
+<p><strong>Toate QGIS expresiile pot fi utilizate ca valori implicite.</strong></p>
+<p>Valorile implicite definite pentru câmpurile individuale la QGIS nivelul proiectului este moştenit din suită.</p>
+<p>În acest caz, la nivelul de editare online, formularul referitor la câmpul astfel definit va fi autocalculat și poate fi setat needitabil de către utilizator.</p>
+<p><strong>Rezultatul expresiei poate fi, de asemenea, dependent de valorile altor câmpuri pe formular.</strong></p>
+<p>Foarte util în toate cazurile în care dorim ca valorile unui câmp să fie calculate automat prin potențialul de QGIS expresii.</p>
+<p>, <code>Apply the default value also to the update</code> opțiunea este susținută.</p>
+<p>Ca în QGIS valorile implicite sunt afișate în formă în timpul editării și nu numai după economisire.</p>
+<h4 id="definiţia-relaţiilor-1n"><a class="docs-heading-link" href="#definiţia-relaţiilor-1n"><span id="definition-of-1n-relations"></span>Definiţia relaţiilor 1:n</a></h4>
+<p>În cazul în care, la QGIS nivelul proiectului, una sau mai multe: n relaţiile de tip au fost asociate cu un strat (<strong><code>Project menu → Properties…</code>, <code>Relations</code> secţiune</strong>), va fi posibil să se realizeze editarea relaţională şi pe platforma webgis.</p>
+<p>De asemenea, pentru tabelele legate în 1:n mod va fi posibil să se definească <strong>structura formei atribute, pseudonime și widget-uri de editare</strong> în QGIS Proiect.</p>
+<p>Aceste configuraţii şi instrumente vor fi disponibile automat pe platforma webgis.</p>
+<h4 id="grupul-de-tranzacții"><a class="docs-heading-link" href="#grupul-de-tranzacții"><span id="transaction-group"></span>Grupul de tranzacții</a></h4>
+<p><strong>Utilizați grupul de tranzacții pentru a edita, salva sau derula mai multe straturi de modificări simultan</strong></p>
+<p>Atunci când lucrează cu straturi cu aceeași sursă (e. strat din aceeași bază de date PostGreSQL), activați <strong><code>Automatically create transaction groups where possible</code></strong> opțiune în <strong><code>Project → Properties… → Data Sources</code></strong> să sincronizeze comportamentul lor (intrați sau ieșiți din modul de editare, salvați sau inversați modificările în același timp).</p>
+<p><img src="/pr/74/img/manual-english-datasources.avif" alt="Screenshot: Data sources" loading="lazy"></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigare documentație">
+      <form class="docs-search" role="search" data-index-url="/pr/74/ro/docs/search-index.json"
+        data-searching="Caut..."
+        data-empty="Nu s-au găsit rezultate."
+        data-results="Rezultate căutare"
+        data-error="Căutarea nu este disponibilă.">
+        <label for="docs-search-input" class="sr-only">Caută în documentație</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Caută în documentație" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/ro/news/v3.11/">Versiune 3.11</a><a href="/pr/74/ro/news/v3.10/">Versiune 3.10</a><a href="/pr/74/ro/news/v3.9/">Versiune 3.9</a><a href="/pr/74/ro/news/v3.8/">Versiune 3.8</a><a href="/pr/74/ro/news/v3.7/">Versiune 3.7</a><a href="/pr/74/ro/news/v3.6/">Versiune 3.6</a><a href="/pr/74/ro/news/v3.5/">Versiune 3.5</a><a href="/pr/74/ro/news/v3.4/">Versiune 3.4</a><a href="/pr/74/ro/news/v3.3/">Versiune 3.3</a><a href="/pr/74/ro/news/v3.2/">Versiune 3.2</a><a href="/pr/74/ro/news/v3.1/">Versiune 3.1</a><a href="/pr/74/ro/news/v3.0/">Versiune 3.0</a></details>
+      <section><details><summary><h2>Începutul</h2></summary><a href="/pr/74/ro/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/74/ro/docs/quick-start/">Pornire rapidă</a><a href="/pr/74/ro/docs/demo/">DemoName</a><a href="/pr/74/ro/docs/publish-a-webgis-service/">Publică un serviciu WebGIS</a><a href="/pr/74/ro/docs/try-layer-tools-in-the-demo/">Încearcă unelte de strat în demo</a><a href="/pr/74/ro/docs/try-online-editing/">Încercați editarea online</a><a href="/pr/74/ro/docs/components-of-g3w-suite/">Componentele G3W-SUITE</a><a href="/pr/74/ro/docs/versions-and-compatibility/">Variante și compatibilitate</a></details></section><section><details><summary><h2>Instalați și mențineți</h2></summary><a href="/pr/74/ro/docs/docker-installation/">Instalare Docker</a><a href="/pr/74/ro/docs/manual-installation/">Instalare manuală</a><a href="/pr/74/ro/docs/docker-environment-variables/">Variabilele mediului Docker</a><a href="/pr/74/ro/docs/settings/">Configurări</a><a href="/pr/74/ro/docs/social-login/">Autentificare socială</a><a href="/pr/74/ro/docs/double-factor-authentication-2fa/">Autentificare dublă a factorului (2FA)</a></details></section><section><details><summary><h2>Pregătește și publică un WebGIS</h2></summary><a href="/pr/74/ro/docs/manage-qgis-data/">Gestionează QGIS date</a><a href="/pr/74/ro/docs/qgis-project-settings/">QGIS: setările proiectului</a><a href="/pr/74/ro/docs/project-properties/">Proprietățile proiectului</a><a href="/pr/74/ro/docs/layer-properties/">Proprietăți plan</a><a href="/pr/74/ro/docs/webgis-roles-and-organization/">Roluri și organizare WebGIS</a><a href="/pr/74/ro/docs/access-policy-examples/">Exemple de politici de acces</a><a href="/pr/74/ro/docs/administration-panel/">Panou de administrare</a><a href="/pr/74/ro/docs/users-and-macro-groups/">Utilizatori și macrogrupuri</a><a href="/pr/74/ro/docs/cartographic-groups/">Grupuri cartografice</a><a href="/pr/74/ro/docs/manage-cartographic-groups/">Gestionează grupuri cartografice</a><a href="/pr/74/ro/docs/publish-and-update-webgis-services/">Publică și actualizează serviciile WebGIS</a><a href="/pr/74/ro/docs/g3w-suite-base-layers/">G3W-SUITE straturi de bază</a><a href="/pr/74/ro/docs/group-base-layers-and-languages/">Straturi de bază și limbi de grup</a><a href="/pr/74/ro/docs/layer-tools/">Unelte plan</a><a href="/pr/74/ro/docs/layer-visibility-and-constraints/">Vizibilitatea și constrângerile straturilor</a><a href="/pr/74/ro/docs/search-widgets/">Căutare widget-uri</a><a href="/pr/74/ro/docs/configure-charts/">Configurează diagrame</a></details></section><section><details open><summary><h2>Folosirea și personalizarea WebGIS</h2></summary><a href="/pr/74/ro/docs/access-portal/">Portalul de acces</a><a href="/pr/74/ro/docs/map-client/">Client hartă</a><a href="/pr/74/ro/docs/map-navigation-and-queries/">Navigare pe hartă și întrebări</a><a href="/pr/74/ro/docs/map-queries-and-results/">Interogările și rezultatele hărții</a><a href="/pr/74/ro/docs/layers-and-attribute-table/">Straturi și tabel atribut</a><a href="/pr/74/ro/docs/map-tools/">Unelte de hărți</a><a href="/pr/74/ro/docs/bottom-panel-and-time-series/">Panou de jos și serie de timp</a><a href="/pr/74/ro/docs/online-editing/">Editare online</a><a href="/pr/74/ro/docs/prepare-a-project-for-editing/" aria-current="page">Pregătește un proiect de editare</a><a href="/pr/74/ro/docs/editing-permissions/">Editare permisiuni</a><a href="/pr/74/ro/docs/editing-tools/">Unelte de editare</a><a href="/pr/74/ro/docs/editing-related-records/">Editare înregistrări aferente</a><a href="/pr/74/ro/docs/editing-constraints/">Editarea constrângerilor</a><a href="/pr/74/ro/docs/geocoding/">Geocodare</a><a href="/pr/74/ro/docs/branding/">Marcare</a></details></section><section><details><summary><h2>Integrarea și contribuția</h2></summary><a href="/pr/74/ro/docs/editing-via-iframe/">Editare prin intermediul IFRAME</a><a href="/pr/74/ro/docs/elasticsearch-integration/">Integrarea cercetării elastică</a><a href="/pr/74/ro/docs/translate-g3w-suite/">Tradu G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Ai nevoie de ajutor?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forumul comunitar</h3>
+          <p>Pune întrebări, raportează probleme și conectează-te cu alți utilizatori și dezvoltatori, este gratuit.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Du-te la forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Sprijin profesional</h3>
+          <p>Instalare, formare și dezvoltare personalizată. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, sponsor principal al proiectului.</p>
+          <a href="mailto:info@gis3w.it?subject=Sprijin G3W-SUITE" class="btn btn--outline btn--sm mt-2">Scrie info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Proiect</h5>
+        <nav class="footer-links" aria-label="Legături de proiect">
+          <a href="/pr/74/ro/about/#open-source-ecosystem">Caracteristici</a>
+          <a href="/pr/74/ro/about/#g3w-admin">Componente</a>
+          <a href="/pr/74/ro/news/">Ştiri</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Sprijin</h5>
+        <nav class="footer-links" aria-label="Legături de sprijin">
+          <a href="/pr/74/ro/docs/">Documentație</a>
+          <a href="/pr/74/ro/docs/quick-start/">Pornire rapidă</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Raportează o problemă</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Legături comunitare">
+          <a href="/pr/74/ro/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/ro/community/">Community</a>
+          <a href="/pr/74/ro/sponsors/">Sponsori</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistem</h5>
+        <nav class="footer-links" aria-label="Legături ecosistemice">
+          <a href="/pr/74/ro/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licență MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/ro/" aria-label="G3W-SUITE acasă">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS cu sursă deschisă pentru QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Legături sociale">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Anunț de confidențialitate</h2>
+    <p>Acesta este conținutul extern găzduit pe YouTube. Când îl joci, poate stoca cookie-uri și procesa datele. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politica de confidențialitate</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termeni de serviciu</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptă şi joacă</button>
+      <button type="button" data-youtube-consent="remember">Acceptă şi nu mai întreba încă o dată.</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

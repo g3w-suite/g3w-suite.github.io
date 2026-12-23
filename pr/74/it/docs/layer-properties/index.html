@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Proprietà dei layer</title>
+<meta name="description" content="Il servizio WebGIS riproduce automaticamente lo stile di rendering di ogni layer.">
+  <link rel="alternate" href="/pr/74/it/docs/layer-properties/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/layer-properties/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/layer-properties/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/layer-properties/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/layer-properties/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/layer-properties/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/layer-properties/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/layer-properties/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/layer-properties/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/layer-properties/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/layer-properties/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/layer-properties/" hreflang="uk">
+</head>
+<body class="page-docs-layer-properties">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/it/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Apri menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigazione principale">
+      <ul class="nav-list">
+        <li><a href="/pr/74/it/about/">Il progetto</a></li>
+        <li><a href="/pr/74/it/docs/" aria-current="page">Documentazione</a></li>
+        <li><a href="/pr/74/it/sponsors/">Sponsor</a></li>
+        <li><a href="/pr/74/it/news/">Novità</a></li>
+        <li><a href="/pr/74/it/community/">Community</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Italian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Scegli una lingua</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it" checked><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Percorso di navigazione"><div class="container"><ol><li><a href="/pr/74/it/">Home</a></li><li><a href="/pr/74/it/docs/">Documentazione</a></li><li aria-current="page">Proprietà dei layer</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/layer-properties.md">Modifica</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="proprietà-dei-layer"><span id="layer-properties"></span>Proprietà dei layer</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="proprietà-dei-layer-1"><a class="docs-heading-link" href="#proprietà-dei-layer-1"><span id="layers-properties"></span>Proprietà dei layer</a></h2>
+<h3 id="simbologia"><a class="docs-heading-link" href="#simbologia"><span id="simbology"></span>Simbologia</a></h3>
+<p>Il servizio WebGIS riproduce automaticamente lo stile di rendering di ogni layer.</p>
+<p>La suite consente di attivare o disattivare le singole categorie associate ai diversi metodi di simbologia (per categorie, graduata, basata su regole...).</p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-simbology-onoff.avif" alt="Schermata: attivazione e disattivazione della simbologia in G3W-SUITE" loading="lazy"></p>
+<p>Se si utilizzano icone SVG esterne (aggiunte a quelle predefinite di QGIS tramite <strong><code>Impostazioni -&gt; Opzioni -&gt; Sistema -&gt; Percorsi SVG</code></strong>), è necessario caricarle sul server con lo strumento <strong><code>File Manager</code></strong> affinché QGIS Server possa utilizzarle.</p>
+<h4 id="gestire-le-icone-svg-personalizzate"><a class="docs-heading-link" href="#gestire-le-icone-svg-personalizzate"><span id="manage-custom-svg-icons"></span>Gestire le icone SVG personalizzate</a></h4>
+<p>Durante l&#39;installazione di G3W-SUITE viene creata sul server una directory denominata <strong><code>svg</code></strong>.</p>
+<p>Salva le icone SVG in questa directory, anche in sottodirectory.</p>
+<p>L&#39;<strong><code>icona Configurazioni</code></strong> <img src="/pr/74/img/manual-english-iconconfiguration.avif" alt="Icona: configurazione" loading="lazy">, nell&#39;angolo superiore destro del <strong>pannello di amministrazione</strong>, consente di aprire un menu che include la voce <strong><code>File Manager</code></strong>.</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-icon-config.avif" alt="Icona: configurazione di G3W-Client" loading="lazy"></p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-configuration-menu.avif" alt="Schermata: menu di configurazione dell'amministrazione di G3W-SUITE" loading="lazy"></p>
+<p>Questo strumento consente di gestire le icone SVG sul server in modo semplice e intuitivo.</p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-file-manager.avif" alt="Schermata: File Manager dell'amministrazione di G3W-SUITE" loading="lazy"></p>
+<p>La cartella SVG sul server deve rispecchiare la struttura delle eventuali sottocartelle presenti in locale.</p>
+<p><strong>Nota:</strong> il nome di questa directory è definito dalle impostazioni di base configurate durante l&#39;installazione della suite.
+<a href="/pr/74/it/docs/settings/#base-settings">Vedere il paragrafo dedicato.</a></p>
+<p><strong>Nota:</strong> ricordare che lo strumento <strong><code>File Manager</code></strong> consente anche di sincronizzare i dati geografici (se si usano file fisici) e di gestire i file multimediali.</p>
+<p>Vedere anche il <a href="#viewing-multimedia-content">paragrafo dedicato</a></p>
+<h3 id="layer-con-più-stili"><a class="docs-heading-link" href="#layer-con-più-stili"><span id="multi-style-layer"></span>Layer con più stili</a></h3>
+<p><strong>La suite gestisce la presenza di più stili associati a un layer.</strong></p>
+<p>Nel client cartografico sarà possibile scegliere dinamicamente lo stile.</p>
+<p>Dal componente di amministrazione sarà possibile gestire gli stili associati a un layer, anche <strong>caricando file di stile .qml</strong> e <strong>impostando lo stile predefinito</strong> tra quelli disponibili.</p>
+<h3 id="tabella-degli-attributi"><a class="docs-heading-link" href="#tabella-degli-attributi"><span id="attribute-table"></span>Tabella degli attributi</a></h3>
+<p>La suite eredita l&#39;ordine di visualizzazione dei campi della tabella degli attributi del layer.</p>
+<p> <img src="/pr/74/img/manual-english-qgis-attribute-table-order.avif" alt="Schermata: ordine della tabella degli attributi QGIS" loading="lazy"></p>
+<h3 id="definizione-dei-campi-consultabili-per-ciascun-layer"><a class="docs-heading-link" href="#definizione-dei-campi-consultabili-per-ciascun-layer"><span id="definition-of-the-fields-that-can-be-consulted-for-each-layer"></span>Definizione dei campi consultabili per ciascun layer</a></h3>
+<p>Nel progetto QGIS è possibile definire, per ciascun layer, quali campi sono disponibili dopo un&#39;interrogazione del servizio WebGIS.</p>
+<p>Per definire queste impostazioni, aprire le proprietà di uno dei layer vettoriali precedentemente impostati come ricercabili e selezionare la sottosezione <strong><code>Campi sorgente</code></strong> nella finestra <strong><code>Proprietà layer</code></strong>.</p>
+<p>Questa sottosezione elenca i campi associati alla tabella del layer vettoriale.</p>
+<p>L&#39;ultima colonna (<strong>Configurazione</strong>) consente di definire:</p>
+<ul>
+<li>se il campo è disponibile per la ricerca (questa impostazione non viene definita da G3W-SUITE)</li>
+<li>se il campo è esposto nel servizio <strong>WMS</strong> e quindi nel servizio WebGIS</li>
+<li>se il campo è esposto nel servizio <strong>WFS</strong>, se abilitato
+ <img src="/pr/74/img/manual-english-qgislayerproperties-wmsfields.avif" alt="Schermata: campi WMS nelle proprietà del layer QGIS" loading="lazy"></li>
+</ul>
+<h3 id="definizione-del-modulo-di-visualizzazione-degli-attributi"><a class="docs-heading-link" href="#definizione-del-modulo-di-visualizzazione-degli-attributi"><span id="definition-of-the-attribute-display-form"></span>Definizione del modulo di visualizzazione degli attributi</a></h3>
+<p>Nella sezione <strong>Modulo attributi</strong> è possibile definire, per i layer vettoriali, la struttura del modulo degli attributi visualizzato nei risultati delle interrogazioni.</p>
+<p>In QGIS è possibile creare un modulo personalizzato (modulo di interrogazione) con schede e gruppi tematici, definendo la disposizione dei singoli campi e dei relativi alias.</p>
+<p>Questa organizzazione strutturale verrà riprodotta direttamente nel modulo di interrogazione del servizio WebGIS.</p>
+<h3 id="informazioni-di-base-del-layer"><a class="docs-heading-link" href="#informazioni-di-base-del-layer"><span id="layer-basic-information"></span>Informazioni di base del layer</a></h3>
+<p>Se si inserisce una descrizione nel campo <strong><code>Abstract</code></strong> della sezione <strong><code>QGIS Server</code></strong> della finestra <strong><code>Proprietà layer</code></strong>, questa informazione verrà associata al layer nel WebGIS.</p>
+<h3 id="modifica"><a class="docs-heading-link" href="#modifica"><span id="editing"></span>Modifica</a></h3>
+<p>La suite eredita dal progetto QGIS numerose impostazioni relative alle funzioni di modifica degli attributi, definibili nella sezione <strong>Modulo attributi</strong>.</p>
+<p>Per ulteriori informazioni, consultare la <a href="/pr/74/it/docs/prepare-a-project-for-editing/">sezione dedicata alle impostazioni di modifica del progetto</a>.</p>
+<h3 id="impostazioni-temporali"><a class="docs-heading-link" href="#impostazioni-temporali"><span id="temporal-settings"></span>Impostazioni temporali</a></h3>
+<p>Le funzioni del Controllore temporale di QGIS sono riprodotte nel componente WebGIS.</p>
+<p>La funzionalità delle serie temporali opera sia sui dati vettoriali sia su quelli raster, anche in modalità multilayer.</p>
+<p>L&#39;impostazione temporale sui dati vettoriali è limitata al caso <strong><code>Campo singolo con data/ora</code></strong>.</p>
+<p><img src="/pr/74/img/manual-english-qgislayerproperties-displayform-relations.avif" alt="Schermata: relazioni nel modulo di visualizzazione delle proprietà del layer QGIS" loading="lazy"></p>
+<h4 id="visualizzazione-di-contenuti-multimediali"><a class="docs-heading-link" href="#visualizzazione-di-contenuti-multimediali"><span id="viewing-multimedia-content"></span>Visualizzazione di contenuti multimediali</a></h4>
+<p>Dopo la pubblicazione del progetto QGIS, i contenuti multimediali (immagini, PDF, URL web...) possono essere visualizzati in modo interattivo nel client cartografico.</p>
+<p>Per i link web, è sufficiente inserirli nei campi attributo dedicati, preceduti dal prefisso <strong><code>http://</code></strong> o <strong><code>https://</code></strong>.</p>
+<p>Per i file multimediali è necessario:</p>
+<ul>
+<li><strong>caricare il file multimediale nella cartella <code>media_user</code></strong> (esposta sul web), accessibile tramite lo strumento <strong><code>File Manager</code></strong> nel pannello di amministrazione della suite</li>
+<li><strong>inserire il link web al file nel campo attributo dedicato</strong></li>
+</ul>
+<p>Il link al file può essere composto nel modo seguente:</p>
+<ul>
+<li><strong><code>dominio dell&#39;applicazione + media_user + percorso del file + nome del file</code></strong></li>
+</ul>
+<p>Esempio:</p>
+<ul>
+<li>dominio dell&#39;applicazione: <strong><code>https://dev.g3wsuite.it</code></strong></li>
+<li>file <strong><code>file_A.pdf</code></strong> nella cartella <strong><code>/media_user/form/</code></strong></li>
+<li>link web: <strong><code>https://dev.g3wsuite.it/media_user/form/file_A.pdf</code></strong></li>
+</ul>
+<p>Dopo le interrogazioni nel client cartografico, il comportamento varia in base al tipo di contenuto:</p>
+<ul>
+<li><strong>immagine</strong>: anteprima nel modulo; fare clic sull&#39;anteprima per visualizzare l&#39;immagine a dimensione reale</li>
+<li><strong>link web o altro file multimediale</strong>: viene mostrato un pulsante arancione <strong>Apri</strong> per consultare il contenuto</li>
+</ul>
+<p> <img src="/pr/74/img/manual-english-qgis-form-attribute.avif" alt="Schermata: modulo attributi QGIS" loading="lazy"></p>
+<p> <img src="/pr/74/img/manual-english-qgislayerproperties-displayform.avif" alt="Schermata: modulo di visualizzazione delle proprietà del layer QGIS" loading="lazy"></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigazione della documentazione">
+      <form class="docs-search" role="search" data-index-url="/pr/74/it/docs/search-index.json"
+        data-searching="Ricerca in corso..."
+        data-empty="Nessun risultato."
+        data-results="Risultati della ricerca"
+        data-error="Ricerca non disponibile. Riprova.">
+        <label for="docs-search-input" class="sr-only">Cerca nella documentazione</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Cerca nella documentazione" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/it/news/v3.11/">Versione 3.11</a><a href="/pr/74/it/news/v3.10/">Versione 3.10</a><a href="/pr/74/it/news/v3.9/">Versione 3.9</a><a href="/pr/74/it/news/v3.8/">Versione 3.8</a><a href="/pr/74/it/news/v3.7/">Versione 3.7</a><a href="/pr/74/it/news/v3.6/">Versione 3.6</a><a href="/pr/74/it/news/v3.5/">Versione 3.5</a><a href="/pr/74/it/news/v3.4/">Versione 3.4</a><a href="/pr/74/it/news/v3.3/">Versione 3.3</a><a href="/pr/74/it/news/v3.2/">Versione 3.2</a><a href="/pr/74/it/news/v3.1/">Versione 3.1</a><a href="/pr/74/it/news/v3.0/">Versione 3.0</a></details>
+      <section><details><summary><h2>Per iniziare</h2></summary><a href="/pr/74/it/docs/">Manuale G3W-SUITE 3.11</a><a href="/pr/74/it/docs/quick-start/">Guida rapida</a><a href="/pr/74/it/docs/demo/">Demo</a><a href="/pr/74/it/docs/publish-a-webgis-service/">Pubblicare un servizio WebGIS</a><a href="/pr/74/it/docs/try-layer-tools-in-the-demo/">Provare gli strumenti dei layer nella demo</a><a href="/pr/74/it/docs/try-online-editing/">Provare la modifica online</a><a href="/pr/74/it/docs/components-of-g3w-suite/">Componenti di G3W-SUITE</a><a href="/pr/74/it/docs/versions-and-compatibility/">Versioni e compatibilità</a></details></section><section><details><summary><h2>Installare e mantenere</h2></summary><a href="/pr/74/it/docs/docker-installation/">Installazione con Docker</a><a href="/pr/74/it/docs/manual-installation/">Installazione manuale</a><a href="/pr/74/it/docs/docker-environment-variables/">Variabili d&#39;ambiente di Docker</a><a href="/pr/74/it/docs/settings/">Impostazioni</a><a href="/pr/74/it/docs/social-login/">Accesso con account social</a><a href="/pr/74/it/docs/double-factor-authentication-2fa/">Autenticazione a due fattori (2FA)</a></details></section><section><details open><summary><h2>Preparare e pubblicare un WebGIS</h2></summary><a href="/pr/74/it/docs/manage-qgis-data/">Gestire i dati QGIS</a><a href="/pr/74/it/docs/qgis-project-settings/">QGIS: impostazioni del progetto</a><a href="/pr/74/it/docs/project-properties/">Proprietà del progetto</a><a href="/pr/74/it/docs/layer-properties/" aria-current="page">Proprietà dei layer</a><a href="/pr/74/it/docs/webgis-roles-and-organization/">Ruoli e organizzazione WebGIS</a><a href="/pr/74/it/docs/access-policy-examples/">Esempi di criteri di accesso</a><a href="/pr/74/it/docs/administration-panel/">Pannello di amministrazione</a><a href="/pr/74/it/docs/users-and-macro-groups/">Utenti e macrogruppi</a><a href="/pr/74/it/docs/cartographic-groups/">Gruppi cartografici</a><a href="/pr/74/it/docs/manage-cartographic-groups/">Gestire i gruppi cartografici</a><a href="/pr/74/it/docs/publish-and-update-webgis-services/">Pubblicare e aggiornare i servizi WebGIS</a><a href="/pr/74/it/docs/g3w-suite-base-layers/">Livelli di base di G3W-SUITE</a><a href="/pr/74/it/docs/group-base-layers-and-languages/">Layer di base e lingue dei gruppi</a><a href="/pr/74/it/docs/layer-tools/">Strumenti dei layer</a><a href="/pr/74/it/docs/layer-visibility-and-constraints/">Visibilità e vincoli dei layer</a><a href="/pr/74/it/docs/search-widgets/">Widget di ricerca</a><a href="/pr/74/it/docs/configure-charts/">Configurare i grafici</a></details></section><section><details><summary><h2>Usare e personalizzare il WebGIS</h2></summary><a href="/pr/74/it/docs/access-portal/">Portale di accesso</a><a href="/pr/74/it/docs/map-client/">Client cartografico</a><a href="/pr/74/it/docs/map-navigation-and-queries/">Navigazione e interrogazione della mappa</a><a href="/pr/74/it/docs/map-queries-and-results/">Interrogazioni e risultati della mappa</a><a href="/pr/74/it/docs/layers-and-attribute-table/">Layer e tabella degli attributi</a><a href="/pr/74/it/docs/map-tools/">Strumenti della mappa</a><a href="/pr/74/it/docs/bottom-panel-and-time-series/">Pannello inferiore e serie temporali</a><a href="/pr/74/it/docs/online-editing/">Modifica online</a><a href="/pr/74/it/docs/prepare-a-project-for-editing/">Preparare un progetto per la modifica</a><a href="/pr/74/it/docs/editing-permissions/">Permessi di modifica</a><a href="/pr/74/it/docs/editing-tools/">Strumenti di modifica</a><a href="/pr/74/it/docs/editing-related-records/">Modificare i record correlati</a><a href="/pr/74/it/docs/editing-constraints/">Vincoli per la modifica</a><a href="/pr/74/it/docs/geocoding/">Geocodifica</a><a href="/pr/74/it/docs/branding/">Personalizzazione del marchio</a></details></section><section><details><summary><h2>Integrare e contribuire</h2></summary><a href="/pr/74/it/docs/editing-via-iframe/">Modifica tramite IFRAME</a><a href="/pr/74/it/docs/elasticsearch-integration/">Integrazione Elasticsearch</a><a href="/pr/74/it/docs/translate-g3w-suite/">Tradurre G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Hai bisogno di aiuto?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forum della comunità</h3>
+          <p>Fai domande, segnala problemi e confrontati con altri utenti e sviluppatori: è gratuito.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Vai al forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Assistenza professionale</h3>
+          <p>Installazione, formazione e sviluppo su misura. A cura di <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, main sponsor del progetto.</p>
+          <a href="mailto:info@gis3w.it?subject=Supporto G3W-SUITE" class="btn btn--outline btn--sm mt-2">Scrivi a info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Progetto</h5>
+        <nav class="footer-links" aria-label="Link progetto">
+          <a href="/pr/74/it/about/#open-source-ecosystem">Funzionalità</a>
+          <a href="/pr/74/it/about/#g3w-admin">Componenti</a>
+          <a href="/pr/74/it/news/">Novità</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Supporto</h5>
+        <nav class="footer-links" aria-label="Link supporto">
+          <a href="/pr/74/it/docs/">Documentazione</a>
+          <a href="/pr/74/it/docs/quick-start/">Guida rapida</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Segnala un problema</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Link community">
+          <a href="/pr/74/it/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/it/community/">Community</a>
+          <a href="/pr/74/it/sponsors/">Sponsor</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistema</h5>
+        <nav class="footer-links" aria-label="Link ecosistema">
+          <a href="/pr/74/it/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licenza MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/it/" aria-label="Home G3W-SUITE">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open source WebGIS per QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Link social">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Avviso privacy</h2>
+    <p>Questo è un contenuto esterno ospitato su YouTube. Quando lo riproduci, può memorizzare cookie e trattare i tuoi dati. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Informativa privacy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termini di servizio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accetta e riproduci</button>
+      <button type="button" data-youtube-consent="remember">Accetta e non chiedere più</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

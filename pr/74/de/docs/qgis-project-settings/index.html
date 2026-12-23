@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>QGIS: Projekteinstellungen</title>
+<meta name="description" content="Dieser Abschnitt beschreibt, wie Sie Ihre QGIS Projekte, die als WebGis-Dienst veröffentlicht werden.">
+  <link rel="alternate" href="/pr/74/it/docs/qgis-project-settings/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/qgis-project-settings/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/qgis-project-settings/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/qgis-project-settings/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/qgis-project-settings/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/qgis-project-settings/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/qgis-project-settings/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/qgis-project-settings/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/qgis-project-settings/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/qgis-project-settings/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/qgis-project-settings/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/qgis-project-settings/" hreflang="uk">
+</head>
+<body class="page-docs-qgis-project-settings">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/de/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Offenes Menü">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Hauptverkehrsschifffahrt">
+      <ul class="nav-list">
+        <li><a href="/pr/74/de/about/">Über</a></li>
+        <li><a href="/pr/74/de/docs/" aria-current="page">Dokumentation</a></li>
+        <li><a href="/pr/74/de/sponsors/">Sponsoren</a></li>
+        <li><a href="/pr/74/de/news/">Nachrichten</a></li>
+        <li><a href="/pr/74/de/community/">Gemeinschaft</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">German</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Wählen Sie eine Sprache</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de" checked><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Brotkrumennavigation"><div class="container"><ol><li><a href="/pr/74/de/">Startseite</a></li><li><a href="/pr/74/de/docs/">Dokumentation</a></li><li aria-current="page">QGIS: Projekteinstellungen</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/qgis-project-settings.md">Edit</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="qgis-projekteinstellungen"><span id="qgis-project-settings"></span>QGIS: Projekteinstellungen</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p><em><strong>Dieser Abschnitt beschreibt, wie Sie Ihre QGIS Projekte, die als WebGis-Dienst veröffentlicht werden.</strong></em></p>
+<p>G3W-SUITE Version 3.11 ist kompatibel mit QGIS Projekte, die mit der LTR-Version von QGIS 3.44.</p>
+<p>Dank der Integration mit QGIS Server, alle Symbologie-Aspekte, die mit den singoly Schichten verbunden sind, werden automatisch auf dem WebGis-Dienst reproduziert</p>
+<p>In der QGIS kartographische Projekte können Sie einige Parameter und Optionen festlegen, die Funktionen und Inhalte im abgeleiteten WebGis-Dienst beeinflussen, wie z. B.:</p>
+<ul>
+<li>das <strong>Webgis-Dienst-Identifikationsname</strong></li>
+<li>Die assoziierte <strong>Basis-Metadaten</strong></li>
+<li>das <strong>Fähigkeiten des Dienstes</strong></li>
+<li><strong>Ausschließen von zugehörigen Drucklayouts</strong> vom WebGIS-Dienst</li>
+<li>welche Schichten <strong>abfragbar und durchsuchbar</strong></li>
+<li>Welche Schichten mit den verschiedenen zu belichten <strong>OGC-Dienste (WMTS), WFS, WCS</strong></li>
+<li>das <strong>Felder</strong> (für jeden Vektordaten) werden als exponiert WMS und/oder WFS</li>
+<li>das <strong>Themen (Ansichten)</strong> auf Projektebene festgelegt</li>
+<li>Schicht-/Gruppenmanagement von <strong>Embedded Projekte</strong></li>
+<li>das <strong>Struktur des Abfrageformulars</strong> sichtbar auf dem WebGis-Dienst</li>
+<li>das <strong>Editing Widget</strong>, <strong>Beschränkungen</strong> und <strong>Standardwerte</strong> (auch basierend auf) QGIS Expressions) für jedes Feld von Vektorschichten</li>
+<li>Die assoziierte <strong>Drucklayouts, Atlas inklusive</strong></li>
+</ul>
+<p>Die folgenden Absätze beschreiben, welche QGIS Projekteinstellungen sind relevanter in Bezug auf den veröffentlichten WebGis-Dienst.</p>
+<h2 id="projektimmobilien"><a class="docs-heading-link" href="#projektimmobilien"><span id="project-property"></span>Projektimmobilien</a></h2>
+<ul>
+<li><a href="/pr/74/de/docs/project-properties/">Projekteigenschaften und allgemeine Einstellungen</a></li>
+</ul>
+<h2 id="schichteigenschaften"><a class="docs-heading-link" href="#schichteigenschaften"><span id="layers-properties"></span>Schichteigenschaften</a></h2>
+<ul>
+<li><a href="/pr/74/de/docs/layer-properties/">Schichteigenschaften</a></li>
+</ul>
+<h2 id="drucklayouts"><a class="docs-heading-link" href="#drucklayouts"><span id="print-layouts"></span>Drucklayouts</a></h2>
+<p>Alle Drucklayouts, die mit dem veröffentlichten QGIS Das Projekt wird automatisch mit dem veröffentlichten WebGis-Service verknüpft.</p>
+<p><strong>Drucklayouts können mehr als eine enthalten <code>Map</code> Items und Panoramakarten.</strong></p>
+<p>Sie können auch eine <strong>Custom Title</strong> (definierbar auf der WebGis-Seite) <strong>Positionskennung</strong> bei a <strong>Etikett</strong> Position.</p>
+<p><strong>Atlas und Report werden ebenfalls unterstützt.</strong></p>
+<p>Alle Bilder, die in den Drucklayouts vorhanden sind, müssen in der lokalen <strong><code>project_data</code></strong> Ordner (in jedem Unterverzeichnis) und synchronisiert auf dem Server.</p>
+<p>Siehe auch den dedizierten Absatz <a href="/pr/74/de/docs/manage-qgis-data/#geographical-data-synchronization-on-the-server">Geografische Datensynchronisation auf dem Server</a>.</p>
+<h2 id="performance-optimierung"><a class="docs-heading-link" href="#performance-optimierung"><span id="performances-optimization"></span>Performance-Optimierung</a></h2>
+<h3 id="obligatorische-vorschriften"><a class="docs-heading-link" href="#obligatorische-vorschriften"><span id="mandatory-rules"></span>Obligatorische Vorschriften</a></h3>
+<ul>
+<li>PostGreSQL/PostGis, SQLite/Spatialite und GeoPKG Layer müssen eine <strong>Primärschlüssel</strong></li>
+<li>das Primärschlüsselfeld und alle Felder, die an Such-, Join-, 1:n- oder N:M-Relationen oder der Bearbeitungsfunktion beteiligt sind, müssen <strong>veröffentlicht als WMS</strong></li>
+<li><strong>Verwenden Sie keine Kommas für Aliase</strong> zugeordneten Schichten</li>
+<li>Stileinstellungen, die auf der Ebene der Hilfsdaten definiert sind, werden nicht unterstützt</li>
+</ul>
+<h3 id="tipps"><a class="docs-heading-link" href="#tipps"><span id="tips"></span>Tipps</a></h3>
+<ul>
+<li>bei Verwendung einer regelbasierten/kategorisierten Klassifikation <strong>Erstellen von Indizes für die beteiligten Spalten</strong> in der Regel Ausdruck</li>
+<li>Starten Sie das Projekt mit <strong>Nur wenige Schichten wurden angeschaltet</strong> Standardmäßig</li>
+<li>drei Verschachtelungsstufen in den im TOC definierten Schichtengruppen nicht überschreiten</li>
+</ul>
+
+    </div>
+    <nav class="docs-nav" aria-label="Dokumentationsnavigation">
+      <form class="docs-search" role="search" data-index-url="/pr/74/de/docs/search-index.json"
+        data-searching="Durchsuchen..."
+        data-empty="Keine Ergebnisse gefunden."
+        data-results="Suchergebnisse"
+        data-error="Suchen ist nicht verfügbar. Bitte versuchen Sie es noch einmal.">
+        <label for="docs-search-input" class="sr-only">Dokumentation durchsuchen</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Doku durchsuchen" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/de/news/v3.11/">Fassung 3.11</a><a href="/pr/74/de/news/v3.10/">Fassung 3.10</a><a href="/pr/74/de/news/v3.9/">Fassung 3.9</a><a href="/pr/74/de/news/v3.8/">Fassung 3.8</a><a href="/pr/74/de/news/v3.7/">Fassung 3.7</a><a href="/pr/74/de/news/v3.6/">Fassung 3.6</a><a href="/pr/74/de/news/v3.5/">Fassung 3.5</a><a href="/pr/74/de/news/v3.4/">Fassung 3.4</a><a href="/pr/74/de/news/v3.3/">Fassung 3.3</a><a href="/pr/74/de/news/v3.2/">Fassung 3.2</a><a href="/pr/74/de/news/v3.1/">Fassung 3.1</a><a href="/pr/74/de/news/v3.0/">Fassung 3.0</a></details>
+      <section><details><summary><h2>Angefangen haben</h2></summary><a href="/pr/74/de/docs/">G3W-SUITE 3.11 Handbuch</a><a href="/pr/74/de/docs/quick-start/">Schnellstart</a><a href="/pr/74/de/docs/demo/">Demontage</a><a href="/pr/74/de/docs/publish-a-webgis-service/">Veröffentlichen eines WebGIS-Dienstes</a><a href="/pr/74/de/docs/try-layer-tools-in-the-demo/">Testen Sie Layer Tools in der Demo</a><a href="/pr/74/de/docs/try-online-editing/">Versuchen Sie Online-Editing</a><a href="/pr/74/de/docs/components-of-g3w-suite/">Komponenten von G3W-SUITE</a><a href="/pr/74/de/docs/versions-and-compatibility/">Versionen und Kompatibilität</a></details></section><section><details><summary><h2>Installation und Wartung</h2></summary><a href="/pr/74/de/docs/docker-installation/">Dockerinstallation</a><a href="/pr/74/de/docs/manual-installation/">Manuelle Installation</a><a href="/pr/74/de/docs/docker-environment-variables/">Variablen für die Docker-Umgebung</a><a href="/pr/74/de/docs/settings/">Einstellungen</a><a href="/pr/74/de/docs/social-login/">Social Login</a><a href="/pr/74/de/docs/double-factor-authentication-2fa/">Doppelfaktor-Authentifizierung (2FA)</a></details></section><section><details open><summary><h2>Bereiten und veröffentlichen Sie ein WebGIS</h2></summary><a href="/pr/74/de/docs/manage-qgis-data/">Verwalten QGIS Daten</a><a href="/pr/74/de/docs/qgis-project-settings/" aria-current="page">QGIS: Projekteinstellungen</a><a href="/pr/74/de/docs/project-properties/">Projekteigenschaften</a><a href="/pr/74/de/docs/layer-properties/">Schichteigenschaften</a><a href="/pr/74/de/docs/webgis-roles-and-organization/">WebGIS Rollen und Organisation</a><a href="/pr/74/de/docs/access-policy-examples/">Beispiele für Zugriffsrichtlinien</a><a href="/pr/74/de/docs/administration-panel/">Verwaltungsgremium</a><a href="/pr/74/de/docs/users-and-macro-groups/">Benutzer und Makrogruppen</a><a href="/pr/74/de/docs/cartographic-groups/">Kartographische Gruppen</a><a href="/pr/74/de/docs/manage-cartographic-groups/">Verwalten von kartografischen Gruppen</a><a href="/pr/74/de/docs/publish-and-update-webgis-services/">Veröffentlichen und Aktualisieren von WebGIS-Diensten</a><a href="/pr/74/de/docs/g3w-suite-base-layers/">G3W-SUITE Basisschichten</a><a href="/pr/74/de/docs/group-base-layers-and-languages/">Gruppenbasisschichten und Sprachen</a><a href="/pr/74/de/docs/layer-tools/">Schichtwerkzeuge</a><a href="/pr/74/de/docs/layer-visibility-and-constraints/">Sichtbarkeit und Einschränkungen der Schichten</a><a href="/pr/74/de/docs/search-widgets/">Such-Widgets</a><a href="/pr/74/de/docs/configure-charts/">Diagramme konfigurieren</a></details></section><section><details><summary><h2>Verwenden und Anpassen des WebGIS</h2></summary><a href="/pr/74/de/docs/access-portal/">Zugangsportal</a><a href="/pr/74/de/docs/map-client/">Kartenclient</a><a href="/pr/74/de/docs/map-navigation-and-queries/">Kartennavigation und Abfragen</a><a href="/pr/74/de/docs/map-queries-and-results/">Kartenabfragen und -ergebnisse</a><a href="/pr/74/de/docs/layers-and-attribute-table/">Kartenebenen und Attributtabelle</a><a href="/pr/74/de/docs/map-tools/">Kartenwerkzeuge</a><a href="/pr/74/de/docs/bottom-panel-and-time-series/">Unteres Panel und Zeitreihe</a><a href="/pr/74/de/docs/online-editing/">Online-Bearbeitung</a><a href="/pr/74/de/docs/prepare-a-project-for-editing/">Bereiten Sie ein Projekt zum Bearbeiten vor</a><a href="/pr/74/de/docs/editing-permissions/">Bearbeitung von Berechtigungen</a><a href="/pr/74/de/docs/editing-tools/">Bearbeitungswerkzeuge</a><a href="/pr/74/de/docs/editing-related-records/">Bearbeiten von verwandten Aufzeichnungen</a><a href="/pr/74/de/docs/editing-constraints/">Bearbeiten von Einschränkungen</a><a href="/pr/74/de/docs/geocoding/">Geocodierung</a><a href="/pr/74/de/docs/branding/">Branding</a></details></section><section><details><summary><h2>Integrieren und beitragen</h2></summary><a href="/pr/74/de/docs/editing-via-iframe/">Editing über IFRAME</a><a href="/pr/74/de/docs/elasticsearch-integration/">Integration von Elasticsearch</a><a href="/pr/74/de/docs/translate-g3w-suite/">Übersetzen G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Brauchen Sie Hilfe?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Gemeinschaftsforum</h3>
+          <p>Stellen Sie Fragen, melden Sie Probleme und verbinden Sie sich mit anderen Benutzern und Entwicklern, es ist kostenlos.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Geht zum Forum</a>
+        </div>
+        <div class="contact-info">
+          <h3>Professionelle Unterstützung</h3>
+          <p>Installation, Schulung und kundenspezifische Entwicklung. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>Hauptsponsor des Projekts.</p>
+          <a href="mailto:info@gis3w.it?subject=Unterstützung G3W-SUITE" class="btn btn--outline btn--sm mt-2">Schreibe info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projekt</h5>
+        <nav class="footer-links" aria-label="Projektverbindungen">
+          <a href="/pr/74/de/about/#open-source-ecosystem">Merkmale</a>
+          <a href="/pr/74/de/about/#g3w-admin">Komponenten</a>
+          <a href="/pr/74/de/news/">Nachrichten</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Unterstützung</h5>
+        <nav class="footer-links" aria-label="Stützlinks">
+          <a href="/pr/74/de/docs/">Dokumentation</a>
+          <a href="/pr/74/de/docs/quick-start/">Schnellstart</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Melden Sie ein Problem</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Gemeinschaftsverbindungen">
+          <a href="/pr/74/de/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/de/community/">Community</a>
+          <a href="/pr/74/de/sponsors/">Sponsoren</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ökosystem</h5>
+        <nav class="footer-links" aria-label="Verbindungen zwischen Ökosystemen">
+          <a href="/pr/74/de/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Lizenz</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/de/" aria-label="G3W-SUITE Haus">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open Source WebGIS für QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Soziale Links">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Datenschutzerklärung</h2>
+    <p>Dies sind externe Inhalte, die auf YouTube gehostet werden. Wenn Sie sie abspielen, kann sie Cookies speichern und Ihre Daten verarbeiten. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzpolitik</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Bedingungen für die Zustellung</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akzeptieren und spielen</button>
+      <button type="button" data-youtube-consent="remember">Akzeptieren und nicht noch einmal fragen</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

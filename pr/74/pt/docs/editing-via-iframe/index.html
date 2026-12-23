@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Edição via IFRAME</title>
+<meta name="description" content="Utilização ** edição online** quando G3W-SUITE está incorporado em uma &lt;iframe&gt; hospedado por um aplicativo pai externo.">
+  <link rel="alternate" href="/pr/74/it/docs/editing-via-iframe/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/editing-via-iframe/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/editing-via-iframe/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/editing-via-iframe/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/editing-via-iframe/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/editing-via-iframe/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/editing-via-iframe/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/editing-via-iframe/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/editing-via-iframe/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/editing-via-iframe/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/editing-via-iframe/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/editing-via-iframe/" hreflang="uk">
+</head>
+<body class="page-docs-editing-via-iframe">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/pt/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir o menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+      <ul class="nav-list">
+        <li><a href="/pr/74/pt/about/">Sobre</a></li>
+        <li><a href="/pr/74/pt/docs/" aria-current="page">Documentação</a></li>
+        <li><a href="/pr/74/pt/sponsors/">Patrocinadores</a></li>
+        <li><a href="/pr/74/pt/news/">Notícias</a></li>
+        <li><a href="/pr/74/pt/community/">Comunidade</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Portuguese</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Escolha um idioma</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt" checked><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Percurso de navegação"><div class="container"><ol><li><a href="/pr/74/pt/">Início</a></li><li><a href="/pr/74/pt/docs/">Documentação</a></li><li aria-current="page">Edição via IFRAME</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/editing-via-iframe.md">Editar</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="edição-via-iframe"><span id="editing-via-iframe"></span>Edição via IFRAME</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="visão-geral"><a class="docs-heading-link" href="#visão-geral"><span id="overview"></span>Visão geral</a></h2>
+<p>Utilização <strong>edição online</strong> quando G3W-SUITE está incorporado em uma <code>&lt;iframe&gt;</code> hospedado por um aplicativo pai externo.</p>
+<p>Neste cenário de integração, a aplicação pai e o incorporado G3W-SUITE cliente comunicar através do navegador <code>postMessage</code> API, trocando mensagens JSON estruturadas. Este canal permite que o aplicativo pai conduza programáticamente as operações de edição padrão expostas por G3W-SUITE — <strong>adicionar</strong>, <strong>atualizar</strong>, <strong>apagar</strong>, e <strong>desenhar</strong> — sobre as camadas publicadas no QGIS projeto, e para receber de volta os resultados (sucesso, erros, ou o GeoJSON das características afetadas).</p>
+<p>As seguintes seções cobrem o formato da mensagem, aperto de mão inicial e cargas úteis para cada operação de edição suportada.</p>
+<p>Antes de enviar solicitações de edição, aguarde o iframe enviar um <code>app:ready</code> mensagem. Inclui as camadas do projecto, e a aplicação pai pode então enviar pedidos de edição usando <code>postMessage</code>.</p>
+<h3 id="aperto-de-mão-inicial-pós-mensagem"><a class="docs-heading-link" href="#aperto-de-mão-inicial-pós-mensagem"><span id="initial-handshake-postmessage"></span>Aperto de mão inicial (pós-Mensagem)</a></h3>
+<p>Este exemplo espera pela mensagem pronta do iframe, e então inicia a ferramenta de desenho. Ele não valida a origem da mensagem e usa <code>&quot;*&quot;</code> como <code>targetOrigin</code>.</p>
+<pre><code class="language-javascript">const iframe = document.querySelector(&#39;iframe&#39;);
+
+window.addEventListener(&#39;message&#39;, (event) =&gt; {
+  if (event.data?.action !== &#39;app:ready&#39;) return;
+
+  const layers = event.data.response?.data?.layers ?? [];
+  console.log(layers);
+
+  iframe.contentWindow.postMessage({
+    id: &#39;draw-request-1&#39;,
+    action: &#39;editing:json&#39;,
+    data: {
+      qgs_layer_id: &#39;QGIS_LAYER_ID&#39;,
+      method: &#39;draw&#39;
+    }
+  }, &#39;*&#39;);
+});
+</code></pre>
+<blockquote>
+<p><strong>Aviso:</strong> usando <code>&quot;*&quot;</code> aceita/envia mensagens independentemente da origem. Use isto apenas em ambientes controlados. Na produção, valide a origem do remetente e restrinja <code>targetOrigin</code> explicitamente.</p>
+</blockquote>
+<hr>
+<h2 id="formato-da-mensagem"><a class="docs-heading-link" href="#formato-da-mensagem"><span id="message-format"></span>Formato da Mensagem</a></h2>
+<h3 id="aplicação--iframe-pedido"><a class="docs-heading-link" href="#aplicação--iframe-pedido"><span id="application--iframe-request"></span>Aplicação → Iframe (Pedido)</a></h3>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;...&quot;,              // unique string identifying the request
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;...&quot;,  // QGIS layer ID
+    &quot;method&quot;: &quot;...&quot;,         // method to execute: &quot;add&quot; | &quot;delete&quot; | &quot;update&quot; | &quot;draw&quot;
+    &quot;geojson&quot;: {}            // GeoJSON object of the target feature
+  }
+}
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Designação das mercadorias</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>id</code></td>
+<td>Uma string única que identifica o pedido</td>
+</tr>
+<tr>
+<td><code>action</code></td>
+<td>Sempre <code>&quot;editing:json&quot;</code> — identifica esta mensagem como uma mensagem de edição</td>
+</tr>
+<tr>
+<td><code>data.qgs_layer_id</code></td>
+<td>A QGIS ID da camada</td>
+</tr>
+<tr>
+<td><code>data.method</code></td>
+<td>O método/action a executar (ver abaixo)</td>
+</tr>
+<tr>
+<td><code>data.geojson</code></td>
+<td>GeoJSON objeto da característica para agir sobre; exigido para <code>add</code>, <code>update</code> e <code>delete</code>, opcional quando se inicia um novo <code>draw</code></td>
+</tr>
+</tbody></table>
+<p><strong>Métodos disponíveis:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Método</th>
+<th>Designação das mercadorias</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>add</code></td>
+<td>Adicionar uma nova funcionalidade</td>
+</tr>
+<tr>
+<td><code>delete</code></td>
+<td>Apagar uma funcionalidade existente da base de dados</td>
+</tr>
+<tr>
+<td><code>update</code></td>
+<td>Atualizar uma funcionalidade existente</td>
+</tr>
+<tr>
+<td><code>draw</code></td>
+<td>Desenhar uma nova funcionalidade ou modificar a geometria de uma existente</td>
+</tr>
+<tr>
+<td><code>save</code></td>
+<td>Parar a interação de desenho/modificação ativa e retornar seu GeoJSON atual; ele não commit o recurso</td>
+</tr>
+</tbody></table>
+<hr>
+<h3 id="iframe--aplicação-resposta"><a class="docs-heading-link" href="#iframe--aplicação-resposta"><span id="iframe--application-response"></span>Iframe → Aplicação (Resposta)</a></h3>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;...&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;response&quot;: {
+    &quot;result&quot;: true,      // boolean: true on success, false on failure
+    &quot;data&quot;: {
+      &quot;method&quot;: &quot;...&quot;,   // executed method name
+      &quot;geojson&quot;: {}      // GeoJSON of the affected feature
+    }
+  }
+}
+</code></pre>
+<p>A resposta <code>id</code> corresponde à solicitação. Ao desenhar ou modificar os acabamentos, o iframe também envia uma <code>editing:json</code> mensagem contendo o GeoJSON resultante; esse evento não inclui uma solicitação <code>id</code>.</p>
+<hr>
+<p>Veja <a href="#message-examples"> Exemplos de mensagens</a> Para pedidos e respostas completos.</p>
+<h2 id="exemplos-de-mensagens"><a class="docs-heading-link" href="#exemplos-de-mensagens"><span id="message-examples"></span>Exemplos de mensagens</a></h2>
+<h3 id="desenhar--modificar-uma-característica-ativar-o-desenho-do-mapa"><a class="docs-heading-link" href="#desenhar--modificar-uma-característica-ativar-o-desenho-do-mapa"><span id="draw--modify-a-feature-activate-map-drawing"></span>Desenhar / Modificar uma Característica (Ativar o Desenho do Mapa)</a></h3>
+<p>Activa a ferramenta de desenho no mapa para uma camada geométrica.</p>
+<p><strong>Pedido:</strong></p>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;1784642571309&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;buildings_2f43dc1d_6725_42d2_a09b_dd446220104a&quot;,
+    &quot;method&quot;: &quot;draw&quot;
+  }
+}
+</code></pre>
+<p>Ao modificar uma funcionalidade existente, inclua o seu GeoJSON (com o seu ID de funcionalidade) na requisição. Omit <code>geojson</code> Ao desenhar uma nova funcionalidade. Uma vez que o desenho termina, o iframe envia o aplicativo pai do recurso GeoJSON — sem atributos, que o aplicativo pode adicionar antes de chamar <code>add</code> para salvá-lo na base de dados.</p>
+<p><strong>Exemplo de resposta (Polygon):</strong></p>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;response&quot;: {
+    &quot;result&quot;: true,
+    &quot;data&quot;: {
+      &quot;method&quot;: &quot;draw&quot;,
+      &quot;geojson&quot;: {
+        &quot;type&quot;: &quot;Feature&quot;,
+        &quot;geometry&quot;: {
+          &quot;type&quot;: &quot;MultiPolygon&quot;,
+          &quot;coordinates&quot;: [
+            [
+              [
+                [1252200.7608101263, 5433648.920573661],
+                [1252036.0663704963, 5433472.356264507],
+                [1252331.329374878,  5433291.340754284],
+                [1252460.4142059393, 5433509.449606767],
+                [1252200.7608101263, 5433648.920573661]
+              ]
+            ]
+          ]
+        },
+        &quot;properties&quot;: null,
+        &quot;id&quot;: &quot;_new_1784646052597&quot;
+      }
+    }
+  }
+}
+</code></pre>
+<blockquote>
+<p><strong>Nota:</strong> Preste atenção ao <code>&quot;id&quot;: &quot;_new_1784646052597&quot;</code> valor — em especial o <code>_new_</code> prefixo, que é necessário para gerar um novo ID quando os IDs de recursos armazenados no banco de dados são auto-incrementados.</p>
+</blockquote>
+<hr>
+<h3 id="adicionar-uma-característica-a-uma-camada"><a class="docs-heading-link" href="#adicionar-uma-característica-a-uma-camada"><span id="add-a-feature-to-a-layer"></span>Adicionar uma Característica a uma Camada</a></h3>
+<p><strong>Pedido:</strong></p>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;1784642571309&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;buildings_2f43dc1d_6725_42d2_a09b_dd446220104a&quot;,
+    &quot;method&quot;: &quot;add&quot;,
+    &quot;geojson&quot;: {
+      &quot;type&quot;: &quot;Feature&quot;,
+      &quot;geometry&quot;: {
+        &quot;type&quot;: &quot;MultiPolygon&quot;,
+        &quot;coordinates&quot;: [
+          [
+            [
+              [1252200.7608101263, 5433648.920573661],
+              [1252036.0663704963, 5433472.356264507],
+              [1252331.329374878,  5433291.340754284],
+              [1252460.4142059393, 5433509.449606767],
+              [1252200.7608101263, 5433648.920573661]
+            ]
+          ]
+        ]
+      },
+      &quot;properties&quot;: null,
+      &quot;id&quot;: &quot;_new_1784646052598&quot;
+    }
+  }
+}
+</code></pre>
+<p><strong>Resposta de sucesso:</strong></p>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;1784647113405&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;response&quot;: {
+    &quot;result&quot;: true,
+    &quot;data&quot;: {
+      &quot;method&quot;: &quot;add&quot;,
+      &quot;fid&quot;: &quot;70&quot;,
+      &quot;geojson&quot;: {}  // GeoJSON of the newly created and saved feature
+    }
+  }
+}
+</code></pre>
+<p><strong>Resposta de erro:</strong></p>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;1784647182919&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;response&quot;: {
+    &quot;result&quot;: false,
+    &quot;data&quot;: {
+      &quot;buildings&quot;: {
+        &quot;add&quot;: {
+          &quot;id&quot;: &quot;_new_1784647180034&quot;,
+          &quot;fields&quot;: {
+            &quot;year&quot;: [&quot;Field value must be NOT NULL&quot;],
+            &quot;high&quot;:  [&quot;Field value must be NOT NULL&quot;],
+            &quot;type&quot;:  [&quot;Field value must be NOT NULL&quot;]
+          }
+        }
+      }
+    }
+  }
+}
+</code></pre>
+<hr>
+<h3 id="atualizar-uma-característica"><a class="docs-heading-link" href="#atualizar-uma-característica"><span id="update-a-feature"></span>Atualizar uma Característica</a></h3>
+<p><strong>Pedido:</strong></p>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;1784642571309&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;buildings_2f43dc1d_6725_42d2_a09b_dd446220104a&quot;,
+    &quot;method&quot;: &quot;update&quot;,
+    &quot;geojson&quot;: {}  // GeoJSON of the feature to update (attributes and/or geometry)
+  }
+}
+</code></pre>
+<hr>
+<h3 id="apagar-uma-característica"><a class="docs-heading-link" href="#apagar-uma-característica"><span id="delete-a-feature"></span>Apagar uma Característica</a></h3>
+<p><strong>Pedido:</strong></p>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;1784642571309&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;buildings_2f43dc1d_6725_42d2_a09b_dd446220104a&quot;,
+    &quot;method&quot;: &quot;delete&quot;,
+    &quot;geojson&quot;: {
+      &quot;id&quot;: &quot;...&quot;  // ID of the feature to delete
+    }
+  }
+}
+</code></pre>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navegação de documentação">
+      <form class="docs-search" role="search" data-index-url="/pr/74/pt/docs/search-index.json"
+        data-searching="A procurar..."
+        data-empty="Não foram encontrados resultados."
+        data-results="Resultados da pesquisa"
+        data-error="A pesquisa está indisponível. Por favor tente novamente.">
+        <label for="docs-search-input" class="sr-only">Pesquisar na documentação</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Pesquisar na documentação" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/pt/news/v3.11/">Versão 3.11</a><a href="/pr/74/pt/news/v3.10/">Versão 3.10</a><a href="/pr/74/pt/news/v3.9/">Versão 3.9</a><a href="/pr/74/pt/news/v3.8/">Versão 3.8</a><a href="/pr/74/pt/news/v3.7/">Versão 3.7</a><a href="/pr/74/pt/news/v3.6/">Versão 3.6</a><a href="/pr/74/pt/news/v3.5/">Versão 3.5</a><a href="/pr/74/pt/news/v3.4/">Versão 3.4</a><a href="/pr/74/pt/news/v3.3/">Versão 3.3</a><a href="/pr/74/pt/news/v3.2/">Versão 3.2</a><a href="/pr/74/pt/news/v3.1/">Versão 3.1</a><a href="/pr/74/pt/news/v3.0/">Versão 3.0</a></details>
+      <section><details><summary><h2>Começar</h2></summary><a href="/pr/74/pt/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/74/pt/docs/quick-start/">Início rápido</a><a href="/pr/74/pt/docs/demo/">Demonstração</a><a href="/pr/74/pt/docs/publish-a-webgis-service/">Publicar um serviço WebGIS</a><a href="/pr/74/pt/docs/try-layer-tools-in-the-demo/">Tente ferramentas de camada na demonstração</a><a href="/pr/74/pt/docs/try-online-editing/">Tentar edição online</a><a href="/pr/74/pt/docs/components-of-g3w-suite/">Componentes de G3W-SUITE</a><a href="/pr/74/pt/docs/versions-and-compatibility/">Versões e compatibilidade</a></details></section><section><details><summary><h2>Instalar e manter</h2></summary><a href="/pr/74/pt/docs/docker-installation/">Instalação do &#39;Acoplamento&#39;</a><a href="/pr/74/pt/docs/manual-installation/">Instalação manual</a><a href="/pr/74/pt/docs/docker-environment-variables/">Variáveis do ambiente de acoplagem</a><a href="/pr/74/pt/docs/settings/">Configurações</a><a href="/pr/74/pt/docs/social-login/">Inclusão social</a><a href="/pr/74/pt/docs/double-factor-authentication-2fa/">Autenticação de Fator Duplo (2FA)</a></details></section><section><details><summary><h2>Prepare e publique um WebGIS</h2></summary><a href="/pr/74/pt/docs/manage-qgis-data/">Gerenciar QGIS dados</a><a href="/pr/74/pt/docs/qgis-project-settings/">QGIS: configurações do projeto</a><a href="/pr/74/pt/docs/project-properties/">Propriedades do projeto</a><a href="/pr/74/pt/docs/layer-properties/">Propriedades da camada</a><a href="/pr/74/pt/docs/webgis-roles-and-organization/">Funções e organização WebGIS</a><a href="/pr/74/pt/docs/access-policy-examples/">Exemplos de políticas de acesso</a><a href="/pr/74/pt/docs/administration-panel/">Painel de administração</a><a href="/pr/74/pt/docs/users-and-macro-groups/">Utilizadores e macrogrupos</a><a href="/pr/74/pt/docs/cartographic-groups/">Grupos cartográficos</a><a href="/pr/74/pt/docs/manage-cartographic-groups/">Gerenciar grupos cartográficos</a><a href="/pr/74/pt/docs/publish-and-update-webgis-services/">Publicar e atualizar serviços WebGIS</a><a href="/pr/74/pt/docs/g3w-suite-base-layers/">G3W-SUITE camadas de base</a><a href="/pr/74/pt/docs/group-base-layers-and-languages/">Grupo de camadas de base e línguas</a><a href="/pr/74/pt/docs/layer-tools/">Ferramentas de camadas</a><a href="/pr/74/pt/docs/layer-visibility-and-constraints/">Visibilidade e restrições da camada</a><a href="/pr/74/pt/docs/search-widgets/">Procurar widgets</a><a href="/pr/74/pt/docs/configure-charts/">Configurar gráficos</a></details></section><section><details><summary><h2>Usar e personalizar o WebGIS</h2></summary><a href="/pr/74/pt/docs/access-portal/">Portal de acesso</a><a href="/pr/74/pt/docs/map-client/">Cliente de mapas</a><a href="/pr/74/pt/docs/map-navigation-and-queries/">Navegação e consultas do mapa</a><a href="/pr/74/pt/docs/map-queries-and-results/">Mapa de consultas e resultados</a><a href="/pr/74/pt/docs/layers-and-attribute-table/">Camadas e tabela de atributos</a><a href="/pr/74/pt/docs/map-tools/">Ferramentas de mapas</a><a href="/pr/74/pt/docs/bottom-panel-and-time-series/">Painel inferior e séries temporais</a><a href="/pr/74/pt/docs/online-editing/">Edição online</a><a href="/pr/74/pt/docs/prepare-a-project-for-editing/">Preparar um projeto para edição</a><a href="/pr/74/pt/docs/editing-permissions/">Editar permissões</a><a href="/pr/74/pt/docs/editing-tools/">Ferramentas de edição</a><a href="/pr/74/pt/docs/editing-related-records/">Edição de registos relacionados</a><a href="/pr/74/pt/docs/editing-constraints/">Editando restrições</a><a href="/pr/74/pt/docs/geocoding/">Geocodificação</a><a href="/pr/74/pt/docs/branding/">Marcação</a></details></section><section><details open><summary><h2>Integrar e contribuir</h2></summary><a href="/pr/74/pt/docs/editing-via-iframe/" aria-current="page">Edição via IFRAME</a><a href="/pr/74/pt/docs/elasticsearch-integration/">Integração da pesquisa elástica</a><a href="/pr/74/pt/docs/translate-g3w-suite/">Traduzir G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Precisas de ajuda?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Fórum comunitário</h3>
+          <p>Faça perguntas, relate problemas e se conecte com outros usuários e desenvolvedores, é gratuito.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Ir para o fórum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Apoio profissional</h3>
+          <p>Instalação, treinamento e desenvolvimento personalizado. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, principal patrocinador do projeto.</p>
+          <a href="mailto:info@gis3w.it?subject=Suporte G3W-SUITE" class="btn btn--outline btn--sm mt-2">Escrever para info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projeto</h5>
+        <nav class="footer-links" aria-label="Links do projeto">
+          <a href="/pr/74/pt/about/#open-source-ecosystem">Características</a>
+          <a href="/pr/74/pt/about/#g3w-admin">Componentes</a>
+          <a href="/pr/74/pt/news/">Notícias</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Suporte</h5>
+        <nav class="footer-links" aria-label="Ligações de suporte">
+          <a href="/pr/74/pt/docs/">Documentação</a>
+          <a href="/pr/74/pt/docs/quick-start/">Início rápido</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Relatar uma questão</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Relações comunitárias">
+          <a href="/pr/74/pt/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/pt/community/">Community</a>
+          <a href="/pr/74/pt/sponsors/">Patrocinadores</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistema</h5>
+        <nav class="footer-links" aria-label="Ligações com os ecossistemas">
+          <a href="/pr/74/pt/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licença MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/pt/" aria-label="G3W-SUITE casa">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS de código aberto para QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Ligações sociais">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Aviso de privacidade</h2>
+    <p>Este é um conteúdo externo hospedado no YouTube. Quando você o reproduz, ele pode armazenar cookies e processar seus dados. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidade</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Condições de serviço</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Aceitar e jogar</button>
+      <button type="button" data-youtube-consent="remember">Aceita e não perguntes outra vez.</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

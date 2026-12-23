@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Layers and attribute table</title>
+<meta name="description" content="This session shows the layers prepared on QGIS projects with the same organization the groups and subgroups.">
+  <link rel="alternate" href="/pr/74/it/docs/layers-and-attribute-table/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/layers-and-attribute-table/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/layers-and-attribute-table/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/layers-and-attribute-table/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/layers-and-attribute-table/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/layers-and-attribute-table/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/layers-and-attribute-table/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/layers-and-attribute-table/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/layers-and-attribute-table/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/layers-and-attribute-table/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/layers-and-attribute-table/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/layers-and-attribute-table/" hreflang="uk">
+</head>
+<body class="page-docs-layers-and-attribute-table">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/en/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="/pr/74/en/about/">About</a></li>
+        <li><a href="/pr/74/en/docs/" aria-current="page">Documentation</a></li>
+        <li><a href="/pr/74/en/sponsors/">Sponsors</a></li>
+        <li><a href="/pr/74/en/news/">News</a></li>
+        <li><a href="/pr/74/en/community/">Community</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">English</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Choose a language</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en" checked><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Breadcrumb"><div class="container"><ol><li><a href="/pr/74/en/">Home</a></li><li><a href="/pr/74/en/docs/">Documentation</a></li><li aria-current="page">Layers and attribute table</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/layers-and-attribute-table.md">Edit</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="layers-and-attribute-table">Layers and attribute table</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="toc-session"><a class="docs-heading-link" href="#toc-session">TOC session</a></h2>
+<p>The midle part of the left bar contains the following items:</p>
+<p><strong>This session shows the layers prepared on QGIS projects with the same organization the groups and subgroups.</strong></p>
+<p>If the <strong><code>Show features count</code></strong> function is activated in the project, the layer will show the number of total features and based on the subdivision linked to the symbology.</p>
+<p>In case of multi-style associated with the layer, the number of geometries reported will vary following the passage from one style to another.</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-features-count.avif" alt="Screenshot: G3wclient Features Count" loading="lazy"></p>
+<p>In the list of layers, right click on the name of the single layer shows the following items:</p>
+<ul>
+<li><strong>Name and geometry type</strong> of the layer</li>
+<li><strong>Metadata:</strong> descriptive information inherited from what has been defined, at QGIS project level, in the &#39;Abstract&#39; form of the &#39;QGIS Server&#39; session of the &#39;Layer Properties&#39;</li>
+<li><strong>Edit layer:</strong> menu available following activation and based on user permissions</li>
+<li><strong>Legend:</strong> to view the legend tab</li>
+<li><strong>Zoom to layer:</strong> to zoom in on the extension of the layer</li>
+<li><strong>Open attribute table:</strong> to consult the associated attribute table</li>
+<li><strong>Styles:</strong> to choose the style to be applied to the layer, in the case of multi-style layers</li>
+<li><strong>Opacity:</strong> management of the level of transparency/opacity</li>
+<li><strong>Filters:</strong> management, based on the logged in user, of the filters associated with the layer</li>
+<li><strong>Export:</strong> download of the layer in different formats, based on what is defined in the Administration session</li>
+<li><strong>Layer settings:</strong> link to the layer administration section (available only if logged in as an administrator user)</li>
+</ul>
+<p><img src="/pr/74/img/manual-english-g3wclient-layer-function.avif" alt="Screenshot: G3wclient Layer Function" loading="lazy"></p>
+<p>Double clicking on the layer or Layer Group zooms to the extent of the layer or Group content.</p>
+<p>Hide layers with no records from the TOC automatically.</p>
+<p>Useful when using filters on layers or geographic views. </p>
+<h3 id="attribute-table"><a class="docs-heading-link" href="#attribute-table">Attribute table</a></h3>
+<p>The attribute table (resizable) is equipped with <strong>paging function, highlight function and zooming</strong> to the associated features.</p>
+<p>In the case of links to <strong>multimedia content</strong>, the previews of the images and/or the <strong>Open</strong> button will be displayed for consultation of different types of content.</p>
+<p>To the left of each record in the table there are two/three tools:</p>
+<ul>
+<li>checkbox to select the records/feature</li>
+<li>the ‘Form view‘ icon to open the feature attributes form</li>
+<li>in the case of a layer editable by the user, an editing icon to allow direct modification of the feature</li>
+<li>the ‘Show relations’ icon to open the list of 1:N relations (if present) of thath parent record</li>
+</ul>
+<p><img src="/pr/74/img/manual-english-g3wclient-table-view.avif" alt="Screenshot: G3wclient Table View" loading="lazy"></p>
+<p>A <strong>generic filter</strong>, positioned at the top right, is applied generically to the contents of all the fields, and it will allow you to filter the list of displayed records. </p>
+<p><strong>Filters based on the contents of the individual fields</strong> are available at the top of each column.</p>
+<p>The <strong>Update results when map moves</strong> icon <img src="/pr/74/img/manual-english-g3wclient-mapfilter-table.avif" alt="Screenshot: G3wclient Mapfilter Table" loading="lazy">, located in the bottom left corner, allows you to filter the records of the table according to the features visible in the map.</p>
+<p>It is possible to <strong>select the features of the individual layers and apply filters</strong> that will affect:</p>
+<ul>
+<li>on the map content</li>
+<li>on the attribute table content</li>
+<li>on the contents of the plots</li>
+<li>on print contents</li>
+<li>on the editable geometries</li>
+</ul>
+<p>The selection of features can be made:</p>
+<ul>
+<li>at the attribute table level (through the checkboxes on the left of each records)</li>
+<li>on the results of a query (add / remove from current selection)</li>
+<li>on the results of a query (add / remove from current selection)</li>
+</ul>
+<p>At the same time, additional icons appear:</p>
+<ul>
+<li>on the layer attribute table, in the bottom left corner</li>
+<li>to the right of the layer on the TOC</li>
+<li>at the level of the relevant plots</li>
+</ul>
+<p>The icons, palced in the left buttom corner of the attribute, table allow you to:</p>
+<ul>
+<li><img src="/pr/74/img/manual-english-g3wclient-selection-table-clear.avif" alt="Screenshot: G3wclient Selection Table Clear" loading="lazy"> Clear selection</li>
+<li><img src="/pr/74/img/manual-english-g3wclient-selection-table-invert.avif" alt="Screenshot: G3wclient Selection Table Invert" loading="lazy"> Invert selection</li>
+<li><img src="/pr/74/img/manual-english-g3wclient-selection-table-filter.avif" alt="Screenshot: G3wclient Selection Table Filter" loading="lazy"> Add/Remove filter</li>
+</ul>
+<p>The icons to the right of the layer on the TOC allow you to:</p>
+<ul>
+<li>Clear selection</li>
+<li>Enable/Disable  filter</li>
+</ul>
+<p><img src="/pr/74/img/manual-english-g3wclient-selection-icon-toc.avif" alt="Icon: G3wclient Selection Toc" loading="lazy"></p>
+<p>When one or more features are selected, they appear highlighted in red on the map.
+Activation of the filter is reflected:</p>
+<ul>
+<li>on the map content</li>
+<li>on the attribute table content</li>
+<li>on the data displayed by plots</li>
+<li>on the print contents</li>
+</ul>
+<p> <img src="/pr/74/img/manual-english-g3wclient-table-select.avif" alt="Screenshot: G3wclient Table Select" loading="lazy"></p>
+<h4 id="filter-users-based"><a class="docs-heading-link" href="#filter-users-based">Filter users based</a></h4>
+<p><strong>On the client you can select (highlight) and filter a subset of vector layer geometries.</strong></p>
+<p>It is possible to activate a filter on a layer starting from:</p>
+<ul>
+<li>query results</li>
+<li>search results</li>
+<li>attribute table management</li>
+</ul>
+<p>To be filtered, the geometries object of the filter must first be selected.</p>
+<p>Following activation of the filter, a logged in user (not AnonymosUser) will be able to save this filter to be recalled in subsequent work sessions.</p>
+<p>Saving the filter occurs via the dedicated icon present at layer level in the legend and in the results form.</p>
+<p><img src="/pr/74/img/manual-english-filter-save.avif" alt="Screenshot: Filter Save" loading="lazy"></p>
+<p>The saved filters can be recovered via the dedicated menu that can be viewed by right-clicking on the name of the layer</p>
+<p><img src="/pr/74/img/manual-english-filter-load.avif" alt="Screenshot: Filter Load" loading="lazy"></p>
+<p>The presence of an active filter on the layer is highlighted by the red icon next to the layer name.</p>
+<p>To deactivate an active filter, simply click on the icon itself.</p>
+<p><img src="/pr/74/img/manual-english-filter-loaded.avif" alt="Screenshot: Filter Loaded" loading="lazy"></p>
+<p>We remind you that activating a filter affects:</p>
+<ul>
+<li>geometries visible on the map</li>
+<li>records visible on attribute table</li>
+<li>editable geometries</li>
+<li>features underlying the graphs</li>
+<li>print contenent</li>
+</ul>
+
+    </div>
+    <nav class="docs-nav" aria-label="Documentation navigation">
+      <form class="docs-search" role="search" data-index-url="/pr/74/en/docs/search-index.json"
+        data-searching="Searching..."
+        data-empty="No results found."
+        data-results="Search results"
+        data-error="Search is unavailable. Please try again.">
+        <label for="docs-search-input" class="sr-only">Search documentation</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Search docs" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/en/news/v3.11/">Version 3.11</a><a href="/pr/74/en/news/v3.10/">Version 3.10</a><a href="/pr/74/en/news/v3.9/">Version 3.9</a><a href="/pr/74/en/news/v3.8/">Version 3.8</a><a href="/pr/74/en/news/v3.7/">Version 3.7</a><a href="/pr/74/en/news/v3.6/">Version 3.6</a><a href="/pr/74/en/news/v3.5/">Version 3.5</a><a href="/pr/74/en/news/v3.4/">Version 3.4</a><a href="/pr/74/en/news/v3.3/">Version 3.3</a><a href="/pr/74/en/news/v3.2/">Version 3.2</a><a href="/pr/74/en/news/v3.1/">Version 3.1</a><a href="/pr/74/en/news/v3.0/">Version 3.0</a></details>
+      <section><details><summary><h2>Getting started</h2></summary><a href="/pr/74/en/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/74/en/docs/quick-start/">Quick Start</a><a href="/pr/74/en/docs/demo/">Demo</a><a href="/pr/74/en/docs/publish-a-webgis-service/">Publish a WebGIS service</a><a href="/pr/74/en/docs/try-layer-tools-in-the-demo/">Try layer tools in the demo</a><a href="/pr/74/en/docs/try-online-editing/">Try online editing</a><a href="/pr/74/en/docs/components-of-g3w-suite/">Components of G3W-SUITE</a><a href="/pr/74/en/docs/versions-and-compatibility/">Versions and compatibility</a></details></section><section><details><summary><h2>Install and maintain</h2></summary><a href="/pr/74/en/docs/docker-installation/">Docker installation</a><a href="/pr/74/en/docs/manual-installation/">Manual installation</a><a href="/pr/74/en/docs/docker-environment-variables/">Docker environment variables</a><a href="/pr/74/en/docs/settings/">Settings</a><a href="/pr/74/en/docs/social-login/">Social login</a><a href="/pr/74/en/docs/double-factor-authentication-2fa/">Double Factor Authentication (2FA)</a></details></section><section><details><summary><h2>Prepare and publish a WebGIS</h2></summary><a href="/pr/74/en/docs/manage-qgis-data/">Manage QGIS data</a><a href="/pr/74/en/docs/qgis-project-settings/">QGIS: project settings</a><a href="/pr/74/en/docs/project-properties/">Project properties</a><a href="/pr/74/en/docs/layer-properties/">Layer properties</a><a href="/pr/74/en/docs/webgis-roles-and-organization/">WebGIS roles and organization</a><a href="/pr/74/en/docs/access-policy-examples/">Access policy examples</a><a href="/pr/74/en/docs/administration-panel/">Administration panel</a><a href="/pr/74/en/docs/users-and-macro-groups/">Users and macro-groups</a><a href="/pr/74/en/docs/cartographic-groups/">Cartographic groups</a><a href="/pr/74/en/docs/manage-cartographic-groups/">Manage cartographic groups</a><a href="/pr/74/en/docs/publish-and-update-webgis-services/">Publish and update WebGIS services</a><a href="/pr/74/en/docs/g3w-suite-base-layers/">G3W-SUITE base layers</a><a href="/pr/74/en/docs/group-base-layers-and-languages/">Group base layers and languages</a><a href="/pr/74/en/docs/layer-tools/">Layer tools</a><a href="/pr/74/en/docs/layer-visibility-and-constraints/">Layer visibility and constraints</a><a href="/pr/74/en/docs/search-widgets/">Search widgets</a><a href="/pr/74/en/docs/configure-charts/">Configure charts</a></details></section><section><details open><summary><h2>Use and customize the WebGIS</h2></summary><a href="/pr/74/en/docs/access-portal/">Access portal</a><a href="/pr/74/en/docs/map-client/">Map client</a><a href="/pr/74/en/docs/map-navigation-and-queries/">Map navigation and queries</a><a href="/pr/74/en/docs/map-queries-and-results/">Map queries and results</a><a href="/pr/74/en/docs/layers-and-attribute-table/" aria-current="page">Layers and attribute table</a><a href="/pr/74/en/docs/map-tools/">Map tools</a><a href="/pr/74/en/docs/bottom-panel-and-time-series/">Bottom panel and time series</a><a href="/pr/74/en/docs/online-editing/">Online editing</a><a href="/pr/74/en/docs/prepare-a-project-for-editing/">Prepare a project for editing</a><a href="/pr/74/en/docs/editing-permissions/">Editing permissions</a><a href="/pr/74/en/docs/editing-tools/">Editing tools</a><a href="/pr/74/en/docs/editing-related-records/">Editing related records</a><a href="/pr/74/en/docs/editing-constraints/">Editing constraints</a><a href="/pr/74/en/docs/geocoding/">Geocoding</a><a href="/pr/74/en/docs/branding/">Branding</a></details></section><section><details><summary><h2>Integrate and contribute</h2></summary><a href="/pr/74/en/docs/editing-via-iframe/">Editing via IFRAME</a><a href="/pr/74/en/docs/elasticsearch-integration/">Elasticsearch integration</a><a href="/pr/74/en/docs/translate-g3w-suite/">Translate G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Need help?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Community forum</h3>
+          <p>Ask questions, report issues and connect with other users and developers, it&#39;s free.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Go to the forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Professional support</h3>
+          <p>Installation, training and custom development. By <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, main sponsor of the project.</p>
+          <a href="mailto:info@gis3w.it?subject=Support G3W-SUITE" class="btn btn--outline btn--sm mt-2">Write to info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Project</h5>
+        <nav class="footer-links" aria-label="Project links">
+          <a href="/pr/74/en/about/#open-source-ecosystem">Features</a>
+          <a href="/pr/74/en/about/#g3w-admin">Components</a>
+          <a href="/pr/74/en/news/">News</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <nav class="footer-links" aria-label="Support links">
+          <a href="/pr/74/en/docs/">Documentation</a>
+          <a href="/pr/74/en/docs/quick-start/">Quick Start</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Report an issue</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Community links">
+          <a href="/pr/74/en/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/en/community/">Community</a>
+          <a href="/pr/74/en/sponsors/">Sponsors</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosystem</h5>
+        <nav class="footer-links" aria-label="Ecosystem links">
+          <a href="/pr/74/en/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 License</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/en/" aria-label="G3W-SUITE home">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open source WebGIS for QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Social links">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Privacy notice</h2>
+    <p>This is external content hosted on YouTube. When you play it, it may store cookies and process your data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy policy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Terms of service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accept and play</button>
+      <button type="button" data-youtube-consent="remember">Accept and don&#39;t ask again</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Painel de administração</title>
+<meta name="description" content="** Esta seção descreve como gerenciar os vários aspectos e características da Suite:**">
+  <link rel="alternate" href="/pr/74/it/docs/administration-panel/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/administration-panel/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/administration-panel/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/administration-panel/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/administration-panel/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/administration-panel/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/administration-panel/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/administration-panel/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/administration-panel/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/administration-panel/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/administration-panel/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/administration-panel/" hreflang="uk">
+</head>
+<body class="page-docs-administration-panel">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/pt/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir o menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+      <ul class="nav-list">
+        <li><a href="/pr/74/pt/about/">Sobre</a></li>
+        <li><a href="/pr/74/pt/docs/" aria-current="page">Documentação</a></li>
+        <li><a href="/pr/74/pt/sponsors/">Patrocinadores</a></li>
+        <li><a href="/pr/74/pt/news/">Notícias</a></li>
+        <li><a href="/pr/74/pt/community/">Comunidade</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Portuguese</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Escolha um idioma</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt" checked><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Percurso de navegação"><div class="container"><ol><li><a href="/pr/74/pt/">Início</a></li><li><a href="/pr/74/pt/docs/">Documentação</a></li><li aria-current="page">Painel de administração</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/administration-panel.md">Editar</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="painel-de-administração"><span id="administration-panel"></span>Painel de administração</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p><em><strong>Esta seção descreve como gerenciar os vários aspectos e características da Suite:</strong></em></p>
+<ul>
+<li><em><strong>personalização do portal de acesso</strong></em></li>
+<li><em><strong>criação e gestão de utilizadores (individuais e grupos)</strong></em></li>
+<li><em><strong>criação de Macrogrupos e Grupos cartográficos e definição de políticas de acesso e gestão</strong></em></li>
+<li><em><strong>publicação de QGIS projetos como serviços WebGis</strong></em></li>
+<li><em><strong>atualização e gerenciamento de serviços WebGis (ferramenta de pesquisa e funções adicionais)</strong></em></li>
+</ul>
+<h2 id="gestão-de-grupos-de-utilizadores-e-utilizadores"><a class="docs-heading-link" href="#gestão-de-grupos-de-utilizadores-e-utilizadores"><span id="users-and-users-groups-management"></span>Gestão de Grupos de Utilizadores e Utilizadores</a></h2>
+<ul>
+<li><a href="/pr/74/pt/docs/users-and-macro-groups/">Usuários e macrogrupos cartográficos</a></li>
+</ul>
+<h2 id="grupos-cartográficos"><a class="docs-heading-link" href="#grupos-cartográficos"><span id="cartographic-groups"></span>Grupos cartográficos</a></h2>
+<ul>
+<li><a href="/pr/74/pt/docs/cartographic-groups/">Grupos cartográficos</a></li>
+</ul>
+<h2 id="publicação-de-novos-serviços-webgis"><a class="docs-heading-link" href="#publicação-de-novos-serviços-webgis"><span id="publication-of-new-webgis-services"></span>Publicação de novos serviços WebGis</a></h2>
+<ul>
+<li><a href="/pr/74/pt/docs/publish-and-update-webgis-services/">Publicar e atualizar serviços WebGIS</a></li>
+</ul>
+<h2 id="gestão-de-elementos"><a class="docs-heading-link" href="#gestão-de-elementos"><span id="widgets-management"></span>Gestão de elementos</a></h2>
+<ul>
+<li><a href="/pr/74/pt/docs/layer-tools/">Configuração de elementos e camadas</a></li>
+<li><a href="/pr/74/pt/docs/layer-visibility-and-constraints/">Restrições de widgets e ferramentas de pesquisa</a></li>
+</ul>
+<h2 id="adicionar-camadas-básicas-personalizadas"><a class="docs-heading-link" href="#adicionar-camadas-básicas-personalizadas"><span id="add-custom-base-layers"></span>Adicionar camadas básicas personalizadas</a></h2>
+<ul>
+<li><a href="/pr/74/pt/docs/group-base-layers-and-languages/">Camadas de base e configurações multilingues</a></li>
+</ul>
+<h2 id="descrição-da-interface"><a class="docs-heading-link" href="#descrição-da-interface"><span id="description-of-the-interface"></span>Descrição da interface</a></h2>
+<p>Use o Painel de Administração para publicar QGIS projeta e configura seus serviços WebGIS.</p>
+<p>A página principal do Painel de Administração mostra os seguintes itens, dependendo de suas permissões e dos módulos instalados:</p>
+<ul>
+<li><p><strong><code>a bar at the top</code>:</strong></p>
+<ul>
+<li><p><strong>Interface:</strong> voltar à página de destino quando o portal opcional estiver activado</p>
+</li>
+<li><p><strong>Utilizador:</strong> para editar o seu perfil e sair</p>
+</li>
+<li><p><strong>Língua:</strong> para escolher a linguagem de interface</p>
+</li>
+<li><p><strong>Um ícone de engrenagem</strong> <img src="/pr/74/img/manual-english-iconconfiguration.avif" alt=" Ícone: Configuração" loading="lazy">: para aceder a um menu com:</p>
+<p>  <strong>--&gt; Informação do Sistem</strong>: informações sobre as versões do sistema operativo, QGIS Servidor, gerenciamento de DB, bibliotecas geográficas e qualquer outra coisa relacionada ao pacote</p>
+<p>  <strong>--&gt; Editar dados gerais</strong>: para definir as informações mostradas no portal front-end</p>
+<p>  <strong>--&gt; Administração Django</strong> (somente para o usuário Staff): para configurar/managme Django configurações avançadas</p>
+<p>  <strong>--&gt; Ficheiros:</strong> para acessar a ferramenta Gerenciador de arquivos</p>
+<p>  <strong>--&gt; Imagens:</strong> para definir as imagens principais da página inicial FrontEnd</p>
+</li>
+</ul>
+</li>
+<li><p><strong><code>a text menu on the left</code>:</strong></p>
+<ul>
+<li><strong>Painel:</strong> Painel de administração</li>
+<li><strong>Grupos cartográficos:</strong> criar/gerir grupos cartográficos</li>
+<li><strong>Grupos cartográficos macro:</strong> criar/gerir macrogrupos cartográficos</li>
+<li><strong>Utilizadores:</strong> criar/gerir utilizadores individuais e/ou grupos de utilizadores</li>
+<li><strong>Lista de módulos ativos:</strong> para ativar/gerenciar os módulos funcionais ativos em sua instalação</li>
+</ul>
+</li>
+<li><p><strong><code>a dashboard in the center of the page</code></strong></p>
+<ul>
+<li><strong>Painel:</strong> ao acesso à lista de grupos cartográficos</li>
+<li><strong>Lista de módulos:</strong> para acessar as configurações respectivas</li>
+</ul>
+</li>
+</ul>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-desk.avif" alt="Imagem: G3W-SUITE Secretária de Administração" loading="lazy"></p>
+<h2 id="personalização-do-portal-frontal"><a class="docs-heading-link" href="#personalização-do-portal-frontal"><span id="front-end-portal-customization"></span>Personalização do portal frontal</a></h2>
+<p>Se a <a href="/pr/74/pt/docs/access-portal/">portal opcional</a> está habilitado, use o <strong>Painel de Administração</strong> para personalizar o seu conteúdo.</p>
+<p>Abrir a <strong>Configurações</strong> menu<img src="/pr/74/img/manual-english-iconconfiguration.avif" alt=" Ícone: Configuração" loading="lazy"> no canto superior direito e escolher <strong>Editar dados gerais</strong>.</p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-configuration.avif" alt="Imagem: G3W-SUITE Configuração da Administração" loading="lazy"></p>
+<p>Na <strong><code>General suite data</code></strong> formulário que você pode definir todas as informações que aparecerão na página inicial do portal</p>
+<ul>
+<li><strong><code>Home data</code>:</strong> informações que aparecerão na landing page da frente</li>
+<li><strong><code>About data</code>:</strong> informações que aparecerão na <strong>Sobre isso</strong> sessão</li>
+<li><strong><code>Group map data</code>:</strong> informações que aparecerão na <strong>Mapas</strong> sessão</li>
+<li><strong><code>Login data</code>:</strong> informações que aparecerão na <strong>Login/Administração</strong> sessão</li>
+<li><strong><code>Social media data</code>:</strong> ligações aos canais sociais que aparecerão na <strong>Sobre isso</strong> sessão</li>
+<li><strong><code>Map Client data</code>:</strong> título principal a ser exibido na barra de cliente cartográfico</li>
+</ul>
+<h3 id="dados-home-do-front-end"><a class="docs-heading-link" href="#dados-home-do-front-end"><span id="front-end-home-data"></span>Dados Home do Front End</a></h3>
+<p>Informações que aparecerão na landing page da frente</p>
+<p><strong>Atenção:</strong> conteúdo marcado com * são obrigatórios.</p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-configuration-homedata.avif" alt="Imagem: G3W-SUITE Configuração da Administração" loading="lazy"></p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-configuration-homedata-result.avif" alt="Imagem: G3W-SUITE Resultado da Configuração da Administração" loading="lazy"></p>
+<h3 id="fim-da-frente-sobre-os-dados"><a class="docs-heading-link" href="#fim-da-frente-sobre-os-dados"><span id="front-end-about-data"></span>Fim da Frente sobre os Dados</a></h3>
+<p>Informações que aparecerão no <strong>Informação</strong> sessão</p>
+<p><strong>Atenção:</strong> conteúdo marcado com * são obrigatórios.</p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-configuration-aboutusdata.avif" alt="Imagem: G3W-SUITE Configuração da Administração Sobreusdata" loading="lazy"></p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-configuration-aboutusdata-result.avif" alt="Imagem: G3W-SUITE Configuração da Administração Sobre os Dados Resultado" loading="lazy"></p>
+<h3 id="grupos-de-frontend-map-data"><a class="docs-heading-link" href="#grupos-de-frontend-map-data"><span id="frontend-groups-map-data"></span>Grupos de Frontend Map Data</a></h3>
+<p>Informações que serão exibidas na <strong>Mapas</strong> sessão</p>
+<p><strong>Atenção:</strong> conteúdo marcado com * são obrigatórios.</p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-configuration-mapgroupsdata.avif" alt="Imagem: G3W-SUITE Configuração da Administração Mapgroupsdata" loading="lazy"></p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-configuration-mapgroupsdata-result.avif" alt="Imagem: G3W-SUITE Configuração da AdministraçãoMapgroupsdata Resultado" loading="lazy"></p>
+<h3 id="dados-de-início-de-início"><a class="docs-heading-link" href="#dados-de-início-de-início"><span id="front-end-login-data"></span>Dados de Início de Início</a></h3>
+<p>Informações que serão exibidas na <strong>Login/Administração</strong> sessão</p>
+<p><strong>Atenção:</strong> conteúdo marcado com * são obrigatórios.</p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-configuration-logindata.avif" alt="Imagem: G3W-SUITE Configuração da Administração Logindata" loading="lazy"></p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-configuration-logindata-result.avif" alt="Imagem: G3W-SUITE Resultado do Logindata de Configuração da Administração" loading="lazy"></p>
+<h3 id="dados-sociais-front--end"><a class="docs-heading-link" href="#dados-sociais-front--end"><span id="front-end-social-data"></span>Dados sociais front- end</a></h3>
+<p>Ligações aos canais sociais que serão exibidos no <strong>Sobre isso</strong> sessão</p>
+<p><strong>Atenção:</strong> conteúdo marcado com * são obrigatórios.</p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-configuration-socialdata.avif" alt="Imagem: G3W-SUITE Configuração da Administração Dados Sociais" loading="lazy"></p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-configuration-socialdata-result.avif" alt="Imagem: G3W-SUITE Configuração da Administração Resultado dos Dados Sociais" loading="lazy"></p>
+<h3 id="mapear-dados-do-cliente"><a class="docs-heading-link" href="#mapear-dados-do-cliente"><span id="map-client-data"></span>Mapear dados do cliente</a></h3>
+<p>Título principal a ser exibido na barra de cliente cartográfico</p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-configuration-mapclientdata.avif" alt="Imagem: G3W-SUITE Configuração da Administração Mapclientdata" loading="lazy"></p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-configuration-mapclientdata-result.avif" alt="Imagem: G3W-SUITE Configuração da Administração Mapclientdata Resultado" loading="lazy"></p>
+<p>Na <strong>Créditos</strong> subseção é possível definir texto adicional para os aspectos editoriais.</p>
+<p>Após preencher os vários formulários, clique no <strong>Botão de Gravação</strong> para confirmar as suas escolhas.</p>
+<p><img src="/pr/74/img/manual-english-buttom-save.avif" alt="Botão: Salvar" loading="lazy"></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navegação de documentação">
+      <form class="docs-search" role="search" data-index-url="/pr/74/pt/docs/search-index.json"
+        data-searching="A procurar..."
+        data-empty="Não foram encontrados resultados."
+        data-results="Resultados da pesquisa"
+        data-error="A pesquisa está indisponível. Por favor tente novamente.">
+        <label for="docs-search-input" class="sr-only">Pesquisar na documentação</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Pesquisar na documentação" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/pt/news/v3.11/">Versão 3.11</a><a href="/pr/74/pt/news/v3.10/">Versão 3.10</a><a href="/pr/74/pt/news/v3.9/">Versão 3.9</a><a href="/pr/74/pt/news/v3.8/">Versão 3.8</a><a href="/pr/74/pt/news/v3.7/">Versão 3.7</a><a href="/pr/74/pt/news/v3.6/">Versão 3.6</a><a href="/pr/74/pt/news/v3.5/">Versão 3.5</a><a href="/pr/74/pt/news/v3.4/">Versão 3.4</a><a href="/pr/74/pt/news/v3.3/">Versão 3.3</a><a href="/pr/74/pt/news/v3.2/">Versão 3.2</a><a href="/pr/74/pt/news/v3.1/">Versão 3.1</a><a href="/pr/74/pt/news/v3.0/">Versão 3.0</a></details>
+      <section><details><summary><h2>Começar</h2></summary><a href="/pr/74/pt/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/74/pt/docs/quick-start/">Início rápido</a><a href="/pr/74/pt/docs/demo/">Demonstração</a><a href="/pr/74/pt/docs/publish-a-webgis-service/">Publicar um serviço WebGIS</a><a href="/pr/74/pt/docs/try-layer-tools-in-the-demo/">Tente ferramentas de camada na demonstração</a><a href="/pr/74/pt/docs/try-online-editing/">Tentar edição online</a><a href="/pr/74/pt/docs/components-of-g3w-suite/">Componentes de G3W-SUITE</a><a href="/pr/74/pt/docs/versions-and-compatibility/">Versões e compatibilidade</a></details></section><section><details><summary><h2>Instalar e manter</h2></summary><a href="/pr/74/pt/docs/docker-installation/">Instalação do &#39;Acoplamento&#39;</a><a href="/pr/74/pt/docs/manual-installation/">Instalação manual</a><a href="/pr/74/pt/docs/docker-environment-variables/">Variáveis do ambiente de acoplagem</a><a href="/pr/74/pt/docs/settings/">Configurações</a><a href="/pr/74/pt/docs/social-login/">Inclusão social</a><a href="/pr/74/pt/docs/double-factor-authentication-2fa/">Autenticação de Fator Duplo (2FA)</a></details></section><section><details open><summary><h2>Prepare e publique um WebGIS</h2></summary><a href="/pr/74/pt/docs/manage-qgis-data/">Gerenciar QGIS dados</a><a href="/pr/74/pt/docs/qgis-project-settings/">QGIS: configurações do projeto</a><a href="/pr/74/pt/docs/project-properties/">Propriedades do projeto</a><a href="/pr/74/pt/docs/layer-properties/">Propriedades da camada</a><a href="/pr/74/pt/docs/webgis-roles-and-organization/">Funções e organização WebGIS</a><a href="/pr/74/pt/docs/access-policy-examples/">Exemplos de políticas de acesso</a><a href="/pr/74/pt/docs/administration-panel/" aria-current="page">Painel de administração</a><a href="/pr/74/pt/docs/users-and-macro-groups/">Utilizadores e macrogrupos</a><a href="/pr/74/pt/docs/cartographic-groups/">Grupos cartográficos</a><a href="/pr/74/pt/docs/manage-cartographic-groups/">Gerenciar grupos cartográficos</a><a href="/pr/74/pt/docs/publish-and-update-webgis-services/">Publicar e atualizar serviços WebGIS</a><a href="/pr/74/pt/docs/g3w-suite-base-layers/">G3W-SUITE camadas de base</a><a href="/pr/74/pt/docs/group-base-layers-and-languages/">Grupo de camadas de base e línguas</a><a href="/pr/74/pt/docs/layer-tools/">Ferramentas de camadas</a><a href="/pr/74/pt/docs/layer-visibility-and-constraints/">Visibilidade e restrições da camada</a><a href="/pr/74/pt/docs/search-widgets/">Procurar widgets</a><a href="/pr/74/pt/docs/configure-charts/">Configurar gráficos</a></details></section><section><details><summary><h2>Usar e personalizar o WebGIS</h2></summary><a href="/pr/74/pt/docs/access-portal/">Portal de acesso</a><a href="/pr/74/pt/docs/map-client/">Cliente de mapas</a><a href="/pr/74/pt/docs/map-navigation-and-queries/">Navegação e consultas do mapa</a><a href="/pr/74/pt/docs/map-queries-and-results/">Mapa de consultas e resultados</a><a href="/pr/74/pt/docs/layers-and-attribute-table/">Camadas e tabela de atributos</a><a href="/pr/74/pt/docs/map-tools/">Ferramentas de mapas</a><a href="/pr/74/pt/docs/bottom-panel-and-time-series/">Painel inferior e séries temporais</a><a href="/pr/74/pt/docs/online-editing/">Edição online</a><a href="/pr/74/pt/docs/prepare-a-project-for-editing/">Preparar um projeto para edição</a><a href="/pr/74/pt/docs/editing-permissions/">Editar permissões</a><a href="/pr/74/pt/docs/editing-tools/">Ferramentas de edição</a><a href="/pr/74/pt/docs/editing-related-records/">Edição de registos relacionados</a><a href="/pr/74/pt/docs/editing-constraints/">Editando restrições</a><a href="/pr/74/pt/docs/geocoding/">Geocodificação</a><a href="/pr/74/pt/docs/branding/">Marcação</a></details></section><section><details><summary><h2>Integrar e contribuir</h2></summary><a href="/pr/74/pt/docs/editing-via-iframe/">Edição via IFRAME</a><a href="/pr/74/pt/docs/elasticsearch-integration/">Integração da pesquisa elástica</a><a href="/pr/74/pt/docs/translate-g3w-suite/">Traduzir G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Precisas de ajuda?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Fórum comunitário</h3>
+          <p>Faça perguntas, relate problemas e se conecte com outros usuários e desenvolvedores, é gratuito.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Ir para o fórum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Apoio profissional</h3>
+          <p>Instalação, treinamento e desenvolvimento personalizado. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, principal patrocinador do projeto.</p>
+          <a href="mailto:info@gis3w.it?subject=Suporte G3W-SUITE" class="btn btn--outline btn--sm mt-2">Escrever para info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projeto</h5>
+        <nav class="footer-links" aria-label="Links do projeto">
+          <a href="/pr/74/pt/about/#open-source-ecosystem">Características</a>
+          <a href="/pr/74/pt/about/#g3w-admin">Componentes</a>
+          <a href="/pr/74/pt/news/">Notícias</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Suporte</h5>
+        <nav class="footer-links" aria-label="Ligações de suporte">
+          <a href="/pr/74/pt/docs/">Documentação</a>
+          <a href="/pr/74/pt/docs/quick-start/">Início rápido</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Relatar uma questão</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Relações comunitárias">
+          <a href="/pr/74/pt/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/pt/community/">Community</a>
+          <a href="/pr/74/pt/sponsors/">Patrocinadores</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistema</h5>
+        <nav class="footer-links" aria-label="Ligações com os ecossistemas">
+          <a href="/pr/74/pt/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licença MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/pt/" aria-label="G3W-SUITE casa">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS de código aberto para QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Ligações sociais">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Aviso de privacidade</h2>
+    <p>Este é um conteúdo externo hospedado no YouTube. Quando você o reproduz, ele pode armazenar cookies e processar seus dados. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidade</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Condições de serviço</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Aceitar e jogar</button>
+      <button type="button" data-youtube-consent="remember">Aceita e não perguntes outra vez.</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

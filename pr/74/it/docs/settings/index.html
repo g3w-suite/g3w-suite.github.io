@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Impostazioni</title>
+<meta name="description" content="Le seguenti variabili possono essere aggiunte o modificate nel file local_settings.py del progetto:">
+  <link rel="alternate" href="/pr/74/it/docs/settings/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/settings/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/settings/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/settings/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/settings/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/settings/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/settings/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/settings/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/settings/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/settings/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/settings/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/settings/" hreflang="uk">
+</head>
+<body class="page-docs-settings">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/it/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Apri menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigazione principale">
+      <ul class="nav-list">
+        <li><a href="/pr/74/it/about/">Il progetto</a></li>
+        <li><a href="/pr/74/it/docs/" aria-current="page">Documentazione</a></li>
+        <li><a href="/pr/74/it/sponsors/">Sponsor</a></li>
+        <li><a href="/pr/74/it/news/">Novità</a></li>
+        <li><a href="/pr/74/it/community/">Community</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Italian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Scegli una lingua</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it" checked><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Percorso di navigazione"><div class="container"><ol><li><a href="/pr/74/it/">Home</a></li><li><a href="/pr/74/it/docs/">Documentazione</a></li><li aria-current="page">Impostazioni</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/settings.md">Modifica</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="impostazioni"><span id="settings"></span>Impostazioni</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p>Le seguenti variabili possono essere aggiunte o modificate nel file <code>local_settings.py</code> del progetto:</p>
+<p><strong>In questa pagina</strong></p>
+<ul>
+<li><a href="#base-settings">Impostazioni di base</a></li>
+<li><a href="#database-logging">Registrazione dei log nel database</a></li>
+<li><a href="#frontend-portal-setting">Impostazione del portale front-end</a></li>
+<li><a href="#map-client-settings">Impostazioni del client cartografico</a></li>
+<li><a href="#editing-settings">Impostazioni di modifica</a></li>
+<li><a href="#caching-settings">Impostazioni della cache</a></li>
+<li><a href="#file-manager-settings">Impostazioni di File Manager</a></li>
+<li><a href="#qplotly-settings">Impostazioni di Qplotly</a></li>
+<li><a href="#openrouteservice-settings">Impostazioni di Openrouteservice</a></li>
+<li><a href="#vendors-settings">Impostazioni dei fornitori</a></li>
+<li><a href="#google-recaptcha">Google reCAPTCHA</a></li>
+<li><a href="#registration">Registrazione</a></li>
+</ul>
+<h2 id="impostazioni-di-base"><a class="docs-heading-link" href="#impostazioni-di-base"><span id="base-settings"></span>Impostazioni di base</a></h2>
+<h3 id="g3wadmin_project_apps"><a class="docs-heading-link" href="#g3wadmin_project_apps"><code>G3WADMIN_PROJECT_APPS</code></a></h3>
+<p>Modulo personalizzato per il server cartografico Django diverso da <code>qdjango</code> (provider QGIS Server)</p>
+<h3 id="g3wadmin_local_more_apps"><a class="docs-heading-link" href="#g3wadmin_local_more_apps"><code>G3WADMIN_LOCAL_MORE_APPS</code></a></h3>
+<p>Moduli Django personalizzati che è possibile aggiungere, ad esempio <code>g3w-admin-portal</code> (<a href="https://github.com/g3w-suite/g3w-admin-portal">https://github.com/g3w-suite/g3w-admin-portal</a>) e altri moduli Django di terze parti.
+Moduli aggiuntivi di G3W-SUITE:</p>
+<ul>
+<li><code>g3w-admin-portal</code> (<a href="https://github.com/g3w-suite/g3w-admin-portal">https://github.com/g3w-suite/g3w-admin-portal</a>)</li>
+<li><code>caching</code></li>
+<li><code>filemanager</code></li>
+<li><code>editing</code></li>
+</ul>
+<h3 id="datasource_path"><a class="docs-heading-link" href="#datasource_path"><code>DATASOURCE_PATH</code></a></h3>
+<p>Percorso della directory dei dati geografici (shp, Spatialite, raster ecc.).</p>
+<blockquote>
+<p><strong>Importante</strong>
+La parte finale del percorso può coincidere con il percorso delle sorgenti dati del progetto QGIS. Ad esempio:</p>
+<p><em>Progetto QGIS</em>:
+<code>&lt;datasource&gt;/&lt;path&gt;/&lt;to&gt;/project_data/&lt;geodata&gt;.shp</code></p>
+<p><em>local_settings.py</em>:
+<code>DATASOURCE_PATH = /&lt;local_server_&lt;path&gt;/&lt;to&gt;/project_data</code></p>
+</blockquote>
+<p>Obbligatorio.</p>
+<h3 id="g3wfile_form_upload_formats"><a class="docs-heading-link" href="#g3wfile_form_upload_formats"><code>G3WFILE_FORM_UPLOAD_FORMATS</code></a></h3>
+<p>Elenco dei formati di file che il <code>caricatore AJAX del modulo file</code> può gestire a livello globale.
+Il valore predefinito è <code>[&#39;qgs&#39;, &#39;qgz&#39;, &#39;png&#39;, &#39;jpg&#39;, &#39;jpeg&#39;, &#39;pdf&#39;, &#39;doc&#39;, &#39;docx&#39;, &#39;xls&#39;, &#39;xlsx&#39;, &#39;ods&#39;]</code>.</p>
+<h3 id="g3wadmin_vector_layer_download_formats"><a class="docs-heading-link" href="#g3wadmin_vector_layer_download_formats"><code>G3WADMIN_VECTOR_LAYER_DOWNLOAD_FORMATS</code></a></h3>
+<p>Il valore predefinito è <code>[&#39;shp&#39;, &#39;xls&#39;, &#39;csv&#39;, &#39;gpkg&#39;, &#39;pdf&#39;]</code>; definisce i formati di download dei dati. I valori possibili sono:</p>
+<ul>
+<li><em>shp</em>: scarica in formato Esri Shapefile.</li>
+<li><em>xls</em>: scarica in formato Excel</li>
+<li><em>gpx</em>: scarica in formato GPS (solo per layer di punti e linee)</li>
+<li><em>csv</em>: scarica in formato CSV</li>
+<li><em>gpkg</em>: scarica in formato GeoPackage</li>
+<li><em>pdf</em>: scarica in formato PDF</li>
+</ul>
+<h3 id="reset_user_password"><a class="docs-heading-link" href="#reset_user_password"><code>RESET_USER_PASSWORD</code></a></h3>
+<p>Il valore predefinito è <code>False</code>; impostare <code>True</code> per attivare la procedura di reimpostazione della password utente tramite e-mail.
+Se impostato su True, ricordarsi di configurare le impostazioni e-mail di Django (<a href="https://docs.djangoproject.com/en/2.2/topics/email/">https://docs.djangoproject.com/en/2.2/topics/email/</a>).</p>
+<h3 id="client_ows_method"><a class="docs-heading-link" href="#client_ows_method"><code>CLIENT_OWS_METHOD</code></a></h3>
+<p>Il valore predefinito è <code>&#39;GET&#39;</code>; impostare <code>&#39;POST&#39;</code> per modificare il metodo predefinito delle richieste HTTP.</p>
+<h2 id="registrazione-dei-log-nel-database"><a class="docs-heading-link" href="#registrazione-dei-log-nel-database"><span id="database-logging"></span>Registrazione dei log nel database</a></h2>
+<p>Dalla versione 3.6.x, G3W-SUITE può salvare i messaggi di log nel database.
+Per attivarla è sufficiente aggiungere un nuovo <code>handler</code> di log alle impostazioni <code>LOGGING</code> di Django e utilizzarlo per un <code>logger</code>:</p>
+<pre><code>LOGGING = {
+    ...
+    &#39;handlers&#39;: {
+        ...
+        &#39;db_log&#39;: {
+            &#39;level&#39;: &#39;DEBUG&#39;,
+            &#39;class&#39;: &#39;core.utils.logs.db_handler.DatabaseLogHandler&#39;
+            },
+        ...
+    }
+    ...
+    &#39;loggers&#39;: {
+        ...
+        &#39;&#39;: {
+            &#39;handlers&#39;: [&#39;db_log&#39;],
+            &#39;level&#39;: &#39;DEBUG&#39;,
+        },
+        ...
+    }
+}
+</code></pre>
+<blockquote>
+<p><strong>Importante</strong>
+Questo sistema continua a salvare i record di log senza limiti. Per evitare che la tabella diventi troppo grande, è disponibile un <code>comando Django</code> che elimina i record più vecchi di un numero di giorni specificato.
+È possibile pianificare un cron job con il comando seguente:</p>
+<p><code>python3 manage.py clear_db_logs --days 30</code></p>
+<p>In questo caso verranno eliminati i record più vecchi di 30 giorni.</p>
+</blockquote>
+<h2 id="impostazione-del-portale-front-end"><a class="docs-heading-link" href="#impostazione-del-portale-front-end"><span id="frontend-portal-setting"></span>Impostazione del portale front-end</a></h2>
+<h3 id="frontend"><a class="docs-heading-link" href="#frontend"><code>FRONTEND</code></a></h3>
+<p>Il valore predefinito è <code>False</code>; impostare <code>True</code> per attivare il portale front-end di <strong>G3W-SUITE</strong>, come <code>g3w-admin-portal</code>.
+Se impostato su <code>True</code>, il percorso URL di base della sezione di amministrazione di G3W-SUITE diventa <code>/admin/</code>.</p>
+<h3 id="frontend_app"><a class="docs-heading-link" href="#frontend_app"><code>FRONTEND_APP</code></a></h3>
+<p>Nome del modulo aggiunto a <code>G3WADMIN_LOCAL_MORE_APPS</code> da usare come <code>portal-frontend</code>. Ad esempio:</p>
+<pre><code>G3WADMIN_LOCAL_MORE_APPS = [
+    ...
+    &#39;frontend&#39;,
+    ...
+]
+
+FRONTEND = True
+FRONTEND_APP = &#39;frontend&#39;
+</code></pre>
+<p>Consulta <a href="/pr/74/it/docs/branding/">Personalizzazione del marchio</a> per loghi, stili e layout del client.</p>
+<h2 id="impostazioni-del-client-cartografico"><a class="docs-heading-link" href="#impostazioni-del-client-cartografico"><span id="map-client-settings"></span>Impostazioni del client cartografico</a></h2>
+<h3 id="g3w_client_search_endpoint"><a class="docs-heading-link" href="#g3w_client_search_endpoint"><code>G3W_CLIENT_SEARCH_ENDPOINT</code></a></h3>
+<p>Deprecato dalla versione 3.8. Nella 3.11 l&#39;endpoint di ricerca è forzato a <code>api</code>.</p>
+<h3 id="g3w_client_not_show_empty_vectorlayer"><a class="docs-heading-link" href="#g3w_client_not_show_empty_vectorlayer"><code>G3W_CLIENT_NOT_SHOW_EMPTY_VECTORLAYER</code></a></h3>
+<p>Il valore predefinito è <code>False</code>. Impostare <code>True</code> per rimuovere dal TOC del WebGIS i layer vettoriali vuoti, privi di dati.</p>
+<h3 id="geocoding_providers"><a class="docs-heading-link" href="#geocoding_providers"><code>GEOCODING_PROVIDERS</code></a></h3>
+<p>Imposta i provider di geocodifica disponibili per i servizi WebGIS:</p>
+<pre><code>GEOCODING_PROVIDERS = {
+  &quot;nominatim&quot;: {
+    &quot;label&quot;: &quot;Nominatim (OSM)&quot;,
+    &quot;url&quot;: &quot;https://nominatim.openstreetmap.org/search&quot;
+  },
+}
+</code></pre>
+<p>È possibile aggiungere provider personalizzati (o modificare quelli esistenti nella cartella <code>static/client/geocoding-providers</code>); ricordarsi di usare il nome del file JavaScript come identificatore del &quot;provider&quot;:</p>
+<pre><code>https://dev.g3wsuite.it/static/client/geocoding-providers/nominatim.js
+https://dev.g3wsuite.it/static/client/geocoding-providers/bing_streets.js
+https://dev.g3wsuite.it/static/client/geocoding-providers/bing_places.js
+https://dev.g3wsuite.it/static/client/geocoding-providers/your_custom_provider.js
+</code></pre>
+<pre><code>VENDOR_KEYS[&#39;bing&#39;] = &#39;bing.secret.key&#39;
+
+GEOCODING_PROVIDERS = {
+ &quot;nominatim&quot;: {
+   &quot;label&quot;: &quot;Nominatim (OSM)&quot;,
+   &quot;url&quot;: &quot;https://nominatim.openstreetmap.org/search&quot;,
+   # &quot;icon&quot;: &quot;road&quot;,
+ },
+ &quot;bing_streets&quot;: {
+    &quot;label&quot;: &quot;Bing Streets&quot;,
+    &quot;url&quot;: &quot;https://dev.virtualearth.net/REST/v1/Locations/?key=&quot; + VENDOR_KEYS[&#39;bing&#39;],
+    # &quot;icon&quot;: &quot;road&quot;,
+  },
+ &quot;bing_places&quot;: {
+    &quot;label&quot;: &quot;Bing Places&quot;,
+    &quot;url&quot;: &quot;https://dev.virtualearth.net/REST/v1/LocalSearch/?key=&quot; + VENDOR_KEYS[&#39;bing&#39;],
+    # &quot;icon&quot;: &quot;poi&quot;,
+  },
+  &quot;your_custom_provider&quot;: {
+    &quot;label&quot;: &quot;Custom Provider&quot;,
+    &quot;url&quot;: &quot;https://your-custom-server.com/Search/?key=example&quot;,
+    &quot;icon&quot;: &quot;poi&quot;,
+  },
+}
+</code></pre>
+<p>Nota: per ulteriori informazioni vedere <code>Come ottenere una chiave Bing Maps &lt;https://learn.microsoft.com/en-us/bingmaps/getting-started/bing-maps-dev-center-help/getting-a-bing-maps-key&gt;</code>.</p>
+<h2 id="impostazioni-di-modifica"><a class="docs-heading-link" href="#impostazioni-di-modifica"><span id="editing-settings"></span>Impostazioni di modifica</a></h2>
+<p>Parametri di configurazione del modulo <code>editing</code>.</p>
+<h3 id="editing_show_active_button"><a class="docs-heading-link" href="#editing_show_active_button"><code>EDITING_SHOW_ACTIVE_BUTTON</code></a></h3>
+<p>Il valore predefinito è <code>True</code>. Impostare <code>False</code> per non mostrare il pulsante di attivazione/disattivazione della modifica nell&#39;elenco dei layer del progetto.</p>
+<h3 id="editing_anonymous"><a class="docs-heading-link" href="#editing_anonymous"><code>EDITING_ANONYMOUS</code></a></h3>
+<p>Il valore predefinito è <code>False</code>. Impostare <code>True</code> per poter concedere i permessi di modifica all&#39;<code>utente anonimo</code>.</p>
+<h3 id="editing_logging"><a class="docs-heading-link" href="#editing_logging"><code>EDITING_LOGGING</code></a></h3>
+<p>Il valore predefinito è <code>False</code>. Impostare <code>True</code> per registrare nel database le azioni di modifica degli utenti.</p>
+<h2 id="impostazioni-della-cache"><a class="docs-heading-link" href="#impostazioni-della-cache"><span id="caching-settings"></span>Impostazioni della cache</a></h2>
+<h3 id="cache-della-configurazione-del-progetto"><a class="docs-heading-link" href="#cache-della-configurazione-del-progetto"><span id="project-configuration-cache"></span>Cache della configurazione del progetto</a></h3>
+<p>La risposta di <code>/api/config</code> viene memorizzata per progetto e utente, separatamente dalle tile della mappa. Le modifiche al progetto e alle configurazioni associate invalidano la cache interessata.</p>
+<p><code>QDJANGO_PRJ_CACHE</code> abilita questa cache ed è <code>True</code> per impostazione predefinita; impostalo su <code>False</code> per disattivarla. La cache usa il backend predefinito di Django. Docker configura Redis come backend.</p>
+<h3 id="cache-delle-tile"><a class="docs-heading-link" href="#cache-delle-tile"><span id="tile-cache"></span>Cache delle tile</a></h3>
+<p>Parametri di configurazione del modulo <code>caching</code></p>
+<h3 id="tilestache_cache_name"><a class="docs-heading-link" href="#tilestache_cache_name"><code>TILESTACHE_CACHE_NAME</code></a></h3>
+<p>Nome identificativo della cache</p>
+<h3 id="tilestache_cache_type"><a class="docs-heading-link" href="#tilestache_cache_type"><code>TILESTACHE_CACHE_TYPE</code></a></h3>
+<p>Il valore predefinito è <code>Disk</code> per salvare le tile su disco. Impostare <code>Memcache</code> per usare il framework di caching <em>Memcached</em> (<a href="https://www.memcached.org/">https://www.memcached.org/</a>).</p>
+<h3 id="tilestache_cache_disk_path"><a class="docs-heading-link" href="#tilestache_cache_disk_path"><code>TILESTACHE_CACHE_DISK_PATH</code></a></h3>
+<p>Percorso su disco in cui salvare le tile create da tilestache se <code>TILESTACHE_CACHE_TYPE</code> è impostato su <code>Disk</code>.</p>
+<h3 id="tilestache_cache_token"><a class="docs-heading-link" href="#tilestache_cache_token"><code>TILESTACHE_CACHE_TOKEN</code></a></h3>
+<p>Obbligatorio: stringa da usare come token per le chiamate WMS interne del modulo di caching.</p>
+<h2 id="impostazioni-di-file-manager"><a class="docs-heading-link" href="#impostazioni-di-file-manager"><span id="file-manager-settings"></span>Impostazioni di File Manager</a></h2>
+<p>Parametri di configurazione del modulo <code>filemanager</code>.</p>
+<h3 id="filemanager_root_path"><a class="docs-heading-link" href="#filemanager_root_path"><code>FILEMANAGER_ROOT_PATH</code></a></h3>
+<p>Obbligatorio: percorso su disco in cui eseguire operazioni CRUD sui file di dati geografici, ad es. Shp, raster ecc.</p>
+<h3 id="filemanager_max_upload_n_files"><a class="docs-heading-link" href="#filemanager_max_upload_n_files"><code>FILEMANAGER_MAX_UPLOAD_N_FILES</code></a></h3>
+<p>Il valore predefinito è 10: numero massimo di file caricabili contemporaneamente.</p>
+<h2 id="impostazioni-di-qplotly"><a class="docs-heading-link" href="#impostazioni-di-qplotly"><span id="qplotly-settings"></span>Impostazioni di Qplotly</a></h2>
+<h3 id="load_qplotly_from_project"><a class="docs-heading-link" href="#load_qplotly_from_project"><code>LOAD_QPLOTLY_FROM_PROJECT</code></a></h3>
+<p>Il valore predefinito è <code>False</code>; impostare <code>True</code> per importare le impostazioni di DataPlotly dal progetto QGIS.</p>
+<h2 id="impostazioni-di-openrouteservice"><a class="docs-heading-link" href="#impostazioni-di-openrouteservice"><span id="openrouteservice-settings"></span>Impostazioni di Openrouteservice</a></h2>
+<h3 id="ors_api_endpoint"><a class="docs-heading-link" href="#ors_api_endpoint"><code>ORS_API_ENDPOINT</code></a></h3>
+<p>Le impostazioni locali di esempio usano <code>http://localhost:8080/ors/v2/</code> come endpoint API Openrouteservice.</p>
+<h3 id="ors_api_key"><a class="docs-heading-link" href="#ors_api_key"><code>ORS_API_KEY</code></a></h3>
+<p>Chiave API Openrouteservice, facoltativa; può essere vuota se l&#39;endpoint non la richiede.</p>
+<h3 id="ors_profiles"><a class="docs-heading-link" href="#ors_profiles"><code>ORS_PROFILES</code></a></h3>
+<p>The example local settings define a dictionary of Openrouteservice profiles: <code>{&quot;driving-car&quot;: {&quot;name&quot;: &quot;Car&quot;}, &quot;driving-hgv&quot;: {&quot;name&quot;: &quot;Heavy Goods Vehicle&quot;}}</code>.</p>
+<h2 id="impostazioni-dei-fornitori"><a class="docs-heading-link" href="#impostazioni-dei-fornitori"><span id="vendors-settings"></span>Impostazioni dei fornitori</a></h2>
+<p>Variabili di configurazione per servizi di terze parti, ad es. API Google ecc.</p>
+<h3 id="vendor_keys"><a class="docs-heading-link" href="#vendor_keys"><code>VENDOR_KEYS</code></a></h3>
+<p>Elenco delle chiavi API dei servizi.
+Ad esempio:</p>
+<pre><code>VENDOR_KEYS = {
+ &#39;google&#39;: &#39;fhgnrjwipòflsjhjjdhjdhashhabs&#39;,
+ &#39;bing&#39;: &#39;agbsgtrkADgstejaaklkklkds8irncdfk&#39;
+}
+</code></pre>
+<p>Al momento sono supportati solo i servizi <code>Google</code> e <code>Bing</code>, per le mappe di base e per la geocodifica Google
+oltre al servizio predefinito <code>Nominatim</code>.</p>
+<h2 id="google-recaptcha"><a class="docs-heading-link" href="#google-recaptcha">Google reCAPTCHA</a></h2>
+<p>È possibile aggiungere Google reCAPTCHA al <em>modulo di accesso</em>, al <em>modulo di reimpostazione della password</em> (se attivato) e al <em>modulo di registrazione</em> (se attivato).</p>
+<h3 id="recaptcha"><a class="docs-heading-link" href="#recaptcha"><code>RECAPTCHA</code></a></h3>
+<p>Il valore predefinito è <em>False</em>; attiva o disattiva la casella di controllo Google reCAPTCHA.</p>
+<h3 id="recaptcha_version"><a class="docs-heading-link" href="#recaptcha_version"><code>RECAPTCHA_VERSION</code></a></h3>
+<p>Il valore predefinito è <code>&#39;3&#39;</code>; le versioni disponibili di reCAPTCHA sono <code>&#39;2&#39;</code> e <code>&#39;3&#39;</code>.</p>
+<h3 id="recaptcha_public_key"><a class="docs-heading-link" href="#recaptcha_public_key"><code>RECAPTCHA_PUBLIC_KEY</code></a></h3>
+<p>Obbligatoria se RECAPTCHA è True: chiave pubblica Google reCAPTCHA.</p>
+<h3 id="recaptcha_private_key"><a class="docs-heading-link" href="#recaptcha_private_key"><code>RECAPTCHA_PRIVATE_KEY</code></a></h3>
+<p>Obbligatoria se RECAPTCHA è True: chiave privata Google reCAPTCHA.</p>
+<h2 id="registrazione"><a class="docs-heading-link" href="#registrazione"><span id="registration"></span>Registrazione</a></h2>
+<p>Variabili di configurazione del sistema di registrazione degli utenti.</p>
+<h3 id="registration_open"><a class="docs-heading-link" href="#registration_open"><code>REGISTRATION_OPEN</code></a></h3>
+<p>Il valore predefinito è <em>False</em>; attiva o disattiva il sistema di registrazione degli utenti.</p>
+<h3 id="registration_active_by_admin"><a class="docs-heading-link" href="#registration_active_by_admin"><code>REGISTRATION_ACTIVE_BY_ADMIN</code></a></h3>
+<p>Il valore predefinito è <em>False</em>; se impostato su <em>True</em>, un utente registrato autonomamente deve essere attivato da un amministratore.</p>
+<h3 id="account_activation_days"><a class="docs-heading-link" href="#account_activation_days"><code>ACCOUNT_ACTIVATION_DAYS</code></a></h3>
+<p>Il valore predefinito è <em>2</em>: numero di giorni entro cui gli utenti devono attivare i propri account dopo la registrazione. Se un utente non lo attiva entro tale periodo, l&#39;account resterà inattivo in modo permanente, a meno che un amministratore del sito non lo attivi manualmente.</p>
+<h3 id="registration_email_subject_prefix"><a class="docs-heading-link" href="#registration_email_subject_prefix"><code>REGISTRATION_EMAIL_SUBJECT_PREFIX</code></a></h3>
+<p>Valore predefinito <em>[G3W-SUITE]</em>: prefisso degli oggetti delle e-mail del flusso di registrazione, comprese quelle di attivazione, conferma e notifica all&#39;amministratore.</p>
+<h3 id="registration_email_body_sign"><a class="docs-heading-link" href="#registration_email_body_sign"><code>REGISTRATION_EMAIL_BODY_SIGN</code></a></h3>
+<p>Valore predefinito <em>g3wsuite.it</em>: firma delle e-mail del flusso di registrazione, comprese quelle di attivazione, conferma e notifica all&#39;amministratore.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigazione della documentazione">
+      <form class="docs-search" role="search" data-index-url="/pr/74/it/docs/search-index.json"
+        data-searching="Ricerca in corso..."
+        data-empty="Nessun risultato."
+        data-results="Risultati della ricerca"
+        data-error="Ricerca non disponibile. Riprova.">
+        <label for="docs-search-input" class="sr-only">Cerca nella documentazione</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Cerca nella documentazione" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/it/news/v3.11/">Versione 3.11</a><a href="/pr/74/it/news/v3.10/">Versione 3.10</a><a href="/pr/74/it/news/v3.9/">Versione 3.9</a><a href="/pr/74/it/news/v3.8/">Versione 3.8</a><a href="/pr/74/it/news/v3.7/">Versione 3.7</a><a href="/pr/74/it/news/v3.6/">Versione 3.6</a><a href="/pr/74/it/news/v3.5/">Versione 3.5</a><a href="/pr/74/it/news/v3.4/">Versione 3.4</a><a href="/pr/74/it/news/v3.3/">Versione 3.3</a><a href="/pr/74/it/news/v3.2/">Versione 3.2</a><a href="/pr/74/it/news/v3.1/">Versione 3.1</a><a href="/pr/74/it/news/v3.0/">Versione 3.0</a></details>
+      <section><details><summary><h2>Per iniziare</h2></summary><a href="/pr/74/it/docs/">Manuale G3W-SUITE 3.11</a><a href="/pr/74/it/docs/quick-start/">Guida rapida</a><a href="/pr/74/it/docs/demo/">Demo</a><a href="/pr/74/it/docs/publish-a-webgis-service/">Pubblicare un servizio WebGIS</a><a href="/pr/74/it/docs/try-layer-tools-in-the-demo/">Provare gli strumenti dei layer nella demo</a><a href="/pr/74/it/docs/try-online-editing/">Provare la modifica online</a><a href="/pr/74/it/docs/components-of-g3w-suite/">Componenti di G3W-SUITE</a><a href="/pr/74/it/docs/versions-and-compatibility/">Versioni e compatibilità</a></details></section><section><details open><summary><h2>Installare e mantenere</h2></summary><a href="/pr/74/it/docs/docker-installation/">Installazione con Docker</a><a href="/pr/74/it/docs/manual-installation/">Installazione manuale</a><a href="/pr/74/it/docs/docker-environment-variables/">Variabili d&#39;ambiente di Docker</a><a href="/pr/74/it/docs/settings/" aria-current="page">Impostazioni</a><a href="/pr/74/it/docs/social-login/">Accesso con account social</a><a href="/pr/74/it/docs/double-factor-authentication-2fa/">Autenticazione a due fattori (2FA)</a></details></section><section><details><summary><h2>Preparare e pubblicare un WebGIS</h2></summary><a href="/pr/74/it/docs/manage-qgis-data/">Gestire i dati QGIS</a><a href="/pr/74/it/docs/qgis-project-settings/">QGIS: impostazioni del progetto</a><a href="/pr/74/it/docs/project-properties/">Proprietà del progetto</a><a href="/pr/74/it/docs/layer-properties/">Proprietà dei layer</a><a href="/pr/74/it/docs/webgis-roles-and-organization/">Ruoli e organizzazione WebGIS</a><a href="/pr/74/it/docs/access-policy-examples/">Esempi di criteri di accesso</a><a href="/pr/74/it/docs/administration-panel/">Pannello di amministrazione</a><a href="/pr/74/it/docs/users-and-macro-groups/">Utenti e macrogruppi</a><a href="/pr/74/it/docs/cartographic-groups/">Gruppi cartografici</a><a href="/pr/74/it/docs/manage-cartographic-groups/">Gestire i gruppi cartografici</a><a href="/pr/74/it/docs/publish-and-update-webgis-services/">Pubblicare e aggiornare i servizi WebGIS</a><a href="/pr/74/it/docs/g3w-suite-base-layers/">Livelli di base di G3W-SUITE</a><a href="/pr/74/it/docs/group-base-layers-and-languages/">Layer di base e lingue dei gruppi</a><a href="/pr/74/it/docs/layer-tools/">Strumenti dei layer</a><a href="/pr/74/it/docs/layer-visibility-and-constraints/">Visibilità e vincoli dei layer</a><a href="/pr/74/it/docs/search-widgets/">Widget di ricerca</a><a href="/pr/74/it/docs/configure-charts/">Configurare i grafici</a></details></section><section><details><summary><h2>Usare e personalizzare il WebGIS</h2></summary><a href="/pr/74/it/docs/access-portal/">Portale di accesso</a><a href="/pr/74/it/docs/map-client/">Client cartografico</a><a href="/pr/74/it/docs/map-navigation-and-queries/">Navigazione e interrogazione della mappa</a><a href="/pr/74/it/docs/map-queries-and-results/">Interrogazioni e risultati della mappa</a><a href="/pr/74/it/docs/layers-and-attribute-table/">Layer e tabella degli attributi</a><a href="/pr/74/it/docs/map-tools/">Strumenti della mappa</a><a href="/pr/74/it/docs/bottom-panel-and-time-series/">Pannello inferiore e serie temporali</a><a href="/pr/74/it/docs/online-editing/">Modifica online</a><a href="/pr/74/it/docs/prepare-a-project-for-editing/">Preparare un progetto per la modifica</a><a href="/pr/74/it/docs/editing-permissions/">Permessi di modifica</a><a href="/pr/74/it/docs/editing-tools/">Strumenti di modifica</a><a href="/pr/74/it/docs/editing-related-records/">Modificare i record correlati</a><a href="/pr/74/it/docs/editing-constraints/">Vincoli per la modifica</a><a href="/pr/74/it/docs/geocoding/">Geocodifica</a><a href="/pr/74/it/docs/branding/">Personalizzazione del marchio</a></details></section><section><details><summary><h2>Integrare e contribuire</h2></summary><a href="/pr/74/it/docs/editing-via-iframe/">Modifica tramite IFRAME</a><a href="/pr/74/it/docs/elasticsearch-integration/">Integrazione Elasticsearch</a><a href="/pr/74/it/docs/translate-g3w-suite/">Tradurre G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Hai bisogno di aiuto?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forum della comunità</h3>
+          <p>Fai domande, segnala problemi e confrontati con altri utenti e sviluppatori: è gratuito.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Vai al forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Assistenza professionale</h3>
+          <p>Installazione, formazione e sviluppo su misura. A cura di <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, main sponsor del progetto.</p>
+          <a href="mailto:info@gis3w.it?subject=Supporto G3W-SUITE" class="btn btn--outline btn--sm mt-2">Scrivi a info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Progetto</h5>
+        <nav class="footer-links" aria-label="Link progetto">
+          <a href="/pr/74/it/about/#open-source-ecosystem">Funzionalità</a>
+          <a href="/pr/74/it/about/#g3w-admin">Componenti</a>
+          <a href="/pr/74/it/news/">Novità</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Supporto</h5>
+        <nav class="footer-links" aria-label="Link supporto">
+          <a href="/pr/74/it/docs/">Documentazione</a>
+          <a href="/pr/74/it/docs/quick-start/">Guida rapida</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Segnala un problema</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Link community">
+          <a href="/pr/74/it/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/it/community/">Community</a>
+          <a href="/pr/74/it/sponsors/">Sponsor</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistema</h5>
+        <nav class="footer-links" aria-label="Link ecosistema">
+          <a href="/pr/74/it/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licenza MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/it/" aria-label="Home G3W-SUITE">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open source WebGIS per QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Link social">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Avviso privacy</h2>
+    <p>Questo è un contenuto esterno ospitato su YouTube. Quando lo riproduci, può memorizzare cookie e trattare i tuoi dati. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Informativa privacy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termini di servizio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accetta e riproduci</button>
+      <button type="button" data-youtube-consent="remember">Accetta e non chiedere più</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

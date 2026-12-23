@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Docker miljö variabler</title>
+<meta name="description" content="Ställ in dessa miljövariabler när du distribuerar G3W-SUITE med Docker.">
+  <link rel="alternate" href="/pr/74/it/docs/docker-environment-variables/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/docker-environment-variables/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/docker-environment-variables/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/docker-environment-variables/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/docker-environment-variables/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/docker-environment-variables/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/docker-environment-variables/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/docker-environment-variables/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/docker-environment-variables/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/docker-environment-variables/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/docker-environment-variables/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/docker-environment-variables/" hreflang="uk">
+</head>
+<body class="page-docs-docker-environment-variables">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/sv/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Öppna menyn">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Huvudnavigering">
+      <ul class="nav-list">
+        <li><a href="/pr/74/sv/about/">Om</a></li>
+        <li><a href="/pr/74/sv/docs/" aria-current="page">Dokumentation</a></li>
+        <li><a href="/pr/74/sv/sponsors/">Sponsorer</a></li>
+        <li><a href="/pr/74/sv/news/">Nyheter</a></li>
+        <li><a href="/pr/74/sv/community/">Gemenskap</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Swedish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Välj ett språk</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv" checked><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Brödsmulenavigering"><div class="container"><ol><li><a href="/pr/74/sv/">Startsida</a></li><li><a href="/pr/74/sv/docs/">Dokumentation</a></li><li aria-current="page">Docker miljö variabler</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/docker-environment-variables.md">Redigera</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="docker-miljö-variabler"><span id="docker-environment-variables"></span>Docker miljö variabler</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p>Ställ in dessa miljövariabler när du distribuerar G3W-SUITE med <a href="https://github.com/g3w-suite/g3w-suite-docker">Docker</a>.</p>
+<p>Lägg till dem i utplaceringen <code>.env</code> fil. komponera måste också passera varje variabel till den tjänst som använder den.</p>
+<p>Dessa anteckningar beskriver Docker <code>v3.11.x</code> gren; dess <code>.env.example</code> och komponera filer är inte utbytbara med utvecklings-branch konfiguration.</p>
+<h2 id="krav-variabler"><a class="docs-heading-link" href="#krav-variabler"><span id="requirements-variables"></span>Krav variabler</a></h2>
+<h3 id="webgis_public_hostname"><a class="docs-heading-link" href="#webgis_public_hostname"><code>WEBGIS_PUBLIC_HOSTNAME</code></a></h3>
+<p>Domänen som programmet kommer att svara på.</p>
+<h3 id="webgis_docker_shared_volume"><a class="docs-heading-link" href="#webgis_docker_shared_volume"><code>WEBGIS_DOCKER_SHARED_VOLUME</code></a></h3>
+<p>Den väg på vilken dockaren permanent volym kommer att monteras med applikationsdata inuti.</p>
+<h3 id="databasanslutningar-parametrar"><a class="docs-heading-link" href="#databasanslutningar-parametrar"><span id="database-connections-parameters"></span>Databasanslutningar parametrar</a></h3>
+<p>Följande variabler re för att ställa in anslutningen till G3W-SUITE Administrationsdatabas.</p>
+<h3 id="g3wsuite_postgres_user_local"><a class="docs-heading-link" href="#g3wsuite_postgres_user_local"><code>G3WSUITE_POSTGRES_USER_LOCAL</code></a></h3>
+<p>Databas användarnamn för att ansluta till G3W-SUITE databasen.
+Om du ska använda docker postgis bild, kommer det att skapas på första körningen av behållare.</p>
+<h3 id="g3wsuite_postgres_pass"><a class="docs-heading-link" href="#g3wsuite_postgres_pass"><code>G3WSUITE_POSTGRES_PASS</code></a></h3>
+<p>Databas användarnamn lösenord för att ansluta till G3W-SUITE databasen.
+Om du ska använda docker postgis bild, kommer det att skapas på första körningen av behållare.</p>
+<h3 id="g3wsuite_postgres_dbname"><a class="docs-heading-link" href="#g3wsuite_postgres_dbname"><code>G3WSUITE_POSTGRES_DBNAME</code></a></h3>
+<p>Databasnamn för G3W-SUITE Databas anslut till.
+Om du ska använda docker postgis bild, kommer det att skapas på första körningen av behållare.</p>
+<h3 id="g3wsuite_postgres_host"><a class="docs-heading-link" href="#g3wsuite_postgres_host"><code>G3WSUITE_POSTGRES_HOST</code></a></h3>
+<p>Databas värd värde ansluter till.
+Om du ska använda docker postgis bild, kommer det att vara inställt på <code>postgis</code></p>
+<h3 id="g3wsuite_postgres_port"><a class="docs-heading-link" href="#g3wsuite_postgres_port"><code>G3WSUITE_POSTGRES_PORT</code></a></h3>
+<p>Databasport värde ansluter till.
+Om du ska använda docker postgis bild, kommer det att vara inställt på <code>5432</code></p>
+<h3 id="g3wsuite_admin_username"><a class="docs-heading-link" href="#g3wsuite_admin_username"><code>G3WSUITE_ADMIN_USERNAME</code></a></h3>
+<p>Inloggningen som används för superuser-kontot fungerar endast när du ställer in en ny miljö.</p>
+<h3 id="g3wsuite_admin_password"><a class="docs-heading-link" href="#g3wsuite_admin_password"><code>G3WSUITE_ADMIN_PASSWORD</code></a></h3>
+<p>Lösenordet som används under den första installationen. <code>docker-compose.yml</code> passerar <code>G3WSUITE_ADMIN_PASS</code> I stället rätt <code>services.g3w-suite.environment</code> som visas i <a href="/pr/74/sv/docs/docker-installation/#run">Installationsguide</a>Den valfria Huey stacken passerar redan <code>G3WSUITE_ADMIN_PASSWORD</code>.</p>
+<h2 id="andra-inte-nödvändiga-inställningar"><a class="docs-heading-link" href="#andra-inte-nödvändiga-inställningar"><span id="other-not-required-settings"></span>Andra inte nödvändiga inställningar</a></h2>
+<h3 id="caching-system"><a class="docs-heading-link" href="#caching-system">Caching system</a></h3>
+<h3 id="tilestache_cache_token"><a class="docs-heading-link" href="#tilestache_cache_token"><code>TILESTACHE_CACHE_TOKEN</code></a></h3>
+<p>En anpassad unik token för att använda för intern cachning begäran.
+Docker-exemplet inställningar ger en delad nedgångstoken; ange ett unikt värde för varje utplacering.</p>
+<h3 id="tilestache_cache_buffer_size"><a class="docs-heading-link" href="#tilestache_cache_buffer_size"><code>TILESTACHE_CACHE_BUFFER_SIZE</code></a></h3>
+<p>Tile bredd / höjd kakelkart dimension.
+Standardvärde är: <code>256</code>.</p>
+<h3 id="g3wsuite_tilecache_path"><a class="docs-heading-link" href="#g3wsuite_tilecache_path"><code>G3WSUITE_TILECACHE_PATH</code></a></h3>
+<p>Intern väg till mapp för att spara kakel på kartan.
+Dafault värde är: <code>/shared-volume/tile_cache/</code>.</p>
+<h3 id="gunicorn-inställningar"><a class="docs-heading-link" href="#gunicorn-inställningar"><span id="gunicorn-settings"></span>Gunicorn inställningar</a></h3>
+<p>G3W-SUITE Dockern är utplacerad med Gunicorn.</p>
+<h3 id="g3wsuite_gunicorn_num_workers"><a class="docs-heading-link" href="#g3wsuite_gunicorn_num_workers"><code>G3WSUITE_GUNICORN_NUM_WORKERS</code></a></h3>
+<p>Antalet arbetare Gunicorn måste börja med.
+Standard: <code>8</code>.
+Vanligtvis är antalet arbetstagare lika med antalet processor x 2.</p>
+<h3 id="g3wsuite_gunicorn_max_requests"><a class="docs-heading-link" href="#g3wsuite_gunicorn_max_requests"><code>G3WSUITE_GUNICORN_MAX_REQUESTS</code></a></h3>
+<p>Antal förfrågningar efter att gunicornarbetaren startar om.
+Standard: <code>200</code>.
+Thi används för att kompensera python / gunicorn minne läckor.</p>
+<p>Gunicorn-konfigurationen skapas i den delade volymen vid första starten och skrivs inte över senare starter. Den genererade filen läser dessa miljövariabler; granskning <code>/shared-volume/gunicorn.conf.py</code> om den har anpassats.</p>
+<h3 id="qgis-server-variabler"><a class="docs-heading-link" href="#qgis-server-variabler"><span id="qgis-server-variables"></span>QGIS Server variabler</a></h3>
+<p>QGIS miljövariabler kan ställas in enligt beskrivningen i <a href="https://docs.qgis.org/3.44/en/docs/server_manual/config.html#environment-variables">QGIS Server manual</a>; lägga till dem i relevant Compose-tjänst.</p>
+<p>Följande bibel är bara inställda i docker-komponera filer:</p>
+<h3 id="pgservicefile"><a class="docs-heading-link" href="#pgservicefile"><code>PGSERVICEFILE</code></a></h3>
+<p>Sätt dina pg-tjänster i <code>./secrets/pg_service.conf</code>Konffilen kommer att monteras in
+dockerbehållare vid drifttid till PGSERVICEFILE-vägposition.</p>
+<h3 id="qgis_server_log_file"><a class="docs-heading-link" href="#qgis_server_log_file"><code>QGIS_SERVER_LOG_FILE</code></a></h3>
+<h3 id="qgis_server_log_level"><a class="docs-heading-link" href="#qgis_server_log_level"><code>QGIS_SERVER_LOG_LEVEL</code></a></h3>
+<h3 id="openrouteservice"><a class="docs-heading-link" href="#openrouteservice">Openrouteservice</a></h3>
+<p>Den som <code>v3.11.x</code> exempel exempel <code>.env</code> listor <code>ORS_API_ENDPOINT</code>, <code>ORS_API_KEY</code>, <code>ORS_MAX_RANGES</code> och <code>ORS_MAX_LOCATIONS</code>, men komponera filer passerar olika namngivna slutpunkt och nyckelvariabler och de monterade Docker inställningarna inte läsa dem. Konfigurera motsvarande Django inställningar i <code>config/g3w-suite/settings_docker.py</code> I stället; se <a href="/pr/74/sv/docs/settings/#openrouteservice-settings">Openrouteservice inställningar</a>.</p>
+<h3 id="frontend-modul"><a class="docs-heading-link" href="#frontend-modul"><span id="frontend-module"></span>Frontend modul</a></h3>
+<h3 id="frontend"><a class="docs-heading-link" href="#frontend"><code>FRONTEND</code></a></h3>
+<p>Om <code>true</code>Startup script aktiverar den buntade <code>frontend</code> modul i de monterade inställningarna vid första aktivering.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Dokumentationsnavigering">
+      <form class="docs-search" role="search" data-index-url="/pr/74/sv/docs/search-index.json"
+        data-searching="Söker..."
+        data-empty="Inga resultat hittades."
+        data-results="Sökresultat"
+        data-error="Sökningen är inte tillgänglig. Försök igen.">
+        <label for="docs-search-input" class="sr-only">Sök i dokumentationen</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Sök i dokumentationen" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/sv/news/v3.11/">Version 3.11</a><a href="/pr/74/sv/news/v3.10/">Version 3.10</a><a href="/pr/74/sv/news/v3.9/">Version 3.9</a><a href="/pr/74/sv/news/v3.8/">Version 3.8</a><a href="/pr/74/sv/news/v3.7/">Version 3.7</a><a href="/pr/74/sv/news/v3.6/">Version 3.6</a><a href="/pr/74/sv/news/v3.5/">Version 3.5</a><a href="/pr/74/sv/news/v3.4/">Version 3.4</a><a href="/pr/74/sv/news/v3.3/">Version 3.3</a><a href="/pr/74/sv/news/v3.2/">Version 3.2</a><a href="/pr/74/sv/news/v3.1/">Version 3.1</a><a href="/pr/74/sv/news/v3.0/">Version 3.0</a></details>
+      <section><details><summary><h2>Komma igång</h2></summary><a href="/pr/74/sv/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/74/sv/docs/quick-start/">Snabbstart</a><a href="/pr/74/sv/docs/demo/">Demo</a><a href="/pr/74/sv/docs/publish-a-webgis-service/">Publicera en WebGIS-tjänst</a><a href="/pr/74/sv/docs/try-layer-tools-in-the-demo/">Prova lagerverktyg i demo</a><a href="/pr/74/sv/docs/try-online-editing/">Prova online redigering</a><a href="/pr/74/sv/docs/components-of-g3w-suite/">Komponenter av G3W-SUITE</a><a href="/pr/74/sv/docs/versions-and-compatibility/">Versioner och kompatibilitet</a></details></section><section><details open><summary><h2>Installera och underhålla</h2></summary><a href="/pr/74/sv/docs/docker-installation/">Docker installation</a><a href="/pr/74/sv/docs/manual-installation/">Manuell installation</a><a href="/pr/74/sv/docs/docker-environment-variables/" aria-current="page">Docker miljö variabler</a><a href="/pr/74/sv/docs/settings/">Inställningar</a><a href="/pr/74/sv/docs/social-login/">Social inloggning</a><a href="/pr/74/sv/docs/double-factor-authentication-2fa/">Dubbelfaktorautentisering (2FA)</a></details></section><section><details><summary><h2>Förbered och publicera en WebGIS</h2></summary><a href="/pr/74/sv/docs/manage-qgis-data/">Hantera QGIS Datadata data</a><a href="/pr/74/sv/docs/qgis-project-settings/">QGIS: projektinställningar</a><a href="/pr/74/sv/docs/project-properties/">Projektegenskaper</a><a href="/pr/74/sv/docs/layer-properties/">Layer egenskaper</a><a href="/pr/74/sv/docs/webgis-roles-and-organization/">WebGIS roller och organisation</a><a href="/pr/74/sv/docs/access-policy-examples/">Access policyexempel</a><a href="/pr/74/sv/docs/administration-panel/">Administration panel</a><a href="/pr/74/sv/docs/users-and-macro-groups/">Användare och makrogrupper</a><a href="/pr/74/sv/docs/cartographic-groups/">Kartografiska grupper</a><a href="/pr/74/sv/docs/manage-cartographic-groups/">Hantera kartografiska grupper</a><a href="/pr/74/sv/docs/publish-and-update-webgis-services/">Publicera och uppdatera WebGIS-tjänster</a><a href="/pr/74/sv/docs/g3w-suite-base-layers/">G3W-SUITE Baslager</a><a href="/pr/74/sv/docs/group-base-layers-and-languages/">Gruppbaslager och språk</a><a href="/pr/74/sv/docs/layer-tools/">Layer verktyg</a><a href="/pr/74/sv/docs/layer-visibility-and-constraints/">Layer synlighet och begränsningar</a><a href="/pr/74/sv/docs/search-widgets/">Sök widgets</a><a href="/pr/74/sv/docs/configure-charts/">Konfigurera diagram</a></details></section><section><details><summary><h2>Använd och anpassa WebGIS</h2></summary><a href="/pr/74/sv/docs/access-portal/">Access Portal</a><a href="/pr/74/sv/docs/map-client/">Karta klient</a><a href="/pr/74/sv/docs/map-navigation-and-queries/">Karta navigering och frågor</a><a href="/pr/74/sv/docs/map-queries-and-results/">Karta frågor och resultat</a><a href="/pr/74/sv/docs/layers-and-attribute-table/">Lager och attributbord</a><a href="/pr/74/sv/docs/map-tools/">Kartverktyg</a><a href="/pr/74/sv/docs/bottom-panel-and-time-series/">Bottom panel och tid serie</a><a href="/pr/74/sv/docs/online-editing/">Online redigering</a><a href="/pr/74/sv/docs/prepare-a-project-for-editing/">Förbered ett projekt för redigering</a><a href="/pr/74/sv/docs/editing-permissions/">Redigera behörigheter</a><a href="/pr/74/sv/docs/editing-tools/">Redigera verktyg</a><a href="/pr/74/sv/docs/editing-related-records/">Redigera relaterade poster</a><a href="/pr/74/sv/docs/editing-constraints/">Redigera begränsningar</a><a href="/pr/74/sv/docs/geocoding/">Geocoding</a><a href="/pr/74/sv/docs/branding/">Branding</a></details></section><section><details><summary><h2>Integrera och bidra</h2></summary><a href="/pr/74/sv/docs/editing-via-iframe/">Redigering via IFRAME</a><a href="/pr/74/sv/docs/elasticsearch-integration/">Elasticsearch integration</a><a href="/pr/74/sv/docs/translate-g3w-suite/">Översättning G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Behöver du hjälp?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Gemenskapsforum</h3>
+          <p>Ställ frågor, rapportera problem och kom i kontakt med andra användare och utvecklare, helt gratis.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Gå till forumet →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Professionellt stöd</h3>
+          <p>Installation, utbildning och anpassad utveckling. Av <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, projektets huvudsponsor.</p>
+          <a href="mailto:info@gis3w.it?subject=Support för G3W-SUITE" class="btn btn--outline btn--sm mt-2">Skriv till info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projekt</h5>
+        <nav class="footer-links" aria-label="Projektlänkar">
+          <a href="/pr/74/sv/about/#open-source-ecosystem">Funktioner</a>
+          <a href="/pr/74/sv/about/#g3w-admin">Komponenter</a>
+          <a href="/pr/74/sv/news/">Nyheter</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <nav class="footer-links" aria-label="Supportlänkar">
+          <a href="/pr/74/sv/docs/">Dokumentation</a>
+          <a href="/pr/74/sv/docs/quick-start/">Snabbstart</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Rapportera ett problem</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Gemenskapslänkar">
+          <a href="/pr/74/sv/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/sv/community/">Community</a>
+          <a href="/pr/74/sv/sponsors/">Sponsorer</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosystem</h5>
+        <nav class="footer-links" aria-label="Ekosystemlänkar">
+          <a href="/pr/74/sv/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Licens</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/sv/" aria-label="G3W-SUITE:s startsida">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS med öppen källkod för QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Sociala länkar">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

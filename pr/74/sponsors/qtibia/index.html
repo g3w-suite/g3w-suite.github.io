@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>G3W-Suite</title>
+  </head>
+  <body class="page-redirect">
+    <p>Choose your language:</p>
+    <ul><li><a href="/pr/74/bg/sponsors/qtibia/" lang="bg" hreflang="bg">български</a></li><li><a href="/pr/74/de/sponsors/qtibia/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/pr/74/en/sponsors/qtibia/" lang="en" hreflang="en">English</a></li><li><a href="/pr/74/es/sponsors/qtibia/" lang="es" hreflang="es">español</a></li><li><a href="/pr/74/fi/sponsors/qtibia/" lang="fi" hreflang="fi">suomi</a></li><li><a href="/pr/74/fr/sponsors/qtibia/" lang="fr" hreflang="fr">français</a></li><li><a href="/pr/74/it/sponsors/qtibia/" lang="it" hreflang="it">italiano</a></li><li><a href="/pr/74/pl/sponsors/qtibia/" lang="pl" hreflang="pl">polski</a></li><li><a href="/pr/74/pt/sponsors/qtibia/" lang="pt" hreflang="pt">português</a></li><li><a href="/pr/74/ro/sponsors/qtibia/" lang="ro" hreflang="ro">română</a></li><li><a href="/pr/74/sv/sponsors/qtibia/" lang="sv" hreflang="sv">svenska</a></li><li><a href="/pr/74/uk/sponsors/qtibia/" lang="uk" hreflang="uk">українська</a></li></ul>
+    <script>
+      const links = [...document.querySelectorAll('a[hreflang]')];
+      const preferred = (navigator.languages?.length ? navigator.languages : [navigator.language])
+        .map(tag => tag?.toLowerCase().split('-')[0]);
+      const target = preferred.map(lang => links.find(link => link.hreflang === lang)).find(Boolean)
+        || links.find(link => link.hreflang === 'en');
+      location.replace(target.href + location.search + location.hash);
+    </script>
+  </body>
+</html>

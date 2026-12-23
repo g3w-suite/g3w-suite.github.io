@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Долно табло и времеви серии</title>
+<meta name="description" content="Долната част на лявата лента съдържа следните елементи:">
+  <link rel="alternate" href="/pr/74/it/docs/bottom-panel-and-time-series/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/bottom-panel-and-time-series/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/bottom-panel-and-time-series/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/bottom-panel-and-time-series/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/bottom-panel-and-time-series/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/bottom-panel-and-time-series/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/bottom-panel-and-time-series/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/bottom-panel-and-time-series/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/bottom-panel-and-time-series/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/bottom-panel-and-time-series/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/bottom-panel-and-time-series/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/bottom-panel-and-time-series/" hreflang="uk">
+</head>
+<body class="page-docs-bottom-panel-and-time-series">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/bg/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Отваряне на менюто">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Основна навигация">
+      <ul class="nav-list">
+        <li><a href="/pr/74/bg/about/">Относно</a></li>
+        <li><a href="/pr/74/bg/docs/" aria-current="page">Документация</a></li>
+        <li><a href="/pr/74/bg/sponsors/">Спонсори</a></li>
+        <li><a href="/pr/74/bg/news/">Новини</a></li>
+        <li><a href="/pr/74/bg/community/">Общност</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Bulgarian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Избор на език</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg" checked><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Навигационна пътека"><div class="container"><ol><li><a href="/pr/74/bg/">Начало</a></li><li><a href="/pr/74/bg/docs/">Документация</a></li><li aria-current="page">Долно табло и времеви серии</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/bottom-panel-and-time-series.md">Редактиране</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="долно-табло-и-времеви-серии"><span id="bottom-panel-and-time-series"></span>Долно табло и времеви серии</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="долна-сесия"><a class="docs-heading-link" href="#долна-сесия"><span id="bottom-session"></span>Долна сесия</a></h2>
+<p>Долната част на лявата лента съдържа следните елементи:</p>
+<h3 id="добавяне-на-слой"><a class="docs-heading-link" href="#добавяне-на-слой"><span id="add-layer"></span>Добавяне на слой</a></h3>
+<p>Чрез този инструмент потребителят може да добавите потребителски WMS, TMS или локални файлове на услугата WebGIS.</p>
+<h4 id="wms-url"><a class="docs-heading-link" href="#wms-url">WMS (URL)</a></h4>
+<p>Потребителят може да добави един или повече WMS услуга чрез определяне на:</p>
+<ul>
+<li><strong>WMS Адрес</strong></li>
+<li><strong>Име</strong></li>
+</ul>
+<p>Кликнете върху бутона Connect, можете да видите списъка на слоевете, свързани с услугата и изберете кой (или кои) да заредите в картата, като определите:</p>
+<ul>
+<li>на <strong>Система за проекция</strong> да бъде асоцииран</li>
+<li>на <strong>Позиция</strong> (горен или бутом) по отношение на другите слоеве на проекта</li>
+<li>на <strong>Непрозрачност</strong> на слоя</li>
+<li>алтенатика <strong>Име</strong> уважава оригинала</li>
+</ul>
+<p><img src="/pr/74/img/manual-english-g3wclient-add-wms.avif" alt="Снимки: G3wclient Add WMS" loading="lazy"></p>
+<p>На WMS слой ще бъде добавен към картата и ТОС след списъка с проектните слоеве.</p>
+<p><strong>N.B.</strong> Добавеното WMS не може да се търси слой.</p>
+<p>Списък на WMS услуги и специфични услуги WMS добавените слоеве ще останат достъпни за потребителя, докато кешът на браузъра се изчисти.</p>
+<h4 id="tms-url"><a class="docs-heading-link" href="#tms-url">TMS (URL)</a></h4>
+<p>Потребителят може да добави едно или повече TMS услуги, като определи:</p>
+<ul>
+<li><strong>Адрес:</strong> URL адрес за услугата TMS</li>
+<li><strong>Име:</strong> Поръчково наименование за асоцииране с услугата</li>
+<li><strong>Система за проекция</strong> да бъде асоцииран</li>
+<li><strong>Позиция</strong> (горен или бутом) по отношение на другите слоеве на проекта</li>
+<li><strong>Непрозрачност</strong> на слоя</li>
+</ul>
+<p><img src="/pr/74/img/manual-english-g3wclient-add-tms.avif" alt="Снимки: G3wclient Добавяне на Tms" loading="lazy"></p>
+<p>След списъка с проекти ще бъде добавен слойът TMS.</p>
+<p><strong>N.B.:</strong> добавеният TMS слой не може да бъде queryed.</p>
+<p>Списък на услугите на TMS и специфичните WMS добавените слоеве ще останат достъпни за потребителя, докато кешът на браузъра се изчисти.</p>
+<h4 id="локален-файл"><a class="docs-heading-link" href="#локален-файл"><span id="local-file"></span>Локален файл</a></h4>
+<p>Потребителят може да добави един или повече локални слоеве, които го качват във формата.</p>
+<p>Форматите, които се управляват в момента, са:</p>
+<ul>
+<li>gml</li>
+<li>geojson</li>
+<li>unit description in lists</li>
+<li>kmz</li>
+<li>gpx</li>
+<li>csv</li>
+<li>formfile (ziped)</li>
+</ul>
+<p>За всеки слой трябва да се уточни:</p>
+<ul>
+<li>свързани <strong>Проекция</strong> система</li>
+<li><strong>Позиция</strong> (горен или бутом) по отношение на другите слоеве на проекта</li>
+<li><strong>Данни за постоянното използване на системата за управление на качеството</strong> Ако е изключен, слойът е на разположение само докато презаредите или затворите страницата. Тази опция не публикува слойът на други потребители.</li>
+<li><strong>Етикет (по избор):</strong> полето за етикетиране на характеристиките</li>
+<li>Слой <strong>цвят</strong> както и <strong>Непрозрачност</strong></li>
+</ul>
+<p><img src="/pr/74/img/manual-english-g3wclient-add-layer-local.avif" alt="Снимки на екрана: G3wclient Добавяне на локалния слой" loading="lazy"></p>
+<h3 id="промяна-на-картата"><a class="docs-heading-link" href="#промяна-на-картата"><span id="change-map"></span>Промяна на картата</a></h3>
+<p>Превключване към друга достъпна карта, като същевременно се запазва текущата степен и мащаб.</p>
+<p>Щракването върху този елемент ще отвори модерен панел, показващ други карти в същата Картографска група като текущата карта.</p>
+<p>Можете да промените изгледа на картата, като същевременно поддържате текущата скала и мащаб.</p>
+<p>Икона със стрелки в горния ляв ъгъл ще ви позволи да се движите между картографските групи (и вероятно картографските макрогрупи) за да изберете други карти.</p>
+<h2 id="времеви-серии"><a class="docs-heading-link" href="#времеви-серии"><span id="time-series"></span>Времеви серии</a></h2>
+<p><strong>NB: функцията Time Series е достъпна само с a QGIS Версия на сървъра &gt;= 3.26</strong></p>
+<p>Тази версия на G3W-SUITE управлява времевите аспекти както за векторните, така и за растерните слоеве, но с ограничения:</p>
+<ul>
+<li><strong>векторни слоеве:</strong> ограничена до <strong>Единично поле с дата/време</strong> конфигурация</li>
+<li><strong>Растерни слоеве:</strong> Месни слоеве</li>
+<li><strong>WMS-T</strong></li>
+</ul>
+<p> Възможно е да се създадат анимации, базирани на множество времеви слоеве както на гравитационни, така и на векторни.</p>
+<p>Ако в QGIS Проектиране на времеви вектор/разряден слой, върху който <strong>Динамичен времеви контрол</strong> имотът е активиран е налице, клиентът ще покаже допълнителен панел наречен <strong>Времеви серии</strong>.</p>
+<p>Този панел ще ви позволи да:</p>
+<ul>
+<li>определя началната/крайната дата на времевите серии</li>
+<li>определя стъпката на анимацията</li>
+<li>стартиране и управление на темпоралната анимация</li>
+</ul>
+<p><img src="/pr/74/img/manual-english-g3wclient-timeseries-tool.avif" alt="Снимки на екрана: G3wclient Timeserias Tool" loading="lazy"></p>
+<p>Промяната на началната дата на серията ще определи актуализирането на картата с визуализацията на слоя в съответствие с избраната дата.</p>
+<p><strong>Обърнете внимание: за да използвате функцията на серията Time за данни от растера, тя трябва да се активира и на нивото на G3W-ADMIN свойства на слой.</strong></p>
+<p><img src="/pr/74/img/manual-english-g3wclient-timeseries-admin.avif" alt="Снимки: G3wclient Timesries Admin" loading="lazy"></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Навигация на документацията">
+      <form class="docs-search" role="search" data-index-url="/pr/74/bg/docs/search-index.json"
+        data-searching="Търсене..."
+        data-empty="Не са открити резултати."
+        data-results="Резултати от търсенето"
+        data-error="Не може да се търси.">
+        <label for="docs-search-input" class="sr-only">Документи за търсене</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Търсене на документи" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/bg/news/v3.11/">Версия 3.11</a><a href="/pr/74/bg/news/v3.10/">Версия 3.10</a><a href="/pr/74/bg/news/v3.9/">Версия 3.9</a><a href="/pr/74/bg/news/v3.8/">Версия 3.8</a><a href="/pr/74/bg/news/v3.7/">Версия 3.7</a><a href="/pr/74/bg/news/v3.6/">Версия 3.6</a><a href="/pr/74/bg/news/v3.5/">Версия 3.5</a><a href="/pr/74/bg/news/v3.4/">Версия 3.4</a><a href="/pr/74/bg/news/v3.3/">Версия 3.3</a><a href="/pr/74/bg/news/v3.2/">Версия 3.2</a><a href="/pr/74/bg/news/v3.1/">Версия 3.1</a><a href="/pr/74/bg/news/v3.0/">Версия 3.0</a></details>
+      <section><details><summary><h2>Започване</h2></summary><a href="/pr/74/bg/docs/">G3W-SUITE 3.11 Ръчно</a><a href="/pr/74/bg/docs/quick-start/">Бърз старт</a><a href="/pr/74/bg/docs/demo/">Демо</a><a href="/pr/74/bg/docs/publish-a-webgis-service/">Публикуване на услуга WebGIS</a><a href="/pr/74/bg/docs/try-layer-tools-in-the-demo/">Опитайте пласт инструменти в демото</a><a href="/pr/74/bg/docs/try-online-editing/">Онлайн редактиране</a><a href="/pr/74/bg/docs/components-of-g3w-suite/">Компоненти на G3W-SUITE</a><a href="/pr/74/bg/docs/versions-and-compatibility/">Версии и съвместимост</a></details></section><section><details><summary><h2>Инсталиране и поддръжка</h2></summary><a href="/pr/74/bg/docs/docker-installation/">Монтаж на докер</a><a href="/pr/74/bg/docs/manual-installation/">Ръчна инсталация</a><a href="/pr/74/bg/docs/docker-environment-variables/">Променливи за средата на докера</a><a href="/pr/74/bg/docs/settings/">Настройки</a><a href="/pr/74/bg/docs/social-login/">Социален вход</a><a href="/pr/74/bg/docs/double-factor-authentication-2fa/">Двойна идентификация на фактора (2FA)</a></details></section><section><details><summary><h2>Подгответе и публикувайте WebGIS</h2></summary><a href="/pr/74/bg/docs/manage-qgis-data/">Управление QGIS данни</a><a href="/pr/74/bg/docs/qgis-project-settings/">QGIS: настройки на проекта</a><a href="/pr/74/bg/docs/project-properties/">Свойства на проекта</a><a href="/pr/74/bg/docs/layer-properties/">Характеристики на слой</a><a href="/pr/74/bg/docs/webgis-roles-and-organization/">WebGIS роли и организация</a><a href="/pr/74/bg/docs/access-policy-examples/">Примери за политиката за достъп</a><a href="/pr/74/bg/docs/administration-panel/">Административен панел</a><a href="/pr/74/bg/docs/users-and-macro-groups/">Потребители и макрогрупи</a><a href="/pr/74/bg/docs/cartographic-groups/">Картографски групи</a><a href="/pr/74/bg/docs/manage-cartographic-groups/">Управление на картографски групи</a><a href="/pr/74/bg/docs/publish-and-update-webgis-services/">Публикуване и актуализиране на услугите на WebGIS</a><a href="/pr/74/bg/docs/g3w-suite-base-layers/">G3W-SUITE Основни слоеве</a><a href="/pr/74/bg/docs/group-base-layers-and-languages/">Основни слоеве на групата и езици</a><a href="/pr/74/bg/docs/layer-tools/">Инструменти за нанасяне на слой</a><a href="/pr/74/bg/docs/layer-visibility-and-constraints/">Видимост и ограничения на слоевете</a><a href="/pr/74/bg/docs/search-widgets/">Търсене на джаджи</a><a href="/pr/74/bg/docs/configure-charts/">Настройване на диаграми</a></details></section><section><details open><summary><h2>Използване и персонализиране на уеб GIS</h2></summary><a href="/pr/74/bg/docs/access-portal/">Портал за достъп</a><a href="/pr/74/bg/docs/map-client/">Клиент карта</a><a href="/pr/74/bg/docs/map-navigation-and-queries/">Навигация и запитвания на картата</a><a href="/pr/74/bg/docs/map-queries-and-results/">Запитвания и резултати от картата</a><a href="/pr/74/bg/docs/layers-and-attribute-table/">Слоеве и таблица с атрибути</a><a href="/pr/74/bg/docs/map-tools/">Инструменти за карти</a><a href="/pr/74/bg/docs/bottom-panel-and-time-series/" aria-current="page">Долно табло и времеви серии</a><a href="/pr/74/bg/docs/online-editing/">Онлайн редактиране</a><a href="/pr/74/bg/docs/prepare-a-project-for-editing/">Подготовка на проект за редактиране</a><a href="/pr/74/bg/docs/editing-permissions/">Редактиране на разрешения</a><a href="/pr/74/bg/docs/editing-tools/">Инструменти за редактиране</a><a href="/pr/74/bg/docs/editing-related-records/">Редактиране на свързани записи</a><a href="/pr/74/bg/docs/editing-constraints/">Редактиращи ограничения</a><a href="/pr/74/bg/docs/geocoding/">Геокодиране</a><a href="/pr/74/bg/docs/branding/">Маркиране</a></details></section><section><details><summary><h2>Интеграция и принос</h2></summary><a href="/pr/74/bg/docs/editing-via-iframe/">Редактиране чрез IFRAME</a><a href="/pr/74/bg/docs/elasticsearch-integration/">Интеграция на Еластико търсене</a><a href="/pr/74/bg/docs/translate-g3w-suite/">Превод G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Трябва ли ти помощ?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Общностен форум</h3>
+          <p>Задавайте въпроси, докладвайте въпроси и се свържете с други потребители и разработчици, безплатно е.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Отидете на форума →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Професионална подкрепа</h3>
+          <p>Монтаж, обучение и персонализиране. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, главен спонсор на проекта.</p>
+          <a href="mailto:info@gis3w.it?subject=Подкрепа G3W-SUITE" class="btn btn--outline btn--sm mt-2">Запис на info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Проект</h5>
+        <nav class="footer-links" aria-label="Връзки с проекти">
+          <a href="/pr/74/bg/about/#open-source-ecosystem">Характеристики</a>
+          <a href="/pr/74/bg/about/#g3w-admin">Компоненти</a>
+          <a href="/pr/74/bg/news/">Новини</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Подкрепа</h5>
+        <nav class="footer-links" aria-label="Поддръжка на връзки">
+          <a href="/pr/74/bg/docs/">Документация</a>
+          <a href="/pr/74/bg/docs/quick-start/">Бърз старт</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Докладвайте за проблем</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Връзки с обществеността">
+          <a href="/pr/74/bg/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/bg/community/">Community</a>
+          <a href="/pr/74/bg/sponsors/">Спонсори</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Екосистем</h5>
+        <nav class="footer-links" aria-label="Връзки към екосистемни системи">
+          <a href="/pr/74/bg/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Лиценз</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/bg/" aria-label="G3W-SUITE У дома.">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS за отворен код QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Социални връзки">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Обявление за поверителност</h2>
+    <p>Това е външно съдържание, което се намира в YouTube. Когато го пускате, може да съхранява бисквитки и да обработва Вашите данни. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Политика за поверителност</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Условия за ползване</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Приеми и игра</button>
+      <button type="button" data-youtube-consent="remember">Приеми и не питай отново.</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

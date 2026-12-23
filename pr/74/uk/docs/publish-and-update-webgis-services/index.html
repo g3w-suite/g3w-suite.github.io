@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Публікація та оновлення сервісів WebGIS</title>
+<meta name="description" content="Публікація QGIS проекти:">
+  <link rel="alternate" href="/pr/74/it/docs/publish-and-update-webgis-services/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/publish-and-update-webgis-services/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/publish-and-update-webgis-services/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/publish-and-update-webgis-services/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/publish-and-update-webgis-services/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/publish-and-update-webgis-services/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/publish-and-update-webgis-services/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/publish-and-update-webgis-services/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/publish-and-update-webgis-services/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/publish-and-update-webgis-services/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/publish-and-update-webgis-services/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/publish-and-update-webgis-services/" hreflang="uk">
+</head>
+<body class="page-docs-publish-and-update-webgis-services">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/uk/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Відкрити меню">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Головна">
+      <ul class="nav-list">
+        <li><a href="/pr/74/uk/about/">Про нас</a></li>
+        <li><a href="/pr/74/uk/docs/" aria-current="page">Документація</a></li>
+        <li><a href="/pr/74/uk/sponsors/">Спонсори</a></li>
+        <li><a href="/pr/74/uk/news/">Новини</a></li>
+        <li><a href="/pr/74/uk/community/">Спільнота</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Ukrainian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Виберіть мову</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk" checked><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Навігаційний шлях"><div class="container"><ol><li><a href="/pr/74/uk/">Головна</a></li><li><a href="/pr/74/uk/docs/">Документація</a></li><li aria-current="page">Публікація та оновлення сервісів WebGIS</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/publish-and-update-webgis-services.md">Редагування</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="публікація-та-оновлення-сервісів-webgis"><span id="publish-and-update-webgis-services"></span>Публікація та оновлення сервісів WebGIS</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="публікація-нових-сервісів-webgis"><a class="docs-heading-link" href="#публікація-нових-сервісів-webgis"><span id="publication-of-new-webgis-services"></span>Публікація нових сервісів WebGis</a></h2>
+<h3 id="щоб-опублікувати-новий-картографічний-проєкт-qgis"><a class="docs-heading-link" href="#щоб-опублікувати-новий-картографічний-проєкт-qgis"><span id="to-publish-a-new-qgis-cartographic-project"></span>Щоб опублікувати новий картографічний проєкт QGIS</a></h3>
+<p>Публікація QGIS проекти:</p>
+<ul>
+<li><strong>з переліку картографічних груп:</strong> натисніть на іконку <img src="/pr/74/img/manual-english-icon-add.avif" alt="Ікона: Додати" loading="lazy"> в рамках картографічної групи, в якій Ви хочете публікувати проект.</li>
+<li><strong>з переліку картографічних проектів, опублікованих в групі:</strong> натиснувши на кнопку <img src="/pr/74/img/manual-english-button-add-qgis-project.avif" alt="Кнопка: Додати QGIS Про проект" loading="lazy"></li>
+</ul>
+<p>У спеціальній формі ми можемо визначити характерний для проекту:</p>
+<h4 id="qgis-про-проект"><a class="docs-heading-link" href="#qgis-про-проект"><span id="qgis-project"></span>QGIS Про проект</a></h4>
+<p><strong><code>QGIS file</code></strong>: завантажити <code>.qgz</code> або <code>.qgs</code> Проект. Завантаження проекту не є заміною для створення своїх джерел даних, доступних для QGIS Сервер. Якщо шар на основі файлів відсутні після публікації або оновлення, перевірте шляхи сервера на стороні від <a href="/pr/74/uk/docs/manage-qgis-data/">Керівництво з управління даними</a>.</p>
+<h4 id="користувачі-acl"><a class="docs-heading-link" href="#користувачі-acl"><span id="acl-users"></span>Користувачі ACL</a></h4>
+<p><strong>Управління дозволами доступу та/або модифікації</strong></p>
+<p>Надані параметри будуть відрізнятися відповідно до типу користувача (Admin, Editor1 або Editor2), які створюються / керує службою WebGis.</p>
+<p><strong>Пам&#39;ятка:</strong> наявність користувачів від Editor1 і Editor2 ролі не обов&#39;язково і тому необов&#39;язково є обов&#39;язковими для заповнення відповідних суб-сесій (описаних нижче)</p>
+<p>Дізнайтеся більше про це в <a href="/pr/74/uk/docs/webgis-roles-and-organization/">спеціальна сесія</a>.</p>
+<p>Давайте розглянемо докладно різні під-сесії сеансу користувачів ACL:</p>
+<ul>
+<li><p><strong><code>Editor1 user</code>:</strong> визначає <strong>Користувач (Редагор1) менеджер служби WebGis</strong>.</p>
+<p> Вступ присутній тільки при створенні сервісу WebGis</p>
+<p> У разі, якщо служба WebGis публікується користувачем, який створив користувачем, пов&#39;язаний з роллю редактора1, цей варіант не видно і служба WebGis пов&#39;язана безпосередньо з цим користувачем</p>
+</li>
+<li><p><strong><code>Editor2 User</code>:</strong> визначає <strong>користувача (Editor2), який керує сервісом WebGIS</strong>.</p>
+<p>У статті присутні лише при використанні ролей адміністратора або редактора1, які публікуються на сайті WebGis. 
+У разі, якщо служба WebGis публікується користувачем ролі головного редактора, служба WebGis пов&#39;язана безпосередньо з цим користувачем</p>
+</li>
+<li><p><strong><code>Viewers users</code>:</strong> визначення індивідуального <strong>Користувачі (Державники), які мають повноваження для перегляду сервісу WebGis</strong>. Вибираючи анонімний користувач (інонімний користувач)<strong>Anonymusкористувацький</strong>) група буде вільно доступним.</p>
+</li>
+<li><p><strong><code>Editor user groups</code>:</strong> визначити <strong>груп користувачів (Редагор2), які здійснюють управління сервісом</strong>.
+ Також ці елементи будуть присутні тільки тоді, коли користувач Admin або Editor1 роль створює сервіс WebGis</p>
+</li>
+<li><p><strong><code>Viewer user groups</code>:</strong> Ви визначаєте <strong>групи користувачів (див.) які мають підстави для перегляду вмісту сервісу</strong>.</p>
+</li>
+</ul>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-project-add-acl.avif" alt="Знімок екрана: G3W-SUITE Адміністрування проекту Додати ACL" loading="lazy"></p>
+<h4 id="за-замовчуванням-шар-основи"><a class="docs-heading-link" href="#за-замовчуванням-шар-основи"><span id="default-base-layer"></span>За замовчуванням шар основи</a></h4>
+<p><strong>У цьому сеансі ви визначаєте, який базовий шар повинен бути активним при запуску.</strong></p>
+<p>Вибір обмежений переліком базових шарів, що активуються для картографічної групи, в якій ви працюєте.</p>
+<p>Ви також можете почати без активного основного шару.</p>
+<h4 id="опис-даних"><a class="docs-heading-link" href="#опис-даних"><span id="description-data"></span>Опис даних</a></h4>
+<ul>
+<li><strong><code>Public title</code>:</strong> Назва сервісу WebGis, вона буде з&#39;являтися на рівні кінцевого шрифту та в заголовку клієнта.</li>
+<li><strong><code>Description</code>:</strong> Опис проекту, на рівні публічного порталу з&#39;явиться опис проекту.</li>
+<li><strong><code>Thumbnail (Logo)</code>:</strong> Логотип для асоціації з проектом. Цей образ буде переглянутий у списку проектів в рамках картографічної групи</li>
+<li><strong><code>URL alias</code>:</strong> читабельна URL-адреса карти. Використовуйте лише літери, цифри, дефіси (<code>-</code>) та підкреслення (<code>_</code>); пробіли та інші символи не дозволені. Псевдонім має бути унікальним.</li>
+</ul>
+<p>Назва, пов&#39;язана з сервісом WebGis, спадкоємець за такими налаштуваннями, що оцінюються в наступному порядку пріоритету:</p>
+<ul>
+<li>Назва публічного: якщо встановити</li>
+<li>QGIS Назва проекту: якщо встановити на <strong>Загальні збори</strong> з <strong>QGIS проектні властивості</strong></li>
+<li>Назва QGIS файл</li>
+</ul>
+<h4 id="варіанти-і-дії"><a class="docs-heading-link" href="#варіанти-і-дії"><span id="options-and-actions"></span>Варіанти і дії</a></h4>
+<ul>
+<li><strong><code>User QGIS project map start extent as WebGis init extent</code></strong>: перевірити цей контроль, якщо ви хочете встановити початкову ступінь від QGSI проекту початкової суми</li>
+</ul>
+<p>В іншому випадку початкове розширення буде відповідати максимальному визначеному на основі розширення, пов&#39;язаному з розширенням WMS можливості QGIS проект (проект)<strong>Проектні властивості -&gt; QGIS Сервери&gt; WMS можливості (завірена ступінь)</strong>)</p>
+<ul>
+<li><p><strong><code>Tab&#39;s TOC active as default</code></strong>: встановити вкладку TOC (Layers, Base Layer, Legend) відкрити за замовчуванням на запуску сервісу WebGis</p>
+</li>
+<li><p><strong><code>Tab’s TOC layer initial status</code></strong>: Ви можете визначити, чи розгортається список шарів TOC або розширено, коли розпочато роботу служби WebGis</p>
+</li>
+<li><p><strong><code>Map themes list initial status</code></strong>: Ви можете визначити, чи є список тем (переглядів) можливо, пов&#39;язаних з проектом, згортається або розширено, коли ВебГіс запущено службу</p>
+</li>
+<li><p><strong><code> Legend position rendering</code></strong>: цей варіант дозволяє встановлювати положення проставлення легенди:</p>
+<ul>
+<li><strong>У окремому АБ:</strong> Значення за замовчуванням, легенда продається в окрему вкладку</li>
+<li><strong>В TOC шари:</strong> легенда продається всередині шарів тока (як в QGIS)</li>
+</ul>
+</li>
+<li><p><strong><code>Start left sidebar collassed</code></strong>: викликає ліву боковину WebGis, щоб бути закритим на запуску</p>
+</li>
+<li><p><strong><code>Show the Metadata&#39; section on left bar</code></strong>: Ви можете вибрати, якщо показати або приховати розділ «Metadata» на ліворуч барі клієнта</p>
+</li>
+<li><p><strong><code>Automatic zoom to query result features</code></strong>: якщо в результатах пошуку є тільки особливості шару, то автоматичний зум для вебГіс на їх розширення</p>
+</li>
+</ul>
+<p>На наступні параметри дозволяють визначити тип типу WMS / WFS запитувати, щоб бути здійснені і максимальна кількість результатів, які отримуються за запитом.</p>
+<ul>
+<li><strong><code>WMS GeMap image format</code></strong>*: визначення формату зображення, пов&#39;язаного з WMS сервіс в карті (PNG 16bit raccomaned для кращого засвоєння трансаптції)</li>
+<li><strong><code>Max feature to get for query</code></strong>*: максимальна кількість функцій, які поставляються в одному або декількох режимах запиту (за замовчуванням: 5; рекомендоване значення: 50)</li>
+<li><strong><code>Query control mode</code></strong>*: один або кілька</li>
+<li><strong><code>Query by bbox control mode</code></strong>*: один або кілька</li>
+<li><strong><code>Query by polygon control mode</code></strong>*: один або кілька</li>
+</ul>
+<p> У останньому вікні ви повинні визначити постачальників, які будуть пов&#39;язані з управлінням карт Geocoding:</p>
+<ul>
+<li><strong><code> Geocoding</code></strong>:<ul>
+<li><strong>Номінатим (OSM):</strong> Адреса на базі OpenStreetMap</li>
+<li><strong>Бінг-стріт:</strong> Адреса на основі Bing-карт</li>
+<li><strong>Місце для бінга:</strong> на основі Bing-карт (сервіс, доступний тільки для США)</li>
+</ul>
+</li>
+</ul>
+<p>Здійснено збір постачальників на загальному додатку <a href="/pr/74/uk/docs/settings/">рівень налаштувань</a>.</p>
+<p><strong>УВАГА:</strong> Зміст, позначений * обов&#39;язково.</p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-project-add-option.avif" alt="Знімок екрана: G3W-SUITE Адміністрування проекту Додати опцію" loading="lazy"></p>
+<p>Після заповнення в різній формі натисніть кнопку «Зберегти», щоб підтвердити вибір.</p>
+<p><img src="/pr/74/img/manual-english-buttom-save.avif" alt="Кнопка: Зберегти" loading="lazy"></p>
+<p><strong>Якщо робота успішна, ми побачимо новий проект у списку проектів у робочій Картографічній групі.</strong></p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-project-addproject-result.avif" alt="Знімок екрана: G3W-SUITE Адміністративний проект Результат" loading="lazy"></p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-portal-groups.avif" alt="Знімок екрана: G3W-SUITE Портал Груп" loading="lazy"></p>
+<h3 id="проекти"><a class="docs-heading-link" href="#проекти"><span id="embedded-projects"></span>Проекти</a></h3>
+<p>Почати <a href="/pr/74/uk/docs/project-properties/#embedded-project">вбудовані проекти</a> для оформлення та оновлення, які впливають на залежні проекти.</p>
+<h3 id="визначення-порядку-webgis-на-frontend"><a class="docs-heading-link" href="#визначення-порядку-webgis-на-frontend"><span id="define-the-webgis-order-on-the-frontend"></span>Визначення порядку WebGis на FrontEnd</a></h3>
+<p>Порядок надання послуг WebGis, що вказані в рамках тематичної групи на рівні FrontEnd, відображає порядок, визначений на рівні відповідної сесії адміністрації.
+Ви можете визначити індивідуальне замовлення, перейшовши опубліковані проекти через перетягування.</p>
+<h2 id="оновлення-сервісів-webgis"><a class="docs-heading-link" href="#оновлення-сервісів-webgis"><span id="update-webgis-services"></span>Оновлення сервісів WebGIS</a></h2>
+<p>Перегляд та взаємодія з опублікованими проектами в кожній Картографічній групі.</p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-project-list.avif" alt="Знімок екрана: G3W-SUITE Список проектів Адміністрації" loading="lazy"></p>
+<p>Використовуйте перший іконопис проекту і покаже його на панелі управління.</p>
+<p><img src="/pr/74/img/manual-english-g3wsuite-administration-dashboard.avif" alt="Знімок екрана: G3W-SUITE Адміністрування Dashboard" loading="lazy"></p>
+<p>До <strong>Зберегти</strong> опублікована послуга WebGis, доступ до списку проектів в Картографічній групі.</p>
+<p>Натисніть на <strong>Редагування</strong> <img src="/pr/74/img/manual-english-iconsmall-edit.avif" alt="Знімок екрана: Ікона невелика Редагування" loading="lazy"> іконка, розміщена вгорі WebGis, перезавантажити QGIS файл з змінами, внесеними у відповідну форму.</p>
+<p>Натисніть на <strong>СВЯТ</strong> кнопка для підтвердження зміни.</p>
+<p>Завжди починаючи з переліку послуг WebGis, можна керувати різними функціональними аспектами, пов&#39;язаними з ними.</p>
+<h3 id="основні-інструменти"><a class="docs-heading-link" href="#основні-інструменти"><span id="basic-tools"></span>Основні інструменти</a></h3>
+<p><strong>У цьому розділі можна переглянути список представлених картографічних проектів, переглянути їх, керувати ними та створювати нові.</strong></p>
+<p>На рівні кожного проекту можна:</p>
+<ul>
+<li><p><img src="/pr/74/img/manual-english-iconsmall-viewmap.avif" alt="Знімок екрана: Ікона мала Переглядова карта" loading="lazy"> <strong>Відобразити картографічний проект на інтерфейсі WebGis:</strong> перевірити відображення користувачем</p>
+</li>
+<li><p><img src="/pr/74/img/manual-english-iconsmall-layerlist.avif" alt="Знімок екрана: Іконамал-листовий" loading="lazy"> <strong>Доступ до списку шарів</strong> в рамках проекту та визначення їх функціональних аспектів</p>
+</li>
+<li><p><img src="/pr/74/img/manual-english-iconsmall-view.avif" alt="Знімок екрана: Іконамал вид" loading="lazy"> <strong>Деталі</strong>Для кожного сервісу WebGis можна буде отримати детальний підсумок, який буде перерахувати всі активовані налаштування та віджети:</p>
+<ul>
+<li>Дозвіл на доступ і модифікацію</li>
+<li>Перелік активних пошуків</li>
+<li>Монтаж дозволів на індивідуальні шари</li>
+<li>визначення альфа-нумеричних та географічних обмежень</li>
+<li>видимість обмежень на шари</li>
+<li>обмеження видимості на полях атрибутів</li>
+</ul>
+</li>
+<li><p><img src="/pr/74/img/manual-english-iconsmall-wms.avif" alt="Знімок екрана: Іконамал WMS" loading="lazy"> <strong>Тестування WMS Зручності</strong> Проекту</p>
+</li>
+<li><p><img src="/pr/74/img/manual-english-iconsmall-edit.avif" alt="Знімок екрана: Ікона невелика Редагування" loading="lazy"> <strong>Оновлення проекту:</strong> оновлення QGIS Файл та інші варіанти, пов’язані з проектом</p>
+</li>
+<li><p><img src="/pr/74/img/manual-english-iconsmall-erase.avif" alt="Знімок екрана: Ікона маленька ераза" loading="lazy"> <strong>Видалити картографічний проект</strong>
+<strong>Повідомлення:</strong> Вилучивши проект також вилучає всі віджети (наприклад, пошуки), які б були знешкоджені після завершення проекту</p>
+</li>
+<li><p><img src="/pr/74/img/manual-english-iconsmall-download.avif" alt="Знімок екрана: ІконаНезламна Завантажити" loading="lazy"> <strong>Завантажити QGIS Про проект</strong></p>
+</li>
+<li><p><img src="/pr/74/img/manual-english-iconsmall-ogc.avif" alt="Знімок екрана: Іконамал ОГК" loading="lazy"> <strong>Перелік послуг OGC</strong> пов&#39;язаний з проектом</p>
+</li>
+<li><p><img src="/pr/74/img/manual-english-iconsmall-message.avif" alt="Знімок екрана: Ікона маленька повідомлення" loading="lazy"> <strong>Повідомлення</strong> Інструмент дозволяє визначити персоналізовані (timed) повідомлення, що відображаються при запуску служби WebGis</p>
+</li>
+</ul>
+<p>Якщо запит на видалення веб-гісу, то поштовий лист запитатиме, чи варто відмовитися від Webgis або простого деактивації, яке може бути відновлено з <strong>Трьох</strong> ...</p>
+<p><img src="/pr/74/img/manual-english-projecet-delete.avif" alt="Знімок екрана: Видалити проект" loading="lazy"></p>
+<p> <strong>Нижче наведено деякі дослідження в певні функції</strong></p>
+<h4 id="деталі"><a class="docs-heading-link" href="#деталі"><span id="show-details"></span>Деталі</a></h4>
+<p>Корисний інструмент для ознайомлення всіх параметрів та функцій, підключених до проекту.</p>
+<p><img src="/pr/74/img/manual-english-tools-details.avif" alt="Екран: Інструменти Детальніше" loading="lazy"></p>
+<h4 id="повідомлення"><a class="docs-heading-link" href="#повідомлення"><span id="messages"></span>Повідомлення</a></h4>
+<p>Інструмент дозволяє визначити персоналізовані (timed) повідомлення, що відображаються при запуску сервісу WebGis.</p>
+<p>Натискаючи на іконку, відображаються повідомлення, пов&#39;язані з сервісом.</p>
+<p><img src="/pr/74/img/manual-english-messages-list.avif" alt="Список повідомлень: Список повідомлень" loading="lazy"></p>
+<p>Використання ключа повідомлення можна створити нове повідомлення, відхиляючись:</p>
+<ul>
+<li>Ім&#39;я</li>
+<li>тіло повідомлення (також в html)</li>
+<li>тип повідомлення (info, попередження, помилка, критичний)</li>
+<li>термін дії (за бажанням)</li>
+</ul>
+<p> <img src="/pr/74/img/manual-english-messages-new.avif" alt="Знімок екрана: повідомлення Нові" loading="lazy"></p>
+<h4 id="проект-траш"><a class="docs-heading-link" href="#проект-траш"><span id="project-trash"></span>Проект Траш</a></h4>
+<p>Впровадження делетації проекту не є остаточним.
+Проект з усіма його пов&#39;язаними контентом (податками та налаштуваннями) переноситься на сеанс Trash.</p>
+<p>Доступ до списку проектів, що перевантажуються, та функції відновлення через вкладку Trash позиціонується лише над переліком опублікованих проектів</p>
+<p><img src="/pr/74/img/manual-english-g3wadmin-trash-project.avif" alt="Знімок екрана: G3W-ADMIN Проект «Тош»" loading="lazy"></p>
+<p>Відновлення проекту передбачає відновлення всіх параметрів аксесуара / функцій проекту (місій, пошуки, налаштування редагування, завантаження тощо).</p>
+<p><strong>Видаляє проект з сміття – це незворотна дія.</strong></p>
+<h3 id="налаштування-карти-огляду-для-сервісів-webgis"><a class="docs-heading-link" href="#налаштування-карти-огляду-для-сервісів-webgis"><span id="setting-up-the-overview-map-for-webgis-services"></span>Налаштування карти огляду для сервісів WebGis</a></h3>
+<p>У цьому сеансі також можна визначити, які з картографічних проектів, завантажених в рамках групи, будуть використані як панорамна карта.</p>
+<p>Щоб встановити панорамну карту, оберіть проекти та підігніть прапорець в <strong><code>Overview</code></strong> стовпчик.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Інформаційна підтримка">
+      <form class="docs-search" role="search" data-index-url="/pr/74/uk/docs/search-index.json"
+        data-searching="Пошук"
+        data-empty="Немає результатів, які були знайдені."
+        data-results="Результати пошуку"
+        data-error="Шукаємо ще раз.">
+        <label for="docs-search-input" class="sr-only">Пошук документації</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Пошук док" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/uk/news/v3.11/">верстка 3.11</a><a href="/pr/74/uk/news/v3.10/">верстка 3.10</a><a href="/pr/74/uk/news/v3.9/">верстка 3.9</a><a href="/pr/74/uk/news/v3.8/">верстка 3.8</a><a href="/pr/74/uk/news/v3.7/">верстка 3.7</a><a href="/pr/74/uk/news/v3.6/">верстка 3.6</a><a href="/pr/74/uk/news/v3.5/">верстка 3.5</a><a href="/pr/74/uk/news/v3.4/">верстка 3.4</a><a href="/pr/74/uk/news/v3.3/">верстка 3.3</a><a href="/pr/74/uk/news/v3.2/">верстка 3.2</a><a href="/pr/74/uk/news/v3.1/">верстка 3.1</a><a href="/pr/74/uk/news/v3.0/">верстка 3.0</a></details>
+      <section><details><summary><h2>Початок</h2></summary><a href="/pr/74/uk/docs/">G3W-SUITE 3.11 Керівництво</a><a href="/pr/74/uk/docs/quick-start/">Швидкий старт</a><a href="/pr/74/uk/docs/demo/">Демонстрація</a><a href="/pr/74/uk/docs/publish-a-webgis-service/">Подання послуг WebGIS</a><a href="/pr/74/uk/docs/try-layer-tools-in-the-demo/">Спробуйте інструменти шару в демо</a><a href="/pr/74/uk/docs/try-online-editing/">Спробуйте онлайн-редагування</a><a href="/pr/74/uk/docs/components-of-g3w-suite/">Комплектуючі G3W-SUITE</a><a href="/pr/74/uk/docs/versions-and-compatibility/">Версія та сумісність</a></details></section><section><details><summary><h2>Встановлення та підтримка</h2></summary><a href="/pr/74/uk/docs/docker-installation/">Монтаж керма</a><a href="/pr/74/uk/docs/manual-installation/">Ручна установка</a><a href="/pr/74/uk/docs/docker-environment-variables/">Змінні середовища Docker</a><a href="/pr/74/uk/docs/settings/">Налаштування</a><a href="/pr/74/uk/docs/social-login/">Соціальний логін</a><a href="/pr/74/uk/docs/double-factor-authentication-2fa/">Двохфазна атентитація (2FA)</a></details></section><section><details open><summary><h2>Підготуйтеся до та опублікувати веб-сайт</h2></summary><a href="/pr/74/uk/docs/manage-qgis-data/">Менеджмент QGIS Інформаційна інформація</a><a href="/pr/74/uk/docs/qgis-project-settings/">QGIS: налаштування проекту</a><a href="/pr/74/uk/docs/project-properties/">Проектні властивості</a><a href="/pr/74/uk/docs/layer-properties/">Шарні властивості</a><a href="/pr/74/uk/docs/webgis-roles-and-organization/">ВебГінтські ролі та організація</a><a href="/pr/74/uk/docs/access-policy-examples/">Приклади політики доступу</a><a href="/pr/74/uk/docs/administration-panel/">Панель управління</a><a href="/pr/74/uk/docs/users-and-macro-groups/">Користувачі та макрогрупи</a><a href="/pr/74/uk/docs/cartographic-groups/">Картографічні групи</a><a href="/pr/74/uk/docs/manage-cartographic-groups/">Керування картографічними групами</a><a href="/pr/74/uk/docs/publish-and-update-webgis-services/" aria-current="page">Публікація та оновлення сервісів WebGIS</a><a href="/pr/74/uk/docs/g3w-suite-base-layers/">G3W-SUITE шари</a><a href="/pr/74/uk/docs/group-base-layers-and-languages/">Група базових шарів та мов</a><a href="/pr/74/uk/docs/layer-tools/">Шарові інструменти</a><a href="/pr/74/uk/docs/layer-visibility-and-constraints/">Шар видимості та обмеження</a><a href="/pr/74/uk/docs/search-widgets/">Пошук віджетів</a><a href="/pr/74/uk/docs/configure-charts/">Налаштування графіків</a></details></section><section><details><summary><h2>Використовуйте та налаштуйте вебGIS</h2></summary><a href="/pr/74/uk/docs/access-portal/">Портал доступу</a><a href="/pr/74/uk/docs/map-client/">Карта клієнта</a><a href="/pr/74/uk/docs/map-navigation-and-queries/">Карта навігації і запитів</a><a href="/pr/74/uk/docs/map-queries-and-results/">Запити та результати</a><a href="/pr/74/uk/docs/layers-and-attribute-table/">Шари та атрибути таблиці</a><a href="/pr/74/uk/docs/map-tools/">Мапа сайту</a><a href="/pr/74/uk/docs/bottom-panel-and-time-series/">Підсумок та часовий ряд</a><a href="/pr/74/uk/docs/online-editing/">Онлайн-редагування</a><a href="/pr/74/uk/docs/prepare-a-project-for-editing/">Підготовка проекту для редагування</a><a href="/pr/74/uk/docs/editing-permissions/">Редагування дозволів</a><a href="/pr/74/uk/docs/editing-tools/">Редагування інструментів</a><a href="/pr/74/uk/docs/editing-related-records/">Редагування пов&#39;язаних записів</a><a href="/pr/74/uk/docs/editing-constraints/">Редагування обмежень</a><a href="/pr/74/uk/docs/geocoding/">Геокопка</a><a href="/pr/74/uk/docs/branding/">Брендування</a></details></section><section><details><summary><h2>Інтеграція та сприяння</h2></summary><a href="/pr/74/uk/docs/editing-via-iframe/">Редагування через IFRAME</a><a href="/pr/74/uk/docs/elasticsearch-integration/">Еластична інтеграція</a><a href="/pr/74/uk/docs/translate-g3w-suite/">Контакты G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Потрібні поради?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Форум спільноти</h3>
+          <p>Запитайте питання, звітуйте про проблеми та підключення інших користувачів та розробників, це безкоштовно.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Перейти на форум →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Професійний супровід</h3>
+          <p>Встановлення, навчання та індивідуальний розвиток. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, головний спонсор проекту.</p>
+          <a href="mailto:info@gis3w.it?subject=Підтримка G3W-SUITE" class="btn btn--outline btn--sm mt-2">Написати info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Про проект</h5>
+        <nav class="footer-links" aria-label="Проектні посилання">
+          <a href="/pr/74/uk/about/#open-source-ecosystem">Можливості</a>
+          <a href="/pr/74/uk/about/#g3w-admin">Комплекти</a>
+          <a href="/pr/74/uk/news/">Новини</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Підтримка</h5>
+        <nav class="footer-links" aria-label="Підтримувані посилання">
+          <a href="/pr/74/uk/docs/">Документація</a>
+          <a href="/pr/74/uk/docs/quick-start/">Швидкий старт</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Звіт про проблему</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Контакти">
+          <a href="/pr/74/uk/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/uk/community/">Community</a>
+          <a href="/pr/74/uk/sponsors/">Спонсори</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Екосистема</h5>
+        <nav class="footer-links" aria-label="Екосистемні посилання">
+          <a href="/pr/74/uk/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 ліцензія</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/uk/" aria-label="G3W-SUITE Головна">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS із відкритим вихідним кодом для QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Соціальні посилання">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

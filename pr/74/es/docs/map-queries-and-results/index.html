@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Consultas y resultados de mapa</title>
+<meta name="description" content="Haga clic con el botón derecho en el mapa consulta el mapa utilizando el método de muestreo de núcleo, mostrando resultados para todas las capas debajo del punto clicado.">
+  <link rel="alternate" href="/pr/74/it/docs/map-queries-and-results/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/map-queries-and-results/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/map-queries-and-results/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/map-queries-and-results/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/map-queries-and-results/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/map-queries-and-results/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/map-queries-and-results/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/map-queries-and-results/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/map-queries-and-results/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/map-queries-and-results/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/map-queries-and-results/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/map-queries-and-results/" hreflang="uk">
+</head>
+<body class="page-docs-map-queries-and-results">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/es/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+      <ul class="nav-list">
+        <li><a href="/pr/74/es/about/">Acerca de</a></li>
+        <li><a href="/pr/74/es/docs/" aria-current="page">Documentación</a></li>
+        <li><a href="/pr/74/es/sponsors/">Patrocinadores</a></li>
+        <li><a href="/pr/74/es/news/">Noticias</a></li>
+        <li><a href="/pr/74/es/community/">Comunidad</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Spanish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Elija un idioma</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es" checked><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Ruta de navegación"><div class="container"><ol><li><a href="/pr/74/es/">Inicio</a></li><li><a href="/pr/74/es/docs/">Documentación</a></li><li aria-current="page">Consultas y resultados de mapa</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/map-queries-and-results.md">Editar</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="consultas-y-resultados-de-mapa"><span id="map-queries-and-results"></span>Consultas y resultados de mapa</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="mapa-query"><a class="docs-heading-link" href="#mapa-query"><span id="map-query"></span>Mapa query</a></h2>
+<p>Haga clic con el botón derecho en el mapa consulta el mapa utilizando el método de muestreo de núcleo, mostrando resultados para todas las capas debajo del punto clicado.</p>
+<p>Si se selecciona una capa específica en el TOC, los resultados se limitan a esa capa.</p>
+<p>Haga clic con el botón derecho en el mapa para acceder a las funciones del punto seleccionado y otras acciones.</p>
+<p><img src="/pr/74/img/manual-english-right-click.avif" alt="Captura de Pantalla: Right Click" loading="lazy"></p>
+<h3 id="tipo-de-consulta"><a class="docs-heading-link" href="#tipo-de-consulta"><span id="query-type"></span>Tipo de consulta</a></h3>
+<p><img src="/pr/74/img/manual-english-icon-navigation-querylayer.avif" alt="Icono: Querylayer de navegación" loading="lazy"> <strong>Consulta de puntos</strong></p>
+<p>La búsqueda de puntos actúa, por defecto, con el método de coring, proporcionando información relacionada con todas las capas (configurado como querable en el QGIS proyecto) subyacente el punto donde se hace clic con el ratón o dibujar una caja.</p>
+<p>Para preguntar una sola capa, debe ser previamente seleccionado en el nivel TOC.</p>
+<p><img src="/pr/74/img/manual-english-icon-navigation-query-area-icon.avif" alt="Icono: Área de Búsqueda de Navegación" loading="lazy"> <strong>Consultas de zonas</strong></p>
+<p>Use una consulta de área para buscar capas de proyecto con un polígono:</p>
+<ul>
+<li>dibujo: rectángulos, círculos o polígonos de forma libre</li>
+<li>derivado de una característica de una capa poligonal presente en el proyecto o añadido por el usuario</li>
+</ul>
+<p>El resultado de este tipo de consulta puede basarse en la intersección y contención de operaciones geométricas.</p>
+<p>La elección hecha a través del menú desplegable permite pasar de un resultado a otro dinámicamente.</p>
+<p><img src="/pr/74/img/manual-english-query-intersect-within.avif" alt="Captura de Pantalla: Query Intersect Within" loading="lazy"></p>
+<p>La herramienta de área de consulta funciona también en las capas agregadas utilizando la herramienta AddLayer</p>
+<p><strong>NB:</strong> será posible ampliar la función asociada con los resultados individuales sólo si la opción <strong><code>Add geometry to object response</code></strong> ha sido activado en el QGIS nivel de los proyectos (nivel de los proyectos)<strong><code>Project → Properties, QGIS Server session</code></strong>).</p>
+<h2 id="ver-resultados-de-consultas"><a class="docs-heading-link" href="#ver-resultados-de-consultas"><span id="viewing-query-results"></span>Ver resultados de consultas</a></h2>
+<p>La visualización de los atributos de las geometrías deseadas es por defecto estructurada en una sola columna pero en la QGIS proyecto (proyecto)<strong><code>Vector properties → Attributes Form</code></strong>), puede crear formas de atributo personalizado (tabs, grupos ...)</p>
+<p>Al preguntar una geometría, la estructura de forma se reproducirá a nivel del cliente.</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-attribute-view.avif" alt="Captura de Pantalla: G3wclient Attribute View" loading="lazy"></p>
+<p>Cualquier enlace a las fotos determinará la visualización de una vista previa clicable, cualquier enlace a enlaces u otro contenido multimedia determinará la pantalla del botón Abrir que permitirá la consulta del enlace.</p>
+<p>Para más información sobre este punto, consulte el <a href="/pr/74/es/docs/layer-properties/#viewing-multimedia-content"><strong>párrafo dedicado a la</strong></a>.</p>
+<h3 id="resultado-único"><a class="docs-heading-link" href="#resultado-único"><span id="single-result"></span>Resultado único</a></h3>
+<p>En caso de que la consulta proporciona un solo resultado, los atributos se mostrarán de acuerdo con la forma definida en el QGIS proyecto o como lista de columnas</p>
+<p> <img src="/pr/74/img/manual-english-g3wclient-fomr-1-n-plots.avif" alt="Captura de Pantalla: G3wclient Fomr 1 N Plots" loading="lazy"></p>
+<p>La barra sobre los resultados de la consulta muestra los siguientes iconos:
+<img src="/pr/74/img/manual-english-g3wclient-attribute-icons.avif" alt="Captura de Pantalla: G3wclient Attribute Icons" loading="lazy"></p>
+<ul>
+<li><strong>Zoom a características:</strong> si la función se activa en las Propiedades de la QGIS proyecto</li>
+<li><strong>Mostrar relaciones (1: N):</strong> si está presente en QGIS proyecto</li>
+<li><strong>Mostrar gráficos de relación:</strong> muestra de parcelas relacionadas con 1: N datos relacionados. Sólo si 1: N relaciones se asocian con la capa interrogada y las parcelas se han activado en las tablas de referencia.</li>
+<li><strong>Imprimir Atlas:</strong> imprimir los informes (atlas) (si se establece en QGIS proyecto) relacionado con la función preguntada</li>
+<li><strong>Quitar la función del resultado:</strong> eliminar la función a la lista actual de resultados (usuario para elegir manualmente la lista de objetos para seleccionar/descargar)</li>
+<li><strong>Agregar/Remove selección:</strong> añadir/remove las características a la selección actual</li>
+<li><strong>Copiar mapa URL señalando a la geometría :</strong> crear una URL parametrizada que apunta a estas características</li>
+<li><strong>Edición:</strong> para comenzar a editar directamente en esta función</li>
+<li><strong>Descargar resultados únicos (Shapefile, GPK, GPX, CSV, XLS):</strong> si se activa en la sesión de administración</li>
+</ul>
+<h3 id="múltiples-resultados"><a class="docs-heading-link" href="#múltiples-resultados"><span id="multiple-results"></span>Múltiples resultados</a></h3>
+<p>En caso de que la consulta proporcione más resultados, estos serán listados como una lista con la posibilidad de ampliar la información detallada.</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-attribute-list.avif" alt="Captura de Pantalla: G3wclient Attribute List" loading="lazy"></p>
+<p>Una serie de iconos, relacionados con la lista de características resultantes, le permitirán:
+ <img src="/pr/74/img/manual-english-g3wclient-attribute-list-icons.avif" alt="Captura de Pantalla: G3wclient Attribute List Icons" loading="lazy"></p>
+<ul>
+<li><strong>Ampliación en las características de la extensión de resultado:</strong> si la función se activa en las Propiedades de la QGIS proyecto</li>
+<li><strong>Imprimir Atlas:</strong> imprimir los informes (atlas) (si se establece en QGIS proyecto) relacionado con todas las características resultado</li>
+<li><strong>Descargar todos los resultados de las funciones (Shapefile, GPK, GPX, CSV, XLS):</strong> si se activa en la sesión de administración</li>
+<li><strong>Añadir la característica en el resultado:</strong> añadir características (haga clic en el mapa) a la lista actual de resultados (usuario para elegir manualmente la lista de objetos para seleccionar/descargar)</li>
+<li><strong>Agregar/Remove selección:</strong> añadir/remove la lista de características resultado de la selección actual</li>
+</ul>
+<h2 id="mostrar-11-junto-y-1n-datos-de-relación"><a class="docs-heading-link" href="#mostrar-11-junto-y-1n-datos-de-relación"><span id="display-11-join-and-1n-relation-data"></span>Mostrar 1:1 (junto) y 1:N datos de relación</a></h2>
+<h3 id="únase-datos"><a class="docs-heading-link" href="#únase-datos"><span id="join-data"></span>Únase datos</a></h3>
+<p>Los campos resultantes de una unión (creado en QGIS) con una tercera capa se verá automáticamente al final de los campos de la capa de padre o, si se define una forma personalizada, dentro del formulario de acuerdo con las especificaciones definidas.</p>
+<h3 id="1n-datos-de-relación"><a class="docs-heading-link" href="#1n-datos-de-relación"><span id="1n-relation-data"></span>1:N datos de relación</a></h3>
+<p>En el caso de que, en el QGIS nivel de proyecto, <strong>uno o más tipos 1:n relaciones</strong> se han asociado con una capa, el icono <strong>Mostrar relaciones</strong> se mostrará en el formulario de atributo.</p>
+<p><img src="/pr/74/img/manual-english-icon-relations.avif" alt="Icon: Relaciones" loading="lazy"></p>
+<p>Al hacer clic en el icono que accederá al <strong>lista de 1:N relations</strong> presente y, de éstos, la lista de registros infantiles asociados con las relaciones individuales. </p>
+<p>Si las relaciones se insertan en una forma personalizada dedicada a mostrar atributos (QGIS Atributos forma), entonces el enlace a ellos se mostrará directamente en la forma de atributos padre.</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-relations-records-view.avif" alt="Captura de Pantalla: G3wclient Relations Records View" loading="lazy"></p>
+<p>Después de acceder a una de las relaciones existentes, los registros infantiles se mostrarán en formato tabular.</p>
+<p>Sobre la tabla, una sección dedicada informará de la información principal de la característica padre (pancrumps).</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-relations-records-view.avif" alt="Captura de Pantalla: G3wclient Relations Records View" loading="lazy"></p>
+<p>Un filtro, aplicado genéricamente al contenido de todos los campos, le permitirá filtrar la lista de registros infantiles.</p>
+<p>El icono a la izquierda de cada disco permite cambiar de la vista clásica de la tabla a la que se basa en cualquier forma definida en el QGIS proyecto</p>
+<p>En el caso de <strong>enlaces a contenidos multimedia</strong>, los avances de las imágenes y/o el <strong><code>Open</code> botón</strong> se mostrará para la consulta de diferentes tipos de contenido.</p>
+<p>En caso de que se trate <strong>parcelas activas</strong> sobre la tabla relacionada, estos serán mostrados a través de <strong><code>Show charts</code></strong> en la parte superior derecha.</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-relations-view.avif" alt="Captura de Pantalla: G3wclient Relations View" loading="lazy"></p>
+<h2 id="urls-parametizadas"><a class="docs-heading-link" href="#urls-parametizadas"><span id="parameterized-urls"></span>URLs parametizadas</a></h2>
+<p>Añadir parámetros a una URL del proyecto para abrir un alcance específico, característica o tema del mapa:</p>
+<ul>
+<li><code>map_extent</code>: establecer la extensión inicial en el proyecto CRS: <code>&lt;project_url&gt;?map_extent=Xmin,Ymin,Xmax,Ymax</code>.</li>
+<li><code>zoom_to_fid</code>: zoom a una función por capa ID y FID: <code>&lt;project_url&gt;?zoom_to_fid=&lt;layer_id&gt;|&lt;fid&gt;</code>.</li>
+<li><code>ztf</code>: zoom a las características por valor de atributo, utilizando el ID de capa o nombre: <code>&lt;project_url&gt;?ztf=&lt;layer_id_or_name&gt;:&lt;field&gt;=&lt;value&gt;</code>.</li>
+<li><code>map_theme</code>: aplicar un tema definido en el QGIS proyecto: <code>&lt;project_url&gt;?map_theme=&lt;theme_name&gt;</code>.</li>
+</ul>
+<p>Para <code>ztf</code>, combinar las condiciones con <code>AND</code> o <code>OR</code>, por ejemplo: <code>&lt;project_url&gt;?ztf=roads:type=primaryANDstatus=open</code>.</p>
+<p>Codifique caracteres especiales en valores de parámetro y use <code>&amp;</code> para separar varios parámetros.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navegación de documentación">
+      <form class="docs-search" role="search" data-index-url="/pr/74/es/docs/search-index.json"
+        data-searching="Buscando..."
+        data-empty="No se han encontrado resultados."
+        data-results="Resultados de la búsqueda"
+        data-error="La búsqueda no está disponible. Por favor, inténtelo de nuevo.">
+        <label for="docs-search-input" class="sr-only">Buscar en la documentación</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Buscar en la documentación" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/es/news/v3.11/">Versión 3.11</a><a href="/pr/74/es/news/v3.10/">Versión 3.10</a><a href="/pr/74/es/news/v3.9/">Versión 3.9</a><a href="/pr/74/es/news/v3.8/">Versión 3.8</a><a href="/pr/74/es/news/v3.7/">Versión 3.7</a><a href="/pr/74/es/news/v3.6/">Versión 3.6</a><a href="/pr/74/es/news/v3.5/">Versión 3.5</a><a href="/pr/74/es/news/v3.4/">Versión 3.4</a><a href="/pr/74/es/news/v3.3/">Versión 3.3</a><a href="/pr/74/es/news/v3.2/">Versión 3.2</a><a href="/pr/74/es/news/v3.1/">Versión 3.1</a><a href="/pr/74/es/news/v3.0/">Versión 3.0</a></details>
+      <section><details><summary><h2>Comenzar</h2></summary><a href="/pr/74/es/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/74/es/docs/quick-start/">Inicio rápido</a><a href="/pr/74/es/docs/demo/">Demo</a><a href="/pr/74/es/docs/publish-a-webgis-service/">Publicar un servicio WebGIS</a><a href="/pr/74/es/docs/try-layer-tools-in-the-demo/">Pruebe herramientas de capa en la demo</a><a href="/pr/74/es/docs/try-online-editing/">Pruebe la edición en línea</a><a href="/pr/74/es/docs/components-of-g3w-suite/">Componentes de G3W-SUITE</a><a href="/pr/74/es/docs/versions-and-compatibility/">Versiones y compatibilidad</a></details></section><section><details><summary><h2>Instalar y mantener</h2></summary><a href="/pr/74/es/docs/docker-installation/">Instalación de muelles</a><a href="/pr/74/es/docs/manual-installation/">Instalación manual</a><a href="/pr/74/es/docs/docker-environment-variables/">Variables de entorno de Docker</a><a href="/pr/74/es/docs/settings/">Ajustes</a><a href="/pr/74/es/docs/social-login/">Acceso social</a><a href="/pr/74/es/docs/double-factor-authentication-2fa/">Autenticación de doble factor (2FA)</a></details></section><section><details><summary><h2>Preparar y publicar un WebGIS</h2></summary><a href="/pr/74/es/docs/manage-qgis-data/">Gestionaje QGIS datos</a><a href="/pr/74/es/docs/qgis-project-settings/">QGIS: configuración del proyecto</a><a href="/pr/74/es/docs/project-properties/">Propiedades del proyecto</a><a href="/pr/74/es/docs/layer-properties/">Propiedades de capa</a><a href="/pr/74/es/docs/webgis-roles-and-organization/">Funciones y organización de la WebGIS</a><a href="/pr/74/es/docs/access-policy-examples/">Ejemplos de política de acceso</a><a href="/pr/74/es/docs/administration-panel/">Grupo de administración</a><a href="/pr/74/es/docs/users-and-macro-groups/">Usuarios y macrogrupos</a><a href="/pr/74/es/docs/cartographic-groups/">Grupos cartográficos</a><a href="/pr/74/es/docs/manage-cartographic-groups/">Gestionar grupos cartográficos</a><a href="/pr/74/es/docs/publish-and-update-webgis-services/">Publicar y actualizar los servicios WebGIS</a><a href="/pr/74/es/docs/g3w-suite-base-layers/">G3W-SUITE capas de base</a><a href="/pr/74/es/docs/group-base-layers-and-languages/">capas e idiomas de base de grupos</a><a href="/pr/74/es/docs/layer-tools/">Herramientas de capa</a><a href="/pr/74/es/docs/layer-visibility-and-constraints/">Visibilidad y limitaciones de la capa</a><a href="/pr/74/es/docs/search-widgets/">Buscar widgets</a><a href="/pr/74/es/docs/configure-charts/">Gráficos de configuración</a></details></section><section><details open><summary><h2>Utilice y personalizar el WebGIS</h2></summary><a href="/pr/74/es/docs/access-portal/">Portal de acceso</a><a href="/pr/74/es/docs/map-client/">Map client</a><a href="/pr/74/es/docs/map-navigation-and-queries/">Mapa de navegación y consultas</a><a href="/pr/74/es/docs/map-queries-and-results/" aria-current="page">Consultas y resultados de mapa</a><a href="/pr/74/es/docs/layers-and-attribute-table/">Capas y tabla de atributos</a><a href="/pr/74/es/docs/map-tools/">Herramientas de mapa</a><a href="/pr/74/es/docs/bottom-panel-and-time-series/">Panel de fondo y series de tiempo</a><a href="/pr/74/es/docs/online-editing/">Edición en línea</a><a href="/pr/74/es/docs/prepare-a-project-for-editing/">Preparar un proyecto para la edición</a><a href="/pr/74/es/docs/editing-permissions/">Edición de permisos</a><a href="/pr/74/es/docs/editing-tools/">Herramientas de edición</a><a href="/pr/74/es/docs/editing-related-records/">Edición de los registros conexos</a><a href="/pr/74/es/docs/editing-constraints/">Modificación de las limitaciones</a><a href="/pr/74/es/docs/geocoding/">Geocoding</a><a href="/pr/74/es/docs/branding/">Marcas</a></details></section><section><details><summary><h2>Integrar y contribuir</h2></summary><a href="/pr/74/es/docs/editing-via-iframe/">Edición mediante NIIF</a><a href="/pr/74/es/docs/elasticsearch-integration/">Integración de la investigación elástica</a><a href="/pr/74/es/docs/translate-g3w-suite/">Traducido G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">¿Necesitas ayuda?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Foro comunitario</h3>
+          <p>Hacer preguntas, informar sobre problemas y conectarse con otros usuarios y desarrolladores, es gratis.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Vaya al foro →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Apoyo profesional</h3>
+          <p>Instalación, entrenamiento y desarrollo personalizado. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, patrocinador principal del proyecto.</p>
+          <a href="mailto:info@gis3w.it?subject=Apoyo G3W-SUITE" class="btn btn--outline btn--sm mt-2">Escribe info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Proyecto</h5>
+        <nav class="footer-links" aria-label="Enlaces de proyectos">
+          <a href="/pr/74/es/about/#open-source-ecosystem">Características</a>
+          <a href="/pr/74/es/about/#g3w-admin">Componentes</a>
+          <a href="/pr/74/es/news/">Noticias</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Apoyo</h5>
+        <nav class="footer-links" aria-label="Enlaces de apoyo">
+          <a href="/pr/74/es/docs/">Documentación</a>
+          <a href="/pr/74/es/docs/quick-start/">Inicio rápido</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Informe una cuestión</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Enlaces comunitarios">
+          <a href="/pr/74/es/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/es/community/">Community</a>
+          <a href="/pr/74/es/sponsors/">Patrocinadores</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosystem</h5>
+        <nav class="footer-links" aria-label="Enlaces ecosistémicos">
+          <a href="/pr/74/es/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Licencia</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/es/" aria-label="G3W-SUITE casa">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS de código abierto para QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Enlaces sociales">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Aviso de privacidad</h2>
+    <p>Este es contenido externo hospedado en YouTube. Cuando lo reproduces, puede almacenar cookies y procesar tus datos. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidad</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Términos de servicio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Aceptar y jugar</button>
+      <button type="button" data-youtube-consent="remember">Aceptar y no preguntar de nuevo</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

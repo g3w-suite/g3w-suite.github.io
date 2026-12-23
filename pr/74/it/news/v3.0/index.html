@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Changelog 3.0 - G3W-Suite</title>
+<meta name="description" content="La versione 3.0 introduce una profonda riorganizzazione del codice e la prima integrazione con le API QGIS, ampliando il supporto a visualizzazione, interrogazione e modifica.">
+  <link rel="alternate" href="/pr/74/it/news/v3.0/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/news/v3.0/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/news/v3.0/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/news/v3.0/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/news/v3.0/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/news/v3.0/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/news/v3.0/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/news/v3.0/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/news/v3.0/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/news/v3.0/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/news/v3.0/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/news/v3.0/" hreflang="uk">
+</head>
+<body class="page-news-v3-0">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/it/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Apri menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigazione principale">
+      <ul class="nav-list">
+        <li><a href="/pr/74/it/about/">Il progetto</a></li>
+        <li><a href="/pr/74/it/docs/">Documentazione</a></li>
+        <li><a href="/pr/74/it/sponsors/">Sponsor</a></li>
+        <li><a href="/pr/74/it/news/" aria-current="page">Novità</a></li>
+        <li><a href="/pr/74/it/community/">Community</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Italian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Scegli una lingua</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it" checked><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main-content"><nav class="site-breadcrumb" aria-label="Percorso di navigazione"><div class="container"><ol><li><a href="/pr/74/it/">Home</a></li><li><a href="/pr/74/it/news/">Novità</a></li><li aria-current="page">Changelog G3W-Suite 3.0</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/news/2020-06-30-changelog-v3.0.md">Modifica</a></div></nav><div class="page-header"><div class="container"><h1>Changelog G3W-Suite 3.0</h1>
+<p class="section-intro">Data di rilascio: <strong>30 giugno 2020</strong></p>
+</div></div><section class="section"><div class="container content-page"><div class="changelog"><p>A cura di <a href="/pr/74/it/about/francesco-boccacci/">Francesco Boccacci</a> • <a href="/pr/74/it/about/leonardo-lami/">Leonardo Lami</a> • <a href="/pr/74/it/about/walter-lorenzetti/">Walter Lorenzetti</a></p>
+<h2>Changelog per G3W-SUITE 3.0</h2>
+<p>G3W-SUITE 3.0 introduce numerose novità e molti <strong>perfezionamenti delle funzionalità esistenti</strong>: qui cercheremo di illustrarne gli aspetti principali.</p>
+<p>In particolare, la nuova release è stata colpita da una <strong>importante ristrutturazione del codice</strong> lavoro che ha portato a <strong>prima integrazione con QGIS API</strong> (una grande opera <strong><a href="https://github.com/elpaso">Alessandro Pasotti</a></strong>).</p>
+<p>Questa integrazione riguarda la <strong>gestione della visualizzazione, dell&#39;interrogazione, della consultazione e della modifica dei principali formati supportati da QGIS</strong>.</p>
+<h2>Sponsor e finanziatori</h2>
+<p>G3W-SUITE è un <strong>progetto open source</strong>: se puoi, sostieni il nostro lavoro con una donazione o contribuendo al codice, alla documentazione o al sito web. Tra i <strong>principali finanziatori di questa versione</strong> ricordiamo:</p>
+<div class="changelog-sponsors">
+  <div class="changelog-sponsor-card">
+    <img src="/pr/74/img/site-arpa-piemonte-logo.avif" alt="Progetto RISVAL “Rischio Sisismico e Vulnerabilità Alpina” – Programma Inerreg V Italia-Francia – ALCOTRA 2014-2020" loading="lazy">
+    <div class="sponsor-name"><a href="http://www.interreg-alcotra.eu/it/decouvrir-alcotra/les-projets-finances/risvalrischio-sismico-e-vulnerabilita-alpina" target="_blank" rel="noopener noreferrer">Progetto RISVAL “Rischio Sisismico e Vulnerabilità Alpina” – Programma Inerreg V Italia-Francia – ALCOTRA 2014-2020</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/74/img/site-bonifica-renana-logo.avif" alt="Consorzio della Bonifica Renana" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.bonificarenana.it" target="_blank" rel="noopener noreferrer">Consorzio della Bonifica Renana</a></div>
+  </div>
+</div>
+
+<h2>Generale</h2>
+<h3>Caratteristica: QGIS Integrazione API</h3>
+<p><strong>Il refactoring basato sulle API QGIS ha portato le potenzialità di QGIS Desktop in G3W-SUITE.</strong></p>
+<p>La gestione, l&#39;analisi e la modifica dei dati vettoriali sono ora <strong>molto più semplici e sicure</strong>, poiché sono affidate direttamente a QGIS.</p>
+<p>Questo ha infatti permesso di superare tutte le limitazioni che G3W-SUITE presentava nella gestione diretta dei dati vettoriali, limitata a una serie di provider specifici (PostGreSQL/PostGis e SpatiaLite).</p>
+<p>Un&#39;importante novità di questa versione di G3W-SUITE è la <strong>completa integrazione delle funzionalità OGC di QGIS-Server in G3W-SUITE</strong>.</p>
+<p>Le <strong>funzionalità e le proprietà del server QGIS</strong>, come tutti i servizi da esso supportati (WMS, WFS, WCS ecc.), sono <strong>ora gestite e controllate da G3W-SUITE tramite la QGIS API.</strong></p>
+<p>Da questa versione, G3W-SUITE non funge più da proxy per l&#39;istanza FCGI di QGIS Server, ma opera direttamente come server OGC.</p>
+<img src="/pr/74/img/site-qgis-api.avif" alt="Screenshot: QGIS API" loading="lazy">
+
+<h3>Caratteristica: moduli di strato di cache</h3>
+<p>Ora <strong>modulo strato di caching</strong> è dentro G3W-SUITE core.</p>
+<p>Non è più necessario installare il modulo separatamente.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/2CGyxKvwm68" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Avviso privacy</h2>
+    <p>Questo è un contenuto esterno ospitato su YouTube. Quando lo riproduci, può memorizzare cookie e trattare i tuoi dati. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Informativa privacy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termini di servizio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accetta e riproduci</button>
+      <button type="button" data-youtube-consent="remember">Accetta e non chiedere più</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Caratteristica: Moduli Filemanager</h3>
+<p>Ora <strong>modulo filemanager</strong> è dentro G3W-SUITE core.</p>
+<p>Non è più necessario installare il modulo separatamente.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/K6CaCNN99Tg" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Avviso privacy</h2>
+    <p>Questo è un contenuto esterno ospitato su YouTube. Quando lo riproduci, può memorizzare cookie e trattare i tuoi dati. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Informativa privacy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termini di servizio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accetta e riproduci</button>
+      <button type="button" data-youtube-consent="remember">Accetta e non chiedere più</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2><strong>Internazionalizzazione</strong></h2>
+<h3>Caratteristica: Supporto linguistico multi</h3>
+<p>Ora è possibile gestire in modo multilingue.</p>
+<ul>
+<li><strong>access portal menù</strong></li>
+<li>**accesso portale contenenti **</li>
+<li><strong>cartografico</strong> <strong>menu dell’interfaccia del client</strong></li>
+<li><strong>titolo e descrizione</strong> di ogni QGIS progetto</li>
+</ul>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/GZwHdb3UQZE" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Avviso privacy</h2>
+    <p>Questo è un contenuto esterno ospitato su YouTube. Quando lo riproduci, può memorizzare cookie e trattare i tuoi dati. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Informativa privacy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termini di servizio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accetta e riproduci</button>
+      <button type="button" data-youtube-consent="remember">Accetta e non chiedere più</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2>Fonti dati</h2>
+<h3>Caratteristica: Più formati supportati</h3>
+<p>Grazie all&#39;integrazione con le API QGIS è ora possibile <strong>gestire i principali formati</strong> (geografici e non) <strong>supportati da QGIS Server:</strong></p>
+<p><strong>Modalità di lettura e modifica</strong></p>
+<ul>
+<li>PostGreSQL/PostGis</li>
+<li>SQLite/SpatiaLite</li>
+<li>GeoPackage</li>
+<li>Forma Filtro</li>
+</ul>
+<p>** modalità di lettura **</p>
+<ul>
+<li>Server SQL Server</li>
+</ul>
+<img src="/pr/74/img/site-qgis-format.avif" alt="Screenshot: QGIS Format" loading="lazy">
+
+<h2>Client cartografico</h2>
+<h3>Funzionalità: esportazione dei dati</h3>
+<p><strong>È ora possibile esportare da webgis:</strong></p>
+<ul>
+<li>strati vettoriali geografici: Shp o XLS</li>
+<li>nessun livello geografico: XLS</li>
+<li>risultati di query o ricerche: CSV</li>
+<li>record relativi (1: N) alle caratteristiche richieste: XLS</li>
+</ul>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/N21XY8asP14" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Avviso privacy</h2>
+    <p>Questo è un contenuto esterno ospitato su YouTube. Quando lo riproduci, può memorizzare cookie e trattare i tuoi dati. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Informativa privacy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termini di servizio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accetta e riproduci</button>
+      <button type="button" data-youtube-consent="remember">Accetta e non chiedere più</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Caratteristica: Costruttore di query</h3>
+<p>Un livello di costruzione di query è ora disponibile in che client.</p>
+<p>Puoi <strong>creare/manage la tua richiesta personale</strong> direttamente sul cliente.</p>
+<p>La query è <strong>salvato nella cache del browser</strong> e così disponibile su tutta la sessione di lavoro.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/dm-qA9zZdZg" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Avviso privacy</h2>
+    <p>Questo è un contenuto esterno ospitato su YouTube. Quando lo riproduci, può memorizzare cookie e trattare i tuoi dati. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Informativa privacy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termini di servizio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accetta e riproduci</button>
+      <button type="button" data-youtube-consent="remember">Accetta e non chiedere più</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2>Filtri di accesso ai contenuti basati sull&#39;utente</h2>
+<h3>Caratteristica: Visualizzare i vincoli in base alla lingua del fornitore/SQL e QGIS espressione</h3>
+<p>In G3W-ADMIN è ora possibile impostare <strong>vincoli di visualizzazione alfanumerici o basati su espressioni</strong> sui diversi layer presenti nei singoli servizi WebGis.</p>
+<p>Questa funzione consente agli utenti di visualizzare solo le feature che rispettano i vincoli a loro associati.</p>
+<p>È possibile impostare diversi vincoli per i vari utenti utilizzando:</p>
+<ul>
+<li>**Lingua del fornitore o SQL **(per il supporto del fornitore di dati)</li>
+<li><strong>QGIS espressioni</strong></li>
+</ul>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/T2NGQN7nkrg" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Avviso privacy</h2>
+    <p>Questo è un contenuto esterno ospitato su YouTube. Quando lo riproduci, può memorizzare cookie e trattare i tuoi dati. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Informativa privacy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termini di servizio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accetta e riproduci</button>
+      <button type="button" data-youtube-consent="remember">Accetta e non chiedere più</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2>Modifica</h2>
+<h3>Caratteristica: Nuove impostazioni ereditate da QGIS progetto</h3>
+<p>Oltre alla possibilità di <strong>ereditare automaticamente</strong> la <strong>struttura dei moduli degli attributi</strong>, i <strong>widget di editing</strong> associati e la gestione delle <strong>relazioni 1: N</strong>, da oggi è anche possibile definire dal progetto QGIS:</p>
+<ul>
+<li><strong>campi obbligatori</strong></li>
+<li><strong>vincoli di valore unici</strong></li>
+<li><strong>range di valori accettabili</strong></li>
+<li><strong>valori di default</strong></li>
+</ul>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/uGKSAJdGjew" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Avviso privacy</h2>
+    <p>Questo è un contenuto esterno ospitato su YouTube. Quando lo riproduci, può memorizzare cookie e trattare i tuoi dati. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Informativa privacy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termini di servizio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accetta e riproduci</button>
+      <button type="button" data-youtube-consent="remember">Accetta e non chiedere più</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Caratteristica: vincoli di editing geografici</h3>
+<p>È ora possibile impostare <strong>vincoli geografici di modifica</strong> sui diversi layer dei singoli servizi WebGIS.</p>
+<p>Questa funzione consente agli utenti di creare o modificare solo le feature del layer in modifica che ricadono all&#39;interno delle geometrie specificate di un secondo layer poligonale.</p>
+<p>È possibile impostare vincoli diversi (<strong>utilizzando il linguaggio del provider o SQL</strong>) per i vari utenti abilitati alla modifica.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/N21XY8asP14" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Avviso privacy</h2>
+    <p>Questo è un contenuto esterno ospitato su YouTube. Quando lo riproduci, può memorizzare cookie e trattare i tuoi dati. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Informativa privacy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termini di servizio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accetta e riproduci</button>
+      <button type="button" data-youtube-consent="remember">Accetta e non chiedere più</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Caratteristica: Modifica dei vincoli in base alla lingua del fornitore/SQL e QGIS espressione</h3>
+<p>In G3W-ADMIN è ora possibile impostare <strong>vincoli alfanumerici e basati su espressioni</strong>.</p>
+<p>Questa funzione consente agli utenti di creare o modificare solo le feature che rispettano i vincoli a loro associati.</p>
+<p>È possibile impostare diversi vincoli per i vari utenti abilitati per la modifica, utilizzando:</p>
+<ul>
+<li><strong>Lingua del fornitore o SQL</strong> (per il supporto del fornitore di dati)</li>
+<li><strong>QGIS espressioni</strong></li>
+</ul>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/GHgX9x-Z724" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Avviso privacy</h2>
+    <p>Questo è un contenuto esterno ospitato su YouTube. Quando lo riproduci, può memorizzare cookie e trattare i tuoi dati. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Informativa privacy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termini di servizio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accetta e riproduci</button>
+      <button type="button" data-youtube-consent="remember">Accetta e non chiedere più</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Funzionalità: nuovi strumenti di editing</h3>
+<p>Sono state introdotte nuove funzioni di editing:</p>
+<ul>
+<li><strong>copia e incolla</strong></li>
+<li><strong>divisione</strong></li>
+<li><strong>dissolvenza</strong> (anche con possibile creazione di più geometrie)</li>
+</ul>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/SjELPBLrmU0" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Avviso privacy</h2>
+    <p>Questo è un contenuto esterno ospitato su YouTube. Quando lo riproduci, può memorizzare cookie e trattare i tuoi dati. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Informativa privacy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termini di servizio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accetta e riproduci</button>
+      <button type="button" data-youtube-consent="remember">Accetta e non chiedere più</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Caratteristica: Transaction group</h3>
+<p>La funzione QGIS di <strong>gestione dei gruppi di transazioni</strong> è disponibile nell’editing WebGIS.</p>
+<p>Utilizzare il gruppo di transazioni** modificare, salvare o rollback più strati modifiche contemporaneamente**.</p>
+<img src="/pr/74/img/site-transaction-group-editing.avif" alt="Screenshot: Transaction Group Editing" loading="lazy">
+
+<h3>Caratteristica: Modifica della linea</h3>
+<p><strong>Il supporto per l&#39;editing offline viene implementato.</strong></p>
+<p>Ora è possibile modificare i dati sul dispositivo mobile senza connessione attiva.</p>
+<p>Dopo aver attivato la funzione di editing in presenza di una connessione Internet, è possibile continuare a modificare i dati anche senza copertura di rete.</p>
+<p>Le modifiche apportate ai dati sono <strong>temporaneamente salvato nel sistema di archiviazione del browser</strong>.</p>
+<p>Al ripristino della connessione di rete, le modifiche effettuate verranno salvate automaticamente sul server.</p>
+<img src="/pr/74/img/site-editing-offline.avif" alt="Screenshot: Editing Offline" loading="lazy">
+
+<div class="cta-box">
+  <p>Per il dettaglio completo consulta il <a href="https://g3w-suite.readthedocs.io" target="_blank" rel="noopener">manuale ufficiale su ReadTheDocs</a>.</p>
+  <div class="btn-group">
+    <a class="btn btn--primary" href="/pr/74/it/docs/demo/#try-the-live-demo">Prova la demo attuale</a>
+    <a class="btn btn--outline" href="/pr/74/it/docs/quick-start/">Guida rapida</a>
+  </div>
+</div>
+</div></div></section></main>
+<footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Hai bisogno di aiuto?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forum della comunità</h3>
+          <p>Fai domande, segnala problemi e confrontati con altri utenti e sviluppatori: è gratuito.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Vai al forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Assistenza professionale</h3>
+          <p>Installazione, formazione e sviluppo su misura. A cura di <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, main sponsor del progetto.</p>
+          <a href="mailto:info@gis3w.it?subject=Supporto G3W-SUITE" class="btn btn--outline btn--sm mt-2">Scrivi a info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Progetto</h5>
+        <nav class="footer-links" aria-label="Link progetto">
+          <a href="/pr/74/it/about/#open-source-ecosystem">Funzionalità</a>
+          <a href="/pr/74/it/about/#g3w-admin">Componenti</a>
+          <a href="/pr/74/it/news/">Novità</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Supporto</h5>
+        <nav class="footer-links" aria-label="Link supporto">
+          <a href="/pr/74/it/docs/">Documentazione</a>
+          <a href="/pr/74/it/docs/quick-start/">Guida rapida</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Segnala un problema</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Link community">
+          <a href="/pr/74/it/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/it/community/">Community</a>
+          <a href="/pr/74/it/sponsors/">Sponsor</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistema</h5>
+        <nav class="footer-links" aria-label="Link ecosistema">
+          <a href="/pr/74/it/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licenza MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/it/" aria-label="Home G3W-SUITE">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open source WebGIS per QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Link social">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

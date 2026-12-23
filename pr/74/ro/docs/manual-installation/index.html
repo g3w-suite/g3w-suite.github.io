@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Instalare manuală</title>
+<meta name="description" content="Aceste instrucţiuni utilizează Ubuntu 24.04 LTS (Noble) şi Python 3.12.3. Utilizați această instalație pentru dezvoltare, nu pentru producție.">
+  <link rel="alternate" href="/pr/74/it/docs/manual-installation/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/manual-installation/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/manual-installation/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/manual-installation/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/manual-installation/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/manual-installation/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/manual-installation/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/manual-installation/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/manual-installation/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/manual-installation/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/manual-installation/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/manual-installation/" hreflang="uk">
+</head>
+<body class="page-docs-manual-installation">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/ro/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Deschide meniul">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigare principală">
+      <ul class="nav-list">
+        <li><a href="/pr/74/ro/about/">Despre</a></li>
+        <li><a href="/pr/74/ro/docs/" aria-current="page">Documentație</a></li>
+        <li><a href="/pr/74/ro/sponsors/">Sponsori</a></li>
+        <li><a href="/pr/74/ro/news/">Ştiri</a></li>
+        <li><a href="/pr/74/ro/community/">Comunitate</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Romanian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Alege o limbă</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro" checked><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Traseu de navigare"><div class="container"><ol><li><a href="/pr/74/ro/">Acasă</a></li><li><a href="/pr/74/ro/docs/">Documentație</a></li><li aria-current="page">Instalare manuală</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/manual-installation.md">Editare</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="instalare-manuală"><span id="manual-installation"></span>Instalare manuală</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p>Aceste instrucţiuni utilizează Ubuntu 24.04 LTS (Noble) şi Python 3.12.3.
+Utilizați această instalație pentru dezvoltare, nu pentru producție.</p>
+<p>Pentru alte eliberări, verificaţi <a href="/pr/74/ro/docs/versions-and-compatibility/"> tabel de compatibilitate versiune</a> înainte de a alege Python și QGIS versiuni.
+Comenzile de mai jos selectați G3W-ADMIN v3.11.4. QGIS LTR modificări depozit în timp, așa că verificați instalat QGIS versiunea împotriva acestei mese.</p>
+<p>Pentru o desfăşurare containerizată, urmaţi <a href="/pr/74/ro/docs/docker-installation/"> Ghid de instalare Docker</a> În schimb.</p>
+<p><strong>În această pagină</strong></p>
+<ul>
+<li><a href="#install-required-packages">Instalați pachetele necesare</a></li>
+<li><a href="#install-qgis-server">Instalează QGIS Server</a></li>
+<li><a href="#installation-of-nodejs-and-yarn">Instalarea nodului și a firelor</a></li>
+<li><a href="#virtualenv-creation">Creație virtuală</a></li>
+<li><a href="#install-g3w-suite">Instalează G3W-SUITE</a></li>
+<li><a href="#deploy-g3w-suite">Desfăşurare G3W-SUITE</a></li>
+<li><a href="#manual-installation-steps">Etapele de instalare manuală</a></li>
+</ul>
+<h2 id="instalați-pachetele-necesare"><a class="docs-heading-link" href="#instalați-pachetele-necesare"><span id="install-required-packages"></span>Instalați pachetele necesare</a></h2>
+<p>Primul pas este instalarea pachetelor de biblioteci dev pentru modulul python</p>
+<pre><code class="language-bash">sudo apt-get install -y \
+    libxml2-dev \
+    libxslt1-dev \
+    libgdal-dev \
+    python3-dev
+</code></pre>
+<p>Dacă sunteți de funcționare o versiune Ubuntu Server este necesar pentru a instala, de asemenea, un XServer pentru bibliotecile Qt. 
+Este posibil să instalați <code>XVFB</code> un server de cadru virtual X pentru X Version 11 și rulați-l.</p>
+<pre><code class="language-bash">sudo apt install -y xvfb
+
+sudo Xvfb :99 -screen 0 640x480x24 -nolisten tcp &amp;
+export DISPLAY=:99
+</code></pre>
+<p>Vă sugerez să creaţi un serviciu sistemat pentru a-l rula pe o capcană.</p>
+<h2 id="instalează-qgis-server"><a class="docs-heading-link" href="#instalează-qgis-server"><span id="install-qgis-server"></span>Instalează QGIS Server</a></h2>
+<pre><code class="language-sh">sudo install -d /etc/apt/keyrings &amp;&amp; \
+curl -fsSL https://download.qgis.org/downloads/qgis-archive-keyring.gpg | sudo tee /etc/apt/keyrings/qgis-archive-keyring.gpg &gt; /dev/null &amp;&amp; \
+echo &quot;deb [signed-by=/etc/apt/keyrings/qgis-archive-keyring.gpg] https://qgis.org/ubuntu-ltr noble main&quot; | \
+sudo tee /etc/apt/sources.list.d/qgis.list &amp;&amp; \
+sudo apt-get update &amp;&amp; sudo apt-get install -y python3-qgis qgis-server
+</code></pre>
+<h2 id="instalarea-nodului-și-a-firelor"><a class="docs-heading-link" href="#instalarea-nodului-și-a-firelor"><span id="installation-of-nodejs-and-yarn"></span>Instalarea nodului și a firelor</a></h2>
+<p>G3W-ADMIN utilizaţi Javacript Package manager <a href="https://yarnpkg.com/"><strong>Fire</strong></a> şi <a href="https://nodejs.org/it/"><strong>Node.js</strong></a></p>
+<pre><code class="language-bash">sudo curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add - &amp;&amp; \
+sudo echo &quot;deb https://dl.yarnpkg.com/debian/ stable main&quot; | \
+sudo tee /etc/apt/sources.list.d/yarn.list &amp;&amp; \
+sudo apt-get update &amp;&amp; sudo apt install -y yarn &amp;&amp; sudo apt-get clean
+</code></pre>
+<h2 id="creează-virtualenv"><a class="docs-heading-link" href="#creează-virtualenv"><span id="create-virtualenv"></span>Creează virtualenv</a></h2>
+<p>Instalaţi următorul pachet python
+<a href="https://virtualenv.pypa.io/en/stable/"><strong>Virtualenv</strong></a>
+<a href="https://bitbucket.org/virtualenvwrapper/virtualenvwrapper/src/master/"><em>Virtualenvpackper</em></a></p>
+<p>Următoarele instrucţiuni sunt pentru pitonul 3.12.</p>
+<p>Instalați pip piton și virtualenvpackper</p>
+<pre><code class="language-bash">sudo apt-get install python3-pip &amp;&amp; sudo pip3 install virtualenvwrapper --break-system-packages
+</code></pre>
+<p>Creați un director în cazul în care pentru a crea medii pentru virtualenvs.</p>
+<pre><code class="language-bash">mkdir &lt;path_to_virtualenvs_directory&gt;
+</code></pre>
+<p>Pentru a activa Environmentvpackper pe login sistem, adăugați liniile de urmărire la fișierul config &#39;bashrc&#39; al utilizatorului</p>
+<pre><code class="language-bash">nano ~/.bashrc
+....
+export WORKON_HOME=&lt;path_to_virtualenvs_directory&gt;
+export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
+source /usr/local/bin/virtualenvwrapper.sh
+</code></pre>
+<p>Autentifică-te din nou cu utilizatorul tău pentru a activa <code>Virtualenvwrapper</code></p>
+<pre><code class="language-bash">sudo su &lt;my_ubuntu_username&gt;
+</code></pre>
+<h2 id="creație-virtuală"><a class="docs-heading-link" href="#creație-virtuală"><span id="virtualenv-creation"></span>Creație virtuală</a></h2>
+<p>Pentru a crea un virtualnenv este suficient apel mkvirtualenv urmat de numele de identificare pentru virtualenv (pentru a utiliza QGIS API într-o soluție virtualenv numai este de a oferi acces pithon sistem de pachete site-ul de a-l utiliza <em>--pachete de sistem-site-uri</em> opţiune)</p>
+<pre><code class="language-bash">mkvirtualenv --system-site-packages g3wsuite
+</code></pre>
+<p>Această ultimă comandă face doar activ noul mediu virtualenv, pentru următoarele ori este posibil utiliza comanda de urmat pentru a activa mediul virtualenv:</p>
+<pre><code class="language-bash">workon g3wsuite
+</code></pre>
+<p>Pentru a verifica dacă mediul activ poate importa QGIS pe Ubuntu, fugi:</p>
+<pre><code class="language-bash">python -c &quot;import qgis.core; print(qgis.core.__file__)&quot;
+</code></pre>
+<p>Dacă importul nu reușește, verificați dacă <code>python3-qgis</code> este instalat și că mediul utilizează sistemul Python cu acces la pachetele site-ului de sistem.</p>
+<h3 id="utilizarea-nativă-venv-python3color"><a class="docs-heading-link" href="#utilizarea-nativă-venv-python3color"><span id="use-of-native-venv-python3"></span>Utilizarea nativă <code>venv</code> Python3color</a></h3>
+<p>Pentru G3W-SUITE implementarea clar poate fi folosit pitonul nativ3 <code>venv</code> modul; <code>virtualenvwrapper</code> este un modul din a treia parte care face ca utilizarea și gestionarea mediilor virtuale să fie foarte simplă.</p>
+<h2 id="instalează-g3w-suite"><a class="docs-heading-link" href="#instalează-g3w-suite"><span id="install-g3w-suite"></span>Instalează G3W-SUITE</a></h2>
+<h3 id="codul-clone-de-la-github"><a class="docs-heading-link" href="#codul-clone-de-la-github"><span id="clone-code-from-github"></span>Codul clone de la github</a></h3>
+<pre><code class="language-bash">git clone --branch v3.11.4 https://github.com/g3w-suite/g3w-admin.git
+cd g3w-admin
+</code></pre>
+<h3 id="set-local_settingspy-fișier"><a class="docs-heading-link" href="#set-local_settingspy-fișier"><span id="set-local_settingspy-file"></span>Set local_settings.py fișier</a></h3>
+<p>G3W-ADMIN este o aplicație Django. Copiați fișierul de setări de exemplu din rădăcina depozitului:</p>
+<pre><code class="language-bash">cp g3w-admin/base/settings/local_settings_example.py g3w-admin/base/settings/local_settings.py
+</code></pre>
+<p>parametrii de conectare a bazei de date (DATABASES), rădăcina media (MEDIA_ROOT) și numele cookie-urilor pentru sesiune (SESSION_COOKIE_NAME):</p>
+<pre><code class="language-python">...
+
+DATABASES = {
+    &#39;default&#39;: {
+        &#39;ENGINE&#39;: &#39;django.contrib.gis.db.backends.postgis&#39;,
+        &#39;NAME&#39;: &#39;&lt;db_name&gt;&#39;,
+        &#39;USER&#39;: &#39;&lt;db_user&gt;&#39;,
+        &#39;PASSWORD&#39;: &#39;&lt;db_user_password&gt;&#39;,
+        &#39;HOST&#39;: &#39;&lt;db_host&gt;&#39;,
+        &#39;PORT&#39;: &#39;&lt;db_port&gt;&#39;,
+    }
+}
+
+...
+
+DATASOURCE_PATH = &#39;&lt;static_path_to_gis_data_source&gt;&#39;
+
+...
+
+MEDIA_ROOT = &#39;&lt;path_to_media_root&gt;&#39;
+
+...
+
+SESSION_COOKIE_NAME = &#39;&lt;unique_session_id&gt;&#39;
+</code></pre>
+<p>•!important!! Asigurați-vă că căile stabilite pentru DATASOURCE_PATH și MEDIA_ROOT există.</p>
+<h3 id="cu-comenzi-de-paver"><a class="docs-heading-link" href="#cu-comenzi-de-paver"><span id="with-paver-commands"></span>Cu comenzi de paver</a></h3>
+<p>G3W-ADMIN are o serie de <a href="http://pythonhosted.org/Paver/"> pastor</a> CLI comandă administrarea suitei.
+După mediul pregătit, dacă este suficient de mult de invocat <em>instalează</em> sarcină
+Rulați următoarele comenzi de la rădăcina depozit clonat.</p>
+<h4 id="instalează-paver"><a class="docs-heading-link" href="#instalează-paver"><span id="install-paver"></span>Instalează paver</a></h4>
+<pre><code class="language-bash">pip3 install paver 
+</code></pre>
+<h4 id="instalează-g3w-suite-1"><a class="docs-heading-link" href="#instalează-g3w-suite-1"><span id="install-g3w-suite-1"></span>Instalează G3W-SUITE</a></h4>
+<pre><code class="language-bash">paver install
+</code></pre>
+<p>Instalaţia vă îndeamnă să creaţi primul cont de administrator.</p>
+<h3 id="fugi-g3w-suite"><a class="docs-heading-link" href="#fugi-g3w-suite"><span id="run-g3w-suite"></span>Fugi! G3W-SUITE</a></h3>
+<h4 id="de-django"><a class="docs-heading-link" href="#de-django"><span id="by-django"></span>De Django</a></h4>
+<pre><code class="language-shell">cd g3w-admin
+python3 manage.py runserver 0.0.0.0:8000
+</code></pre>
+<h4 id="pentru-a-rula-aplicația-cu-paver-experimental"><a class="docs-heading-link" href="#pentru-a-rula-aplicația-cu-paver-experimental"><span id="to-run-the-application-with-paver-experimental"></span>Pentru a rula aplicația cu paver (EXPERIMENTAL)</a></h4>
+<p>Din rădăcina depozitului:</p>
+<pre><code class="language-bash">paver start
+</code></pre>
+<p>şi pentru oprire</p>
+<pre><code class="language-bash">paver stop
+</code></pre>
+<p>G3W-ADMIN este o aplicație django astfel încât este posibil rula aplicația de standard django manage.py comenzi</p>
+<pre><code class="language-bash">./manage.py runserver
+</code></pre>
+<h2 id="desfăşurare-g3w-suite"><a class="docs-heading-link" href="#desfăşurare-g3w-suite"><span id="deploy-g3w-suite"></span>Desfăşurare G3W-SUITE</a></h2>
+<p>Ca alte aplicații Django, G3W-SUITE pot fi utilizate prin capacitățile sale wsgi.
+Pe web, dacă este simplu de a găsi tutorial pentru a implementa o aplicație Django.</p>
+<p>Modul mai simplu este de a utiliza <a href="https://httpd.apache.org/"> Apache2color</a> ca server WEB și <a href="https://en.wikipedia.org/wiki/Mod_wsgi"> Mod_wsgi</a> modul.</p>
+<p>Soluţiile alternative sunt:</p>
+<ul>
+<li><a href="https://httpd.apache.org/">Apache2</a> + <a href="https://httpd.apache.org/docs/2.4/mod/mod_proxy.html">Mod_proxy</a> + <a href="https://uwsgi-docs.readthedocs.io/en/latest/">Uwsgi</a></li>
+<li><a href="https://httpd.apache.org/">Apache2</a> + <a href="https://httpd.apache.org/docs/2.4/mod/mod_proxy.html">Mod_proxy</a> + <a href="http://gunicorn.org/">Gunicorn</a></li>
+<li><a href="https://nginx.org/">Nginx</a> + <a href="https://uwsgi-docs.readthedocs.io/en/latest/">Uwsgi</a></li>
+<li><a href="https://nginx.org/">Nginx</a> + <a href="http://gunicorn.org/">Gunicorn</a></li>
+</ul>
+<h2 id="etapele-de-instalare-manuală"><a class="docs-heading-link" href="#etapele-de-instalare-manuală"><span id="manual-installation-steps"></span>Etapele de instalare manuală</a></h2>
+<p>Instalația preferată este prin utilizarea <code>paver</code> script-ul așa cum s-a menționat mai sus, dar în cazul în care aveți nevoie pentru a personaliza procesul de instalare, aici sunt etapele de construcție și configurare:</p>
+<h3 id="construiește-codul-js-static"><a class="docs-heading-link" href="#construiește-codul-js-static"><span id="build-static-js-code"></span>Construiește codul js static</a></h3>
+<pre><code class="language-bash"># From the repository directory, run:
+yarn --ignore-engines --ignore-scripts --prod
+nodejs -e &quot;try { require(&#39;fs&#39;).symlinkSync(require(&#39;path&#39;).resolve(&#39;node_modules/@bower_components&#39;), &#39;g3w-admin/core/static/bower_components&#39;, &#39;junction&#39;) } catch (e) { }&quot;
+</code></pre>
+<p>Rulați JavaScript și comenzile de la rădăcina depozitului. Symlink-ul face componentele disponibile pentru colectarea statică.</p>
+<h3 id="instalează-cerințe"><a class="docs-heading-link" href="#instalează-cerințe"><span id="install-requirements"></span>Instalează cerințe</a></h3>
+<p>Posibil în interiorul unui env virtual:</p>
+<pre><code class="language-bash">pip install -r requirements.txt
+pip install -r requirements_huey.txt
+</code></pre>
+<h3 id="configurare-django"><a class="docs-heading-link" href="#configurare-django"><span id="django-setup"></span>Configurare Django</a></h3>
+<p>Execută aceste comenzi din directorul care conține <code>manage.py</code>:</p>
+<pre><code class="language-bash">cd g3w-admin
+python manage.py collectstatic --noinput
+python manage.py migrate --noinput
+</code></pre>
+<p>După migrare, creați un cont de administrator din directorul care conține <code>manage.py</code>:</p>
+<pre><code class="language-bash">python manage.py createsuperuser
+</code></pre>
+<p>Instalați unele dispozitive pentru EPSG și alte opțiuni de suită:</p>
+<pre><code class="language-bash">for FIXTURE in &#39;BaseLayer.json&#39; &#39;G3WGeneralDataSuite.json&#39; &#39;G3WMapControls.json&#39; &#39;G3WSpatialRefSys.json&#39;; do
+    python manage.py loaddata  core/fixtures/${FIXTURE}
+done
+</code></pre>
+<p>Sincronizare elemente de meniu copac (re-run această comandă în cazul în care ați instalat module opționale și acestea nu sunt vizibile în arborele de meniu admin):</p>
+<pre><code class="language-bash">python manage.py sitetree_resync_apps
+</code></pre>
+<h2 id="finaluri-de-linie-într-o-verificare-git"><a class="docs-heading-link" href="#finaluri-de-linie-într-o-verificare-git"><span id="line-endings-in-a-git-checkout"></span>Finaluri de linie într-o verificare Git</a></h2>
+<p>Fugi! <code>git ls-files --eol</code> pentru a inspecta finisajele liniei și a verifica depozitul <code>.gitattributes</code> pentru setările sale de checkout destinate. Normalizarea indicelui Git nu rescrie fişierele din arborele de lucru.</p>
+<p>Pentru a normaliza fișierele urmărite, păstrați mai întâi toate modificările, inclusiv modificările în etape. Următoarele etape de comandă fiecare fișier urmărit, astfel încât să nu-l executați dacă aveți nevoie pentru a păstra modificările neangajate.</p>
+<pre><code class="language-bash">git add --renormalize .
+git diff --cached
+git ls-files --eol
+</code></pre>
+<p>Revizuiți diff înscenat înainte de a comite ea. Pentru a reîmprospăta fișierele de lucru-tree, faceți o verificare proaspătă după comiterea normalizării. Git aplică atributele depozitului și configurarea Git atunci când scrieți fișiere, astfel încât să confirme LF pentru arborele de lucru, dacă este necesar LF.</p>
+<h2 id="testarea-integrării-continue"><a class="docs-heading-link" href="#testarea-integrării-continue"><span id="continuous-integration-testing"></span>Testarea integrării continue</a></h2>
+<p>Testele CI sunt efectuate automat pe GitHub prin acțiuni personalizate.</p>
+<p>V3.11.4 Checkout include <a href="https://github.com/g3w-suite/g3w-admin/blob/v3.11.4/docker-compose.ltr.yml">Docker-compune.ltr.yml</a> şi <a href="https://github.com/g3w-suite/g3w-admin/blob/v3.11.4/ci_scripts/Dockerfile.ltr.deps">Dockerfile.ltr.deps</a>. <code>dev</code> Sucursala are configuraţii de dezvoltare separate.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigare documentație">
+      <form class="docs-search" role="search" data-index-url="/pr/74/ro/docs/search-index.json"
+        data-searching="Caut..."
+        data-empty="Nu s-au găsit rezultate."
+        data-results="Rezultate căutare"
+        data-error="Căutarea nu este disponibilă.">
+        <label for="docs-search-input" class="sr-only">Caută în documentație</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Caută în documentație" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/ro/news/v3.11/">Versiune 3.11</a><a href="/pr/74/ro/news/v3.10/">Versiune 3.10</a><a href="/pr/74/ro/news/v3.9/">Versiune 3.9</a><a href="/pr/74/ro/news/v3.8/">Versiune 3.8</a><a href="/pr/74/ro/news/v3.7/">Versiune 3.7</a><a href="/pr/74/ro/news/v3.6/">Versiune 3.6</a><a href="/pr/74/ro/news/v3.5/">Versiune 3.5</a><a href="/pr/74/ro/news/v3.4/">Versiune 3.4</a><a href="/pr/74/ro/news/v3.3/">Versiune 3.3</a><a href="/pr/74/ro/news/v3.2/">Versiune 3.2</a><a href="/pr/74/ro/news/v3.1/">Versiune 3.1</a><a href="/pr/74/ro/news/v3.0/">Versiune 3.0</a></details>
+      <section><details><summary><h2>Începutul</h2></summary><a href="/pr/74/ro/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/74/ro/docs/quick-start/">Pornire rapidă</a><a href="/pr/74/ro/docs/demo/">DemoName</a><a href="/pr/74/ro/docs/publish-a-webgis-service/">Publică un serviciu WebGIS</a><a href="/pr/74/ro/docs/try-layer-tools-in-the-demo/">Încearcă unelte de strat în demo</a><a href="/pr/74/ro/docs/try-online-editing/">Încercați editarea online</a><a href="/pr/74/ro/docs/components-of-g3w-suite/">Componentele G3W-SUITE</a><a href="/pr/74/ro/docs/versions-and-compatibility/">Variante și compatibilitate</a></details></section><section><details open><summary><h2>Instalați și mențineți</h2></summary><a href="/pr/74/ro/docs/docker-installation/">Instalare Docker</a><a href="/pr/74/ro/docs/manual-installation/" aria-current="page">Instalare manuală</a><a href="/pr/74/ro/docs/docker-environment-variables/">Variabilele mediului Docker</a><a href="/pr/74/ro/docs/settings/">Configurări</a><a href="/pr/74/ro/docs/social-login/">Autentificare socială</a><a href="/pr/74/ro/docs/double-factor-authentication-2fa/">Autentificare dublă a factorului (2FA)</a></details></section><section><details><summary><h2>Pregătește și publică un WebGIS</h2></summary><a href="/pr/74/ro/docs/manage-qgis-data/">Gestionează QGIS date</a><a href="/pr/74/ro/docs/qgis-project-settings/">QGIS: setările proiectului</a><a href="/pr/74/ro/docs/project-properties/">Proprietățile proiectului</a><a href="/pr/74/ro/docs/layer-properties/">Proprietăți plan</a><a href="/pr/74/ro/docs/webgis-roles-and-organization/">Roluri și organizare WebGIS</a><a href="/pr/74/ro/docs/access-policy-examples/">Exemple de politici de acces</a><a href="/pr/74/ro/docs/administration-panel/">Panou de administrare</a><a href="/pr/74/ro/docs/users-and-macro-groups/">Utilizatori și macrogrupuri</a><a href="/pr/74/ro/docs/cartographic-groups/">Grupuri cartografice</a><a href="/pr/74/ro/docs/manage-cartographic-groups/">Gestionează grupuri cartografice</a><a href="/pr/74/ro/docs/publish-and-update-webgis-services/">Publică și actualizează serviciile WebGIS</a><a href="/pr/74/ro/docs/g3w-suite-base-layers/">G3W-SUITE straturi de bază</a><a href="/pr/74/ro/docs/group-base-layers-and-languages/">Straturi de bază și limbi de grup</a><a href="/pr/74/ro/docs/layer-tools/">Unelte plan</a><a href="/pr/74/ro/docs/layer-visibility-and-constraints/">Vizibilitatea și constrângerile straturilor</a><a href="/pr/74/ro/docs/search-widgets/">Căutare widget-uri</a><a href="/pr/74/ro/docs/configure-charts/">Configurează diagrame</a></details></section><section><details><summary><h2>Folosirea și personalizarea WebGIS</h2></summary><a href="/pr/74/ro/docs/access-portal/">Portalul de acces</a><a href="/pr/74/ro/docs/map-client/">Client hartă</a><a href="/pr/74/ro/docs/map-navigation-and-queries/">Navigare pe hartă și întrebări</a><a href="/pr/74/ro/docs/map-queries-and-results/">Interogările și rezultatele hărții</a><a href="/pr/74/ro/docs/layers-and-attribute-table/">Straturi și tabel atribut</a><a href="/pr/74/ro/docs/map-tools/">Unelte de hărți</a><a href="/pr/74/ro/docs/bottom-panel-and-time-series/">Panou de jos și serie de timp</a><a href="/pr/74/ro/docs/online-editing/">Editare online</a><a href="/pr/74/ro/docs/prepare-a-project-for-editing/">Pregătește un proiect de editare</a><a href="/pr/74/ro/docs/editing-permissions/">Editare permisiuni</a><a href="/pr/74/ro/docs/editing-tools/">Unelte de editare</a><a href="/pr/74/ro/docs/editing-related-records/">Editare înregistrări aferente</a><a href="/pr/74/ro/docs/editing-constraints/">Editarea constrângerilor</a><a href="/pr/74/ro/docs/geocoding/">Geocodare</a><a href="/pr/74/ro/docs/branding/">Marcare</a></details></section><section><details><summary><h2>Integrarea și contribuția</h2></summary><a href="/pr/74/ro/docs/editing-via-iframe/">Editare prin intermediul IFRAME</a><a href="/pr/74/ro/docs/elasticsearch-integration/">Integrarea cercetării elastică</a><a href="/pr/74/ro/docs/translate-g3w-suite/">Tradu G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Ai nevoie de ajutor?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forumul comunitar</h3>
+          <p>Pune întrebări, raportează probleme și conectează-te cu alți utilizatori și dezvoltatori, este gratuit.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Du-te la forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Sprijin profesional</h3>
+          <p>Instalare, formare și dezvoltare personalizată. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, sponsor principal al proiectului.</p>
+          <a href="mailto:info@gis3w.it?subject=Sprijin G3W-SUITE" class="btn btn--outline btn--sm mt-2">Scrie info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Proiect</h5>
+        <nav class="footer-links" aria-label="Legături de proiect">
+          <a href="/pr/74/ro/about/#open-source-ecosystem">Caracteristici</a>
+          <a href="/pr/74/ro/about/#g3w-admin">Componente</a>
+          <a href="/pr/74/ro/news/">Ştiri</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Sprijin</h5>
+        <nav class="footer-links" aria-label="Legături de sprijin">
+          <a href="/pr/74/ro/docs/">Documentație</a>
+          <a href="/pr/74/ro/docs/quick-start/">Pornire rapidă</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Raportează o problemă</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Legături comunitare">
+          <a href="/pr/74/ro/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/ro/community/">Community</a>
+          <a href="/pr/74/ro/sponsors/">Sponsori</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistem</h5>
+        <nav class="footer-links" aria-label="Legături ecosistemice">
+          <a href="/pr/74/ro/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licență MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/ro/" aria-label="G3W-SUITE acasă">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS cu sursă deschisă pentru QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Legături sociale">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Anunț de confidențialitate</h2>
+    <p>Acesta este conținutul extern găzduit pe YouTube. Când îl joci, poate stoca cookie-uri și procesa datele. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politica de confidențialitate</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termeni de serviciu</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptă şi joacă</button>
+      <button type="button" data-youtube-consent="remember">Acceptă şi nu mai întreba încă o dată.</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

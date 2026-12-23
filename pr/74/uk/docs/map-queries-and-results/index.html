@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Запити та результати</title>
+<meta name="description" content="Клацніть правою кнопкою миші на карті запитайте на карті за допомогою методу відбору серцевих скорочень, відображення результатів для всіх шарів нижче натисканого пункту.">
+  <link rel="alternate" href="/pr/74/it/docs/map-queries-and-results/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/map-queries-and-results/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/map-queries-and-results/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/map-queries-and-results/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/map-queries-and-results/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/map-queries-and-results/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/map-queries-and-results/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/map-queries-and-results/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/map-queries-and-results/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/map-queries-and-results/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/map-queries-and-results/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/map-queries-and-results/" hreflang="uk">
+</head>
+<body class="page-docs-map-queries-and-results">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/uk/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Відкрити меню">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Головна">
+      <ul class="nav-list">
+        <li><a href="/pr/74/uk/about/">Про нас</a></li>
+        <li><a href="/pr/74/uk/docs/" aria-current="page">Документація</a></li>
+        <li><a href="/pr/74/uk/sponsors/">Спонсори</a></li>
+        <li><a href="/pr/74/uk/news/">Новини</a></li>
+        <li><a href="/pr/74/uk/community/">Спільнота</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Ukrainian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Виберіть мову</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk" checked><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Навігаційний шлях"><div class="container"><ol><li><a href="/pr/74/uk/">Головна</a></li><li><a href="/pr/74/uk/docs/">Документація</a></li><li aria-current="page">Запити та результати</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/map-queries-and-results.md">Редагування</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="запити-та-результати"><span id="map-queries-and-results"></span>Запити та результати</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="карта-запиту"><a class="docs-heading-link" href="#карта-запиту"><span id="map-query"></span>Карта запиту</a></h2>
+<p>Клацніть правою кнопкою миші на карті запитайте на карті за допомогою методу відбору серцевих скорочень, відображення результатів для всіх шарів нижче натисканого пункту.</p>
+<p>Якщо в ТОК вибрано специфічний шар, результати обмежені цим шаром.</p>
+<p>Клацніть правою кнопкою миші на карті для функцій доступу для вибраного пункту та інших дій.</p>
+<p><img src="/pr/74/img/manual-english-right-click.avif" alt="Знімок екрана: Клацніть правою кнопкою миші" loading="lazy"></p>
+<h3 id="тип-запиту"><a class="docs-heading-link" href="#тип-запиту"><span id="query-type"></span>Тип запиту</a></h3>
+<p><img src="/pr/74/img/manual-english-icon-navigation-querylayer.avif" alt="Ікона: Навігація Querylayer" loading="lazy"> <strong>Точка запиту</strong></p>
+<p>Точка кваріальних актів, за замовчуванням, з методом гойдалки, надання інформації, що стосується всіх шарів (заданий як керма в QGIS проект) виходячи з пункту, де ви натискаєте на кнопку миші або намалюйте поле.</p>
+<p>Для перемішування одного шару необхідно попередньо вибрати на рівні TOC.</p>
+<p><img src="/pr/74/img/manual-english-icon-navigation-query-area-icon.avif" alt="Ікона: Навігація Query Area" loading="lazy"> <strong>Квадратура</strong></p>
+<p>Використовуйте площу запиту для пошуку шарів проекту з полігоном:</p>
+<ul>
+<li>малюємо: прямокутники, кола або полігони безформні</li>
+<li>видалення з функції полігонального шару, що присутні в проекті або додано користувачем</li>
+</ul>
+<p>Результатом такого типу квадроцикла можна на основі геометричних операцій перетину і зберігання.</p>
+<p>Вибір, здійсненого через меню випадаючого меню дозволяє переходити з одного результату в інший динамічно.</p>
+<p><img src="/pr/74/img/manual-english-query-intersect-within.avif" alt="Знімок екрана: Перевага в інтерсекції" loading="lazy"></p>
+<p>Інструмент для обробки запитів також працює на шарах, додані за допомогою інструменту AddLayer</p>
+<p><strong>НБ:</strong> можливо, щоб збільшити кількість функцій, пов&#39;язаних з індивідуальними результатами, тільки якщо опція <strong><code>Add geometry to object response</code></strong> активовано на QGIS рівень проекту (рівень проекту)<strong><code>Project → Properties, QGIS Server session</code></strong>).</p>
+<h2 id="перегляд-результатів-запиту"><a class="docs-heading-link" href="#перегляд-результатів-запиту"><span id="viewing-query-results"></span>Перегляд результатів запиту</a></h2>
+<p>Види атрибутів кварованих геометів є структурованою за замовчуванням на один стовпчик, але в QGIS проект (проект)<strong><code>Vector properties → Attributes Form</code></strong>), ви можете створити спеціальні форми атрибутів (таб, групи ...)</p>
+<p>При перебронюванні геометрії структура форми буде відреагована на рівні клієнта.</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-attribute-view.avif" alt="Screenshot: G3wclient Атрибут Переглянути" loading="lazy"></p>
+<p>Будь-які посилання на фотографії будуть визначати відображення натисканого попереднього перегляду, будь-які посилання на посилання або інший мультимедійний контент визначать відображення кнопки «Відкрити», що дозволить консультація посилання.</p>
+<p>Для отримання додаткової інформації в цій точці див. <a href="/pr/74/uk/docs/layer-properties/#viewing-multimedia-content"><strong>виділений пункт</strong></a>.</p>
+<h3 id="один-результат"><a class="docs-heading-link" href="#один-результат"><span id="single-result"></span>Один результат</a></h3>
+<p>Якщо запит на запит, атрибути будуть відображатися відповідно до форми, визначеної у вигляді QGIS проект або як список стовпців</p>
+<p> <img src="/pr/74/img/manual-english-g3wclient-fomr-1-n-plots.avif" alt="Знімок екрана: G3wclient Fomr 1 N Plots" loading="lazy"></p>
+<p>У барі над результатами запиту зображено наступні іконки:
+<img src="/pr/74/img/manual-english-g3wclient-attribute-icons.avif" alt="Знімок екрана: G3wclient Атрибутові іконки" loading="lazy"></p>
+<ul>
+<li><strong>Зопарку можна скористатися:</strong> якщо функція активована на властивості QGIS Про проект</li>
+<li><strong>Показати зв&#39;язки (1: N):</strong> якщо присутні на QGIS Про проект</li>
+<li><strong>Показати діаграми взаємозв&#39;язку:</strong> відображення сюжетів, пов&#39;язаних з 1: N пов&#39;язаних даних. Тільки якщо 1: N зв&#39;язки пов&#39;язані з допитовим шаром і ділянками були активовані на таблиці посилок.</li>
+<li><strong>Друк Atlas:</strong> друк звітів (атель) (за встановленою на QGIS проект) пов&#39;язаний з функцією пересертування</li>
+<li><strong>Видалити функцію з результату:</strong> видалити функцію до поточного списку результатів (здійснити вибір вручну списку об&#39;єктів для вибору / завантаження)</li>
+<li><strong>Додати/Вибір:</strong> додавати/відновити можливості до поточного вибору</li>
+<li><strong>Копіювати відображення URL-адреси на геометрію :</strong> створити параметрізований URL, який вказує на ці функції</li>
+<li><strong>Редагування:</strong> Щоб розпочати редагування безпосередньо на цій функції</li>
+<li><strong>Завантажити одинарні результати (Шапефі, GPK, GPX, CSV, XLS):</strong> якщо активовано в сеансі адміністрування</li>
+</ul>
+<h3 id="кілька-результатів"><a class="docs-heading-link" href="#кілька-результатів"><span id="multiple-results"></span>Кілька результатів</a></h3>
+<p>Якщо запит на запит, то вказаний список з можливістю розширення детальної інформації буде зазначено більше результатів.</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-attribute-list.avif" alt="Список атрибутів G3wclient" loading="lazy"></p>
+<p>Серія іконок, що стосується списку отриманих функцій, дозволить вам:
+ <img src="/pr/74/img/manual-english-g3wclient-attribute-list-icons.avif" alt="Знімок екрана: G3wclient Атрибут список ікон" loading="lazy"></p>
+<ul>
+<li><strong>Зопарк до функцій, які враховуються:</strong> якщо функція активована на властивості QGIS Про проект</li>
+<li><strong>Друк Atlas:</strong> друк звітів (атель) (за встановленою на QGIS проект) пов&#39;язаний з усіма результатами функції</li>
+<li><strong>Завантажити всі результати функцій (Shapefile, GPK, GPX, CSV, XLS):</strong> якщо активовано в сеансі адміністрування</li>
+<li><strong>Додати функцію на результат:</strong> до поточного списку результатів (здійсніть вибір вручну списку об&#39;єктів для вибору/завантаження)</li>
+<li><strong>Додати/Вибір:</strong> додавати/відновити список функцій, що призводить до поточного вибору</li>
+</ul>
+<h2 id="показати-11-join-і-1n-дані-про-звязок"><a class="docs-heading-link" href="#показати-11-join-і-1n-дані-про-звязок"><span id="display-11-join-and-1n-relation-data"></span>Показати 1:1 (join) і 1:N дані про зв&#39;язок</a></h2>
+<h3 id="приєднатися-до-даних"><a class="docs-heading-link" href="#приєднатися-до-даних"><span id="join-data"></span>Приєднатися до даних</a></h3>
+<p>Поле, що виникають з приходу (відтворено в QGIS) з третім шаром автоматично буде видно в кінці полів материнського шару або, якщо визначена спеціальна форма, в межах форми згідно з визначеними специфікаціями.</p>
+<h3 id="1n-дані-про-звязок"><a class="docs-heading-link" href="#1n-дані-про-звязок"><span id="1n-relation-data"></span>1:N дані про зв&#39;язок</a></h3>
+<p>У заході, що, на заході, QGIS рівень проекту, <strong>один або більше тип 1:n відносини</strong> асоціюється з шаром, іконкою <strong>Показати взаємозв&#39;язки</strong> буде показано у вигляді атрибуту.</p>
+<p><img src="/pr/74/img/manual-english-icon-relations.avif" alt="Ікона: Відносини" loading="lazy"></p>
+<p>Натискання на іконку, яку ви отримаєте, буде доступ до <strong>1:N відносини</strong> і, з них, список дитячих записів, пов&#39;язаних з індивідуальними відносинами. </p>
+<p>Якщо відносини вставляються в індивідуальній формі, присвяченій відображенню атрибутів (QGIS Атрибути, потім посилання на них буде відображатися безпосередньо у вигляді атрибутів батьків.</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-relations-records-view.avif" alt="Screenshot: G3wclient Relations Records Переглянути" loading="lazy"></p>
+<p>Після доступу до одного з існуючих відносин, записи дитини будуть відображатися в табличному форматі.</p>
+<p>Вище столу, виділений розділ буде доповідати основну інформацію батьківського рису (бакалаврські топки).</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-relations-records-view.avif" alt="Screenshot: G3wclient Relations Records Переглянути" loading="lazy"></p>
+<p>Фільтр, наноситься генеально до змісту всіх полів, дозволить вам відфільтрувати список дитячих записів.</p>
+<p>Ікона зліва від кожного запису дозволяє переключати з класичної таблиці на одну форму, визначену на будь-якій формі QGIS Про проект</p>
+<p>У разі виникнення <strong>посилання на мультимедійні вмісти</strong>, перегляд зображень та/або зображень <strong><code>Open</code> ЦЕНА ЗА ЧАС:</strong> буде показано для консультації різних типів контенту.</p>
+<p>У разі виникнення <strong>Активні ділянки</strong> на пов&#39;язаному столі, це буде показано через <strong><code>Show charts</code></strong> у верхній правій.</p>
+<p><img src="/pr/74/img/manual-english-g3wclient-relations-view.avif" alt="Screenshot: G3wclient Відносини Переглянути" loading="lazy"></p>
+<h2 id="параметризовані-url-адреси"><a class="docs-heading-link" href="#параметризовані-url-адреси"><span id="parameterized-urls"></span>Параметризовані URL-адреси</a></h2>
+<p>Додати параметри до URL проекту, щоб відкрити певну кількість, функцію або тему:</p>
+<ul>
+<li><code>map_extent</code>: встановити початкову величину в проекті CRS: <code>&lt;project_url&gt;?map_extent=Xmin,Ymin,Xmax,Ymax</code>.</li>
+<li><code>zoom_to_fid</code>: Зомбі до функції за допомогою ідентифікатора шару і FID: <code>&lt;project_url&gt;?zoom_to_fid=&lt;layer_id&gt;|&lt;fid&gt;</code>.</li>
+<li><code>ztf</code>: Зомбі для функцій за значенням атрибута, за допомогою ідентифікатора шару або назви: <code>&lt;project_url&gt;?ztf=&lt;layer_id_or_name&gt;:&lt;field&gt;=&lt;value&gt;</code>.</li>
+<li><code>map_theme</code>: застосувати тему, визначену в QGIS Проект: <code>&lt;project_url&gt;?map_theme=&lt;theme_name&gt;</code>.</li>
+</ul>
+<p>Для <code>ztf</code>, об&#39;єднувати умови з <code>AND</code> або <code>OR</code>Наприклад: <code>&lt;project_url&gt;?ztf=roads:type=primaryANDstatus=open</code>.</p>
+<p>Закодувати спеціальні символи в значеннях параметра і використовувати <code>&amp;</code> для окремих параметрів.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Інформаційна підтримка">
+      <form class="docs-search" role="search" data-index-url="/pr/74/uk/docs/search-index.json"
+        data-searching="Пошук"
+        data-empty="Немає результатів, які були знайдені."
+        data-results="Результати пошуку"
+        data-error="Шукаємо ще раз.">
+        <label for="docs-search-input" class="sr-only">Пошук документації</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Пошук док" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/uk/news/v3.11/">верстка 3.11</a><a href="/pr/74/uk/news/v3.10/">верстка 3.10</a><a href="/pr/74/uk/news/v3.9/">верстка 3.9</a><a href="/pr/74/uk/news/v3.8/">верстка 3.8</a><a href="/pr/74/uk/news/v3.7/">верстка 3.7</a><a href="/pr/74/uk/news/v3.6/">верстка 3.6</a><a href="/pr/74/uk/news/v3.5/">верстка 3.5</a><a href="/pr/74/uk/news/v3.4/">верстка 3.4</a><a href="/pr/74/uk/news/v3.3/">верстка 3.3</a><a href="/pr/74/uk/news/v3.2/">верстка 3.2</a><a href="/pr/74/uk/news/v3.1/">верстка 3.1</a><a href="/pr/74/uk/news/v3.0/">верстка 3.0</a></details>
+      <section><details><summary><h2>Початок</h2></summary><a href="/pr/74/uk/docs/">G3W-SUITE 3.11 Керівництво</a><a href="/pr/74/uk/docs/quick-start/">Швидкий старт</a><a href="/pr/74/uk/docs/demo/">Демонстрація</a><a href="/pr/74/uk/docs/publish-a-webgis-service/">Подання послуг WebGIS</a><a href="/pr/74/uk/docs/try-layer-tools-in-the-demo/">Спробуйте інструменти шару в демо</a><a href="/pr/74/uk/docs/try-online-editing/">Спробуйте онлайн-редагування</a><a href="/pr/74/uk/docs/components-of-g3w-suite/">Комплектуючі G3W-SUITE</a><a href="/pr/74/uk/docs/versions-and-compatibility/">Версія та сумісність</a></details></section><section><details><summary><h2>Встановлення та підтримка</h2></summary><a href="/pr/74/uk/docs/docker-installation/">Монтаж керма</a><a href="/pr/74/uk/docs/manual-installation/">Ручна установка</a><a href="/pr/74/uk/docs/docker-environment-variables/">Змінні середовища Docker</a><a href="/pr/74/uk/docs/settings/">Налаштування</a><a href="/pr/74/uk/docs/social-login/">Соціальний логін</a><a href="/pr/74/uk/docs/double-factor-authentication-2fa/">Двохфазна атентитація (2FA)</a></details></section><section><details><summary><h2>Підготуйтеся до та опублікувати веб-сайт</h2></summary><a href="/pr/74/uk/docs/manage-qgis-data/">Менеджмент QGIS Інформаційна інформація</a><a href="/pr/74/uk/docs/qgis-project-settings/">QGIS: налаштування проекту</a><a href="/pr/74/uk/docs/project-properties/">Проектні властивості</a><a href="/pr/74/uk/docs/layer-properties/">Шарні властивості</a><a href="/pr/74/uk/docs/webgis-roles-and-organization/">ВебГінтські ролі та організація</a><a href="/pr/74/uk/docs/access-policy-examples/">Приклади політики доступу</a><a href="/pr/74/uk/docs/administration-panel/">Панель управління</a><a href="/pr/74/uk/docs/users-and-macro-groups/">Користувачі та макрогрупи</a><a href="/pr/74/uk/docs/cartographic-groups/">Картографічні групи</a><a href="/pr/74/uk/docs/manage-cartographic-groups/">Керування картографічними групами</a><a href="/pr/74/uk/docs/publish-and-update-webgis-services/">Публікація та оновлення сервісів WebGIS</a><a href="/pr/74/uk/docs/g3w-suite-base-layers/">G3W-SUITE шари</a><a href="/pr/74/uk/docs/group-base-layers-and-languages/">Група базових шарів та мов</a><a href="/pr/74/uk/docs/layer-tools/">Шарові інструменти</a><a href="/pr/74/uk/docs/layer-visibility-and-constraints/">Шар видимості та обмеження</a><a href="/pr/74/uk/docs/search-widgets/">Пошук віджетів</a><a href="/pr/74/uk/docs/configure-charts/">Налаштування графіків</a></details></section><section><details open><summary><h2>Використовуйте та налаштуйте вебGIS</h2></summary><a href="/pr/74/uk/docs/access-portal/">Портал доступу</a><a href="/pr/74/uk/docs/map-client/">Карта клієнта</a><a href="/pr/74/uk/docs/map-navigation-and-queries/">Карта навігації і запитів</a><a href="/pr/74/uk/docs/map-queries-and-results/" aria-current="page">Запити та результати</a><a href="/pr/74/uk/docs/layers-and-attribute-table/">Шари та атрибути таблиці</a><a href="/pr/74/uk/docs/map-tools/">Мапа сайту</a><a href="/pr/74/uk/docs/bottom-panel-and-time-series/">Підсумок та часовий ряд</a><a href="/pr/74/uk/docs/online-editing/">Онлайн-редагування</a><a href="/pr/74/uk/docs/prepare-a-project-for-editing/">Підготовка проекту для редагування</a><a href="/pr/74/uk/docs/editing-permissions/">Редагування дозволів</a><a href="/pr/74/uk/docs/editing-tools/">Редагування інструментів</a><a href="/pr/74/uk/docs/editing-related-records/">Редагування пов&#39;язаних записів</a><a href="/pr/74/uk/docs/editing-constraints/">Редагування обмежень</a><a href="/pr/74/uk/docs/geocoding/">Геокопка</a><a href="/pr/74/uk/docs/branding/">Брендування</a></details></section><section><details><summary><h2>Інтеграція та сприяння</h2></summary><a href="/pr/74/uk/docs/editing-via-iframe/">Редагування через IFRAME</a><a href="/pr/74/uk/docs/elasticsearch-integration/">Еластична інтеграція</a><a href="/pr/74/uk/docs/translate-g3w-suite/">Контакты G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Потрібні поради?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Форум спільноти</h3>
+          <p>Запитайте питання, звітуйте про проблеми та підключення інших користувачів та розробників, це безкоштовно.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Перейти на форум →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Професійний супровід</h3>
+          <p>Встановлення, навчання та індивідуальний розвиток. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, головний спонсор проекту.</p>
+          <a href="mailto:info@gis3w.it?subject=Підтримка G3W-SUITE" class="btn btn--outline btn--sm mt-2">Написати info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Про проект</h5>
+        <nav class="footer-links" aria-label="Проектні посилання">
+          <a href="/pr/74/uk/about/#open-source-ecosystem">Можливості</a>
+          <a href="/pr/74/uk/about/#g3w-admin">Комплекти</a>
+          <a href="/pr/74/uk/news/">Новини</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Підтримка</h5>
+        <nav class="footer-links" aria-label="Підтримувані посилання">
+          <a href="/pr/74/uk/docs/">Документація</a>
+          <a href="/pr/74/uk/docs/quick-start/">Швидкий старт</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Звіт про проблему</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Контакти">
+          <a href="/pr/74/uk/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/uk/community/">Community</a>
+          <a href="/pr/74/uk/sponsors/">Спонсори</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Екосистема</h5>
+        <nav class="footer-links" aria-label="Екосистемні посилання">
+          <a href="/pr/74/uk/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 ліцензія</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/uk/" aria-label="G3W-SUITE Головна">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS із відкритим вихідним кодом для QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Соціальні посилання">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

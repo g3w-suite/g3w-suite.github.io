@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Versioni e compatibilità</title>
+<meta name="description" content="Confronta i branch supportati e i requisiti di QGIS, Python e Django. I branch precedenti sono riportati come riferimento.">
+  <link rel="alternate" href="/pr/74/it/docs/versions-and-compatibility/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/versions-and-compatibility/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/versions-and-compatibility/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/versions-and-compatibility/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/versions-and-compatibility/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/versions-and-compatibility/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/versions-and-compatibility/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/versions-and-compatibility/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/versions-and-compatibility/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/versions-and-compatibility/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/versions-and-compatibility/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/versions-and-compatibility/" hreflang="uk">
+</head>
+<body class="page-docs-versions-and-compatibility">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/it/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Apri menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigazione principale">
+      <ul class="nav-list">
+        <li><a href="/pr/74/it/about/">Il progetto</a></li>
+        <li><a href="/pr/74/it/docs/" aria-current="page">Documentazione</a></li>
+        <li><a href="/pr/74/it/sponsors/">Sponsor</a></li>
+        <li><a href="/pr/74/it/news/">Novità</a></li>
+        <li><a href="/pr/74/it/community/">Community</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Italian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Scegli una lingua</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it" checked><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Percorso di navigazione"><div class="container"><ol><li><a href="/pr/74/it/">Home</a></li><li><a href="/pr/74/it/docs/">Documentazione</a></li><li aria-current="page">Versioni e compatibilità</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/versions-and-compatibility.md">Modifica</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="versioni-e-compatibilità"><span id="versions-and-compatibility"></span>Versioni e compatibilità</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="compatibilità-dei-branch"><a class="docs-heading-link" href="#compatibilità-dei-branch"><span id="branch-compatibility"></span>Compatibilità dei branch</a></h2>
+<p>Confronta i branch supportati e i requisiti di QGIS, Python e Django. I branch precedenti sono riportati come riferimento.</p>
+<p>G3W-ADMIN v3.11.4 include il client v4.1.5. Il branch di sviluppo evolve indipendentemente: verifica le versioni di QGIS e Python nella specifica copia di sviluppo.</p>
+<table>
+<thead>
+<tr>
+<th>Branch</th>
+<th>QGIS</th>
+<th>API QGIS</th>
+<th>Python</th>
+<th>Django</th>
+<th>Stato</th>
+<th>Documentazione</th>
+<th>Note di rilascio</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>dev&#39;essere</strong></td>
+<td>-</td>
+<td>Integrata</td>
+<td>-</td>
+<td>5.2</td>
+<td>In sviluppo</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td><strong>3.11.x</strong></td>
+<td><strong>3.44 LIBRO</strong></td>
+<td>Integrata</td>
+<td>3.12</td>
+<td>4.2</td>
+<td>Correzione bug</td>
+<td><a href="/pr/74/it/docs/">ENG</a></td>
+<td><a href="/pr/74/it/news/v3.11/">3.11</a></td>
+</tr>
+<tr>
+<td><strong>3.10.x</strong></td>
+<td><strong>3.40 LIBRO</strong></td>
+<td>Integrata</td>
+<td>3.12</td>
+<td>4.2</td>
+<td>Correzione bug</td>
+<td><a href="https://g3w-suite.readthedocs.io/en/v3.10.x/index.html">ENG</a></td>
+<td><a href="/pr/74/it/news/v3.10/">3.10</a></td>
+</tr>
+<tr>
+<td><strong>3.9.x</strong></td>
+<td>3.34 LIBRO</td>
+<td>Integrata</td>
+<td>3.12</td>
+<td>4.2</td>
+<td>Non più supportato</td>
+<td><a href="https://g3w-suite.readthedocs.io/en/v3.9.x/index.html">ENG</a></td>
+<td><a href="/pr/74/it/news/v3.9/">3.9</a></td>
+</tr>
+<tr>
+<td><strong>3.8.x</strong></td>
+<td>3.34 LIBRO</td>
+<td>Integrata</td>
+<td>3.10</td>
+<td>3.2</td>
+<td>Non più supportato</td>
+<td><a href="https://g3w-suite.readthedocs.io/en/v3.8.x/index.html">ENG</a></td>
+<td><a href="/pr/74/it/news/v3.8/">3.8</a></td>
+</tr>
+<tr>
+<td><strong>3.7.x</strong></td>
+<td>3.28 LIBRO</td>
+<td>Integrata</td>
+<td>3.10</td>
+<td>3.2</td>
+<td>Non più supportato</td>
+<td><a href="https://g3w-suite.readthedocs.io/en/v3.7.x/">ENG</a></td>
+<td><a href="/pr/74/it/news/v3.7/">3.7</a></td>
+</tr>
+<tr>
+<td><strong>3.6</strong></td>
+<td>3.28 LIBRO</td>
+<td>Integrata</td>
+<td>3.10</td>
+<td>3.2</td>
+<td>Non più supportato</td>
+<td><a href="https://g3w-suite.readthedocs.io/en/v3.6.x/">ENG</a></td>
+<td><a href="/pr/74/it/news/v3.6/">3.6</a></td>
+</tr>
+<tr>
+<td><strong>3.5</strong></td>
+<td>3.22 LIBRO</td>
+<td>Integrata</td>
+<td>3.6</td>
+<td>2.2</td>
+<td>Non più supportato</td>
+<td><a href="https://g3w-suite.readthedocs.io/en/v3.5.x/">ENG</a></td>
+<td><a href="/pr/74/it/news/v3.5/">3.5</a></td>
+</tr>
+<tr>
+<td><strong>3.4</strong></td>
+<td>3.22 LIBRO</td>
+<td>Integrata</td>
+<td>3.6</td>
+<td>2.2</td>
+<td>Non più supportato</td>
+<td><a href="https://g3w-suite.readthedocs.io/en/v3.4.x/">ENG</a></td>
+<td><a href="/pr/74/it/news/v3.4/">3.4</a></td>
+</tr>
+<tr>
+<td><strong>3.3</strong></td>
+<td>3.16 LIBRO</td>
+<td>Integrata</td>
+<td>3.6</td>
+<td>2.2</td>
+<td>Non più supportato</td>
+<td><a href="https://g3w-suite.readthedocs.io/en/v.3.3.x/">ENG</a></td>
+<td><a href="/pr/74/it/news/v3.3/">3.3</a></td>
+</tr>
+<tr>
+<td><strong>3.2</strong></td>
+<td>3.16 LIBRO</td>
+<td>Integrata</td>
+<td>3.6</td>
+<td>2.2</td>
+<td>Non più supportato</td>
+<td><a href="https://g3w-suite.readthedocs.io/en/v.3.2.x/index.html">ENG</a></td>
+<td><a href="/pr/74/it/news/v3.2/">3.2</a></td>
+</tr>
+<tr>
+<td><strong>3.1</strong></td>
+<td>3.10 LIBRO</td>
+<td>Integrata</td>
+<td>3.6</td>
+<td>2.2</td>
+<td>Non più supportato</td>
+<td><a href="https://g3w-suite.readthedocs.io/en/v.3.1.x/">ENG</a></td>
+<td><a href="/pr/74/it/news/v3.1/">3.1</a></td>
+</tr>
+</tbody></table>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigazione della documentazione">
+      <form class="docs-search" role="search" data-index-url="/pr/74/it/docs/search-index.json"
+        data-searching="Ricerca in corso..."
+        data-empty="Nessun risultato."
+        data-results="Risultati della ricerca"
+        data-error="Ricerca non disponibile. Riprova.">
+        <label for="docs-search-input" class="sr-only">Cerca nella documentazione</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Cerca nella documentazione" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/it/news/v3.11/">Versione 3.11</a><a href="/pr/74/it/news/v3.10/">Versione 3.10</a><a href="/pr/74/it/news/v3.9/">Versione 3.9</a><a href="/pr/74/it/news/v3.8/">Versione 3.8</a><a href="/pr/74/it/news/v3.7/">Versione 3.7</a><a href="/pr/74/it/news/v3.6/">Versione 3.6</a><a href="/pr/74/it/news/v3.5/">Versione 3.5</a><a href="/pr/74/it/news/v3.4/">Versione 3.4</a><a href="/pr/74/it/news/v3.3/">Versione 3.3</a><a href="/pr/74/it/news/v3.2/">Versione 3.2</a><a href="/pr/74/it/news/v3.1/">Versione 3.1</a><a href="/pr/74/it/news/v3.0/">Versione 3.0</a></details>
+      <section><details open><summary><h2>Per iniziare</h2></summary><a href="/pr/74/it/docs/">Manuale G3W-SUITE 3.11</a><a href="/pr/74/it/docs/quick-start/">Guida rapida</a><a href="/pr/74/it/docs/demo/">Demo</a><a href="/pr/74/it/docs/publish-a-webgis-service/">Pubblicare un servizio WebGIS</a><a href="/pr/74/it/docs/try-layer-tools-in-the-demo/">Provare gli strumenti dei layer nella demo</a><a href="/pr/74/it/docs/try-online-editing/">Provare la modifica online</a><a href="/pr/74/it/docs/components-of-g3w-suite/">Componenti di G3W-SUITE</a><a href="/pr/74/it/docs/versions-and-compatibility/" aria-current="page">Versioni e compatibilità</a></details></section><section><details><summary><h2>Installare e mantenere</h2></summary><a href="/pr/74/it/docs/docker-installation/">Installazione con Docker</a><a href="/pr/74/it/docs/manual-installation/">Installazione manuale</a><a href="/pr/74/it/docs/docker-environment-variables/">Variabili d&#39;ambiente di Docker</a><a href="/pr/74/it/docs/settings/">Impostazioni</a><a href="/pr/74/it/docs/social-login/">Accesso con account social</a><a href="/pr/74/it/docs/double-factor-authentication-2fa/">Autenticazione a due fattori (2FA)</a></details></section><section><details><summary><h2>Preparare e pubblicare un WebGIS</h2></summary><a href="/pr/74/it/docs/manage-qgis-data/">Gestire i dati QGIS</a><a href="/pr/74/it/docs/qgis-project-settings/">QGIS: impostazioni del progetto</a><a href="/pr/74/it/docs/project-properties/">Proprietà del progetto</a><a href="/pr/74/it/docs/layer-properties/">Proprietà dei layer</a><a href="/pr/74/it/docs/webgis-roles-and-organization/">Ruoli e organizzazione WebGIS</a><a href="/pr/74/it/docs/access-policy-examples/">Esempi di criteri di accesso</a><a href="/pr/74/it/docs/administration-panel/">Pannello di amministrazione</a><a href="/pr/74/it/docs/users-and-macro-groups/">Utenti e macrogruppi</a><a href="/pr/74/it/docs/cartographic-groups/">Gruppi cartografici</a><a href="/pr/74/it/docs/manage-cartographic-groups/">Gestire i gruppi cartografici</a><a href="/pr/74/it/docs/publish-and-update-webgis-services/">Pubblicare e aggiornare i servizi WebGIS</a><a href="/pr/74/it/docs/g3w-suite-base-layers/">Livelli di base di G3W-SUITE</a><a href="/pr/74/it/docs/group-base-layers-and-languages/">Layer di base e lingue dei gruppi</a><a href="/pr/74/it/docs/layer-tools/">Strumenti dei layer</a><a href="/pr/74/it/docs/layer-visibility-and-constraints/">Visibilità e vincoli dei layer</a><a href="/pr/74/it/docs/search-widgets/">Widget di ricerca</a><a href="/pr/74/it/docs/configure-charts/">Configurare i grafici</a></details></section><section><details><summary><h2>Usare e personalizzare il WebGIS</h2></summary><a href="/pr/74/it/docs/access-portal/">Portale di accesso</a><a href="/pr/74/it/docs/map-client/">Client cartografico</a><a href="/pr/74/it/docs/map-navigation-and-queries/">Navigazione e interrogazione della mappa</a><a href="/pr/74/it/docs/map-queries-and-results/">Interrogazioni e risultati della mappa</a><a href="/pr/74/it/docs/layers-and-attribute-table/">Layer e tabella degli attributi</a><a href="/pr/74/it/docs/map-tools/">Strumenti della mappa</a><a href="/pr/74/it/docs/bottom-panel-and-time-series/">Pannello inferiore e serie temporali</a><a href="/pr/74/it/docs/online-editing/">Modifica online</a><a href="/pr/74/it/docs/prepare-a-project-for-editing/">Preparare un progetto per la modifica</a><a href="/pr/74/it/docs/editing-permissions/">Permessi di modifica</a><a href="/pr/74/it/docs/editing-tools/">Strumenti di modifica</a><a href="/pr/74/it/docs/editing-related-records/">Modificare i record correlati</a><a href="/pr/74/it/docs/editing-constraints/">Vincoli per la modifica</a><a href="/pr/74/it/docs/geocoding/">Geocodifica</a><a href="/pr/74/it/docs/branding/">Personalizzazione del marchio</a></details></section><section><details><summary><h2>Integrare e contribuire</h2></summary><a href="/pr/74/it/docs/editing-via-iframe/">Modifica tramite IFRAME</a><a href="/pr/74/it/docs/elasticsearch-integration/">Integrazione Elasticsearch</a><a href="/pr/74/it/docs/translate-g3w-suite/">Tradurre G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Hai bisogno di aiuto?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forum della comunità</h3>
+          <p>Fai domande, segnala problemi e confrontati con altri utenti e sviluppatori: è gratuito.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Vai al forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Assistenza professionale</h3>
+          <p>Installazione, formazione e sviluppo su misura. A cura di <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, main sponsor del progetto.</p>
+          <a href="mailto:info@gis3w.it?subject=Supporto G3W-SUITE" class="btn btn--outline btn--sm mt-2">Scrivi a info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Progetto</h5>
+        <nav class="footer-links" aria-label="Link progetto">
+          <a href="/pr/74/it/about/#open-source-ecosystem">Funzionalità</a>
+          <a href="/pr/74/it/about/#g3w-admin">Componenti</a>
+          <a href="/pr/74/it/news/">Novità</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Supporto</h5>
+        <nav class="footer-links" aria-label="Link supporto">
+          <a href="/pr/74/it/docs/">Documentazione</a>
+          <a href="/pr/74/it/docs/quick-start/">Guida rapida</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Segnala un problema</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Link community">
+          <a href="/pr/74/it/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/it/community/">Community</a>
+          <a href="/pr/74/it/sponsors/">Sponsor</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistema</h5>
+        <nav class="footer-links" aria-label="Link ecosistema">
+          <a href="/pr/74/it/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licenza MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/it/" aria-label="Home G3W-SUITE">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open source WebGIS per QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Link social">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Avviso privacy</h2>
+    <p>Questo è un contenuto esterno ospitato su YouTube. Quando lo riproduci, può memorizzare cookie e trattare i tuoi dati. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Informativa privacy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termini di servizio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accetta e riproduci</button>
+      <button type="button" data-youtube-consent="remember">Accetta e non chiedere più</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

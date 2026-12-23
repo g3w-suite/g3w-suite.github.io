@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Instalación manual</title>
+<meta name="description" content="Estas instrucciones utilizan Ubuntu 24.04 LTS (Noble) y Python 3.12.3. Utilice esta instalación para el desarrollo, no para la producción.">
+  <link rel="alternate" href="/pr/74/it/docs/manual-installation/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/manual-installation/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/manual-installation/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/manual-installation/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/manual-installation/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/manual-installation/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/manual-installation/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/manual-installation/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/manual-installation/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/manual-installation/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/manual-installation/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/manual-installation/" hreflang="uk">
+</head>
+<body class="page-docs-manual-installation">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/es/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+      <ul class="nav-list">
+        <li><a href="/pr/74/es/about/">Acerca de</a></li>
+        <li><a href="/pr/74/es/docs/" aria-current="page">Documentación</a></li>
+        <li><a href="/pr/74/es/sponsors/">Patrocinadores</a></li>
+        <li><a href="/pr/74/es/news/">Noticias</a></li>
+        <li><a href="/pr/74/es/community/">Comunidad</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Spanish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Elija un idioma</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es" checked><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Ruta de navegación"><div class="container"><ol><li><a href="/pr/74/es/">Inicio</a></li><li><a href="/pr/74/es/docs/">Documentación</a></li><li aria-current="page">Instalación manual</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/manual-installation.md">Editar</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="instalación-manual"><span id="manual-installation"></span>Instalación manual</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p>Estas instrucciones utilizan Ubuntu 24.04 LTS (Noble) y Python 3.12.3.
+Utilice esta instalación para el desarrollo, no para la producción.</p>
+<p>Para otras versiones, compruebe el <a href="/pr/74/es/docs/versions-and-compatibility/">tabla de compatibilidad de versión</a> antes de elegir Python y QGIS versiones.
+Los comandos a continuación selecciona G3W-ADMIN v3.11.4. El QGIS El repositorio LTR cambia con el tiempo, así que compruebe el instalado QGIS versión contra esa tabla.</p>
+<p>Para un despliegue containerizzato, siga el <a href="/pr/74/es/docs/docker-installation/">Guía de instalación de Docker</a> en lugar de eso.</p>
+<p><strong>En esta página</strong></p>
+<ul>
+<li><a href="#install-required-packages">Instalar paquetes necesarios</a></li>
+<li><a href="#install-qgis-server">Instala QGIS Servidor</a></li>
+<li><a href="#installation-of-nodejs-and-yarn">Instalación de nodo.js y hilo</a></li>
+<li><a href="#virtualenv-creation">Creación Virtualenv</a></li>
+<li><a href="#install-g3w-suite">Instala G3W-SUITE</a></li>
+<li><a href="#deploy-g3w-suite">Despliegue G3W-SUITE</a></li>
+<li><a href="#manual-installation-steps">Pasos de instalación manuales</a></li>
+</ul>
+<h2 id="instalar-paquetes-necesarios"><a class="docs-heading-link" href="#instalar-paquetes-necesarios"><span id="install-required-packages"></span>Instalar paquetes necesarios</a></h2>
+<p>Primer paso es instalar paquetes de bibliotecas dev para módulo de python</p>
+<pre><code class="language-bash">sudo apt-get install -y \
+    libxml2-dev \
+    libxslt1-dev \
+    libgdal-dev \
+    python3-dev
+</code></pre>
+<p>Si está ejecutando una versión ubuntu Server es necesario instalar también un XServer para las bibliotecas Qt. 
+Es posible instalar <code>XVFB</code> un servidor X de framebuffer virtual para X Versión 11 y ejecutarlo.</p>
+<pre><code class="language-bash">sudo apt install -y xvfb
+
+sudo Xvfb :99 -screen 0 640x480x24 -nolisten tcp &amp;
+export DISPLAY=:99
+</code></pre>
+<p>Le sugiero que cree un servicio sistematizado para ejecutarlo en el bootstrap.</p>
+<h2 id="instala-qgis-servidor"><a class="docs-heading-link" href="#instala-qgis-servidor"><span id="install-qgis-server"></span>Instala QGIS Servidor</a></h2>
+<pre><code class="language-sh">sudo install -d /etc/apt/keyrings &amp;&amp; \
+curl -fsSL https://download.qgis.org/downloads/qgis-archive-keyring.gpg | sudo tee /etc/apt/keyrings/qgis-archive-keyring.gpg &gt; /dev/null &amp;&amp; \
+echo &quot;deb [signed-by=/etc/apt/keyrings/qgis-archive-keyring.gpg] https://qgis.org/ubuntu-ltr noble main&quot; | \
+sudo tee /etc/apt/sources.list.d/qgis.list &amp;&amp; \
+sudo apt-get update &amp;&amp; sudo apt-get install -y python3-qgis qgis-server
+</code></pre>
+<h2 id="instalación-de-nodojs-y-hilo"><a class="docs-heading-link" href="#instalación-de-nodojs-y-hilo"><span id="installation-of-nodejs-and-yarn"></span>Instalación de nodo.js y hilo</a></h2>
+<p>G3W-ADMIN use javacript paquete manager <a href="https://yarnpkg.com/"><strong>Yarn</strong></a> y <a href="https://nodejs.org/it/"><strong>Node.js</strong></a></p>
+<pre><code class="language-bash">sudo curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add - &amp;&amp; \
+sudo echo &quot;deb https://dl.yarnpkg.com/debian/ stable main&quot; | \
+sudo tee /etc/apt/sources.list.d/yarn.list &amp;&amp; \
+sudo apt-get update &amp;&amp; sudo apt install -y yarn &amp;&amp; sudo apt-get clean
+</code></pre>
+<h2 id="crear-virtualenv"><a class="docs-heading-link" href="#crear-virtualenv"><span id="create-virtualenv"></span>Crear virtualenv</a></h2>
+<p>Instalar el paquete de python de seguimiento
+<a href="https://virtualenv.pypa.io/en/stable/"><strong>Virtualenv</strong></a>
+<a href="https://bitbucket.org/virtualenvwrapper/virtualenvwrapper/src/master/"><em>Virtualenvwrapper</em></a></p>
+<p>Las siguientes instrucciones son para el pitón 3.12</p>
+<p>Instalar pip pitón y virtualenvwrapper</p>
+<pre><code class="language-bash">sudo apt-get install python3-pip &amp;&amp; sudo pip3 install virtualenvwrapper --break-system-packages
+</code></pre>
+<p>Cree un directorio donde crear entornos para sus virtualenvs.</p>
+<pre><code class="language-bash">mkdir &lt;path_to_virtualenvs_directory&gt;
+</code></pre>
+<p>Para activar el validador en el login del sistema, agregue las líneas de seguimiento al archivo de configuración &#39;bashrc&#39; de su usuario</p>
+<pre><code class="language-bash">nano ~/.bashrc
+....
+export WORKON_HOME=&lt;path_to_virtualenvs_directory&gt;
+export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
+source /usr/local/bin/virtualenvwrapper.sh
+</code></pre>
+<p>Inicie sesión de nuevo con su usuario para activar <code>Virtualenvwrapper</code></p>
+<pre><code class="language-bash">sudo su &lt;my_ubuntu_username&gt;
+</code></pre>
+<h2 id="creación-virtualenv"><a class="docs-heading-link" href="#creación-virtualenv"><span id="virtualenv-creation"></span>Creación Virtualenv</a></h2>
+<p>Para crear un virtualnenv es suficiente llamada mkvirtualenv seguido por el nombre de identificación para virtualenv (para utilizar QGIS API en una solución virtualenv sólo es dar acceso a paquetes de sitio del sistema python <em>- Paquetes de sitio del sistema</em> opción)</p>
+<pre><code class="language-bash">mkvirtualenv --system-site-packages g3wsuite
+</code></pre>
+<p>Este último comando sólo activa su nuevo entorno virtualenv, para las próximas veces es posible utilizar el comando siguiente para activar el entorno virtualenv:</p>
+<pre><code class="language-bash">workon g3wsuite
+</code></pre>
+<p>Para comprobar que el entorno activo puede importar QGIS en Ubuntu, corre:</p>
+<pre><code class="language-bash">python -c &quot;import qgis.core; print(qgis.core.__file__)&quot;
+</code></pre>
+<p>Si la importación falla, compruebe eso <code>python3-qgis</code> está instalado y que el medio ambiente utiliza el sistema Python con acceso a paquetes de sitios del sistema.</p>
+<h3 id="uso-de-nativos-venv-python3"><a class="docs-heading-link" href="#uso-de-nativos-venv-python3"><span id="use-of-native-venv-python3"></span>Uso de nativos <code>venv</code> Python3</a></h3>
+<p>Para G3W-SUITE despliegue claramente se puede utilizar el Python 3 nativo <code>venv</code> módulo, <code>virtualenvwrapper</code> es un módulo de tercera parte que hace muy simple el uso y la gestión de entornos virtuales.</p>
+<h2 id="instala-g3w-suite"><a class="docs-heading-link" href="#instala-g3w-suite"><span id="install-g3w-suite"></span>Instala G3W-SUITE</a></h2>
+<h3 id="código-de-cierre-de-github"><a class="docs-heading-link" href="#código-de-cierre-de-github"><span id="clone-code-from-github"></span>Código de cierre de github</a></h3>
+<pre><code class="language-bash">git clone --branch v3.11.4 https://github.com/g3w-suite/g3w-admin.git
+cd g3w-admin
+</code></pre>
+<h3 id="set-local_settingspy-archivo"><a class="docs-heading-link" href="#set-local_settingspy-archivo"><span id="set-local_settingspy-file"></span>Set local_settings.py archivo</a></h3>
+<p>G3W-ADMIN es una aplicación Django. Copia el archivo de configuración de ejemplo desde la raíz del repositorio:</p>
+<pre><code class="language-bash">cp g3w-admin/base/settings/local_settings_example.py g3w-admin/base/settings/local_settings.py
+</code></pre>
+<p>establecer parámetros de conexión de la base de datos (DATABASES), raíz de los medios (MEDIA_ROOT) y nombre de las cookies de sesión (SESSION_COOKIE_NAME):</p>
+<pre><code class="language-python">...
+
+DATABASES = {
+    &#39;default&#39;: {
+        &#39;ENGINE&#39;: &#39;django.contrib.gis.db.backends.postgis&#39;,
+        &#39;NAME&#39;: &#39;&lt;db_name&gt;&#39;,
+        &#39;USER&#39;: &#39;&lt;db_user&gt;&#39;,
+        &#39;PASSWORD&#39;: &#39;&lt;db_user_password&gt;&#39;,
+        &#39;HOST&#39;: &#39;&lt;db_host&gt;&#39;,
+        &#39;PORT&#39;: &#39;&lt;db_port&gt;&#39;,
+    }
+}
+
+...
+
+DATASOURCE_PATH = &#39;&lt;static_path_to_gis_data_source&gt;&#39;
+
+...
+
+MEDIA_ROOT = &#39;&lt;path_to_media_root&gt;&#39;
+
+...
+
+SESSION_COOKIE_NAME = &#39;&lt;unique_session_id&gt;&#39;
+</code></pre>
+<p>¡Importante!! Asegúrese de que existen caminos para DATASOURCE_PATH y MEDIA_ROOT.</p>
+<h3 id="con-comandos-de-paver"><a class="docs-heading-link" href="#con-comandos-de-paver"><span id="with-paver-commands"></span>Con comandos de paver</a></h3>
+<p>G3W-ADMIN tiene una serie de <a href="http://pythonhosted.org/Paver/">paver</a> CLI ordena administrar la suite.
+Después del entorno preparado si basta la paveridad de invocación <em>instalar</em> tarea
+Ejecute los siguientes comandos de la raíz de repositorio clonado.</p>
+<h4 id="instala-el-pavimento"><a class="docs-heading-link" href="#instala-el-pavimento"><span id="install-paver"></span>Instala el pavimento</a></h4>
+<pre><code class="language-bash">pip3 install paver 
+</code></pre>
+<h4 id="instala-g3w-suite-1"><a class="docs-heading-link" href="#instala-g3w-suite-1"><span id="install-g3w-suite-1"></span>Instala G3W-SUITE</a></h4>
+<pre><code class="language-bash">paver install
+</code></pre>
+<p>La instalación le pide crear la primera cuenta de administrador.</p>
+<h3 id="corre-g3w-suite"><a class="docs-heading-link" href="#corre-g3w-suite"><span id="run-g3w-suite"></span>Corre G3W-SUITE</a></h3>
+<h4 id="by-django"><a class="docs-heading-link" href="#by-django">By Django</a></h4>
+<pre><code class="language-shell">cd g3w-admin
+python3 manage.py runserver 0.0.0.0:8000
+</code></pre>
+<h4 id="para-ejecutar-la-aplicación-con-paver-experimental"><a class="docs-heading-link" href="#para-ejecutar-la-aplicación-con-paver-experimental"><span id="to-run-the-application-with-paver-experimental"></span>Para ejecutar la aplicación con paver (EXPERIMENTAL)</a></h4>
+<p>Desde la raíz del repositorio:</p>
+<pre><code class="language-bash">paver start
+</code></pre>
+<p>y para parar</p>
+<pre><code class="language-bash">paver stop
+</code></pre>
+<p>G3W-ADMIN es una aplicación django así que es posible ejecutar aplicación por django estándar manage.py comandos</p>
+<pre><code class="language-bash">./manage.py runserver
+</code></pre>
+<h2 id="despliegue-g3w-suite"><a class="docs-heading-link" href="#despliegue-g3w-suite"><span id="deploy-g3w-suite"></span>Despliegue G3W-SUITE</a></h2>
+<p>Como otra aplicación de Django, G3W-SUITE puede ser desplegado por sus capacidades wsgi.
+En la web si es simple encontrar tutorial para implementar una aplicación Django.</p>
+<p>La forma más simple es usar <a href="https://httpd.apache.org/">Apache2</a> como servidor WEB y su <a href="https://en.wikipedia.org/wiki/Mod_wsgi">mod_wsgi</a> módulo.</p>
+<p>Las soluciones alternativas son:</p>
+<ul>
+<li><a href="https://httpd.apache.org/">Apache2</a> + <a href="https://httpd.apache.org/docs/2.4/mod/mod_proxy.html">mod_proxy</a> + <a href="https://uwsgi-docs.readthedocs.io/en/latest/">Uwsgi</a></li>
+<li><a href="https://httpd.apache.org/">Apache2</a> + <a href="https://httpd.apache.org/docs/2.4/mod/mod_proxy.html">mod_proxy</a> + <a href="http://gunicorn.org/">Gunicorn</a></li>
+<li><a href="https://nginx.org/">Nginx</a> + <a href="https://uwsgi-docs.readthedocs.io/en/latest/">Uwsgi</a></li>
+<li><a href="https://nginx.org/">Nginx</a> + <a href="http://gunicorn.org/">Gunicorn</a></li>
+</ul>
+<h2 id="pasos-de-instalación-manuales"><a class="docs-heading-link" href="#pasos-de-instalación-manuales"><span id="manual-installation-steps"></span>Pasos de instalación manuales</a></h2>
+<p>La instalación preferida es usando la <code>paver</code> script como se mencionó anteriormente, pero en caso de que necesite personalizar el proceso de instalación, aquí están los pasos de construcción y configuración:</p>
+<h3 id="construir-código-js-estáticos"><a class="docs-heading-link" href="#construir-código-js-estáticos"><span id="build-static-js-code"></span>Construir código js estáticos</a></h3>
+<pre><code class="language-bash"># From the repository directory, run:
+yarn --ignore-engines --ignore-scripts --prod
+nodejs -e &quot;try { require(&#39;fs&#39;).symlinkSync(require(&#39;path&#39;).resolve(&#39;node_modules/@bower_components&#39;), &#39;g3w-admin/core/static/bower_components&#39;, &#39;junction&#39;) } catch (e) { }&quot;
+</code></pre>
+<p>Ejecute los comandos JavaScript y los requisitos de la raíz del repositorio. El simlink hace que los componentes estén disponibles para la colección estática.</p>
+<h3 id="recursos-necesarios"><a class="docs-heading-link" href="#recursos-necesarios"><span id="install-requirements"></span>Recursos necesarios</a></h3>
+<p>Posiblemente dentro de un env virtual:</p>
+<pre><code class="language-bash">pip install -r requirements.txt
+pip install -r requirements_huey.txt
+</code></pre>
+<h3 id="django-setup"><a class="docs-heading-link" href="#django-setup">Django setup</a></h3>
+<p>Ejecute estos comandos desde el directorio que contiene <code>manage.py</code>:</p>
+<pre><code class="language-bash">cd g3w-admin
+python manage.py collectstatic --noinput
+python manage.py migrate --noinput
+</code></pre>
+<p>Después de la migración, cree una cuenta de administrador del directorio que contiene <code>manage.py</code>:</p>
+<pre><code class="language-bash">python manage.py createsuperuser
+</code></pre>
+<p>Instalar algunos accesorios para EPSG y otras opciones de suite:</p>
+<pre><code class="language-bash">for FIXTURE in &#39;BaseLayer.json&#39; &#39;G3WGeneralDataSuite.json&#39; &#39;G3WMapControls.json&#39; &#39;G3WSpatialRefSys.json&#39;; do
+    python manage.py loaddata  core/fixtures/${FIXTURE}
+done
+</code></pre>
+<p>Sincronización de elementos de árbol de menú (re-corriente este comando en caso de instalar módulos opcionales y no son visibles en el árbol de menús admin):</p>
+<pre><code class="language-bash">python manage.py sitetree_resync_apps
+</code></pre>
+<h2 id="acabados-de-línea-en-un-checkout-de-git"><a class="docs-heading-link" href="#acabados-de-línea-en-un-checkout-de-git"><span id="line-endings-in-a-git-checkout"></span>Acabados de línea en un checkout de Git</a></h2>
+<p>Corre <code>git ls-files --eol</code> para inspeccionar los finales de línea y comprobar el repositorio <code>.gitattributes</code> para su configuración de salida prevista. Normalizar el índice Git no reescribir por sí mismo los archivos en el árbol de trabajo.</p>
+<p>Para normalizar archivos rastreados, primero conservar todos los cambios, incluyendo cambios en estadios. Los siguientes comandos de cada archivo rastreado, así que no ejecutarlo si necesita mantener cambios no comprometidos.</p>
+<pre><code class="language-bash">git add --renormalize .
+git diff --cached
+git ls-files --eol
+</code></pre>
+<p>Revisar el diff estadificado antes de comprometerlo. Para actualizar los archivos de árbol de trabajo, haga un checkout nuevo después de cometer la normalización. Git aplica los atributos del repositorio y su configuración de Git al escribir los archivos, así que confirme que especifican LF para el árbol de trabajo si se requiere LF.</p>
+<h2 id="pruebas-de-integración-continuas"><a class="docs-heading-link" href="#pruebas-de-integración-continuas"><span id="continuous-integration-testing"></span>Pruebas de integración continuas</a></h2>
+<p>Las pruebas de CI se ejecutan automáticamente en GitHub por acciones personalizadas.</p>
+<p>La salida v3.11.4 incluye <a href="https://github.com/g3w-suite/g3w-admin/blob/v3.11.4/docker-compose.ltr.yml">- ¡Componente!ltr.yml</a> y <a href="https://github.com/g3w-suite/g3w-admin/blob/v3.11.4/ci_scripts/Dockerfile.ltr.deps">Dockerfile.ltr.deps</a>. El <code>dev</code> branch tiene configuraciones de desarrollo separadas.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navegación de documentación">
+      <form class="docs-search" role="search" data-index-url="/pr/74/es/docs/search-index.json"
+        data-searching="Buscando..."
+        data-empty="No se han encontrado resultados."
+        data-results="Resultados de la búsqueda"
+        data-error="La búsqueda no está disponible. Por favor, inténtelo de nuevo.">
+        <label for="docs-search-input" class="sr-only">Buscar en la documentación</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Buscar en la documentación" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/es/news/v3.11/">Versión 3.11</a><a href="/pr/74/es/news/v3.10/">Versión 3.10</a><a href="/pr/74/es/news/v3.9/">Versión 3.9</a><a href="/pr/74/es/news/v3.8/">Versión 3.8</a><a href="/pr/74/es/news/v3.7/">Versión 3.7</a><a href="/pr/74/es/news/v3.6/">Versión 3.6</a><a href="/pr/74/es/news/v3.5/">Versión 3.5</a><a href="/pr/74/es/news/v3.4/">Versión 3.4</a><a href="/pr/74/es/news/v3.3/">Versión 3.3</a><a href="/pr/74/es/news/v3.2/">Versión 3.2</a><a href="/pr/74/es/news/v3.1/">Versión 3.1</a><a href="/pr/74/es/news/v3.0/">Versión 3.0</a></details>
+      <section><details><summary><h2>Comenzar</h2></summary><a href="/pr/74/es/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/74/es/docs/quick-start/">Inicio rápido</a><a href="/pr/74/es/docs/demo/">Demo</a><a href="/pr/74/es/docs/publish-a-webgis-service/">Publicar un servicio WebGIS</a><a href="/pr/74/es/docs/try-layer-tools-in-the-demo/">Pruebe herramientas de capa en la demo</a><a href="/pr/74/es/docs/try-online-editing/">Pruebe la edición en línea</a><a href="/pr/74/es/docs/components-of-g3w-suite/">Componentes de G3W-SUITE</a><a href="/pr/74/es/docs/versions-and-compatibility/">Versiones y compatibilidad</a></details></section><section><details open><summary><h2>Instalar y mantener</h2></summary><a href="/pr/74/es/docs/docker-installation/">Instalación de muelles</a><a href="/pr/74/es/docs/manual-installation/" aria-current="page">Instalación manual</a><a href="/pr/74/es/docs/docker-environment-variables/">Variables de entorno de Docker</a><a href="/pr/74/es/docs/settings/">Ajustes</a><a href="/pr/74/es/docs/social-login/">Acceso social</a><a href="/pr/74/es/docs/double-factor-authentication-2fa/">Autenticación de doble factor (2FA)</a></details></section><section><details><summary><h2>Preparar y publicar un WebGIS</h2></summary><a href="/pr/74/es/docs/manage-qgis-data/">Gestionaje QGIS datos</a><a href="/pr/74/es/docs/qgis-project-settings/">QGIS: configuración del proyecto</a><a href="/pr/74/es/docs/project-properties/">Propiedades del proyecto</a><a href="/pr/74/es/docs/layer-properties/">Propiedades de capa</a><a href="/pr/74/es/docs/webgis-roles-and-organization/">Funciones y organización de la WebGIS</a><a href="/pr/74/es/docs/access-policy-examples/">Ejemplos de política de acceso</a><a href="/pr/74/es/docs/administration-panel/">Grupo de administración</a><a href="/pr/74/es/docs/users-and-macro-groups/">Usuarios y macrogrupos</a><a href="/pr/74/es/docs/cartographic-groups/">Grupos cartográficos</a><a href="/pr/74/es/docs/manage-cartographic-groups/">Gestionar grupos cartográficos</a><a href="/pr/74/es/docs/publish-and-update-webgis-services/">Publicar y actualizar los servicios WebGIS</a><a href="/pr/74/es/docs/g3w-suite-base-layers/">G3W-SUITE capas de base</a><a href="/pr/74/es/docs/group-base-layers-and-languages/">capas e idiomas de base de grupos</a><a href="/pr/74/es/docs/layer-tools/">Herramientas de capa</a><a href="/pr/74/es/docs/layer-visibility-and-constraints/">Visibilidad y limitaciones de la capa</a><a href="/pr/74/es/docs/search-widgets/">Buscar widgets</a><a href="/pr/74/es/docs/configure-charts/">Gráficos de configuración</a></details></section><section><details><summary><h2>Utilice y personalizar el WebGIS</h2></summary><a href="/pr/74/es/docs/access-portal/">Portal de acceso</a><a href="/pr/74/es/docs/map-client/">Map client</a><a href="/pr/74/es/docs/map-navigation-and-queries/">Mapa de navegación y consultas</a><a href="/pr/74/es/docs/map-queries-and-results/">Consultas y resultados de mapa</a><a href="/pr/74/es/docs/layers-and-attribute-table/">Capas y tabla de atributos</a><a href="/pr/74/es/docs/map-tools/">Herramientas de mapa</a><a href="/pr/74/es/docs/bottom-panel-and-time-series/">Panel de fondo y series de tiempo</a><a href="/pr/74/es/docs/online-editing/">Edición en línea</a><a href="/pr/74/es/docs/prepare-a-project-for-editing/">Preparar un proyecto para la edición</a><a href="/pr/74/es/docs/editing-permissions/">Edición de permisos</a><a href="/pr/74/es/docs/editing-tools/">Herramientas de edición</a><a href="/pr/74/es/docs/editing-related-records/">Edición de los registros conexos</a><a href="/pr/74/es/docs/editing-constraints/">Modificación de las limitaciones</a><a href="/pr/74/es/docs/geocoding/">Geocoding</a><a href="/pr/74/es/docs/branding/">Marcas</a></details></section><section><details><summary><h2>Integrar y contribuir</h2></summary><a href="/pr/74/es/docs/editing-via-iframe/">Edición mediante NIIF</a><a href="/pr/74/es/docs/elasticsearch-integration/">Integración de la investigación elástica</a><a href="/pr/74/es/docs/translate-g3w-suite/">Traducido G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">¿Necesitas ayuda?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Foro comunitario</h3>
+          <p>Hacer preguntas, informar sobre problemas y conectarse con otros usuarios y desarrolladores, es gratis.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Vaya al foro →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Apoyo profesional</h3>
+          <p>Instalación, entrenamiento y desarrollo personalizado. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, patrocinador principal del proyecto.</p>
+          <a href="mailto:info@gis3w.it?subject=Apoyo G3W-SUITE" class="btn btn--outline btn--sm mt-2">Escribe info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Proyecto</h5>
+        <nav class="footer-links" aria-label="Enlaces de proyectos">
+          <a href="/pr/74/es/about/#open-source-ecosystem">Características</a>
+          <a href="/pr/74/es/about/#g3w-admin">Componentes</a>
+          <a href="/pr/74/es/news/">Noticias</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Apoyo</h5>
+        <nav class="footer-links" aria-label="Enlaces de apoyo">
+          <a href="/pr/74/es/docs/">Documentación</a>
+          <a href="/pr/74/es/docs/quick-start/">Inicio rápido</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Informe una cuestión</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Enlaces comunitarios">
+          <a href="/pr/74/es/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/es/community/">Community</a>
+          <a href="/pr/74/es/sponsors/">Patrocinadores</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosystem</h5>
+        <nav class="footer-links" aria-label="Enlaces ecosistémicos">
+          <a href="/pr/74/es/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Licencia</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/es/" aria-label="G3W-SUITE casa">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS de código abierto para QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Enlaces sociales">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Aviso de privacidad</h2>
+    <p>Este es contenido externo hospedado en YouTube. Cuando lo reproduces, puede almacenar cookies y procesar tus datos. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidad</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Términos de servicio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Aceptar y jugar</button>
+      <button type="button" data-youtube-consent="remember">Aceptar y no preguntar de nuevo</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>

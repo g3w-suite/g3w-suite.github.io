@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/74/app.css">
+  <title>Ручна установка</title>
+<meta name="description" content="Ці інструкції використовують Ubuntu 24.04 LTS (Noble) і Python 3.12.3. Використовуйте цю установку для розробки, не виробництва.">
+  <link rel="alternate" href="/pr/74/it/docs/manual-installation/" hreflang="it">
+<link rel="alternate" href="/pr/74/en/docs/manual-installation/" hreflang="en">
+<link rel="alternate" href="/pr/74/bg/docs/manual-installation/" hreflang="bg">
+<link rel="alternate" href="/pr/74/de/docs/manual-installation/" hreflang="de">
+<link rel="alternate" href="/pr/74/es/docs/manual-installation/" hreflang="es">
+<link rel="alternate" href="/pr/74/fi/docs/manual-installation/" hreflang="fi">
+<link rel="alternate" href="/pr/74/fr/docs/manual-installation/" hreflang="fr">
+<link rel="alternate" href="/pr/74/pl/docs/manual-installation/" hreflang="pl">
+<link rel="alternate" href="/pr/74/pt/docs/manual-installation/" hreflang="pt">
+<link rel="alternate" href="/pr/74/ro/docs/manual-installation/" hreflang="ro">
+<link rel="alternate" href="/pr/74/sv/docs/manual-installation/" hreflang="sv">
+<link rel="alternate" href="/pr/74/uk/docs/manual-installation/" hreflang="uk">
+</head>
+<body class="page-docs-manual-installation">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/74/uk/" class="site-logo">
+      <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Відкрити меню">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Головна">
+      <ul class="nav-list">
+        <li><a href="/pr/74/uk/about/">Про нас</a></li>
+        <li><a href="/pr/74/uk/docs/" aria-current="page">Документація</a></li>
+        <li><a href="/pr/74/uk/sponsors/">Спонсори</a></li>
+        <li><a href="/pr/74/uk/news/">Новини</a></li>
+        <li><a href="/pr/74/uk/community/">Спільнота</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Ukrainian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Виберіть мову</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/74/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/74/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/74/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/74/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/74/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/74/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/74/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/74/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/74/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/74/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/74/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk" checked><img src="/pr/74/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Навігаційний шлях"><div class="container"><ol><li><a href="/pr/74/uk/">Головна</a></li><li><a href="/pr/74/uk/docs/">Документація</a></li><li aria-current="page">Ручна установка</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/manual-installation.md">Редагування</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="ручна-установка"><span id="manual-installation"></span>Ручна установка</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p>Ці інструкції використовують Ubuntu 24.04 LTS (Noble) і Python 3.12.3.
+Використовуйте цю установку для розробки, не виробництва.</p>
+<p>Для інших релізів перевірте <a href="/pr/74/uk/docs/versions-and-compatibility/">таблиця сумісності з версіями</a> перед вибором Python і QGIS версія.
+Команди нижче виберіть G3W-ADMIN v3.11.4. У QGIS Репозиторійні зміни ЛТР з часом, тому перевірте встановлену QGIS версія на цей стіл.</p>
+<p>Для контейнерного розгортання слідувати за <a href="/pr/74/uk/docs/docker-installation/">Керівництво по монтажу Docker</a> а.</p>
+<p><strong>На цій сторінці</strong></p>
+<ul>
+<li><a href="#install-required-packages">Встановити необхідні пакети</a></li>
+<li><a href="#install-qgis-server">Встановити QGIS Сервери</a></li>
+<li><a href="#installation-of-nodejs-and-yarn">Монтаж вузла.js і Yarn</a></li>
+<li><a href="#virtualenv-creation">Створення віртуальних</a></li>
+<li><a href="#install-g3w-suite">Встановити G3W-SUITE</a></li>
+<li><a href="#deploy-g3w-suite">Розгортання G3W-SUITE</a></li>
+<li><a href="#manual-installation-steps">Ручні етапи монтажу</a></li>
+</ul>
+<h2 id="встановити-необхідні-пакети"><a class="docs-heading-link" href="#встановити-необхідні-пакети"><span id="install-required-packages"></span>Встановити необхідні пакети</a></h2>
+<p>Перший крок встановити dev бібліотеки пакетів для модуля python</p>
+<pre><code class="language-bash">sudo apt-get install -y \
+    libxml2-dev \
+    libxslt1-dev \
+    libgdal-dev \
+    python3-dev
+</code></pre>
+<p>Якщо ви працюєте з версією ubuntu Server необхідно встановити також XServer для бібліотек Qt. 
+Можлива установка <code>XVFB</code> Віртуальний сервер Рамбуфер X для X Version 11 і запустити його.</p>
+<pre><code class="language-bash">sudo apt install -y xvfb
+
+sudo Xvfb :99 -screen 0 640x480x24 -nolisten tcp &amp;
+export DISPLAY=:99
+</code></pre>
+<p>Я рекомендую вам створити системну службу, щоб запустити її на bootstrap.</p>
+<h2 id="встановити-qgis-сервери"><a class="docs-heading-link" href="#встановити-qgis-сервери"><span id="install-qgis-server"></span>Встановити QGIS Сервери</a></h2>
+<pre><code class="language-sh">sudo install -d /etc/apt/keyrings &amp;&amp; \
+curl -fsSL https://download.qgis.org/downloads/qgis-archive-keyring.gpg | sudo tee /etc/apt/keyrings/qgis-archive-keyring.gpg &gt; /dev/null &amp;&amp; \
+echo &quot;deb [signed-by=/etc/apt/keyrings/qgis-archive-keyring.gpg] https://qgis.org/ubuntu-ltr noble main&quot; | \
+sudo tee /etc/apt/sources.list.d/qgis.list &amp;&amp; \
+sudo apt-get update &amp;&amp; sudo apt-get install -y python3-qgis qgis-server
+</code></pre>
+<h2 id="монтаж-вузлаjs-і-yarn"><a class="docs-heading-link" href="#монтаж-вузлаjs-і-yarn"><span id="installation-of-nodejs-and-yarn"></span>Монтаж вузла.js і Yarn</a></h2>
+<p>G3W-ADMIN використовує менеджери пакунків JavaScript <a href="https://yarnpkg.com/"><strong>Yarn</strong></a> і <a href="https://nodejs.org/it/"><strong>Node.js</strong></a></p>
+<pre><code class="language-bash">sudo curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add - &amp;&amp; \
+sudo echo &quot;deb https://dl.yarnpkg.com/debian/ stable main&quot; | \
+sudo tee /etc/apt/sources.list.d/yarn.list &amp;&amp; \
+sudo apt-get update &amp;&amp; sudo apt install -y yarn &amp;&amp; sudo apt-get clean
+</code></pre>
+<h2 id="створення-віртуального"><a class="docs-heading-link" href="#створення-віртуального"><span id="create-virtualenv"></span>Створення віртуального</a></h2>
+<p>Встановіть пакет python
+<a href="https://virtualenv.pypa.io/en/stable/"><strong>Проксимус</strong></a>
+<a href="https://bitbucket.org/virtualenvwrapper/virtualenvwrapper/src/master/"><em>Віртуальний</em></a></p>
+<p>Наведені нижче інструкції для python 3.12</p>
+<p>Встановлення python pip і virtualenvwrapper</p>
+<pre><code class="language-bash">sudo apt-get install python3-pip &amp;&amp; sudo pip3 install virtualenvwrapper --break-system-packages
+</code></pre>
+<p>Створення каталогу, де створювати середовища для вашого віртуального</p>
+<pre><code class="language-bash">mkdir &lt;path_to_virtualenvs_directory&gt;
+</code></pre>
+<p>Щоб активувати вірусутенввраппер на системному логіні, додайте наступні рядки до файла налаштування &quot;bashrc&quot; користувача</p>
+<pre><code class="language-bash">nano ~/.bashrc
+....
+export WORKON_HOME=&lt;path_to_virtualenvs_directory&gt;
+export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
+source /usr/local/bin/virtualenvwrapper.sh
+</code></pre>
+<p>Ввійти знову з вашим користувачем, щоб активувати <code>Virtualenvwrapper</code></p>
+<pre><code class="language-bash">sudo su &lt;my_ubuntu_username&gt;
+</code></pre>
+<h2 id="створення-віртуальних"><a class="docs-heading-link" href="#створення-віртуальних"><span id="virtualenv-creation"></span>Створення віртуальних</a></h2>
+<p>Для створення віртуальноголенва достатньо викликати mkvirtualenv слідувати за назвою ідентифікації віртуалізації для віртуалізації (для використання QGIS API в віртуальному єдиному розчині є надання доступу до даних, які використовують систему, що дозволяє використовувати його для використання <em>--система-сайт-пакети</em> варіант)</p>
+<pre><code class="language-bash">mkvirtualenv --system-site-packages g3wsuite
+</code></pre>
+<p>Ця остання команда просто втілює нові віртуальні середовища, для наступного часу можна використовувати команду слідів для активації віртуального середовища:</p>
+<pre><code class="language-bash">workon g3wsuite
+</code></pre>
+<p>Для перевірки активного середовища можна імпортувати QGIS на Ubuntu, запустити:</p>
+<pre><code class="language-bash">python -c &quot;import qgis.core; print(qgis.core.__file__)&quot;
+</code></pre>
+<p>Якщо імпорт не зникає, перевірте, <code>python3-qgis</code> Встановлення та використання середовища в системі Python з доступом до системних пакетів сайтів.</p>
+<h3 id="використання-рідного-venv-python-багато"><a class="docs-heading-link" href="#використання-рідного-venv-python-багато"><span id="use-of-native-venv-python3"></span>Використання рідного <code>venv</code> python (Багато)</a></h3>
+<p>Для G3W-SUITE Налаштування можна використовувати нативний Python3 <code>venv</code> модуль, <code>virtualenvwrapper</code> - це третій модуль, який надає використання та управління віртуальними середовищами дуже простий.</p>
+<h2 id="встановити-g3w-suite"><a class="docs-heading-link" href="#встановити-g3w-suite"><span id="install-g3w-suite"></span>Встановити G3W-SUITE</a></h2>
+<h3 id="код-clone-з-github"><a class="docs-heading-link" href="#код-clone-з-github"><span id="clone-code-from-github"></span>Код Clone з github</a></h3>
+<pre><code class="language-bash">git clone --branch v3.11.4 https://github.com/g3w-suite/g3w-admin.git
+cd g3w-admin
+</code></pre>
+<h3 id="набори-local_settingspy-контакти"><a class="docs-heading-link" href="#набори-local_settingspy-контакти"><span id="set-local_settingspy-file"></span>Набори local_settings.py Контакти</a></h3>
+<p>G3W-ADMIN є Django додаток. Скопіюйте файл налаштувань прикладу з кореня репозиторій:</p>
+<pre><code class="language-bash">cp g3w-admin/base/settings/local_settings_example.py g3w-admin/base/settings/local_settings.py
+</code></pre>
+<p>Налаштування параметрів підключення бази даних (DATABASES), кореневих медіа (MEDIA_ROOT) та назв файлів cookie сеансу (SESSION_COOKIE_NAME):</p>
+<pre><code class="language-python">...
+
+DATABASES = {
+    &#39;default&#39;: {
+        &#39;ENGINE&#39;: &#39;django.contrib.gis.db.backends.postgis&#39;,
+        &#39;NAME&#39;: &#39;&lt;db_name&gt;&#39;,
+        &#39;USER&#39;: &#39;&lt;db_user&gt;&#39;,
+        &#39;PASSWORD&#39;: &#39;&lt;db_user_password&gt;&#39;,
+        &#39;HOST&#39;: &#39;&lt;db_host&gt;&#39;,
+        &#39;PORT&#39;: &#39;&lt;db_port&gt;&#39;,
+    }
+}
+
+...
+
+DATASOURCE_PATH = &#39;&lt;static_path_to_gis_data_source&gt;&#39;
+
+...
+
+MEDIA_ROOT = &#39;&lt;path_to_media_root&gt;&#39;
+
+...
+
+SESSION_COOKIE_NAME = &#39;&lt;unique_session_id&gt;&#39;
+</code></pre>
+<p>!IMPORTANT! Обов&#39;язково, щоб доріжки, встановлені для DATASOURCE_PATH та MEDIA_ROOT існують.</p>
+<h3 id="з-командами-paver"><a class="docs-heading-link" href="#з-командами-paver"><span id="with-paver-commands"></span>З командами paver</a></h3>
+<p>G3W-ADMIN має ряд <a href="http://pythonhosted.org/Paver/">кепікі</a> CLI команди для адміністратора.
+Після підготовленого середовища, якщо достатній задупу <em>Встановити</em> ОБЛАДНАННЯ
+Запустіть наступні команди з кореня клонованого репозиторію.</p>
+<h4 id="встановити-пальником"><a class="docs-heading-link" href="#встановити-пальником"><span id="install-paver"></span>Встановити пальником</a></h4>
+<pre><code class="language-bash">pip3 install paver 
+</code></pre>
+<h4 id="встановити-g3w-suite-1"><a class="docs-heading-link" href="#встановити-g3w-suite-1"><span id="install-g3w-suite-1"></span>Встановити G3W-SUITE</a></h4>
+<pre><code class="language-bash">paver install
+</code></pre>
+<p>Встановлення підкаже вам створення першого облікового запису адміністратора.</p>
+<h3 id="пробіг-g3w-suite"><a class="docs-heading-link" href="#пробіг-g3w-suite"><span id="run-g3w-suite"></span>Пробіг G3W-SUITE</a></h3>
+<h4 id="до-дянго"><a class="docs-heading-link" href="#до-дянго"><span id="by-django"></span>До Д&#39;янго</a></h4>
+<pre><code class="language-shell">cd g3w-admin
+python3 manage.py runserver 0.0.0.0:8000
+</code></pre>
+<h4 id="для-запуску-програми-з-перфорацією-експеріментально"><a class="docs-heading-link" href="#для-запуску-програми-з-перфорацією-експеріментально"><span id="to-run-the-application-with-paver-experimental"></span>Для запуску програми з перфорацією (ЕКСПЕРІМЕНТАЛЬНО)</a></h4>
+<p>Від кореня репозиторій:</p>
+<pre><code class="language-bash">paver start
+</code></pre>
+<p>і для зупинки</p>
+<pre><code class="language-bash">paver stop
+</code></pre>
+<p>G3W-ADMIN є додатком django, так що є можливою за допомогою стандартного django manage.py Контакти</p>
+<pre><code class="language-bash">./manage.py runserver
+</code></pre>
+<h2 id="розгортання-g3w-suite"><a class="docs-heading-link" href="#розгортання-g3w-suite"><span id="deploy-g3w-suite"></span>Розгортання G3W-SUITE</a></h2>
+<p>Як і інші додатки Django, G3W-SUITE може бути розгорнутий за допомогою своїх можливостей.
+У веб-сайті, якщо простий у пошуку підручника для розгортання програми Django.</p>
+<p>Простірний спосіб - використовувати <a href="https://httpd.apache.org/">Ø2, мм</a> як сервер веб-сайту та його <a href="https://en.wikipedia.org/wiki/Mod_wsgi">Мод_Всгі</a> модуль.</p>
+<p>Альтернативні рішення:</p>
+<ul>
+<li><a href="https://httpd.apache.org/">Apache2</a> + <a href="https://httpd.apache.org/docs/2.4/mod/mod_proxy.html">Моди_Проксимус</a> + <a href="https://uwsgi-docs.readthedocs.io/en/latest/">Увгі</a></li>
+<li><a href="https://httpd.apache.org/">Apache2</a> + <a href="https://httpd.apache.org/docs/2.4/mod/mod_proxy.html">Моди_Проксимус</a> + <a href="http://gunicorn.org/">Зброя</a></li>
+<li><a href="https://nginx.org/">Негінкс</a> + <a href="https://uwsgi-docs.readthedocs.io/en/latest/">Увгі</a></li>
+<li><a href="https://nginx.org/">Негінкс</a> + <a href="http://gunicorn.org/">Зброя</a></li>
+</ul>
+<h2 id="ручні-етапи-монтажу"><a class="docs-heading-link" href="#ручні-етапи-монтажу"><span id="manual-installation-steps"></span>Ручні етапи монтажу</a></h2>
+<p>Найпопулярніші установки за допомогою <code>paver</code> Скрипт, як зазначено вище, але якщо вам потрібно налаштувати процес установки, тут є етапи побудови та налаштування:</p>
+<h3 id="створіть-статичний-код-js"><a class="docs-heading-link" href="#створіть-статичний-код-js"><span id="build-static-js-code"></span>Створіть статичний код js</a></h3>
+<pre><code class="language-bash"># From the repository directory, run:
+yarn --ignore-engines --ignore-scripts --prod
+nodejs -e &quot;try { require(&#39;fs&#39;).symlinkSync(require(&#39;path&#39;).resolve(&#39;node_modules/@bower_components&#39;), &#39;g3w-admin/core/static/bower_components&#39;, &#39;junction&#39;) } catch (e) { }&quot;
+</code></pre>
+<p>Запускайте команди JavaScript та вимог до репозиторійного кореня. Симлінк робить компоненти, доступні для статичної колекції.</p>
+<h3 id="вимоги-до-монтажу"><a class="docs-heading-link" href="#вимоги-до-монтажу"><span id="install-requirements"></span>Вимоги до монтажу</a></h3>
+<p>Посибно в межах віртуального енв:</p>
+<pre><code class="language-bash">pip install -r requirements.txt
+pip install -r requirements_huey.txt
+</code></pre>
+<h3 id="налаштування-django"><a class="docs-heading-link" href="#налаштування-django"><span id="django-setup"></span>Налаштування Django</a></h3>
+<p>Запустіть ці команди з каталогу, що містить <code>manage.py</code>:</p>
+<pre><code class="language-bash">cd g3w-admin
+python manage.py collectstatic --noinput
+python manage.py migrate --noinput
+</code></pre>
+<p>Після міграції створюйте обліковий запис адміністратора з каталогу, що містить <code>manage.py</code>:</p>
+<pre><code class="language-bash">python manage.py createsuperuser
+</code></pre>
+<p>Встановити деякі світильники для EPSG та інші варіанти номера:</p>
+<pre><code class="language-bash">for FIXTURE in &#39;BaseLayer.json&#39; &#39;G3WGeneralDataSuite.json&#39; &#39;G3WMapControls.json&#39; &#39;G3WSpatialRefSys.json&#39;; do
+    python manage.py loaddata  core/fixtures/${FIXTURE}
+done
+</code></pre>
+<p>Sync меню дерева (запустіть цю команду, якщо ви встановили додаткові модулі, і вони не видно в дереві меню адміністратора):</p>
+<pre><code class="language-bash">python manage.py sitetree_resync_apps
+</code></pre>
+<h2 id="лінія-закінчується-в-git-checkout"><a class="docs-heading-link" href="#лінія-закінчується-в-git-checkout"><span id="line-endings-in-a-git-checkout"></span>Лінія закінчується в Git Checkout</a></h2>
+<p>Пробіг <code>git ls-files --eol</code> перевірити закінчення рядка і перевірити репозиторію <code>.gitattributes</code> для його налаштування для перевірки. Нормалізація індексу Git не по собі перезаписує файли в робочому дереві.</p>
+<p>Щоб нормалізувати відстежені файли, спочатку зберігайте всі зміни, в тому числі поетапні зміни. Наступні етапи командування кожен відстежений файл, тому не запустіть його, якщо потрібно зберігати незрівняні зміни.</p>
+<pre><code class="language-bash">git add --renormalize .
+git diff --cached
+git ls-files --eol
+</code></pre>
+<p>Переглядайте поетапний дифут перед тим, як його зробити. Щоб оновити робочі файли, зробіть свіжий чек після здійснення нормалізації. Git застосовує атрибути репозиторій та налаштування Git при написанні файлів, тому підтвердіть, що вони вказують LF для робочого дерева, якщо LF буде потрібно.</p>
+<h2 id="контроль-безперервної-інтеграції"><a class="docs-heading-link" href="#контроль-безперервної-інтеграції"><span id="continuous-integration-testing"></span>Контроль безперервної інтеграції</a></h2>
+<p>Тести CI автоматично працюють на GitHub за допомогою спеціальних дій.</p>
+<p>У v3.11.4 для виїзду входить <a href="https://github.com/g3w-suite/g3w-admin/blob/v3.11.4/docker-compose.ltr.yml">Докер-композит.ltr.yml</a> і <a href="https://github.com/g3w-suite/g3w-admin/blob/v3.11.4/ci_scripts/Dockerfile.ltr.deps">ДокерФайл.ltr.deps</a>. У <code>dev</code> гілка має окремі конфігурації розвитку.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Інформаційна підтримка">
+      <form class="docs-search" role="search" data-index-url="/pr/74/uk/docs/search-index.json"
+        data-searching="Пошук"
+        data-empty="Немає результатів, які були знайдені."
+        data-results="Результати пошуку"
+        data-error="Шукаємо ще раз.">
+        <label for="docs-search-input" class="sr-only">Пошук документації</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Пошук док" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/74/uk/news/v3.11/">верстка 3.11</a><a href="/pr/74/uk/news/v3.10/">верстка 3.10</a><a href="/pr/74/uk/news/v3.9/">верстка 3.9</a><a href="/pr/74/uk/news/v3.8/">верстка 3.8</a><a href="/pr/74/uk/news/v3.7/">верстка 3.7</a><a href="/pr/74/uk/news/v3.6/">верстка 3.6</a><a href="/pr/74/uk/news/v3.5/">верстка 3.5</a><a href="/pr/74/uk/news/v3.4/">верстка 3.4</a><a href="/pr/74/uk/news/v3.3/">верстка 3.3</a><a href="/pr/74/uk/news/v3.2/">верстка 3.2</a><a href="/pr/74/uk/news/v3.1/">верстка 3.1</a><a href="/pr/74/uk/news/v3.0/">верстка 3.0</a></details>
+      <section><details><summary><h2>Початок</h2></summary><a href="/pr/74/uk/docs/">G3W-SUITE 3.11 Керівництво</a><a href="/pr/74/uk/docs/quick-start/">Швидкий старт</a><a href="/pr/74/uk/docs/demo/">Демонстрація</a><a href="/pr/74/uk/docs/publish-a-webgis-service/">Подання послуг WebGIS</a><a href="/pr/74/uk/docs/try-layer-tools-in-the-demo/">Спробуйте інструменти шару в демо</a><a href="/pr/74/uk/docs/try-online-editing/">Спробуйте онлайн-редагування</a><a href="/pr/74/uk/docs/components-of-g3w-suite/">Комплектуючі G3W-SUITE</a><a href="/pr/74/uk/docs/versions-and-compatibility/">Версія та сумісність</a></details></section><section><details open><summary><h2>Встановлення та підтримка</h2></summary><a href="/pr/74/uk/docs/docker-installation/">Монтаж керма</a><a href="/pr/74/uk/docs/manual-installation/" aria-current="page">Ручна установка</a><a href="/pr/74/uk/docs/docker-environment-variables/">Змінні середовища Docker</a><a href="/pr/74/uk/docs/settings/">Налаштування</a><a href="/pr/74/uk/docs/social-login/">Соціальний логін</a><a href="/pr/74/uk/docs/double-factor-authentication-2fa/">Двохфазна атентитація (2FA)</a></details></section><section><details><summary><h2>Підготуйтеся до та опублікувати веб-сайт</h2></summary><a href="/pr/74/uk/docs/manage-qgis-data/">Менеджмент QGIS Інформаційна інформація</a><a href="/pr/74/uk/docs/qgis-project-settings/">QGIS: налаштування проекту</a><a href="/pr/74/uk/docs/project-properties/">Проектні властивості</a><a href="/pr/74/uk/docs/layer-properties/">Шарні властивості</a><a href="/pr/74/uk/docs/webgis-roles-and-organization/">ВебГінтські ролі та організація</a><a href="/pr/74/uk/docs/access-policy-examples/">Приклади політики доступу</a><a href="/pr/74/uk/docs/administration-panel/">Панель управління</a><a href="/pr/74/uk/docs/users-and-macro-groups/">Користувачі та макрогрупи</a><a href="/pr/74/uk/docs/cartographic-groups/">Картографічні групи</a><a href="/pr/74/uk/docs/manage-cartographic-groups/">Керування картографічними групами</a><a href="/pr/74/uk/docs/publish-and-update-webgis-services/">Публікація та оновлення сервісів WebGIS</a><a href="/pr/74/uk/docs/g3w-suite-base-layers/">G3W-SUITE шари</a><a href="/pr/74/uk/docs/group-base-layers-and-languages/">Група базових шарів та мов</a><a href="/pr/74/uk/docs/layer-tools/">Шарові інструменти</a><a href="/pr/74/uk/docs/layer-visibility-and-constraints/">Шар видимості та обмеження</a><a href="/pr/74/uk/docs/search-widgets/">Пошук віджетів</a><a href="/pr/74/uk/docs/configure-charts/">Налаштування графіків</a></details></section><section><details><summary><h2>Використовуйте та налаштуйте вебGIS</h2></summary><a href="/pr/74/uk/docs/access-portal/">Портал доступу</a><a href="/pr/74/uk/docs/map-client/">Карта клієнта</a><a href="/pr/74/uk/docs/map-navigation-and-queries/">Карта навігації і запитів</a><a href="/pr/74/uk/docs/map-queries-and-results/">Запити та результати</a><a href="/pr/74/uk/docs/layers-and-attribute-table/">Шари та атрибути таблиці</a><a href="/pr/74/uk/docs/map-tools/">Мапа сайту</a><a href="/pr/74/uk/docs/bottom-panel-and-time-series/">Підсумок та часовий ряд</a><a href="/pr/74/uk/docs/online-editing/">Онлайн-редагування</a><a href="/pr/74/uk/docs/prepare-a-project-for-editing/">Підготовка проекту для редагування</a><a href="/pr/74/uk/docs/editing-permissions/">Редагування дозволів</a><a href="/pr/74/uk/docs/editing-tools/">Редагування інструментів</a><a href="/pr/74/uk/docs/editing-related-records/">Редагування пов&#39;язаних записів</a><a href="/pr/74/uk/docs/editing-constraints/">Редагування обмежень</a><a href="/pr/74/uk/docs/geocoding/">Геокопка</a><a href="/pr/74/uk/docs/branding/">Брендування</a></details></section><section><details><summary><h2>Інтеграція та сприяння</h2></summary><a href="/pr/74/uk/docs/editing-via-iframe/">Редагування через IFRAME</a><a href="/pr/74/uk/docs/elasticsearch-integration/">Еластична інтеграція</a><a href="/pr/74/uk/docs/translate-g3w-suite/">Контакты G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Потрібні поради?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Форум спільноти</h3>
+          <p>Запитайте питання, звітуйте про проблеми та підключення інших користувачів та розробників, це безкоштовно.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Перейти на форум →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Професійний супровід</h3>
+          <p>Встановлення, навчання та індивідуальний розвиток. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, головний спонсор проекту.</p>
+          <a href="mailto:info@gis3w.it?subject=Підтримка G3W-SUITE" class="btn btn--outline btn--sm mt-2">Написати info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Про проект</h5>
+        <nav class="footer-links" aria-label="Проектні посилання">
+          <a href="/pr/74/uk/about/#open-source-ecosystem">Можливості</a>
+          <a href="/pr/74/uk/about/#g3w-admin">Комплекти</a>
+          <a href="/pr/74/uk/news/">Новини</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Підтримка</h5>
+        <nav class="footer-links" aria-label="Підтримувані посилання">
+          <a href="/pr/74/uk/docs/">Документація</a>
+          <a href="/pr/74/uk/docs/quick-start/">Швидкий старт</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Звіт про проблему</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Контакти">
+          <a href="/pr/74/uk/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/74/uk/community/">Community</a>
+          <a href="/pr/74/uk/sponsors/">Спонсори</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Екосистема</h5>
+        <nav class="footer-links" aria-label="Екосистемні посилання">
+          <a href="/pr/74/uk/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 ліцензія</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/74/uk/" aria-label="G3W-SUITE Головна">
+          <img src="/pr/74/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS із відкритим вихідним кодом для QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Соціальні посилання">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/74/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/74/app.js"></script>
+
+</body>
+</html>
