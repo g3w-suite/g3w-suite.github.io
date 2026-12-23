@@ -3,10 +3,45 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const { runInNewContext } = require('node:vm');
 const { Then } = require('@cucumber/cucumber');
 const { load } = require('cheerio');
 const { staticDir, languages, filesIn, htmlFiles, pageSourceFiles, newsSlug, readPage } = require('../support/site');
 const { extractPageMetadata } = require('../../utils/translations');
+
+Then('the board and contributors are shuffled independently on localized pages', async function () {
+  const script = fs.readFileSync(path.join(staticDir, 'app.js'), 'utf8');
+  for (const lang of ['en', 'it', 'fr']) {
+    const $ = readPage(path.join(staticDir, lang, 'about', 'index.html')).$;
+    const groups = ['governing-board', 'contributors'].map(id => $(`#${id}`).closest('h3').next('ul'));
+    const links = group => group.find('li a').map((_, link) => $(link).attr('href')).get();
+    const before = groups.map(links);
+    const random = Object.create(Math);
+    random.random = () => 0;
+    await runInNewContext(script, {
+      Math: random,
+      document: {
+        body: { classList: { contains: name => name === 'page-about' } },
+        getElementById: id => {
+          const heading = $(`#${id}`).closest('h3');
+          if (!heading.length) return null;
+          const list = heading.next('ul');
+          return { closest: () => ({ nextElementSibling: {
+            matches: selector => list.is(selector),
+            children: list.children().get(),
+            append: (...items) => list.append(items),
+          } }) };
+        },
+        querySelector: () => null,
+        querySelectorAll: () => [],
+        addEventListener: () => {},
+      },
+    });
+    groups.forEach((group, index) => {
+      assert.deepEqual(links(group), [...before[index].slice(1), before[index][0]], `${lang}: shuffled group ${index + 1}`);
+    });
+  }
+});
 
 Then('the governing board and team are listed separately and news credits link to the board', function () {
   const groups = {

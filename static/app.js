@@ -161,6 +161,21 @@ if (filterBtns.length && demoCards.length) {
   });
 }
 
+// ── Ordine casuale persone (evita il position bias) ───────────────────────
+if (document.body.classList.contains('page-about')) {
+  ['governing-board', 'contributors'].forEach(id => {
+    const heading = document.getElementById(id)?.closest('h3');
+    const list = heading?.nextElementSibling;
+    if (!list?.matches('ul')) return;
+    const items = [...list.children];
+    for (let i = items.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [items[i], items[j]] = [items[j], items[i]];
+    }
+    list.append(...items);
+  });
+}
+
 // ── Ricerca documentazione ──────────────────────────────────────────────────
 const docsSearch = document.querySelector('.docs-search');
 
