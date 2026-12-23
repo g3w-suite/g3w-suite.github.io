@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>2.6 - G3W-Суїт</title>
+<meta name="description" content="Версія 3.6 додає QGIS 3.28 Підтримка ЛТР, системні колоди, багатошаровий пошук, просторові закладки та управління проектами та групами.">
+  <link rel="alternate" href="/pr/72/it/news/v3.6/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/news/v3.6/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/news/v3.6/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/news/v3.6/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/news/v3.6/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/news/v3.6/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/news/v3.6/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/news/v3.6/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/news/v3.6/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/news/v3.6/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/news/v3.6/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/news/v3.6/" hreflang="uk">
+</head>
+<body class="page-news-v3-6">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/uk/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Відкрити меню">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Головна">
+      <ul class="nav-list">
+        <li><a href="/pr/72/uk/about/">Про нас</a></li>
+        <li><a href="/pr/72/uk/docs/">Документація</a></li>
+        <li><a href="/pr/72/uk/sponsors/">Спонсори</a></li>
+        <li><a href="/pr/72/uk/news/" aria-current="page">Новини</a></li>
+        <li><a href="/pr/72/uk/community/">Спільнота</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Ukrainian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Виберіть мову</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk" checked><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main-content"><nav class="site-breadcrumb" aria-label="Навігаційний шлях"><div class="container"><ol><li><a href="/pr/72/uk/">Головна</a></li><li><a href="/pr/72/uk/news/">Новини</a></li><li aria-current="page">Логін G3W-Полулюкс 3.6</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/news/2023-05-17-changelog-v3.6.md">Редагування</a></div></nav><div class="page-header"><div class="container"><h1>Логін G3W-Полулюкс 3.6</h1>
+<p class="section-intro">Дата виходу: <strong>17 травня 2023</strong></p>
+</div></div><section class="section"><div class="container content-page"><div class="changelog"><p>Зареєструватися <a href="/pr/72/uk/about/francesco-boccacci/">Франція</a> • <a href="/pr/72/uk/about/leonardo-lami/">Леонардо Ламі</a> • <a href="/pr/72/uk/about/matteo-tosi/">Матео Tosi</a> • <a href="/pr/72/uk/about/walter-lorenzetti/">Валтер Лорензетті</a></p>
+<h2>Редагування G3W-SUITE 3.6</h2>
+<p>Редагування 3.6 з G3W-SUITE характеризується більшою стабільністю і більшою кількістю функцій і функцій, спадкових від QGIS проект.</p>
+<p>Ми не пам&#39;ятаємо, зокрема:</p>
+<ul>
+<li><strong>QGIS 3.28 сумісність LTR</strong></li>
+<li><strong>Django Логін</strong></li>
+<li><strong>Багатошаровий пошук</strong></li>
+<li><strong>Зомбі попереднього/next</strong></li>
+<li><strong>Кількість елементів шару</strong></li>
+<li><strong>Перемикання картографічних груп</strong></li>
+<li><strong>Гнучка прозорість</strong></li>
+<li><strong>Управління проектами та групами</strong></li>
+<li><strong>Просторові закладки</strong></li>
+<li><strong>Виброхвост</strong></li>
+<li><strong>Багатошарова серія часу</strong></li>
+</ul>
+<h3><strong>Ми сподіваємося, що ви будете насолоджуватися цією великою роботою!</strong></h3>
+<h3><strong>Щасливі картографічні карти</strong></h3>
+<img src="/pr/72/img/site-g3wsuite-3-6.avif" alt="Screenshot: G3W-SUITE 3 6" loading="lazy">
+
+<h2>Спонсор і фінансувальник</h2>
+<p>G3W-SUITE - це <strong>Проект відкритого джерела</strong> і якщо ви зможете, враховуйте, що наша робота через пожертви або внески в документацію, веб-сайт і т.д. <strong>головний фандрівник даної версії</strong> ми пам&#39;ятаємо:</p>
+<div class="changelog-sponsors">
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-carnia-mountain-community-logo.avif" alt="Mountain Community of Carnia" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.carnia.comunitafvg.it/" target="_blank" rel="noopener noreferrer">Mountain Community of Carnia</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-bonifica-renana-logo.avif" alt="Reno Reclamation Consortium" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.bonificarenana.it" target="_blank" rel="noopener noreferrer">Reno Reclamation Consortium</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-grosseto-municipality-logo.avif" alt="Municipality of Grosseto" loading="lazy">
+    <div class="sponsor-name"><a href="https://new.comune.grosseto.it/web/" target="_blank" rel="noopener noreferrer">Municipality of Grosseto</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-trento-municipality-logo.avif" alt="Municipality of Trento" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.comune.trento.it/" target="_blank" rel="noopener noreferrer">Municipality of Trento</a></div>
+  </div>
+</div>
+
+<h2>Головна</h2>
+<h3>Особливість: QGIS 3.28 сумісність LTR</h3>
+<p><strong>G3W-SUITE 3.6 сумісний з новим 3.28 ЛТР QGIS</strong></p>
+<p>Перевага всіх новин, пов&#39;язаних з приготуванням QGIS Проекти з новою версією LTR</p>
+<img src="/pr/72/img/site-qgis-3-28.avif" alt="Screenshot: QGIS 3 28" loading="lazy">
+
+<h3>Характеристика: Управління проектами та групами****</h3>
+<p>З новим варіантом, видаленням картографічних проектів і/or групи можуть бути відновлені завдяки функції «Траш».</p>
+<p>Відновлення проекту <strong>відновлення параметрів аксесуара/functions</strong> (дозволи, пошуки, налаштування редагування, завантаження тощо.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/ovRCmPDXZiA" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Характеристика: Повідомлення та інформація про карти</h3>
+<p><strong>Інструмент дозволяє визначити персоналізовані (timed) повідомлення, видимі при запуску сервісу WebGis.</strong></p>
+<p>У повідомленні можна визначити</p>
+<ul>
+<li>Ім&#39;я</li>
+<li>тіло повідомлення (також в html)</li>
+<li>тип повідомлення (info, попередження, помилка, критичний)</li>
+<li>термін дії (за бажанням)</li>
+</ul>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/OY3ob-GAvKE" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Характеристика: Багатошаровий пошук</h3>
+<p>Можна створювати пошуки на основі двох або більше шарів з однорідними полями.</p>
+<p>Результат покаже особливості всіх шарів, які задовольнять критерії пошуку.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/nNMND9HX1qM" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Характеристика: Управління логами системи**  **</h3>
+<p>З v3.6.x версія G3W-SUITE може зберігати журнали повідомлень всередині бази даних.</p>
+<p>У конкретному розділі адміністрування Django журнали, що випливають з:</p>
+<ul>
+<li>Д&#39;янго</li>
+<li>QGIS Сервери</li>
+<li>Плакати/PostGis</li>
+</ul>
+<img src="/pr/72/img/site-database-event-logs.avif" alt="Screenshot: Database Event Logs" loading="lazy">
+
+<h2>Картографічний клієнт</h2>
+<h3>Характеристика: Перемикання між картографічними макроГрупами та групами</h3>
+<p>В даний час можна переходити між різними картами, навіть якщо вони відносяться до різних картографічних груп і/or МакроГрупи.</p>
+<p>Ведення як завжди розширення та налаштування масштабу.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/YFu8RmFXx7M" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Характеристика: QueryByDraw</h3>
+<p>Новий інструмент запиту додає до попередніх.</p>
+<p>Тепер ви можете намалювати полігон на карті і отримати в результаті всі елементи, які перетинаються або містяться в ньому.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/D9pfLmF0Uxs" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Характеристика: прозорість шару</h3>
+<p>Інструмент слайд дозволяє користувачам налаштувати рівень прозорості окремих шарів</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/nvWWfxYzAE0" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Характеристика: Зомбі останні/next</h3>
+<p>Додана нова додаткова карта для знаходження до попередньої/next розмір карти</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/TpalCHABwUc" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Характеристика: Показати особливості</h3>
+<p><strong>Функція успадкована з QGIS проект</strong></p>
+<p>Якщо функція &quot;Показати функції&quot; активована в QGIS проект на рівні векторного шару, на веб-карті буде показано однакову інформацію.</p>
+<p>Кількість оновлень автоматично на основі стилю, пов&#39;язаних з шаром.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/FfkOGqjOp_A" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Характеристика: Просторові закладки</h3>
+<p><strong>Функція успадкована з QGIS проект</strong></p>
+<p>У разі спалювання закладок зберігаються у QGIS Рівень проекту, вони також будуть доступні на веб-карті.</p>
+<p>Користувач зможе створити власні персоналізовані просторові закладки, які будуть зберігатися до того, як закладок або кеш браузера видалено</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/K8Qbzb6PJZc" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2>Редагування</h2>
+<h3>Характеристика: Значення за замовчуванням</h3>
+<p><strong>Функція успадкована з QGIS проект</strong></p>
+<p>Сфери, пов&#39;язані з значеннями за замовчуванням, також базуються на QGIS геометричні вирази оновлюються в режимі реального часу під час редагування</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/XllGNxFaXfg" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2>Аналіз інструменту</h2>
+<h3>Характеристика: Багатошаровий часовий ряд</h3>
+<p><strong>Функція успадкована з QGIS проект</strong></p>
+<p>Продовжує виконання часових рядів.</p>
+<p>Тепер можна створювати анімації на основі декількох часових шарів як растрових, так і векторних.</p>
+<hr>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/g5ZpoypOHms" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="cta-box">
+  <p>Для комплектації деталей див. інформацію <a href="https://g3w-suite.readthedocs.io" target="_blank" rel="noopener">офіційна документація ReadTheDocs</a>.</p>
+  <div class="btn-group">
+    <a class="btn btn--primary" href="/pr/72/uk/docs/demo/#try-the-live-demo">Спробуйте поточну демо</a>
+    <a class="btn btn--outline" href="/pr/72/uk/docs/quick-start/">Швидкий старт</a>
+  </div>
+</div>
+</div></div></section></main>
+<footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Потрібні поради?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Форум спільноти</h3>
+          <p>Запитайте питання, звітуйте про проблеми та підключення інших користувачів та розробників, це безкоштовно.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Перейти на форум →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Професійний супровід</h3>
+          <p>Встановлення, навчання та індивідуальний розвиток. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, головний спонсор проекту.</p>
+          <a href="mailto:info@gis3w.it?subject=Підтримка G3W-SUITE" class="btn btn--outline btn--sm mt-2">Написати info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Про проект</h5>
+        <nav class="footer-links" aria-label="Проектні посилання">
+          <a href="/pr/72/uk/about/#open-source-ecosystem">Можливості</a>
+          <a href="/pr/72/uk/about/#g3w-admin">Комплекти</a>
+          <a href="/pr/72/uk/news/">Новини</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Підтримка</h5>
+        <nav class="footer-links" aria-label="Підтримувані посилання">
+          <a href="/pr/72/uk/docs/">Документація</a>
+          <a href="/pr/72/uk/docs/quick-start/">Швидкий старт</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Звіт про проблему</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Контакти">
+          <a href="/pr/72/uk/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/uk/community/">Community</a>
+          <a href="/pr/72/uk/sponsors/">Спонсори</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Екосистема</h5>
+        <nav class="footer-links" aria-label="Екосистемні посилання">
+          <a href="/pr/72/uk/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 ліцензія</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/uk/" aria-label="G3W-SUITE Головна">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS із відкритим вихідним кодом для QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Соціальні посилання">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

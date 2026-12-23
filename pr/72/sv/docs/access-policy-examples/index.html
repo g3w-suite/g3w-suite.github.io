@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Access policyexempel</title>
+<meta name="description" content="Denna tabell sammanfattar behörigheter med roll.">
+  <link rel="alternate" href="/pr/72/it/docs/access-policy-examples/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/docs/access-policy-examples/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/docs/access-policy-examples/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/docs/access-policy-examples/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/docs/access-policy-examples/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/docs/access-policy-examples/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/docs/access-policy-examples/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/docs/access-policy-examples/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/docs/access-policy-examples/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/docs/access-policy-examples/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/docs/access-policy-examples/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/docs/access-policy-examples/" hreflang="uk">
+</head>
+<body class="page-docs-access-policy-examples">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/sv/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Öppna menyn">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Huvudnavigering">
+      <ul class="nav-list">
+        <li><a href="/pr/72/sv/about/">Om</a></li>
+        <li><a href="/pr/72/sv/docs/" aria-current="page">Dokumentation</a></li>
+        <li><a href="/pr/72/sv/sponsors/">Sponsorer</a></li>
+        <li><a href="/pr/72/sv/news/">Nyheter</a></li>
+        <li><a href="/pr/72/sv/community/">Gemenskap</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Swedish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Välj ett språk</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv" checked><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Brödsmulenavigering"><div class="container"><ol><li><a href="/pr/72/sv/">Startsida</a></li><li><a href="/pr/72/sv/docs/">Dokumentation</a></li><li aria-current="page">Access policyexempel</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/access-policy-examples.md">Redigera</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="access-policyexempel"><span id="access-policy-examples"></span>Access policyexempel</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="sammanfattningsförmåga-för-åtkomstadministrationspolicy"><a class="docs-heading-link" href="#sammanfattningsförmåga-för-åtkomstadministrationspolicy"><span id="summary-table-of-accessadministration-policies"></span>Sammanfattningsförmåga för åtkomst/administrationspolicy</a></h2>
+<p>Denna tabell sammanfattar behörigheter med roll.</p>
+<table>
+<thead>
+<tr>
+<th>Rollen</th>
+<th>Admin1</th>
+<th>Admin2</th>
+<th>Editor1</th>
+<th>Editor2</th>
+<th>Viewer</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Beskrivning</strong></td>
+<td>Avancerad administratör med tillgång till Django-administrationen.</td>
+<td>Grundläggande administratör.</td>
+<td>Macro-gruppchef.</td>
+<td>Gruppchef.</td>
+<td>Titta.</td>
+</tr>
+<tr>
+<td><strong>Användare</strong></td>
+<td>Hantera Editor1, Editor2 och Viewer-användare.</td>
+<td>Hantera Editor1, Editor2 och Viewer-användare.</td>
+<td>Hantera Editor2 och Viewer-användare. Andra Editor1-användare kan inte hantera användarna som Editor1 skapar.</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Kartografiska makrogrupper</strong></td>
+<td>Skapar och hanterar makrogrupper och tilldelar dem till Editor1-användare.</td>
+<td>Skapar och hanterar makrogrupper och tilldelar dem till Editor1-användare.</td>
+<td>Hantera innehåll i tilldelade makrogrupper.</td>
+<td>—</td>
+<td>Visar makrogrupper i fronten enligt deras referenser.</td>
+</tr>
+<tr>
+<td><strong>Kartografiska grupper</strong></td>
+<td>Skapar och hanterar grupper och sätter deras åtkomst- och förvaltningsbehörigheter.</td>
+<td>Skapar och hanterar grupper och sätter deras åtkomst- och förvaltningsbehörigheter.</td>
+<td>Skapar och hanterar grupper inom tilldelade makrogrupper.</td>
+<td>Hanterar tilldelade grupper.</td>
+<td>Visningar grupper i fronten enligt deras referenser.</td>
+</tr>
+<tr>
+<td><strong>WebGIS-tjänster</strong></td>
+<td>Publicerar och hanterar tjänster och sätter deras åtkomst- och förvaltningsbehörigheter.</td>
+<td>Publicerar och hanterar tjänster och sätter deras åtkomst- och förvaltningsbehörigheter.</td>
+<td>Publicerar och hanterar tjänster inom de grupper de hanterar.</td>
+<td>Publicerar och hanterar tjänster inom tilldelade grupper.</td>
+<td>Visar tjänster enligt deras referenser.</td>
+</tr>
+<tr>
+<td><strong>Redigering</strong></td>
+<td>Kan redigera alla lager med redigering aktiverad.</td>
+<td>Kan redigera alla lager med redigering aktiverad.</td>
+<td>Kan redigera lager med redigering aktiverade i de projekt de hanterar.</td>
+<td>Kan redigera lager med redigering aktiverad i tilldelade grupper.</td>
+<td>Kan redigera lager med redigering aktiverat om deras referenser tillåter det.</td>
+</tr>
+</tbody></table>
+<h2 id="exempel-på-organisation"><a class="docs-heading-link" href="#exempel-på-organisation"><span id="examples-of-organization"></span>Exempel på organisation</a></h2>
+<h3 id="grundläggande-organisation"><a class="docs-heading-link" href="#grundläggande-organisation"><span id="basic-organization"></span>Grundläggande organisation</a></h3>
+<p>I detta fall huvudadministratören (<strong>Admin roll</strong>hanterar användare, behållare och alla WebGis-tjänster
+Tillgång till kartografiska grupper och enskilda WebGis-tjänster kan begränsas till systemanvändare (<strong>Titta</strong> roll) eller fri tillgång (<strong>Anonym användare</strong>)</p>
+<p><strong>Innehåll som organiseras på en och samma nivå (kartografiska grupper)</strong></p>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="Grundläggande organisation på en nivå: Admin hanterar kartografiska grupper direkt, och tittarna kan komma åt auktoriserade WebGIS-tjänster"><pre class="mermaid" aria-hidden="true">flowchart TB
+  admin[&quot;Admin&quot;] --&gt; groups[&quot;Kartografiska grupper&quot;]
+  groups --&gt; a1[&quot;Servicetjänst A&quot;] &amp; a2[&quot;Servicetjänst B&quot;] &amp; a3[&quot;Servicetjänst C&quot;] &amp; b1[&quot;Servicetjänst A&quot;] &amp; b2[&quot;Servicetjänst B&quot;] &amp; b3[&quot;Servicetjänst C&quot;]
+  a2 --&gt; a2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; a2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]
+  a3 --&gt; a3w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a3w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;]
+  b2 --&gt; b2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; b2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; b2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]</pre></figure>
+
+
+
+<p><strong>Innehåll som organiseras på två nivåer (kartografiska makrogrupper och kartografiska grupper)</strong></p>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="Grundläggande organisation på två nivåer: Admin hanterar både makrogrupper och deras kartografiska grupper, och tittarna kan komma åt auktoriserade WebGIS-tjänster"><pre class="mermaid" aria-hidden="true">flowchart TB
+  admin[&quot;Admin&quot;] --&gt; a[&quot;Macro-grupp: Administration A&quot;] &amp; b[&quot;Macro-grupp: Administration B&quot;]
+  a --&gt; a1[&quot;Servicetjänst A&quot;] &amp; a2[&quot;Servicetjänst B&quot;] &amp; a3[&quot;Servicetjänst C&quot;]
+  b --&gt; b1[&quot;Servicetjänst A&quot;] &amp; b2[&quot;Servicetjänst B&quot;] &amp; b3[&quot;Servicetjänst C&quot;]
+  a2 --&gt; a2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; a2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]
+  a3 --&gt; a3w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a3w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;]
+  b2 --&gt; b2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; b2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; b2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]</pre></figure>
+
+
+
+<h3 id="medium-organisation"><a class="docs-heading-link" href="#medium-organisation"><span id="medium-organization"></span>Medium organisation</a></h3>
+<p>I detta fall huvudadministratören (<strong>Admin roll</strong>vill delegera några sekundära administratörer (<strong>Redaktör2</strong> roll) för att hantera innehållet (WebGis) av de enskilda kartografiska grupperna.</p>
+<p>Användarhanteringen kommer att förbli begränsad till huvudadministratören (<strong>Admin</strong> roll)</p>
+<p>Tillgång till kartografiska grupper och enskilda WebGis-tjänster kan begränsas till systemanvändare (<strong>Titta</strong> roll) eller fri tillgång (<strong>Anonym användare</strong>)</p>
+<p><strong>Innehåll som organiseras på en och samma nivå (kartografiska grupper)</strong></p>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="Intermediate organisation på en nivå: Admin delegerar innehållshantering för kartografiska grupper till Editor2, och tittarna kan komma åt auktoriserade WebGIS-tjänster"><pre class="mermaid" aria-hidden="true">flowchart TB
+  admin[&quot;Admin&quot;] --&gt; groups[&quot;Kartografiska grupper&lt;br/&gt;Editor2&quot;]
+  groups --&gt; a1[&quot;Servicetjänst A&quot;] &amp; a2[&quot;Servicetjänst B&quot;] &amp; a3[&quot;Servicetjänst C&quot;] &amp; b1[&quot;Servicetjänst A&quot;] &amp; b2[&quot;Servicetjänst B&quot;] &amp; b3[&quot;Servicetjänst C&quot;]
+  a2 --&gt; a2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; a2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]
+  a3 --&gt; a3w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a3w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;]
+  b2 --&gt; b2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; b2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; b2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]</pre></figure>
+
+
+
+<p><strong>Innehåll som organiseras på två nivåer (kartografiska makrogrupper och kartografiska grupper)</strong></p>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="Intermediate organisation på två nivåer: Admin hanterar både makrogrupper, Editor2 hanterar kartografiska gruppinnehåll, och tittarna kan komma åt auktoriserade WebGIS-tjänster"><pre class="mermaid" aria-hidden="true">flowchart TB
+  admin[&quot;Admin&quot;] --&gt; a[&quot;Macro-grupp: Administration A&quot;] &amp; b[&quot;Macro-grupp: Administration B&quot;]
+  a --&gt; a1[&quot;Servicetjänst A&lt;br/&gt;Editor2&quot;] &amp; a2[&quot;Servicetjänst B&lt;br/&gt;Editor2&quot;] &amp; a3[&quot;Servicetjänst C&lt;br/&gt;Editor2&quot;]
+  b --&gt; b1[&quot;Servicetjänst A&lt;br/&gt;Editor2&quot;] &amp; b2[&quot;Servicetjänst B&lt;br/&gt;Editor2&quot;] &amp; b3[&quot;Servicetjänst C&lt;br/&gt;Editor2&quot;]
+  a2 --&gt; a2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; a2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]
+  a3 --&gt; a3w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a3w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;]
+  b2 --&gt; b2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; b2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; b2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]</pre></figure>
+
+
+
+<h3 id="avancerad-organisation"><a class="docs-heading-link" href="#avancerad-organisation"><span id="advanced-organization"></span>Avancerad organisation</a></h3>
+<p>I detta exempel, <strong>Admin</strong> Tilldelar en <strong>Redaktör1</strong> till varje kartografisk makrogrupp för att delegera innehållshantering.</p>
+<p><strong>Redaktör1</strong> användare kan i sin tur delegera några sekundära administratörer (<strong>Redaktör2</strong> roll) för att hantera innehållet i de enskilda kartografiska grupperna.</p>
+<p><strong>Redaktör1</strong> användare kan hantera konton som delegeras till dem. Kontobehörigheter och makrogruppuppdrag är separata; makrogrupper ger inte hyresgäst isolering.</p>
+<p>Tillgång till kartografiska grupper och enskilda WebGIS-tjänster kan begränsas till systemanvändare (<strong>Titta</strong> roll) eller fri tillgång (<strong>Anonym användare</strong>).</p>
+<p>I detta fall, vanligtvis, huvudadministratören (<strong>Admin</strong> roll) tar bara hand om att skapa makrogrupperna, <strong>Redaktör1</strong> användare och associera dem korrekt</p>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="Avancerad organisation: Admin tilldelar en redaktör1 till varje oberoende makrogrupp; varje redaktör1 hanterar sina egna användare och kan delegera gruppinnehåll till Editor2"><pre class="mermaid" aria-hidden="true">flowchart TB
+  admin[&quot;Admin&quot;] --&gt; a[&quot;Macro-grupp: Administration A&lt;br/&gt;Editor1&quot;] &amp; b[&quot;Macro-grupp: Administration B&lt;br/&gt;Editor1&quot;]
+  a --&gt; a1[&quot;Servicetjänst A&lt;br/&gt;Editor2&quot;] &amp; a2[&quot;Servicetjänst B&lt;br/&gt;Editor2&quot;] &amp; a3[&quot;Servicetjänst C&lt;br/&gt;Editor2&quot;]
+  b --&gt; b1[&quot;Servicetjänst A&lt;br/&gt;Editor2&quot;] &amp; b2[&quot;Servicetjänst B&lt;br/&gt;Editor2&quot;] &amp; b3[&quot;Servicetjänst C&lt;br/&gt;Editor2&quot;]
+  a2 --&gt; a2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; a2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]
+  a3 --&gt; a3w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a3w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;]
+  b2 --&gt; b2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; b2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; b2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]</pre></figure>
+
+
+    </div>
+    <nav class="docs-nav" aria-label="Dokumentationsnavigering">
+      <form class="docs-search" role="search" data-index-url="/pr/72/sv/docs/search-index.json"
+        data-searching="Söker..."
+        data-empty="Inga resultat hittades."
+        data-results="Sökresultat"
+        data-error="Sökningen är inte tillgänglig. Försök igen.">
+        <label for="docs-search-input" class="sr-only">Sök i dokumentationen</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Sök i dokumentationen" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/72/sv/news/v3.11/">Version 3.11</a><a href="/pr/72/sv/news/v3.10/">Version 3.10</a><a href="/pr/72/sv/news/v3.9/">Version 3.9</a><a href="/pr/72/sv/news/v3.8/">Version 3.8</a><a href="/pr/72/sv/news/v3.7/">Version 3.7</a><a href="/pr/72/sv/news/v3.6/">Version 3.6</a><a href="/pr/72/sv/news/v3.5/">Version 3.5</a><a href="/pr/72/sv/news/v3.4/">Version 3.4</a><a href="/pr/72/sv/news/v3.3/">Version 3.3</a><a href="/pr/72/sv/news/v3.2/">Version 3.2</a><a href="/pr/72/sv/news/v3.1/">Version 3.1</a><a href="/pr/72/sv/news/v3.0/">Version 3.0</a></details>
+      <section><details><summary><h2>Komma igång</h2></summary><a href="/pr/72/sv/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/72/sv/docs/quick-start/">Snabbstart</a><a href="/pr/72/sv/docs/demo/">Demo</a><a href="/pr/72/sv/docs/publish-a-webgis-service/">Publicera en WebGIS-tjänst</a><a href="/pr/72/sv/docs/try-layer-tools-in-the-demo/">Prova lagerverktyg i demo</a><a href="/pr/72/sv/docs/try-online-editing/">Prova online redigering</a><a href="/pr/72/sv/docs/components-of-g3w-suite/">Komponenter av G3W-SUITE</a><a href="/pr/72/sv/docs/versions-and-compatibility/">Versioner och kompatibilitet</a></details></section><section><details><summary><h2>Installera och underhålla</h2></summary><a href="/pr/72/sv/docs/docker-installation/">Docker installation</a><a href="/pr/72/sv/docs/manual-installation/">Manuell installation</a><a href="/pr/72/sv/docs/docker-environment-variables/">Docker miljö variabler</a><a href="/pr/72/sv/docs/settings/">Inställningar</a><a href="/pr/72/sv/docs/social-login/">Social inloggning</a><a href="/pr/72/sv/docs/double-factor-authentication-2fa/">Dubbelfaktorautentisering (2FA)</a></details></section><section><details open><summary><h2>Förbered och publicera en WebGIS</h2></summary><a href="/pr/72/sv/docs/manage-qgis-data/">Hantera QGIS Datadata data</a><a href="/pr/72/sv/docs/qgis-project-settings/">QGIS: projektinställningar</a><a href="/pr/72/sv/docs/project-properties/">Projektegenskaper</a><a href="/pr/72/sv/docs/layer-properties/">Layer egenskaper</a><a href="/pr/72/sv/docs/webgis-roles-and-organization/">WebGIS roller och organisation</a><a href="/pr/72/sv/docs/access-policy-examples/" aria-current="page">Access policyexempel</a><a href="/pr/72/sv/docs/administration-panel/">Administration panel</a><a href="/pr/72/sv/docs/users-and-macro-groups/">Användare och makrogrupper</a><a href="/pr/72/sv/docs/cartographic-groups/">Kartografiska grupper</a><a href="/pr/72/sv/docs/manage-cartographic-groups/">Hantera kartografiska grupper</a><a href="/pr/72/sv/docs/publish-and-update-webgis-services/">Publicera och uppdatera WebGIS-tjänster</a><a href="/pr/72/sv/docs/g3w-suite-base-layers/">G3W-SUITE Baslager</a><a href="/pr/72/sv/docs/group-base-layers-and-languages/">Gruppbaslager och språk</a><a href="/pr/72/sv/docs/layer-tools/">Layer verktyg</a><a href="/pr/72/sv/docs/layer-visibility-and-constraints/">Layer synlighet och begränsningar</a><a href="/pr/72/sv/docs/search-widgets/">Sök widgets</a><a href="/pr/72/sv/docs/configure-charts/">Konfigurera diagram</a></details></section><section><details><summary><h2>Använd och anpassa WebGIS</h2></summary><a href="/pr/72/sv/docs/access-portal/">Access Portal</a><a href="/pr/72/sv/docs/map-client/">Karta klient</a><a href="/pr/72/sv/docs/map-navigation-and-queries/">Karta navigering och frågor</a><a href="/pr/72/sv/docs/map-queries-and-results/">Karta frågor och resultat</a><a href="/pr/72/sv/docs/layers-and-attribute-table/">Lager och attributbord</a><a href="/pr/72/sv/docs/map-tools/">Kartverktyg</a><a href="/pr/72/sv/docs/bottom-panel-and-time-series/">Bottom panel och tid serie</a><a href="/pr/72/sv/docs/online-editing/">Online redigering</a><a href="/pr/72/sv/docs/prepare-a-project-for-editing/">Förbered ett projekt för redigering</a><a href="/pr/72/sv/docs/editing-permissions/">Redigera behörigheter</a><a href="/pr/72/sv/docs/editing-tools/">Redigera verktyg</a><a href="/pr/72/sv/docs/editing-related-records/">Redigera relaterade poster</a><a href="/pr/72/sv/docs/editing-constraints/">Redigera begränsningar</a><a href="/pr/72/sv/docs/geocoding/">Geocoding</a><a href="/pr/72/sv/docs/branding/">Branding</a></details></section><section><details><summary><h2>Integrera och bidra</h2></summary><a href="/pr/72/sv/docs/editing-via-iframe/">Redigering via IFRAME</a><a href="/pr/72/sv/docs/elasticsearch-integration/">Elasticsearch integration</a><a href="/pr/72/sv/docs/translate-g3w-suite/">Översättning G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Behöver du hjälp?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Gemenskapsforum</h3>
+          <p>Ställ frågor, rapportera problem och kom i kontakt med andra användare och utvecklare, helt gratis.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Gå till forumet →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Professionellt stöd</h3>
+          <p>Installation, utbildning och anpassad utveckling. Av <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, projektets huvudsponsor.</p>
+          <a href="mailto:info@gis3w.it?subject=Support för G3W-SUITE" class="btn btn--outline btn--sm mt-2">Skriv till info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projekt</h5>
+        <nav class="footer-links" aria-label="Projektlänkar">
+          <a href="/pr/72/sv/about/#open-source-ecosystem">Funktioner</a>
+          <a href="/pr/72/sv/about/#g3w-admin">Komponenter</a>
+          <a href="/pr/72/sv/news/">Nyheter</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <nav class="footer-links" aria-label="Supportlänkar">
+          <a href="/pr/72/sv/docs/">Dokumentation</a>
+          <a href="/pr/72/sv/docs/quick-start/">Snabbstart</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Rapportera ett problem</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Gemenskapslänkar">
+          <a href="/pr/72/sv/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/sv/community/">Community</a>
+          <a href="/pr/72/sv/sponsors/">Sponsorer</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosystem</h5>
+        <nav class="footer-links" aria-label="Ekosystemlänkar">
+          <a href="/pr/72/sv/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Licens</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/sv/" aria-label="G3W-SUITE:s startsida">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS med öppen källkod för QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Sociala länkar">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

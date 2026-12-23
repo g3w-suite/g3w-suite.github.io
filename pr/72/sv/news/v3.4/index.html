@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Changelog 3.4 - G3W-Suite</title>
+<meta name="description" content="Version 3.4 lägger till inbäddad projektledning, cascading former, anpassad WMS tjänster, temporala lager och multiband raster tomter.">
+  <link rel="alternate" href="/pr/72/it/news/v3.4/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/news/v3.4/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/news/v3.4/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/news/v3.4/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/news/v3.4/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/news/v3.4/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/news/v3.4/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/news/v3.4/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/news/v3.4/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/news/v3.4/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/news/v3.4/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/news/v3.4/" hreflang="uk">
+</head>
+<body class="page-news-v3-4">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/sv/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Öppna menyn">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Huvudnavigering">
+      <ul class="nav-list">
+        <li><a href="/pr/72/sv/about/">Om</a></li>
+        <li><a href="/pr/72/sv/docs/">Dokumentation</a></li>
+        <li><a href="/pr/72/sv/sponsors/">Sponsorer</a></li>
+        <li><a href="/pr/72/sv/news/" aria-current="page">Nyheter</a></li>
+        <li><a href="/pr/72/sv/community/">Gemenskap</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Swedish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Välj ett språk</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv" checked><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main-content"><nav class="site-breadcrumb" aria-label="Brödsmulenavigering"><div class="container"><ol><li><a href="/pr/72/sv/">Startsida</a></li><li><a href="/pr/72/sv/news/">Nyheter</a></li><li aria-current="page">Changelog G3W-Suite 3.4</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/news/2022-04-05-changelog-v3.4.md">Redigera</a></div></nav><div class="page-header"><div class="container"><h1>Changelog G3W-Suite 3.4</h1>
+<p class="section-intro">Släppdatum: <strong>5 april 2022</strong></p>
+</div></div><section class="section"><div class="container content-page"><div class="changelog"><p>Genom att <a href="/pr/72/sv/about/francesco-boccacci/">Francesco Boccacci</a> • <a href="/pr/72/sv/about/leonardo-lami/">Leonardo Lami</a> • <a href="/pr/72/sv/about/matteo-tosi/">Matteo Tosi</a> • <a href="/pr/72/sv/about/walter-lorenzetti/">Walter Lorenzetti</a></p>
+<h2>Changelog för G3W-SUITE 3.4</h2>
+<p>G3W-SUITE 3.4 erbjuder en omfattande lista över <strong>nya och förbättrade funktioner</strong> – Den viktigaste som visas här:</p>
+<ul>
+<li><strong>Inbäddad projektledning</strong></li>
+<li><strong>borr-down cascading</strong> och <strong>Villkorliga former</strong> på edit</li>
+<li>add custom <strong>extern WMS-tjänster plugin</strong></li>
+<li><strong>vektor och raster tid serie visualisering</strong></li>
+<li><strong>multiband raster tomter</strong></li>
+</ul>
+<h4>Hoppas ni njuter av detta stora arbete!</h4>
+<h4><strong>Lycklig kartläggning!</strong></h4>
+<h2>Sponsor och finansiär</h2>
+<p>G3W-SUITE är en <strong>open source-projektet</strong> och om du kan, överväga att stödja vårt arbete genom donationer eller bidrag till koddokumentationen, webbplatsen och så vidare. <strong>Huvudfinansiär av denna version</strong> Vi minns:</p>
+<div class="changelog-sponsors">
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-planetek.avif" alt="Planetek Italia" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.planetek.it/" target="_blank" rel="noopener noreferrer">Planetek Italia</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-bonifica-renana-logo.avif" alt="Consorzio della Bonifica Renana" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.bonificarenana.it" target="_blank" rel="noopener noreferrer">Consorzio della Bonifica Renana</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-cnr.avif" alt="CNR – IRPI" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.irpi.cnr.it/" target="_blank" rel="noopener noreferrer">CNR – IRPI</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-trento.avif" alt="Comune di Trento" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.comune.trento.it/" target="_blank" rel="noopener noreferrer">Comune di Trento</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-arpa-piemonte.avif" alt="ARPA Piemonte" loading="lazy">
+    <div class="sponsor-name"><a href="http://www.arpa.piemonte.it/" target="_blank" rel="noopener noreferrer">ARPA Piemonte</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-bari-city-logo.avif" alt="Comune di Bari" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.comune.bari.it/" target="_blank" rel="noopener noreferrer">Comune di Bari</a></div>
+  </div>
+</div>
+
+<h2>Allmänt</h2>
+<h3>Funktion: QGIS 3.22 LTR stöd</h3>
+<p><strong>G3W-SUITE 3.4 är kompatibel med den nya LTR av QGIS</strong></p>
+<img src="/pr/72/img/site-qgis-322.avif" alt="Screenshot: QGIS 322" loading="lazy">
+
+<h3>Funktion: Inbäddade projekt</h3>
+<h4>Ställa ärvt från QGIS Projektprojekt</h4>
+<p>G3W-SUITE hanterar nu publiceringen av projekt med <strong>Inbäddade grupper/layers från andra projekt.</strong></p>
+<p>Uppdatering av &quot;förälder&quot; -projektet kommer att resultera i uppdatering av alla projekt med inbyggda lager.</p>
+<img src="/pr/72/img/site-embedded-project.avif" alt="Screenshot: Embedded Project" loading="lazy">
+
+<h3>Funktion: Sökningar: ny hantering av beroenden mellan fält</h3>
+<p>Nu är det möjligt att <strong>definiera beroendet mer eller mindre starkt</strong> (strikt).</p>
+<p>Vid <strong>strikt beroende</strong>värdena för de beroende fälten kommer att laddas <strong>först efter</strong> valet av värdet på det område på vilket beroendet beror.</p>
+<p>Annars kommer det att vara möjligt att definiera värdena på de enskilda fälten fritt och <strong>utan en specifik order</strong>De värden som finns tillgängliga för de andra fälten beror i alla fall på valet som görs.</p>
+<img src="/pr/72/img/site-search-dependence.avif" alt="Screenshot: Search Dependence" loading="lazy">
+
+<h3>Funktion: Användarbaserade fältfilter</h3>
+<p>Det går att definiera <strong>filter för de enskilda lagren</strong> ett projekt (baserat på singel/group användare) som <strong>definiera synligheten av attributen (fileds)</strong> av själva lagret.</p>
+<p>Också tillgänglig för allmänheten (AnonymusUser)</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/ZV_Neh4ErcE" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Funktion: Parameteriserade webbadresser för direkt zoom till förlängningar / lager / funktioner**  **</h3>
+<p>Det är möjligt att skapa parameteriserade webbadresser för direkt zomming till:</p>
+<ul>
+<li><strong>geografisk förlängning</strong></li>
+<li><strong>singel funktion</strong> av FID</li>
+<li><strong>singel/list funktioner</strong> värde av ett fält</li>
+</ul>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/nZf90YakfAI" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2>Kartografisk kund</h2>
+<h3>Funktion: Lägg till externa WMS till WebGis</h3>
+<p><strong>Användaren kan lägga till anpassade WMS-skikt till WebGis-tjänsten.</strong></p>
+<p>Listan över WMS tjänster och de särskilda WMS lager till kommer att förbli tillgängliga för användaren tills webbläsarens cache rensas.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/dnQnMTjXv40" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Funktion: Data nedladdning</h3>
+<p>Nu är det möjligt att låta <strong>nedladdning av rasterdata i GeoTiff-format.</strong></p>
+<p>Hela lagret eller klippt i omfattningen av duken.</p>
+<img src="/pr/72/img/site-download-tiff.avif" alt="Screenshot: Download Tiff" loading="lazy">
+
+<h2>Print</h2>
+<h3>Funktion: Anpassade titlar i tryck</h3>
+<h4>Ställa ärvt från QGIS Projektprojekt</h4>
+<p>Använda <strong>ItemID</strong> på den tryckta layoutnivån av QGIS Projektet är möjligt att infoga en eller flera etiketter med <strong>anpassat innehåll i trycket</strong> Från WebGis</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/1yCTnFU2BcM" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2>Redigering</h2>
+<h3>Funktion: Drill-down (cascading) former</h3>
+<h4>Ställa ärvt från QGIS Projektprojekt</h4>
+<p>Drill-down (cascading) former** baserat på QGIS Uttryck** stöds nu och implementeras för online-redigering.</p>
+<p>Funktionaliteten kan användas för att implementera &quot;drill-down&quot; inom redigeringsformer, där de värden som finns i ett fält beror på värdena på andra fält.</p>
+<p>Denna funktion kommer att återspeglas i samrådssidan.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/CUJcz3iALjk" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Funktion: Villkor former</h3>
+<h4><strong>Inställning ärvd från QGIS Projektprojekt</strong></h4>
+<p><strong>Villkorsformer baserade på QGIS Uttryck</strong> nu stöds och implementeras för online-redigering/consulting.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/IBoCj4boGxc" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Funktion: User association</h3>
+<p>Automatisk sammanställning av fält i attributtabellen med användarskapare/modifier av funktionerna.</p>
+<img src="/pr/72/img/site-users.avif" alt="Screenshot: Users" loading="lazy">
+
+<h3>Funktion: Börja redigera direkt från frågan/search resultat</h3>
+<p>Det är möjligt att gå direkt från att konsultera attributen för en funktion för att redigera den.  ****</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/kpIvxphd6Eo" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Funktion: 1: N relationer utan att häcka gränser</h3>
+<h4>Ställa ärvt från QGIS Projektprojekt</h4>
+<p>1:Na relationer hanteras i kaskad <strong>utan att behöva begränsa</strong> (samråd och redigering)</p>
+<p>Förbättrad och modifierad hantering av 1:N-relaterade dataredigering (inte längre via TAB)</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/9v68RnRVePc" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Funktion: N: M relationer</h3>
+<h4>Ställa ärvt från QGIS Projektprojekt</h4>
+<p>Förvaltningen av N: M-relationer definierade på QGIS Projektet stöds nu.</p>
+<p>Begränsning i redigering: icke-direkta ändringar på M-bordet</p>
+<img src="/pr/72/img/site-nm-relations.avif" alt="Screenshot: Nm Relations" loading="lazy">
+
+<h3>Funktion: Mätverktyg för redigering</h3>
+<p>Nu är det möjligt att mäta interaktivt <strong>segmentlängd</strong> och <strong>polygoner område</strong> på kartan under redigeringsfasen.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/8Ewql0KhSos" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2>Analysverktyg</h2>
+<h3>Temporal controller och Raster Time serie</h3>
+<h4>Ställa ärvt från QGIS Projektprojekt</h4>
+<p><strong>Animera Time Series Data på WebGis!</strong></p>
+<p>och QGIS temporala styrfunktioner hanteras nu på WebGis sida.</p>
+<p>Kompatibilitet gäller för närvarande för NetCDF-format.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/1W3VBHu1c2U" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Temporal controller och Vector Time-serien</h3>
+<h4>Ställa ärvt från QGIS Projektprojekt</h4>
+<p><strong>Animera Time Series Data på WebGis!</strong></p>
+<p>och QGIS temporala styrfunktioner hanteras nu på WebGis sida.</p>
+<p>Kompatibilitet är för närvarande giltigt för vektordata (endast infilerat med datum/tidsalternativ).</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/V92u-EBZ6Ic" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Funktion: Multiband raster tomter</h3>
+<p><strong>Analysera dina multibandsdata genom tidsdiagram!</strong></p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/0cM_u7__6Ks" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Funktion: Geografisk analys</h3>
+<p>Implementerad en <strong>generisk metod för användning av Behandling API för geografisk dataanalys</strong> direkt på WebGis.</p>
+<p>Användningen av de enskilda Porcessing-modulerna kräver implementering av dedikerad klient/server moduler för användning på den kartografiska klientsidan.</p>
+<img src="/pr/72/img/site-geographical-analysis.avif" alt="Screenshot: Geographical Analysis" loading="lazy">
+
+<h2>Mindre förbättringar</h2>
+<h3>Funktion: Ställ in WebGis tjänster order på FrontEnd</h3>
+<p>Med hjälp av drag&amp;drop i ADMIN-sessionen är det nu möjligt att definiera WebGis-tjänsternas ordning på FrontEnd-nivån.</p>
+<img src="/pr/72/img/site-frontend.avif" alt="Screenshot: Frontend" loading="lazy">
+
+<div class="cta-box">
+  <p>För fullständiga detaljer, se <a href="https://g3w-suite.readthedocs.io" target="_blank" rel="noopener">Officiella ReadTheDocs dokumentation</a>.</p>
+  <div class="btn-group">
+    <a class="btn btn--primary" href="/pr/72/sv/docs/demo/#try-the-live-demo">Prova den nuvarande demo</a>
+    <a class="btn btn--outline" href="/pr/72/sv/docs/quick-start/">Snabbstart</a>
+  </div>
+</div>
+</div></div></section></main>
+<footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Behöver du hjälp?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Gemenskapsforum</h3>
+          <p>Ställ frågor, rapportera problem och kom i kontakt med andra användare och utvecklare, helt gratis.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Gå till forumet →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Professionellt stöd</h3>
+          <p>Installation, utbildning och anpassad utveckling. Av <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, projektets huvudsponsor.</p>
+          <a href="mailto:info@gis3w.it?subject=Support för G3W-SUITE" class="btn btn--outline btn--sm mt-2">Skriv till info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projekt</h5>
+        <nav class="footer-links" aria-label="Projektlänkar">
+          <a href="/pr/72/sv/about/#open-source-ecosystem">Funktioner</a>
+          <a href="/pr/72/sv/about/#g3w-admin">Komponenter</a>
+          <a href="/pr/72/sv/news/">Nyheter</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <nav class="footer-links" aria-label="Supportlänkar">
+          <a href="/pr/72/sv/docs/">Dokumentation</a>
+          <a href="/pr/72/sv/docs/quick-start/">Snabbstart</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Rapportera ett problem</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Gemenskapslänkar">
+          <a href="/pr/72/sv/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/sv/community/">Community</a>
+          <a href="/pr/72/sv/sponsors/">Sponsorer</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosystem</h5>
+        <nav class="footer-links" aria-label="Ekosystemlänkar">
+          <a href="/pr/72/sv/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Licens</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/sv/" aria-label="G3W-SUITE:s startsida">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS med öppen källkod för QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Sociala länkar">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

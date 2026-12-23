@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Muutoslogi 3.6 - G3W-Suite</title>
+<meta name="description" content="Versio 3.6 lisää QGIS 3.28 LTR tuki, järjestelmälokit, monikerroksinen haku, tilamerkit ja projektin ja ryhmäroskat hallinta.">
+  <link rel="alternate" href="/pr/72/it/news/v3.6/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/news/v3.6/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/news/v3.6/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/news/v3.6/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/news/v3.6/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/news/v3.6/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/news/v3.6/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/news/v3.6/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/news/v3.6/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/news/v3.6/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/news/v3.6/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/news/v3.6/" hreflang="uk">
+</head>
+<body class="page-news-v3-6">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/fi/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Avaa valikko">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Päänavigointi">
+      <ul class="nav-list">
+        <li><a href="/pr/72/fi/about/">Tietoja</a></li>
+        <li><a href="/pr/72/fi/docs/">Asiakirjat</a></li>
+        <li><a href="/pr/72/fi/sponsors/">Sponsorit</a></li>
+        <li><a href="/pr/72/fi/news/" aria-current="page">Uutiset</a></li>
+        <li><a href="/pr/72/fi/community/">Yhteisö</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Finnish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Valitse kieli</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi" checked><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main-content"><nav class="site-breadcrumb" aria-label="Murupolku"><div class="container"><ol><li><a href="/pr/72/fi/">Etusivu</a></li><li><a href="/pr/72/fi/news/">Uutiset</a></li><li aria-current="page">Muutosloki G3W-Sviitti 3.6</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/news/2023-05-17-changelog-v3.6.md">Muokkaa</a></div></nav><div class="page-header"><div class="container"><h1>Muutosloki G3W-Sviitti 3.6</h1>
+<p class="section-intro">Julkaisupäivä: <strong>toukokuuta 2023</strong></p>
+</div></div><section class="section"><div class="container content-page"><div class="changelog"><p>By <a href="/pr/72/fi/about/francesco-boccacci/">Francesco Boccacci</a> • <a href="/pr/72/fi/about/leonardo-lami/">Leonardo Lami</a> • <a href="/pr/72/fi/about/matteo-tosi/">Matteo Tosi</a> • <a href="/pr/72/fi/about/walter-lorenzetti/">Walter Lorenzetti</a></p>
+<h2>Muutosloki G3W-SUITE 3.6</h2>
+<p>Versio 3.6 / G3W-SUITE on ominaista suurempi vakaus ja suurempi määrä toimintoja ja ominaisuuksia periytyy QGIS projekti.</p>
+<p>Muistamme erityisesti seuraavat seikat:</p>
+<ul>
+<li><strong>QGIS 3.28 LTR:n yhteensopivuus</strong></li>
+<li><strong>Djangon loki ja järjestelmäloki</strong></li>
+<li><strong>Monikerroksinen haku</strong></li>
+<li><strong>Suurenna edellinen/next</strong></li>
+<li><strong>Näytä kerroselementtien lukumäärä</strong></li>
+<li><strong>Erilaisten karttojen vaihtaminen karttojen välillä</strong></li>
+<li><strong>Tason läpinäkyvyys</strong></li>
+<li><strong>Hanke ja ryhmäjätehuolto</strong></li>
+<li><strong>Spatial kirjanmerkit</strong></li>
+<li><strong>KyselyByDraw</strong></li>
+<li><strong>Monikerroksiset aikasarjat</strong></li>
+</ul>
+<h3><strong>Toivottavasti nautitte tästä hienosta työstä!</strong></h3>
+<h3><strong>Hyvää kartoitusta!</strong></h3>
+<img src="/pr/72/img/site-g3wsuite-3-6.avif" alt="Screenshot: G3W-SUITE 3 6" loading="lazy">
+
+<h2>Varainhoitaja ja rahoittaja</h2>
+<p>G3W-SUITE on <strong>avoimen lähdekoodin projekti</strong> ja jos pystyt, harkita tukea työtämme lahjoituksia tai lahjoituksia koodin dokumentointiin, sivuston ja niin edelleen. <strong>Tämän version päärahoittaja</strong> Muistamme:</p>
+<div class="changelog-sponsors">
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-carnia-mountain-community-logo.avif" alt="Mountain Community of Carnia" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.carnia.comunitafvg.it/" target="_blank" rel="noopener noreferrer">Mountain Community of Carnia</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-bonifica-renana-logo.avif" alt="Reno Reclamation Consortium" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.bonificarenana.it" target="_blank" rel="noopener noreferrer">Reno Reclamation Consortium</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-grosseto-municipality-logo.avif" alt="Municipality of Grosseto" loading="lazy">
+    <div class="sponsor-name"><a href="https://new.comune.grosseto.it/web/" target="_blank" rel="noopener noreferrer">Municipality of Grosseto</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-trento-municipality-logo.avif" alt="Municipality of Trento" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.comune.trento.it/" target="_blank" rel="noopener noreferrer">Municipality of Trento</a></div>
+  </div>
+</div>
+
+<h2>Yleistä</h2>
+<h3>Aihe: QGIS 3.28 LTR:n yhteensopivuus</h3>
+<p><strong>G3W-SUITE 3.6 on yhteensopiva uuden 3.28 LTR QGIS</strong></p>
+<p>Hyödynnä kaikki uutiset liittyvät valmistelu QGIS projektit uuden LTR-version kanssa</p>
+<img src="/pr/72/img/site-qgis-3-28.avif" alt="Screenshot: QGIS 3 28" loading="lazy">
+
+<h3>Ominaisuus: Projekti ja ryhmäjätehuolto****</h3>
+<p>Uusi versio poistaa kartografisia hankkeita ja/or Ryhmät voidaan palauttaa kiitos roskakorin.</p>
+<p>Hankkeen palauttaminen <strong>kaikkien lisävarusteasetusten palauttaminen/functions</strong> (Käyttöoikeudet, haut, editointiasetukset, lataukset jne...).</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/ovRCmPDXZiA" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Tietosuojailmoitus</h2>
+    <p>Tämä on ulkoista sisältöä, joka on isännöity YouTubessa. Kun soitat sitä, se voi tallentaa evästeitä ja käsitellä tietojasi. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Yksityisyyden suoja</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Työehdot</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Hyväksy ja leiki</button>
+      <button type="button" data-youtube-consent="remember">Hyväksy ja älä kysy uudestaan</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Ominaisuus: Viestit ja karttatiedot</h3>
+<p><strong>Työkalun avulla voit määritellä henkilökohtaiset (ajalliset) viestit näkyvissä WebGis-palvelun alkaessa.</strong></p>
+<p>Viestissä voit määritellä</p>
+<ul>
+<li>otsikko</li>
+<li>viestilaitos (myös html)</li>
+<li>viestin tyyppi (tieto, varoitus, virhe, kriittinen)</li>
+<li>Voimassaoloaika (valinnainen)</li>
+</ul>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/OY3ob-GAvKE" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Tietosuojailmoitus</h2>
+    <p>Tämä on ulkoista sisältöä, joka on isännöity YouTubessa. Kun soitat sitä, se voi tallentaa evästeitä ja käsitellä tietojasi. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Yksityisyyden suoja</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Työehdot</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Hyväksy ja leiki</button>
+      <button type="button" data-youtube-consent="remember">Hyväksy ja älä kysy uudestaan</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Ominaisuus: Monikerroksinen haku</h3>
+<p>On mahdollista luoda hakuja, jotka perustuvat kahteen tai useampaan kerrokseen, joissa on homonyymejä kenttiä.</p>
+<p>Tuloksena näkyy kaikkien hakukriteerit täyttävien kerrosten ominaisuudet.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/nNMND9HX1qM" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Tietosuojailmoitus</h2>
+    <p>Tämä on ulkoista sisältöä, joka on isännöity YouTubessa. Kun soitat sitä, se voi tallentaa evästeitä ja käsitellä tietojasi. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Yksityisyyden suoja</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Työehdot</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Hyväksy ja leiki</button>
+      <button type="button" data-youtube-consent="remember">Hyväksy ja älä kysy uudestaan</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Ominaisuus: Järjestelmälokin hallinta**  **</h3>
+<p>V3.6.x-versiolla G3W-SUITE voi tallentaa viestilokit tietokantaan.</p>
+<p>Djangon hallinto-osassa lokit, jotka ovat peräisin</p>
+<ul>
+<li>DjangoCity name (optional, probably does not need a translation)</li>
+<li>QGIS Palvelin</li>
+<li>PostGreSQL/PostGis</li>
+</ul>
+<img src="/pr/72/img/site-database-event-logs.avif" alt="Screenshot: Database Event Logs" loading="lazy">
+
+<h2>Kartografinen asiakas</h2>
+<h3>Ominaisuus: Eri kartografisten makroryhmien ja ryhmien karttojen vaihtaminen</h3>
+<p>Nyt on mahdollista vaihtaa eri karttoja, vaikka ne kuuluvat eri kartografisiin ryhmiin ja/or Makroryhmät.</p>
+<p>Säilyttää kuten aina laajennus ja visualisointi mittakaavassa.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/YFu8RmFXx7M" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Tietosuojailmoitus</h2>
+    <p>Tämä on ulkoista sisältöä, joka on isännöity YouTubessa. Kun soitat sitä, se voi tallentaa evästeitä ja käsitellä tietojasi. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Yksityisyyden suoja</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Työehdot</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Hyväksy ja leiki</button>
+      <button type="button" data-youtube-consent="remember">Hyväksy ja älä kysy uudestaan</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Ominaisuus: QueryByDraw</h3>
+<p>Uusi kyselytyökalu lisää edellisiin.</p>
+<p>Nyt voit piirtää monikulmion kartalle ja saada tuloksena kaikki elementit, jotka leikkaavat tai sisältyvät siihen.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/D9pfLmF0Uxs" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Tietosuojailmoitus</h2>
+    <p>Tämä on ulkoista sisältöä, joka on isännöity YouTubessa. Kun soitat sitä, se voi tallentaa evästeitä ja käsitellä tietojasi. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Yksityisyyden suoja</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Työehdot</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Hyväksy ja leiki</button>
+      <button type="button" data-youtube-consent="remember">Hyväksy ja älä kysy uudestaan</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Ominaisuus: Tason läpinäkyvyys</h3>
+<p>Diatyökalun avulla käyttäjät voivat muokata yksittäisten kerrosten läpinäkyvyyttä</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/nvWWfxYzAE0" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Tietosuojailmoitus</h2>
+    <p>Tämä on ulkoista sisältöä, joka on isännöity YouTubessa. Kun soitat sitä, se voi tallentaa evästeitä ja käsitellä tietojasi. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Yksityisyyden suoja</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Työehdot</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Hyväksy ja leiki</button>
+      <button type="button" data-youtube-consent="remember">Hyväksy ja älä kysy uudestaan</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Ominaisuus: Suurenna viimeinen/next</h3>
+<p>Uusi valinnainen karttatyökalu lisätään etsiä edellisen/next kartta</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/TpalCHABwUc" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Tietosuojailmoitus</h2>
+    <p>Tämä on ulkoista sisältöä, joka on isännöity YouTubessa. Kun soitat sitä, se voi tallentaa evästeitä ja käsitellä tietojasi. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Yksityisyyden suoja</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Työehdot</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Hyväksy ja leiki</button>
+      <button type="button" data-youtube-consent="remember">Hyväksy ja älä kysy uudestaan</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Ominaisuus: Näytä ominaisuudet laskea</h3>
+<p><strong>Tehtävä, joka on peritty QGIS hanke</strong></p>
+<p>Jos ...Näytä ominaisuudet... QGIS projekti vektoritasolla, samat tiedot näkyvät web-kartassa.</p>
+<p>Ominaisuuksien määrä päivittyy automaattisesti kerrostyyliin.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/FfkOGqjOp_A" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Tietosuojailmoitus</h2>
+    <p>Tämä on ulkoista sisältöä, joka on isännöity YouTubessa. Kun soitat sitä, se voi tallentaa evästeitä ja käsitellä tietojasi. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Yksityisyyden suoja</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Työehdot</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Hyväksy ja leiki</button>
+      <button type="button" data-youtube-consent="remember">Hyväksy ja älä kysy uudestaan</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Ominaisuus: Spatial kirjanmerkkejä</h3>
+<p><strong>Tehtävä, joka on peritty QGIS hanke</strong></p>
+<p>Jos Spatial Bookmarks tallennetaan QGIS projektitaso, ne ovat saatavilla myös web-kartassa.</p>
+<p>Käyttäjä voi luoda omat henkilökohtaiset tilamerkit, jotka säilytetään, kunnes kirjanmerkki itse tai selainvälimuisti poistetaan</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/K8Qbzb6PJZc" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Tietosuojailmoitus</h2>
+    <p>Tämä on ulkoista sisältöä, joka on isännöity YouTubessa. Kun soitat sitä, se voi tallentaa evästeitä ja käsitellä tietojasi. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Yksityisyyden suoja</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Työehdot</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Hyväksy ja leiki</button>
+      <button type="button" data-youtube-consent="remember">Hyväksy ja älä kysy uudestaan</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2>Muokkaaminen</h2>
+<h3>Ominaisuus: Oletusarvot</h3>
+<p><strong>Tehtävä, joka on peritty QGIS hanke</strong></p>
+<p>Oletusarvoihin liittyvät kentät perustuvat myös QGIS geometriset ilmaukset päivitetään reaaliajassa muokkauksen aikana</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/XllGNxFaXfg" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Tietosuojailmoitus</h2>
+    <p>Tämä on ulkoista sisältöä, joka on isännöity YouTubessa. Kun soitat sitä, se voi tallentaa evästeitä ja käsitellä tietojasi. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Yksityisyyden suoja</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Työehdot</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Hyväksy ja leiki</button>
+      <button type="button" data-youtube-consent="remember">Hyväksy ja älä kysy uudestaan</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2>Analyysityökalu</h2>
+<h3>Ominaisuus: Aikasarja monikerroksinen</h3>
+<p><strong>Tehtävä, joka on peritty QGIS hanke</strong></p>
+<p>Jatkaa aikasarjaominaisuuden toteutusta.</p>
+<p>Nyt on mahdollista luoda animaatioita, jotka perustuvat useisiin aikakerroksiin sekä rasteri että vektori.</p>
+<hr>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/g5ZpoypOHms" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Tietosuojailmoitus</h2>
+    <p>Tämä on ulkoista sisältöä, joka on isännöity YouTubessa. Kun soitat sitä, se voi tallentaa evästeitä ja käsitellä tietojasi. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Yksityisyyden suoja</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Työehdot</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Hyväksy ja leiki</button>
+      <button type="button" data-youtube-consent="remember">Hyväksy ja älä kysy uudestaan</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="cta-box">
+  <p>Lisätietoja on saatavilla osoitteessa http://www.europarl.eu.int/comm/dg04/en. <a href="https://g3w-suite.readthedocs.io" target="_blank" rel="noopener">Virallinen ReadThe Docs -dokumentaatio</a>.</p>
+  <div class="btn-group">
+    <a class="btn btn--primary" href="/pr/72/fi/docs/demo/#try-the-live-demo">Kokeile nykyistä demoa</a>
+    <a class="btn btn--outline" href="/pr/72/fi/docs/quick-start/">Pikaopas</a>
+  </div>
+</div>
+</div></div></section></main>
+<footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Tarvitsetko apua?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Yhteisön foorumi</h3>
+          <p>Kysy kysymyksiä, raportoi ongelmia ja yhteyden muiden käyttäjien ja kehittäjien, se on ilmainen.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Mene foorumille →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Ammattimainen tuki</h3>
+          <p>Asennus, koulutus ja räätälöity kehitys. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, hankkeen pääsponsori.</p>
+          <a href="mailto:info@gis3w.it?subject=Tuki G3W-SUITE" class="btn btn--outline btn--sm mt-2">Kirjoita info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Hanke</h5>
+        <nav class="footer-links" aria-label="Projektilinkit">
+          <a href="/pr/72/fi/about/#open-source-ecosystem">Ominaisuudet</a>
+          <a href="/pr/72/fi/about/#g3w-admin">Osat</a>
+          <a href="/pr/72/fi/news/">Uutiset</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Tuki</h5>
+        <nav class="footer-links" aria-label="Tukilinkit">
+          <a href="/pr/72/fi/docs/">Asiakirjat</a>
+          <a href="/pr/72/fi/docs/quick-start/">Pikaopas</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Raportoi asia</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Yhteisön yhteydet">
+          <a href="/pr/72/fi/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/fi/community/">Community</a>
+          <a href="/pr/72/fi/sponsors/">Sponsorit</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosysteemi</h5>
+        <nav class="footer-links" aria-label="Ekosysteemin yhteydet">
+          <a href="/pr/72/fi/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 lisenssi</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/fi/" aria-label="G3W-SUITE koti">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Avoimen lähdekoodin WebGIS-järjestelmä QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Sosiaaliset yhteydet">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

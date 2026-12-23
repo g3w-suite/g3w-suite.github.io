@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Changelog 3.7 - G3W-Suite</title>
+<meta name="description" content="Version 3.7 führt ein Modul zum Laufen ein QGIS ModelDesigner analysiert im Web, neben Verbesserungen bei Filter-, Bearbeitungs- und Kartenwerkzeugen.">
+  <link rel="alternate" href="/pr/72/it/news/v3.7/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/news/v3.7/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/news/v3.7/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/news/v3.7/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/news/v3.7/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/news/v3.7/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/news/v3.7/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/news/v3.7/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/news/v3.7/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/news/v3.7/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/news/v3.7/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/news/v3.7/" hreflang="uk">
+</head>
+<body class="page-news-v3-7">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/de/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Offenes Menü">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Hauptverkehrsschifffahrt">
+      <ul class="nav-list">
+        <li><a href="/pr/72/de/about/">Über</a></li>
+        <li><a href="/pr/72/de/docs/">Dokumentation</a></li>
+        <li><a href="/pr/72/de/sponsors/">Sponsoren</a></li>
+        <li><a href="/pr/72/de/news/" aria-current="page">Nachrichten</a></li>
+        <li><a href="/pr/72/de/community/">Gemeinschaft</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">German</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Wählen Sie eine Sprache</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de" checked><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main-content"><nav class="site-breadcrumb" aria-label="Brotkrumennavigation"><div class="container"><ol><li><a href="/pr/72/de/">Startseite</a></li><li><a href="/pr/72/de/news/">Nachrichten</a></li><li aria-current="page">Changelog G3W-Suite 3.7</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/news/2023-12-13-changelog-v3.7.md">Edit</a></div></nav><div class="page-header"><div class="container"><h1>Changelog G3W-Suite 3.7</h1>
+<p class="section-intro">Veröffentlichungsdatum: <strong>13. Dezember 2023</strong></p>
+</div></div><section class="section"><div class="container content-page"><div class="changelog"><p>durch <a href="/pr/72/de/about/francesco-boccacci/">Francesco Boccacci</a> • <a href="/pr/72/de/about/leonardo-lami/">Leonardo Lami</a> • <a href="/pr/72/de/about/matteo-tosi/">Matteo Tosi</a> • <a href="/pr/72/de/about/walter-lorenzetti/">Walter Lorenzetti</a></p>
+<h2>Changelog für G3W-SUITE 3.7</h2>
+<h3>Version 3.7 von G3W-SUITE zeichnet sich durch die Veröffentlichung eines Moduls aus, das dem** Integration von Analysemodellen, die auf QGIS über ModelDesigner**.</h3>
+<h4>Diese Funktion ermöglicht es Ihnen, Analysemodelle auf einzelnen WebGis-Diensten zu aktivieren und solche Analysen direkt in der Webumgebung durchzuführen.</h4>
+<h4>Vielen Dank an die <strong>Continuous Integration von G3W-SUITE mit dem QGIS API</strong>.</h4>
+<p>Zu den wichtigsten Innovationen erinnern wir uns auch:</p>
+<ul>
+<li><strong>Möglichkeit für angemeldete Benutzer, Filter auf Layern zu erstellen und diese zu speichern, um sie bei Bedarf abzurufen</strong></li>
+<li><strong>Bearbeiten von Tabellen, die über Join in Verbindung stehen</strong></li>
+<li><strong>Verwaltung des Relation-Referenz-Widgets, das mit 1:N-Relationen verknüpft ist</strong></li>
+<li><strong>Integration mit den OSM- und BING-APIs zur Anzeige von Ergebnissen auf der Karte und deren Speicherung auf vordefinierten Ebenen</strong></li>
+<li><strong>Benutzer/PWD-Wiederherstellungssystem</strong></li>
+<li><strong>Definition von Multi-Layer-Editing-Berechtigungen</strong></li>
+<li><strong>PostGis Ratter unterstützt</strong></li>
+<li><strong>...und noch viel mehr!</strong></li>
+</ul>
+<img src="/pr/72/img/site-g3wsuite-3-7.avif" alt="Screenshot: G3W-SUITE 3 7" loading="lazy">
+
+<h3><strong>Wir hoffen, dass Ihnen diese großartige Arbeit Spaß macht!</strong></h3>
+<h3><strong>Happy Mapping!</strong></h3>
+<img src="/pr/72/img/site-qprocessing-logo.avif" alt="Logo: Qprocessing" loading="lazy">
+
+<h2>Sponsor und Förderer</h2>
+<p>G3W-SUITE ist eine <strong>Open Source Projekt</strong> und wenn Sie dazu in der Lage sind, sollten Sie unsere Arbeit durch Spenden oder Beiträge zur Dokumentation des Codes, zur Website usw. unterstützen.</p>
+<p>Unter den <strong>Hauptförderer dieser Version</strong> Wir erinnern uns:</p>
+<div class="changelog-sponsors">
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-arpa-piemonte.avif" alt="Piemonte Regional Environmental Protection Agency" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.arpa.piemonte.it/" target="_blank" rel="noopener noreferrer">Piemonte Regional Environmental Protection Agency</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-qtibia-long.avif" alt="QTIBIA Engineering" loading="lazy">
+    <div class="sponsor-name"><a href="https://qtibia.ro/" target="_blank" rel="noopener noreferrer">QTIBIA Engineering</a></div>
+  </div>
+</div>
+
+<h2>Geografische Analyse</h2>
+<h3>Feature: Integration von QGIS Verarbeitung API</h3>
+<h5><strong>Dank dieser neuen Integration ist es möglich, geographische Analysemodelle zu importieren, die in QGIS über den Model Designer und stellen Sie diese auf Ihren WebGis-Diensten zur Verfügung!</strong></h5>
+<p><strong>Entdecken Sie alle Neuigkeiten zu diesem Feature auf der <a href="/pr/72/de/news/model-builder-processing/">Dedizierte Seite</a>.</strong></p>
+<div class="video-wrap">
+    <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/9X4A11wqQdg" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Datenschutzerklärung</h2>
+    <p>Dies sind externe Inhalte, die auf YouTube gehostet werden. Wenn Sie sie abspielen, kann sie Cookies speichern und Ihre Daten verarbeiten. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzpolitik</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Bedingungen für die Zustellung</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akzeptieren und spielen</button>
+      <button type="button" data-youtube-consent="remember">Akzeptieren und nicht noch einmal fragen</button>
+    </div>
+  </div>
+</div>
+  </div>
+
+<h2>Verwaltung</h2>
+<h3>Feature: Passwort-Wiederherstellungssystem** **</h3>
+<p>Es ist möglich, die folgenden Funktionen auf Benutzerprotokollebene zu aktivieren:</p>
+<ul>
+<li><strong>Wiederherstellung des Benutzernamens</strong></li>
+<li><strong>Passwortwiederherstellung</strong></li>
+<li><strong>Verpflichtung zur Passwortänderung beim ersten Login</strong></li>
+</ul>
+<p>Die Wiederherstellung erfolgt über die E-Mail, die dem einzelnen Benutzer zugeordnet ist</p>
+<img src="/pr/72/img/site-recovery-pwd.avif" alt="Screenshot: Recovery Pwd" loading="lazy">
+
+<h3>Feature: Externes Benutzerregistrierungssystem** **</h3>
+<p><strong>Es ist möglich, ein Viewer-artiges externes Benutzerregistrierungssystem zu aktivieren.</strong></p>
+<p>Auf der Administrationsseite wird es möglich sein, zu definieren, welchen Benutzergruppen automatisch neue Benutzer zugeordnet werden.</p>
+<p>Die Wiederherstellung erfolgt über die E-Mail, die dem einzelnen Benutzer zugeordnet ist</p>
+<img src="/pr/72/img/site-external-user.avif" alt="Screenshot: External User" loading="lazy">
+
+<h3>Feature: Erstellung von Benutzergruppen****</h3>
+<p><strong>Ab dieser Version ist es möglich, die zu einer Benutzergruppe gehörenden Benutzer direkt beim Erstellen der Gruppe zu definieren</strong></p>
+<img src="/pr/72/img/site-users-group.avif" alt="Screenshot: Users Group" loading="lazy">
+
+<h3>Feature: Geben Sie die Berechtigung zum Hochladen von Geodaten in den FileManager-Bereich für Benutzer der Editorstufe 1****</h3>
+<p>G3W-SUITE Sie können kartographische Container verschiedener Ebenen erstellen und diese für das Content Management mit Administratoren (Editor 1 und Editor 2) verschiedener Ebenen zuordnen.</p>
+<p>Bisher konnte nur der Admin-Benutzer in der FileManager-Sitzung geografische Daten in eine physische Datei hochladen und verwalten.</p>
+<p><strong>Mit dieser Version kann Editor1 auch kartographische Inhalte auf FileManager in einem Ordner verwalten, der ihm gewidmet ist, und das Inhaltsmanagement in Situationen vereinfachen, in denen es notwendig ist, Administratorbenutzer verschiedener Ebenen einzurichten.</strong></p>
+<img src="/pr/72/img/site-webgis-mobile-editing-screen.avif" alt="Screenshot: Webgis Mobile Editing Screen" loading="lazy">
+
+<h3>Feature: Format von WMS GetMap Response Definition****</h3>
+<p><strong>In der Publikationsform des webgis-Dienstes ist es möglich, das Bildformat von WMS <em>GetMap</em> Ersuchen.</strong></p>
+<p>Der verfügbare Wert wird die Standardformate sein, die QGIS Server verwalten kann.</p>
+<img src="/pr/72/img/site-wmsgetmap.avif" alt="Screenshot: Wmsgetmap" loading="lazy">
+
+<h3>Feature: Set Geocoding sorgt für Gecoding Map Control****</h3>
+<p><strong>In der Publikationsform des webgis-Dienstes ist es möglich, die Geocoding-Endpunkte zu definieren, wenn die Projektgruppen die Mapcontrol ‚geocoding‘ (ex ‚nominatim‘) aktiv haben.</strong></p>
+<img src="/pr/72/img/site-webgis-group-switcher-screen.avif" alt="Screenshot: Webgis Group Switcher Screen" loading="lazy">
+
+<h2>Unterstützte Datentypen</h2>
+<h3>Feature: PostGis Raster unterstützt****</h3>
+<p><strong>PostGis-Raster verbinden sich mit den anderen von der Suite unterstützten geografischen Formaten.</strong></p>
+<img src="/pr/72/img/site-postgis-raster.avif" alt="Screenshot: PostGIS Raster" loading="lazy">
+
+<h2>Generalgeneral</h2>
+<h3>Feature: Verwaltung des Relation-Referenz-Widgets (1:N-Relationen)</h3>
+<p><strong>geerbt von QGIS Projekt</strong></p>
+<p>Das Widget „Relation References wird nun von der Suite verwaltet und geerbt.</p>
+<p>Es ist daher möglich, einen Ausdruck zu definieren, der anstelle des Fremdschlüssels angezeigt werden soll, auf dem die Beziehung basiert.</p>
+<p>Der Ausdruck wird angezeigt:</p>
+<ul>
+<li>in der Bearbeitungsphase der zugehörigen Tabelle</li>
+<li>in den Werten, die auf der Suche basierend auf dieser Schicht / diesem Feld angezeigt werden</li>
+</ul>
+<img src="/pr/72/img/site-relation-reference.avif" alt="Screenshot: Relation Reference" loading="lazy">
+
+<h3>Merkmal: 1:N-Relationen basierend auf Multifeldern</h3>
+<p><strong>geerbt von QGIS Projekt</strong></p>
+<p><strong>Von dieser Version aus verwaltet die Suite auch 1:N-Relationen basierend auf mehreren Schlüsselfeldern</strong></p>
+<img src="/pr/72/img/site-multi-fields-relation.avif" alt="Screenshot: Multi Fields Relation" loading="lazy">
+
+<h2>Bearbeitung on line</h2>
+<h3>Feature: Bearbeiten von Tabellen, die über Join verknüpft sind</h3>
+<p><strong>geerbt von QGIS Projekt</strong></p>
+<p><strong>Es ist nun möglich, Tabellen, die mit 1:1- und N:1-Verknüpfungen verknüpft sind, ausgehend von der übergeordneten Schicht zu bearbeiten.</strong></p>
+<p>Die Funktion ermöglicht es Ihnen:</p>
+<ul>
+<li><strong>Ändern von Datensätzen, die bereits in der verknüpften Tabelle vorhanden und bereits verwandt sind</strong></li>
+<li><strong>Hinzufügen neuer Datensätze in der verknüpften Tabelle</strong></li>
+</ul>
+<div class="video-wrap">
+    <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/4edHwHzMvhc" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Datenschutzerklärung</h2>
+    <p>Dies sind externe Inhalte, die auf YouTube gehostet werden. Wenn Sie sie abspielen, kann sie Cookies speichern und Ihre Daten verarbeiten. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzpolitik</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Bedingungen für die Zustellung</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akzeptieren und spielen</button>
+      <button type="button" data-youtube-consent="remember">Akzeptieren und nicht noch einmal fragen</button>
+    </div>
+  </div>
+</div>
+  </div>
+
+<h3>Feature: Aktivierung/Einrichten des Bearbeitens auf mehreren Schichten gleichzeitig</h3>
+<p>Falls Sie die Online-Bearbeitung auf vielen Ebenen aktivieren müssen, können Sie dies jetzt über eine neue Funktion tun</p>
+<ul>
+<li><strong>die Bearbeitungsaktivierungsskala wird für alle ausgewählten Schichten gleich sein</strong></li>
+<li><strong>Benutzer und die damit verbundenen Bearbeitungsbefugnisse werden ohne Differenzierung auf allen ausgewählten Ebenen definiert.</strong></li>
+<li><strong>die Felder, die für Feature Insertion/Modification Logs verwendet werden sollen, können manuell definiert werden</strong></li>
+<li><strong>Protokollaufzeichnungen werden nur für die Layers durchgeführt, die Felder mit diesem Namen haben.</strong></li>
+</ul>
+<div class="video-wrap">
+    <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/OW9Bl-s6DOg" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Datenschutzerklärung</h2>
+    <p>Dies sind externe Inhalte, die auf YouTube gehostet werden. Wenn Sie sie abspielen, kann sie Cookies speichern und Ihre Daten verarbeiten. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzpolitik</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Bedingungen für die Zustellung</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akzeptieren und spielen</button>
+      <button type="button" data-youtube-consent="remember">Akzeptieren und nicht noch einmal fragen</button>
+    </div>
+  </div>
+</div>
+  </div>
+
+<h2>Durchsuchungen</h2>
+<h3>Feature: Suchwerte basierend auf Editing Widgets</h3>
+<p><strong>geerbt von QGIS Projekt</strong></p>
+<p>Die Vorbereitung einer Suche basierend auf einem Feld einer Schicht, auf der eines dieser Widgets aktiv ist, auf der QGIS side, bestimmt die Anzeige der im Widget definierten Werte auch auf der Ebene der Werte, auf denen die Suchen basieren:</p>
+<ul>
+<li><strong>Wertverhältnisse</strong></li>
+<li><strong>Wertkarte</strong></li>
+<li><strong>Beziehungsbezug</strong></li>
+</ul>
+<img src="/pr/72/img/site-search-widget-relation.avif" alt="Screenshot: Search Widget Relation" loading="lazy">
+
+<h2>Interaktion mit der Karte</h2>
+<h3>Feature: Filter auf Schichten</h3>
+<p>Die Funktion, die es Benutzern ermöglicht, Filter auf Schichten einzurichten, wurde erweitert.</p>
+<p>Alle erstellten Filter würden sich im Hinblick auf die Konsistenz auf folgende Bereiche ausbreiten:</p>
+<ul>
+<li>Auf der Karte angezeigte Merkmale</li>
+<li>Attributtabelleninhalt</li>
+<li>Daten, die den Charts zugrunde liegen</li>
+<li>editierbare Geometrien</li>
+</ul>
+<p>Wenn der Benutzer angemeldet ist, können die erstellten Filter gespeichert und in jeder anderen Arbeitssitzung wiederhergestellt werden.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/MgDMKJ1Fp_s" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Datenschutzerklärung</h2>
+    <p>Dies sind externe Inhalte, die auf YouTube gehostet werden. Wenn Sie sie abspielen, kann sie Cookies speichern und Ihre Daten verarbeiten. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzpolitik</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Bedingungen für die Zustellung</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akzeptieren und spielen</button>
+      <button type="button" data-youtube-consent="remember">Akzeptieren und nicht noch einmal fragen</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Merkmal 1:N Beziehungen zwischen geometrischen Schichten</h3>
+<p>Im Falle einer 1:N-Beziehung zwischen den beiden geometrischen Schichten ist es möglich, das einzelne Kind nach seiner Visualisierung ausgehend von den Eltern zu zoomen</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/LWih5ICaNPo" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Datenschutzerklärung</h2>
+    <p>Dies sind externe Inhalte, die auf YouTube gehostet werden. Wenn Sie sie abspielen, kann sie Cookies speichern und Ihre Daten verarbeiten. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzpolitik</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Bedingungen für die Zustellung</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akzeptieren und spielen</button>
+      <button type="button" data-youtube-consent="remember">Akzeptieren und nicht noch einmal fragen</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="cta-box">
+  <p>Für vollständige Details, siehe die <a href="https://g3w-suite.readthedocs.io" target="_blank" rel="noopener">offizielle ReadTheDocs Dokumentation</a>.</p>
+  <div class="btn-group">
+    <a class="btn btn--primary" href="/pr/72/de/docs/demo/#try-the-live-demo">Probieren Sie die aktuelle Demo aus</a>
+    <a class="btn btn--outline" href="/pr/72/de/docs/quick-start/">Schnellstart</a>
+  </div>
+</div>
+</div></div></section></main>
+<footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Brauchen Sie Hilfe?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Gemeinschaftsforum</h3>
+          <p>Stellen Sie Fragen, melden Sie Probleme und verbinden Sie sich mit anderen Benutzern und Entwicklern, es ist kostenlos.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Geht zum Forum</a>
+        </div>
+        <div class="contact-info">
+          <h3>Professionelle Unterstützung</h3>
+          <p>Installation, Schulung und kundenspezifische Entwicklung. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>Hauptsponsor des Projekts.</p>
+          <a href="mailto:info@gis3w.it?subject=Unterstützung G3W-SUITE" class="btn btn--outline btn--sm mt-2">Schreibe info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projekt</h5>
+        <nav class="footer-links" aria-label="Projektverbindungen">
+          <a href="/pr/72/de/about/#open-source-ecosystem">Merkmale</a>
+          <a href="/pr/72/de/about/#g3w-admin">Komponenten</a>
+          <a href="/pr/72/de/news/">Nachrichten</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Unterstützung</h5>
+        <nav class="footer-links" aria-label="Stützlinks">
+          <a href="/pr/72/de/docs/">Dokumentation</a>
+          <a href="/pr/72/de/docs/quick-start/">Schnellstart</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Melden Sie ein Problem</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Gemeinschaftsverbindungen">
+          <a href="/pr/72/de/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/de/community/">Community</a>
+          <a href="/pr/72/de/sponsors/">Sponsoren</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ökosystem</h5>
+        <nav class="footer-links" aria-label="Verbindungen zwischen Ökosystemen">
+          <a href="/pr/72/de/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Lizenz</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/de/" aria-label="G3W-SUITE Haus">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open Source WebGIS für QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Soziale Links">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

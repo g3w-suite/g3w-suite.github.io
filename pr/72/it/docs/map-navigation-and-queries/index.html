@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Navigazione e interrogazione della mappa</title>
+<meta name="description" content="Nella parte inferiore dell’area della mappa è presente una barra informativa che mostra:">
+  <link rel="alternate" href="/pr/72/it/docs/map-navigation-and-queries/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/docs/map-navigation-and-queries/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/docs/map-navigation-and-queries/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/docs/map-navigation-and-queries/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/docs/map-navigation-and-queries/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/docs/map-navigation-and-queries/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/docs/map-navigation-and-queries/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/docs/map-navigation-and-queries/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/docs/map-navigation-and-queries/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/docs/map-navigation-and-queries/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/docs/map-navigation-and-queries/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/docs/map-navigation-and-queries/" hreflang="uk">
+</head>
+<body class="page-docs-map-navigation-and-queries">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/it/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Apri menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigazione principale">
+      <ul class="nav-list">
+        <li><a href="/pr/72/it/about/">Il progetto</a></li>
+        <li><a href="/pr/72/it/docs/" aria-current="page">Documentazione</a></li>
+        <li><a href="/pr/72/it/sponsors/">Sponsor</a></li>
+        <li><a href="/pr/72/it/news/">Novità</a></li>
+        <li><a href="/pr/72/it/community/">Community</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Italian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Scegli una lingua</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it" checked><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Percorso di navigazione"><div class="container"><ol><li><a href="/pr/72/it/">Home</a></li><li><a href="/pr/72/it/docs/">Documentazione</a></li><li aria-current="page">Navigazione e interrogazione della mappa</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/map-navigation-and-queries.md">Modifica</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="navigazione-e-interrogazione-della-mappa"><span id="map-navigation-and-queries"></span>Navigazione e interrogazione della mappa</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="navigazione-e-interazione-con-la-mappa"><a class="docs-heading-link" href="#navigazione-e-interazione-con-la-mappa"><span id="navigation-and-interaction-with-the-map"></span>Navigazione e interazione con la mappa</a></h2>
+<h3 id="area-della-mappa"><a class="docs-heading-link" href="#area-della-mappa"><span id="map-area"></span>Area della mappa</a></h3>
+<p>Nella parte inferiore dell’area della mappa è presente una barra informativa che mostra:</p>
+<ul>
+<li><strong>coordinate del mouse</strong>: le coordinate possono essere visualizzate nel sistema di proiezione del progetto e in WGS84 LatLong (ESPG: 4326)</li>
+<li><strong>sistema di proiezione del progetto</strong></li>
+<li><strong>condividi mappa:</strong> icona per condividere la mappa mantenendo le personalizzazioni</li>
+<li><strong>scala di visualizzazione</strong></li>
+</ul>
+<p><strong>Icona Condividi mappa:</strong> condividi il servizio WebGIS con estensione, visibilità dei layer, stili e annotazioni correnti.</p>
+<p><img src="/pr/72/img/manual-english-g3wclient-footer2.avif" alt="Schermata: barra inferiore di G3wclient" loading="lazy"></p>
+<h3 id="controlli-della-mappa"><a class="docs-heading-link" href="#controlli-della-mappa"><span id="map-controls"></span>Controlli della mappa</a></h3>
+<p><strong>Di seguito sono mostrate le icone e le descrizioni delle funzioni dei diversi <strong><code>MapControls</code></strong> attivati a livello di gruppo tematico.</strong></p>
+<p><img src="/pr/72/img/manual-english-icon-navigation-tools.avif" alt="Icona: strumenti di navigazione" loading="lazy"> Per impostazione predefinita, la maggior parte delle icone è compressa; fai clic sull’icona <strong>Strumenti</strong> per espandere l’elenco degli strumenti disponibili.</p>
+<p>Controlli disponibili sul lato sinistro della mappa:</p>
+<ul>
+<li><p><img src="/pr/72/img/manual-english-icon-navigation-fitextent.avif" alt="Icona: adatta all’estensione" loading="lazy"> <strong><code>Adatta all’estensione</code>:</strong> visualizza l’estensione iniziale</p>
+</li>
+<li><p><img src="/pr/72/img/manual-english-icon-navigation-zoomin.avif" alt="Icona: ingrandisci e riduci" loading="lazy"> <strong><code>Ingrandisci e riduci</code>:</strong> ingrandisce e riduce la mappa</p>
+</li>
+<li><p><img src="/pr/72/img/manual-english-icon-navigation-zoomtobox.avif" alt="Icona: zoom su riquadro" loading="lazy"> <strong><code>Zoom su riquadro</code>:</strong> strumento di zoom basato sul disegno di un rettangolo</p>
+</li>
+<li><p><img src="/pr/72/img/manual-english-icon-navigation-querylayer.avif" alt="Icona: interroga layer" loading="lazy"> <strong><code>Interroga layer</code>:</strong> interrogazione puntuale (tutti i layer o solo quello selezionato nella TOC)</p>
+</li>
+<li><p><img src="/pr/72/img/manual-english-icon-navigation-query-area-icon.avif" alt="Icona: interrogazione per area" loading="lazy"> <strong><code>Interrogazione per area</code>:</strong> interrogazione areale</p>
+<p> Nel pannello in alto a sinistra, scegli:</p>
+<ul>
+<li>l’operatore geospaziale<ul>
+<li>interseca</li>
+<li>contenuto in</li>
+</ul>
+</li>
+<li>il tipo di geometria da disegnare<ul>
+<li>rettangolo</li>
+<li>poligono</li>
+<li>cerchio, specificando anche manualmente il raggio</li>
+<li>poligono di un layer sulla mappa: elementi di uno o più layer che intersecano o sono contenuti in un elemento poligonale di un layer guida</li>
+</ul>
+</li>
+<li>i layer da interrogare, con la possibilità di interrogare anche un layer vettoriale temporaneo caricato al momento</li>
+</ul>
+</li>
+<li><p><img src="/pr/72/img/manual-english-icon-navigation-geolocation.avif" alt="Icona: geolocalizzazione" loading="lazy"> <strong><code>Geolocalizzazione</code>:</strong> strumento di geolocalizzazione (utile per la consultazione da tablet)</p>
+</li>
+<li><p><img src="/pr/72/img/manual-english-icon-navigation-streetview.avif" alt="Icona: Streetview" loading="lazy"> <strong><code>Streetview</code>:</strong> Google StreetView sulla mappa. In base alle policy di Google, StreetView si apre in una nuova scheda del browser senza sincronizzarsi con la mappa.</p>
+</li>
+<li><p><img src="/pr/72/img/manual-english-icon-navigation-addlayer.avif" alt="Icona: aggiungi layer" loading="lazy"> <strong><code>Aggiungi layer</code>:</strong> strumento per caricare temporaneamente nel WebGIS file GML, GeoJson, KML, GPX, SHP (compressi) e CSV con coordinate, oppure per aggiungere un servizio WMS personalizzato</p>
+</li>
+<li><p><img src="/pr/72/img/manual-english-icon-navigation-measure.avif" alt="Icona: misura" loading="lazy"> <strong><code>Misura</code>:</strong> strumento di misurazione lineare e areale</p>
+</li>
+<li><p><img src="/pr/72/img/manual-english-icon-navigation-annotations.avif" alt="Icona: annotazioni" loading="lazy"> <strong><code>Annotazioni</code>:</strong> strumento per aggiungere annotazioni o disegni alla mappa. Per ciascuno è possibile definire dimensioni, colore, trasparenza, etichetta e altro. Gli elementi disegnati sulla mappa possono essere condivisi insieme alle altre impostazioni del servizio WebGIS e inclusi nella stampa. Lo strumento consente di creare i seguenti tipi di annotazioni:</p>
+<ul>
+<li>elementi puntuali</li>
+<li>elementi lineari e poligonali liberi</li>
+<li>elementi circolari o rettangolari</li>
+<li>etichette testuali</li>
+</ul>
+</li>
+</ul>
+<p>Ecco un esempio di utilizzo dello strumento di annotazione.</p>
+<p><img src="/pr/72/img/manual-english-annotations-tool.avif" alt="Schermata: strumento di annotazione" loading="lazy"></p>
+<p>Controlli disponibili nell’angolo inferiore sinistro della mappa:</p>
+<ul>
+<li><img src="/pr/72/img/manual-english-icon-navigation-zomme-lastnext.avif" alt="Icona: zoom precedente/successivo" loading="lazy"> <strong><code>Zoom precedente/successivo</code>:</strong> strumenti Annulla/Ripristina per spostarsi tra le aree di visualizzazione precedenti e successive (icone nell’angolo inferiore sinistro)</li>
+</ul>
+<p>Controlli disponibili nell’angolo superiore sinistro della mappa:</p>
+<ul>
+<li><img src="/pr/72/img/manual-english-icon-navigation-nominatim.avif" alt="Icona: geocodifica" loading="lazy"> <strong><code>Geocodifica</code>:</strong> strumenti per cercare indirizzi e toponimi tramite OSM o Bing, in base ai provider attivati a livello di amministrazione</li>
+</ul>
+<p><a href="/pr/72/it/docs/map-queries-and-results/">Interrogazioni e risultati della mappa</a></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigazione della documentazione">
+      <form class="docs-search" role="search" data-index-url="/pr/72/it/docs/search-index.json"
+        data-searching="Ricerca in corso..."
+        data-empty="Nessun risultato."
+        data-results="Risultati della ricerca"
+        data-error="Ricerca non disponibile. Riprova.">
+        <label for="docs-search-input" class="sr-only">Cerca nella documentazione</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Cerca nella documentazione" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/72/it/news/v3.11/">Versione 3.11</a><a href="/pr/72/it/news/v3.10/">Versione 3.10</a><a href="/pr/72/it/news/v3.9/">Versione 3.9</a><a href="/pr/72/it/news/v3.8/">Versione 3.8</a><a href="/pr/72/it/news/v3.7/">Versione 3.7</a><a href="/pr/72/it/news/v3.6/">Versione 3.6</a><a href="/pr/72/it/news/v3.5/">Versione 3.5</a><a href="/pr/72/it/news/v3.4/">Versione 3.4</a><a href="/pr/72/it/news/v3.3/">Versione 3.3</a><a href="/pr/72/it/news/v3.2/">Versione 3.2</a><a href="/pr/72/it/news/v3.1/">Versione 3.1</a><a href="/pr/72/it/news/v3.0/">Versione 3.0</a></details>
+      <section><details><summary><h2>Per iniziare</h2></summary><a href="/pr/72/it/docs/">Manuale G3W-SUITE 3.11</a><a href="/pr/72/it/docs/quick-start/">Guida rapida</a><a href="/pr/72/it/docs/demo/">Demo</a><a href="/pr/72/it/docs/publish-a-webgis-service/">Pubblicare un servizio WebGIS</a><a href="/pr/72/it/docs/try-layer-tools-in-the-demo/">Provare gli strumenti dei layer nella demo</a><a href="/pr/72/it/docs/try-online-editing/">Provare la modifica online</a><a href="/pr/72/it/docs/components-of-g3w-suite/">Componenti di G3W-SUITE</a><a href="/pr/72/it/docs/versions-and-compatibility/">Versioni e compatibilità</a></details></section><section><details><summary><h2>Installare e mantenere</h2></summary><a href="/pr/72/it/docs/docker-installation/">Installazione con Docker</a><a href="/pr/72/it/docs/manual-installation/">Installazione manuale</a><a href="/pr/72/it/docs/docker-environment-variables/">Variabili d&#39;ambiente di Docker</a><a href="/pr/72/it/docs/settings/">Impostazioni</a><a href="/pr/72/it/docs/social-login/">Accesso con account social</a><a href="/pr/72/it/docs/double-factor-authentication-2fa/">Autenticazione a due fattori (2FA)</a></details></section><section><details><summary><h2>Preparare e pubblicare un WebGIS</h2></summary><a href="/pr/72/it/docs/manage-qgis-data/">Gestire i dati QGIS</a><a href="/pr/72/it/docs/qgis-project-settings/">QGIS: impostazioni del progetto</a><a href="/pr/72/it/docs/project-properties/">Proprietà del progetto</a><a href="/pr/72/it/docs/layer-properties/">Proprietà dei layer</a><a href="/pr/72/it/docs/webgis-roles-and-organization/">Ruoli e organizzazione WebGIS</a><a href="/pr/72/it/docs/access-policy-examples/">Esempi di criteri di accesso</a><a href="/pr/72/it/docs/administration-panel/">Pannello di amministrazione</a><a href="/pr/72/it/docs/users-and-macro-groups/">Utenti e macrogruppi</a><a href="/pr/72/it/docs/cartographic-groups/">Gruppi cartografici</a><a href="/pr/72/it/docs/manage-cartographic-groups/">Gestire i gruppi cartografici</a><a href="/pr/72/it/docs/publish-and-update-webgis-services/">Pubblicare e aggiornare i servizi WebGIS</a><a href="/pr/72/it/docs/g3w-suite-base-layers/">Livelli di base di G3W-SUITE</a><a href="/pr/72/it/docs/group-base-layers-and-languages/">Layer di base e lingue dei gruppi</a><a href="/pr/72/it/docs/layer-tools/">Strumenti dei layer</a><a href="/pr/72/it/docs/layer-visibility-and-constraints/">Visibilità e vincoli dei layer</a><a href="/pr/72/it/docs/search-widgets/">Widget di ricerca</a><a href="/pr/72/it/docs/configure-charts/">Configurare i grafici</a></details></section><section><details open><summary><h2>Usare e personalizzare il WebGIS</h2></summary><a href="/pr/72/it/docs/access-portal/">Portale di accesso</a><a href="/pr/72/it/docs/map-client/">Client cartografico</a><a href="/pr/72/it/docs/map-navigation-and-queries/" aria-current="page">Navigazione e interrogazione della mappa</a><a href="/pr/72/it/docs/map-queries-and-results/">Interrogazioni e risultati della mappa</a><a href="/pr/72/it/docs/layers-and-attribute-table/">Layer e tabella degli attributi</a><a href="/pr/72/it/docs/map-tools/">Strumenti della mappa</a><a href="/pr/72/it/docs/bottom-panel-and-time-series/">Pannello inferiore e serie temporali</a><a href="/pr/72/it/docs/online-editing/">Modifica online</a><a href="/pr/72/it/docs/prepare-a-project-for-editing/">Preparare un progetto per la modifica</a><a href="/pr/72/it/docs/editing-permissions/">Permessi di modifica</a><a href="/pr/72/it/docs/editing-tools/">Strumenti di modifica</a><a href="/pr/72/it/docs/editing-related-records/">Modificare i record correlati</a><a href="/pr/72/it/docs/editing-constraints/">Vincoli per la modifica</a><a href="/pr/72/it/docs/geocoding/">Geocodifica</a><a href="/pr/72/it/docs/branding/">Personalizzazione del marchio</a></details></section><section><details><summary><h2>Integrare e contribuire</h2></summary><a href="/pr/72/it/docs/editing-via-iframe/">Modifica tramite IFRAME</a><a href="/pr/72/it/docs/elasticsearch-integration/">Integrazione Elasticsearch</a><a href="/pr/72/it/docs/translate-g3w-suite/">Tradurre G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Hai bisogno di aiuto?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forum della comunità</h3>
+          <p>Fai domande, segnala problemi e confrontati con altri utenti e sviluppatori: è gratuito.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Vai al forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Assistenza professionale</h3>
+          <p>Installazione, formazione e sviluppo su misura. A cura di <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, main sponsor del progetto.</p>
+          <a href="mailto:info@gis3w.it?subject=Supporto G3W-SUITE" class="btn btn--outline btn--sm mt-2">Scrivi a info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Progetto</h5>
+        <nav class="footer-links" aria-label="Link progetto">
+          <a href="/pr/72/it/about/#open-source-ecosystem">Funzionalità</a>
+          <a href="/pr/72/it/about/#g3w-admin">Componenti</a>
+          <a href="/pr/72/it/news/">Novità</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Supporto</h5>
+        <nav class="footer-links" aria-label="Link supporto">
+          <a href="/pr/72/it/docs/">Documentazione</a>
+          <a href="/pr/72/it/docs/quick-start/">Guida rapida</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Segnala un problema</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Link community">
+          <a href="/pr/72/it/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/it/community/">Community</a>
+          <a href="/pr/72/it/sponsors/">Sponsor</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistema</h5>
+        <nav class="footer-links" aria-label="Link ecosistema">
+          <a href="/pr/72/it/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licenza MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/it/" aria-label="Home G3W-SUITE">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open source WebGIS per QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Link social">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Avviso privacy</h2>
+    <p>Questo è un contenuto esterno ospitato su YouTube. Quando lo riproduci, può memorizzare cookie e trattare i tuoi dati. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Informativa privacy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termini di servizio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accetta e riproduci</button>
+      <button type="button" data-youtube-consent="remember">Accetta e non chiedere più</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

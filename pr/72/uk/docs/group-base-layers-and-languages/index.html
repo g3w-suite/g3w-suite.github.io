@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Група базових шарів та мов</title>
+<meta name="description" content="Додайте спеціальні базові шари та зробіть їх доступними для окремих сервісів WebGIS.">
+  <link rel="alternate" href="/pr/72/it/docs/group-base-layers-and-languages/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/docs/group-base-layers-and-languages/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/docs/group-base-layers-and-languages/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/docs/group-base-layers-and-languages/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/docs/group-base-layers-and-languages/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/docs/group-base-layers-and-languages/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/docs/group-base-layers-and-languages/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/docs/group-base-layers-and-languages/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/docs/group-base-layers-and-languages/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/docs/group-base-layers-and-languages/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/docs/group-base-layers-and-languages/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/docs/group-base-layers-and-languages/" hreflang="uk">
+</head>
+<body class="page-docs-group-base-layers-and-languages">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/uk/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Відкрити меню">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Головна">
+      <ul class="nav-list">
+        <li><a href="/pr/72/uk/about/">Про нас</a></li>
+        <li><a href="/pr/72/uk/docs/" aria-current="page">Документація</a></li>
+        <li><a href="/pr/72/uk/sponsors/">Спонсори</a></li>
+        <li><a href="/pr/72/uk/news/">Новини</a></li>
+        <li><a href="/pr/72/uk/community/">Спільнота</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Ukrainian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Виберіть мову</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk" checked><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Навігаційний шлях"><div class="container"><ol><li><a href="/pr/72/uk/">Головна</a></li><li><a href="/pr/72/uk/docs/">Документація</a></li><li aria-current="page">Група базових шарів та мов</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/group-base-layers-and-languages.md">Редагування</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="група-базових-шарів-та-мов"><span id="group-base-layers-and-languages"></span>Група базових шарів та мов</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="додати-спеціальні-шари-бази"><a class="docs-heading-link" href="#додати-спеціальні-шари-бази"><span id="add-custom-base-layers"></span>Додати спеціальні шари бази</a></h2>
+<p>Додайте спеціальні базові шари та зробіть їх доступними для окремих сервісів WebGIS.</p>
+<p><img src="/pr/72/img/manual-english-g3wadmin-django-administration.avif" alt="Знімок екрана: G3W-ADMIN Д'янго Адміністрування" loading="lazy"></p>
+<h3 id="створення-нових-базових-шарів-від-зовнішніх-послуг"><a class="docs-heading-link" href="#створення-нових-базових-шарів-від-зовнішніх-послуг"><span id="create-new-base-layers-starting-from-external-services"></span>Створення нових базових шарів від зовнішніх послуг</a></h3>
+<p>У <strong>Д&#39;янго Адміністрування</strong> сеанс, доступ до <strong>Базові шари</strong> суб-сесії та натисніть на <strong>Додати базовий шар</strong> кнопка.</p>
+<p><img src="/pr/72/img/manual-english-django-base-layers.avif" alt="Знімок екрана: Django Base Layers" loading="lazy"></p>
+<p>Додайте наступні послуги з плитки TMS <a href="http://qgstiles.webmapp.it/">http://qgstiles.webmapp.it</a>, заповнювати форму наступним чином:</p>
+<ul>
+<li><strong>Ім&#39;я:</strong> внутрішній ідентифікатор нового базового шару; клієнт, який увійшов до складу G3W-ADMIN 3.11.4 (v4.1.5) відображає цю значення в базовому списку</li>
+<li><strong>Назва:</strong> описова назва нового базового шару; клієнти з v4.1.6 відображають цю значення в базовому списку</li>
+<li><strong>Ікона:</strong> опису, клієнт-за межами погляду нового базового шару</li>
+<li><strong>Опис:</strong> внутрішній опис нового базового шару</li>
+<li><strong>Майно:</strong> специфікації нового базового шару; наприклад, для нашого випадку:</li>
+</ul>
+<pre><code class="language-python">{
+ &quot;crs&quot;: {
+      &quot;epsg&quot;:3857,
+      &quot;proj4&quot;:&quot;+proj=merc +a=6378137 +b=6378137 +lat_ts=0.0 +lon_0=0.0 +x_0=0.0 +y_0=0 +k=1.0 +units=m +nadgrids=@null +wktext +no_defs&quot;,
+      &quot;geographic&quot;:False,
+      &quot;axisinverted&quot;:False
+   },
+ &quot;url&quot;: &quot;http://qgstiles.webmapp.it/tiles/{z}/{x}/{y}.png&quot;,
+ &quot;servertype&quot;: &quot;TMS&quot;
+}
+</code></pre>
+<p>Почати <a href="/pr/72/uk/docs/g3w-suite-base-layers/">базова конфігурація шару</a> для цілей CRS та подальших прикладів.</p>
+<p><img src="/pr/72/img/manual-english-g3wadmin-django-administration-add.avif" alt="Знімок екрана: G3W-ADMIN Д'янго Адміністрування Додати" loading="lazy"></p>
+<p>На рівні окремих картографічних груп буде доступний новий базовий шар.</p>
+<h3 id="створення-нових-базових-шарів-від-власних-шарів"><a class="docs-heading-link" href="#створення-нових-базових-шарів-від-власних-шарів"><span id="create-new-base-layers-starting-from-your-own-layers"></span>Створення нових базових шарів від власних шарів</a></h3>
+<p>По-перше, опублікувати послугу WebGIS на основі QGIS Проект, який містить шар для перетворення в базовий шар. В результаті дії кешу відноситься до цього шару, навіть коли проект містить інші шари.</p>
+<p>Як приклад, пам&#39;ятайте, що ви можете публікувати набір ортофото як один файл VRT, виготовлений в QGIS.</p>
+<p>Після публікації потрібно активувати кеш на цьому специфічному шарі і активувати кеш <strong>Заощаджуйте як базовий шар</strong> варіант у вигляді варіанту.</p>
+<p><img src="/pr/72/img/manual-english-g3wsuite-administration-base-layer-cache.avif" alt="Знімок екрана: G3W-SUITE Адміністрування бази шарів кешу" loading="lazy"></p>
+<p>Новий <strong>базовий шар</strong> автоматично додається до списку базових шарів у розділі <strong>Django Administration</strong>. Його можна активувати для окремих картографічних груп.</p>
+<p>Пам&#39;ятайте, що пов&#39;язаний ескіз з базовим шаром, як описано в попередньому абзацу, щоб зробити його доступними на рівні клієнта карти.</p>
+<h2 id="багатомовний-інтерфейс"><a class="docs-heading-link" href="#багатомовний-інтерфейс"><span id="multilingual-interface"></span>Багатомовний інтерфейс</a></h2>
+<p>Номер доступний на наступних мовах:</p>
+<ul>
+<li>Чорне дерево</li>
+<li>Українська</li>
+<li>Українська</li>
+<li>Іспанська</li>
+<li>Фінська</li>
+<li>Французька</li>
+<li>Італійське порно</li>
+<li>польські</li>
+<li>Португальська</li>
+<li>УКРАЇНСЬКА</li>
+<li>Шведська</li>
+</ul>
+<p>Додається інша мова.</p>
+<h3 id="карта-клієнта"><a class="docs-heading-link" href="#карта-клієнта"><span id="map-client"></span>Карта клієнта</a></h3>
+<p>У верхній частині можна вибрати, через меню спадаюче, мову інтерфейсу клієнта.</p>
+<p><img src="/pr/72/img/manual-english-language-client.avif" alt="Знімок екрана: Мовний клієнт" loading="lazy"></p>
+<h3 id="адміністрування"><a class="docs-heading-link" href="#адміністрування"><span id="administration"></span>Адміністрування</a></h3>
+<p>Використовуйте той самий відступ для встановлення мови панелі управління.</p>
+<p><img src="/pr/72/img/manual-english-language-admin.avif" alt="Знімок екрана: Мовний адміністратор" loading="lazy"></p>
+<h3 id="передній-кінець"><a class="docs-heading-link" href="#передній-кінець"><span id="front-end"></span>Передній кінець</a></h3>
+<p>Фіксований контент переднього кінця вже доступний на чотирьох базових мовах.</p>
+<p>Визначені вмісти, тобто не визначені користувачем контенти, замість перекладу:</p>
+<ul>
+<li><p>Сесій <strong><code>Home</code></strong>, <strong><code>About</code></strong>, <strong><code>Maps</code></strong> і <strong><code>Login</code></strong>: зміст, який може бути визначений і перекладений в <a href="/pr/72/uk/docs/administration-panel/"><strong>Редагування даних загального призначення</strong></a> Засідання Адміністрації панелі управління</p>
+</li>
+<li><p>Сесій <strong><code>Cartographic MacroGroups</code></strong>, <strong><code>Cartographic Groups</code></strong> і <strong><code>WebGis Services</code></strong>: вміст дефінованої та перезаряджається у вигляді, що визначає ці елементи, обмежені предметами:</p>
+<ul>
+<li><strong>Назва</strong></li>
+<li><strong>Опис</strong></li>
+</ul>
+</li>
+</ul>
+<p>Щоб здійснити переклад цих змісту, приступайте до наступних:</p>
+<ul>
+<li>доступ до форми для створення елемента (<strong>МакроГруп, Група або WebGis Сервіс</strong>)</li>
+<li>визначити одну з доступних мов з меню спадаюче вгорі праворуч</li>
+<li>заповнити форму на обраній мові</li>
+<li>зберегти налаштування</li>
+</ul>
+<p><img src="/pr/72/img/manual-english-language-form.avif" alt="Знімок екрана: Мова" loading="lazy"></p>
+<p>Далі:</p>
+<ul>
+<li>знову в модифікації</li>
+<li>змінити мову</li>
+<li>заповнюється перекладацьким змістом в новій мові</li>
+<li>зберегти нові налаштування</li>
+</ul>
+<p> <strong>На передній частині будуть доступні назви і описи різних елементів на визначених мовах.</strong></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Інформаційна підтримка">
+      <form class="docs-search" role="search" data-index-url="/pr/72/uk/docs/search-index.json"
+        data-searching="Пошук"
+        data-empty="Немає результатів, які були знайдені."
+        data-results="Результати пошуку"
+        data-error="Шукаємо ще раз.">
+        <label for="docs-search-input" class="sr-only">Пошук документації</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Пошук док" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/72/uk/news/v3.11/">верстка 3.11</a><a href="/pr/72/uk/news/v3.10/">верстка 3.10</a><a href="/pr/72/uk/news/v3.9/">верстка 3.9</a><a href="/pr/72/uk/news/v3.8/">верстка 3.8</a><a href="/pr/72/uk/news/v3.7/">верстка 3.7</a><a href="/pr/72/uk/news/v3.6/">верстка 3.6</a><a href="/pr/72/uk/news/v3.5/">верстка 3.5</a><a href="/pr/72/uk/news/v3.4/">верстка 3.4</a><a href="/pr/72/uk/news/v3.3/">верстка 3.3</a><a href="/pr/72/uk/news/v3.2/">верстка 3.2</a><a href="/pr/72/uk/news/v3.1/">верстка 3.1</a><a href="/pr/72/uk/news/v3.0/">верстка 3.0</a></details>
+      <section><details><summary><h2>Початок</h2></summary><a href="/pr/72/uk/docs/">G3W-SUITE 3.11 Керівництво</a><a href="/pr/72/uk/docs/quick-start/">Швидкий старт</a><a href="/pr/72/uk/docs/demo/">Демонстрація</a><a href="/pr/72/uk/docs/publish-a-webgis-service/">Подання послуг WebGIS</a><a href="/pr/72/uk/docs/try-layer-tools-in-the-demo/">Спробуйте інструменти шару в демо</a><a href="/pr/72/uk/docs/try-online-editing/">Спробуйте онлайн-редагування</a><a href="/pr/72/uk/docs/components-of-g3w-suite/">Комплектуючі G3W-SUITE</a><a href="/pr/72/uk/docs/versions-and-compatibility/">Версія та сумісність</a></details></section><section><details><summary><h2>Встановлення та підтримка</h2></summary><a href="/pr/72/uk/docs/docker-installation/">Монтаж керма</a><a href="/pr/72/uk/docs/manual-installation/">Ручна установка</a><a href="/pr/72/uk/docs/docker-environment-variables/">Змінні середовища Docker</a><a href="/pr/72/uk/docs/settings/">Налаштування</a><a href="/pr/72/uk/docs/social-login/">Соціальний логін</a><a href="/pr/72/uk/docs/double-factor-authentication-2fa/">Двохфазна атентитація (2FA)</a></details></section><section><details open><summary><h2>Підготуйтеся до та опублікувати веб-сайт</h2></summary><a href="/pr/72/uk/docs/manage-qgis-data/">Менеджмент QGIS Інформаційна інформація</a><a href="/pr/72/uk/docs/qgis-project-settings/">QGIS: налаштування проекту</a><a href="/pr/72/uk/docs/project-properties/">Проектні властивості</a><a href="/pr/72/uk/docs/layer-properties/">Шарні властивості</a><a href="/pr/72/uk/docs/webgis-roles-and-organization/">ВебГінтські ролі та організація</a><a href="/pr/72/uk/docs/access-policy-examples/">Приклади політики доступу</a><a href="/pr/72/uk/docs/administration-panel/">Панель управління</a><a href="/pr/72/uk/docs/users-and-macro-groups/">Користувачі та макрогрупи</a><a href="/pr/72/uk/docs/cartographic-groups/">Картографічні групи</a><a href="/pr/72/uk/docs/manage-cartographic-groups/">Керування картографічними групами</a><a href="/pr/72/uk/docs/publish-and-update-webgis-services/">Публікація та оновлення сервісів WebGIS</a><a href="/pr/72/uk/docs/g3w-suite-base-layers/">G3W-SUITE шари</a><a href="/pr/72/uk/docs/group-base-layers-and-languages/" aria-current="page">Група базових шарів та мов</a><a href="/pr/72/uk/docs/layer-tools/">Шарові інструменти</a><a href="/pr/72/uk/docs/layer-visibility-and-constraints/">Шар видимості та обмеження</a><a href="/pr/72/uk/docs/search-widgets/">Пошук віджетів</a><a href="/pr/72/uk/docs/configure-charts/">Налаштування графіків</a></details></section><section><details><summary><h2>Використовуйте та налаштуйте вебGIS</h2></summary><a href="/pr/72/uk/docs/access-portal/">Портал доступу</a><a href="/pr/72/uk/docs/map-client/">Карта клієнта</a><a href="/pr/72/uk/docs/map-navigation-and-queries/">Карта навігації і запитів</a><a href="/pr/72/uk/docs/map-queries-and-results/">Запити та результати</a><a href="/pr/72/uk/docs/layers-and-attribute-table/">Шари та атрибути таблиці</a><a href="/pr/72/uk/docs/map-tools/">Мапа сайту</a><a href="/pr/72/uk/docs/bottom-panel-and-time-series/">Підсумок та часовий ряд</a><a href="/pr/72/uk/docs/online-editing/">Онлайн-редагування</a><a href="/pr/72/uk/docs/prepare-a-project-for-editing/">Підготовка проекту для редагування</a><a href="/pr/72/uk/docs/editing-permissions/">Редагування дозволів</a><a href="/pr/72/uk/docs/editing-tools/">Редагування інструментів</a><a href="/pr/72/uk/docs/editing-related-records/">Редагування пов&#39;язаних записів</a><a href="/pr/72/uk/docs/editing-constraints/">Редагування обмежень</a><a href="/pr/72/uk/docs/geocoding/">Геокопка</a><a href="/pr/72/uk/docs/branding/">Брендування</a></details></section><section><details><summary><h2>Інтеграція та сприяння</h2></summary><a href="/pr/72/uk/docs/editing-via-iframe/">Редагування через IFRAME</a><a href="/pr/72/uk/docs/elasticsearch-integration/">Еластична інтеграція</a><a href="/pr/72/uk/docs/translate-g3w-suite/">Контакты G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Потрібні поради?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Форум спільноти</h3>
+          <p>Запитайте питання, звітуйте про проблеми та підключення інших користувачів та розробників, це безкоштовно.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Перейти на форум →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Професійний супровід</h3>
+          <p>Встановлення, навчання та індивідуальний розвиток. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, головний спонсор проекту.</p>
+          <a href="mailto:info@gis3w.it?subject=Підтримка G3W-SUITE" class="btn btn--outline btn--sm mt-2">Написати info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Про проект</h5>
+        <nav class="footer-links" aria-label="Проектні посилання">
+          <a href="/pr/72/uk/about/#open-source-ecosystem">Можливості</a>
+          <a href="/pr/72/uk/about/#g3w-admin">Комплекти</a>
+          <a href="/pr/72/uk/news/">Новини</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Підтримка</h5>
+        <nav class="footer-links" aria-label="Підтримувані посилання">
+          <a href="/pr/72/uk/docs/">Документація</a>
+          <a href="/pr/72/uk/docs/quick-start/">Швидкий старт</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Звіт про проблему</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Контакти">
+          <a href="/pr/72/uk/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/uk/community/">Community</a>
+          <a href="/pr/72/uk/sponsors/">Спонсори</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Екосистема</h5>
+        <nav class="footer-links" aria-label="Екосистемні посилання">
+          <a href="/pr/72/uk/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 ліцензія</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/uk/" aria-label="G3W-SUITE Головна">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS із відкритим вихідним кодом для QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Соціальні посилання">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

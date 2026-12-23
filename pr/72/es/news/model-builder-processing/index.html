@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Procesamiento de modelado de constructor - G3W-Suite</title>
+<meta name="description" content="Corre QGIS Procesar modelos en el cliente web y utilizar sus resultados en proyectos WebGIS.">
+  <link rel="alternate" href="/pr/72/it/news/model-builder-processing/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/news/model-builder-processing/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/news/model-builder-processing/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/news/model-builder-processing/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/news/model-builder-processing/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/news/model-builder-processing/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/news/model-builder-processing/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/news/model-builder-processing/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/news/model-builder-processing/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/news/model-builder-processing/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/news/model-builder-processing/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/news/model-builder-processing/" hreflang="uk">
+</head>
+<body class="page-news-model-builder-processing">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/es/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+      <ul class="nav-list">
+        <li><a href="/pr/72/es/about/">Acerca de</a></li>
+        <li><a href="/pr/72/es/docs/">Documentación</a></li>
+        <li><a href="/pr/72/es/sponsors/">Patrocinadores</a></li>
+        <li><a href="/pr/72/es/news/" aria-current="page">Noticias</a></li>
+        <li><a href="/pr/72/es/community/">Comunidad</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Spanish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Elija un idioma</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es" checked><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main-content"><nav class="site-breadcrumb" aria-label="Ruta de navegación"><div class="container"><ol><li><a href="/pr/72/es/">Inicio</a></li><li><a href="/pr/72/es/news/">Noticias</a></li><li aria-current="page">G3W-SUITE QPROCESSING: Model Builder &quot; Processing</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/news/2023-12-13-model-builder-processing.md">Editar</a></div></nav><div class="page-header"><div class="container"><h1>G3W-SUITE QPROCESSING: Model Builder &quot; Processing</h1>
+<p class="section-intro">Fecha de lanzamiento: <strong>13 de diciembre de 2023</strong></p>
+</div></div><section class="section"><div class="container content-page"><div class="changelog"><p>Por <a href="/pr/72/es/about/leonardo-lami/">Leonardo Lami</a></p>
+<h3><strong>El módulo dedicado a la creación de análisis geográficos en la web se basa en los modelos de análisis automatizados preparados en QGIS a través del ModelDesigner de Procesamiento.</strong></h3>
+<p><img src="/pr/72/img/site-g3wsuite-processing.avif" alt="G3W-Procesamiento de la suite" loading="lazy"></p>
+<h4>El flujo de configuración es muy simple:</h4>
+<ol>
+<li><strong>Configura tu modelo de análisis en QGIS usando el ModelDesigner</strong></li>
+<li><strong>Subir el archivo modelo (.model3) a G3W-SUITE y asociarlo con uno o más proyectos WebGis</strong></li>
+<li><strong>El modelo se utiliza directamente en el lado web, mostrando y descargando los resultados creados</strong></li>
+</ol>
+<p>Los análisis se realizan en modo &quot;en línea&quot;. Al final del flujo de análisis, los resultados se subirán al mapa (si geográfica) y estarán disponibles para su descarga.</p>
+<p>Incluso si las operaciones de análisis que se realizan se limitan a las realizadas por un solo módulo de análisis, es necesario implementar un modelo utilizando el ModelDesigner. Esto también es distinguir las opciones que se establecen de antemano de las que están disponibles para el usuario.</p>
+<p><img src="/pr/72/img/site-model-builder-overview.avif" alt="Captura de Pantalla: Modelo Builder Descripción" loading="lazy"> <img src="/pr/72/img/site-model-output.avif" alt="Captura de Pantalla: Modelo Output" loading="lazy"></p>
+<h2>QGIS Características y ajustes del model Builder</h2>
+<h3>Tipo de entrada compatible</h3>
+<ul>
+<li><strong>Boolean</strong></li>
+<li><strong>Distancia</strong></li>
+<li><strong>Fields Mapper</strong></li>
+<li><strong>Número</strong></li>
+<li><strong>Capas de Raster</strong></li>
+<li><strong>Características vectoriales ( característica seleccionada de una capa)</strong></li>
+<li><strong>Vector Layers</strong></li>
+</ul>
+<p>También es posible definir capas de proyecto como entrada predeterminada de los módulos individuales.</p>
+<p>Esta opción limita el uso del modelo a un proyecto específico o a proyectos que contengan las capas definidas como insumos.</p>
+<p><strong>Los tipos adicionales de entrada se integrarán en la próxima versión del módulo!</strong></p>
+<p><img src="/pr/72/img/site-inputs.avif" alt="Captura de Pantalla: Inputs" loading="lazy"></p>
+<h3>algoritmos administrados</h3>
+<p><strong>Todos QGIS módulos, considerando las limitaciones en la manipulación de opciones/inputs asociados con tipo de insumos gestionados</strong></p>
+<p><img src="/pr/72/img/site-algoritmi.avif" alt="Captura de Pantalla: Algoritmi" loading="lazy"></p>
+<h3>Ajustes adicionales</h3>
+<ul>
+<li><strong>orden de entrada en la forma modelo</strong></li>
+</ul>
+<p><img src="/pr/72/img/site-reorder-model-inputs.avif" alt="Captura de Pantalla: Reorder Modelo Inputs" loading="lazy"></p>
+<h2>G3W-SUITE: características y ajustes</h2>
+<h3>Cómo importar modelos de análisis creados en QGIS a G3W-SUITE</h3>
+<p>Acceso al PROCESO - MODELO en la sesión de Administración, eligiendo el tema ADD MODEL:</p>
+<ul>
+<li><strong>Cargar el archivo .model3 relacionado con el modelo de análisis para importar</strong></li>
+<li><strong>Elija los proyectos para asociar el modelo con</strong></li>
+<li><strong>Elija a los usuarios (entre los que tienen permiso para acceder a los proyectos seleccionados) que podrán utilizar el modelo en WebGis</strong></li>
+</ul>
+<p><img src="/pr/72/img/site-model-builder-model-import-settings.avif" alt="Captura de Pantalla: Modelo Builder Model Import Settings" loading="lazy"></p>
+<h3>Tipo de capa de entrada compatible</h3>
+<ul>
+<li><strong>capas de proyectos</strong> (todas o sólo las características seleccionadas)</li>
+<li><strong>Capas cargadas en la mosca</strong></li>
+<li><strong>Geometrías dibujadas en el mapa</strong></li>
+</ul>
+<p><img src="/pr/72/img/site-model-builder-project-input-settings.avif" alt="Captura de Pantalla: Modelo Builder Proyecto Input Settings" loading="lazy"></p>
+<h3>Tipos de productos respaldados</h3>
+<ul>
+<li><strong>vectores (Shapefile, GeoJSON, KML, KMZ)</strong></li>
+<li><strong>CSV</strong></li>
+<li><strong>rasters</strong></li>
+<li><strong>Exportación de PDF (distribución de impresión simple y atlas)</strong></li>
+<li><strong>Parcelas HTML</strong></li>
+</ul>
+<p><img src="/pr/72/img/site-model-output.avif" alt="Captura de Pantalla: Modelo Output" loading="lazy"></p>
+<h2>Intenta correr un QGIS Modelo de procesamiento en la web!</h2>
+<p><a class="btn btn--primary" href="https://v310.g3wsuite.it/it/#/it/group/30" target="_blank" rel="noopener">¡Prueba la demo!</a></p>
+</div></div></section></main>
+<footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">¿Necesitas ayuda?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Foro comunitario</h3>
+          <p>Hacer preguntas, informar sobre problemas y conectarse con otros usuarios y desarrolladores, es gratis.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Vaya al foro →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Apoyo profesional</h3>
+          <p>Instalación, entrenamiento y desarrollo personalizado. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, patrocinador principal del proyecto.</p>
+          <a href="mailto:info@gis3w.it?subject=Apoyo G3W-SUITE" class="btn btn--outline btn--sm mt-2">Escribe info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Proyecto</h5>
+        <nav class="footer-links" aria-label="Enlaces de proyectos">
+          <a href="/pr/72/es/about/#open-source-ecosystem">Características</a>
+          <a href="/pr/72/es/about/#g3w-admin">Componentes</a>
+          <a href="/pr/72/es/news/">Noticias</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Apoyo</h5>
+        <nav class="footer-links" aria-label="Enlaces de apoyo">
+          <a href="/pr/72/es/docs/">Documentación</a>
+          <a href="/pr/72/es/docs/quick-start/">Inicio rápido</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Informe una cuestión</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Enlaces comunitarios">
+          <a href="/pr/72/es/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/es/community/">Community</a>
+          <a href="/pr/72/es/sponsors/">Patrocinadores</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosystem</h5>
+        <nav class="footer-links" aria-label="Enlaces ecosistémicos">
+          <a href="/pr/72/es/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Licencia</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/es/" aria-label="G3W-SUITE casa">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS de código abierto para QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Enlaces sociales">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

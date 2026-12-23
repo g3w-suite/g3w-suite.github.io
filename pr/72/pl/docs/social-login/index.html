@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Logowanie społeczne</title>
+<meta name="description" content="Od wersji 3.9, G3W-SUITE wspiera uwierzytelnianie społeczne poprzez django-allauth.">
+  <link rel="alternate" href="/pr/72/it/docs/social-login/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/docs/social-login/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/docs/social-login/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/docs/social-login/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/docs/social-login/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/docs/social-login/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/docs/social-login/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/docs/social-login/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/docs/social-login/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/docs/social-login/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/docs/social-login/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/docs/social-login/" hreflang="uk">
+</head>
+<body class="page-docs-social-login">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/pl/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Otwórz menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Nawigacja główna">
+      <ul class="nav-list">
+        <li><a href="/pr/72/pl/about/">O projekcie</a></li>
+        <li><a href="/pr/72/pl/docs/" aria-current="page">Dokumentacja</a></li>
+        <li><a href="/pr/72/pl/sponsors/">Sponsorzy</a></li>
+        <li><a href="/pr/72/pl/news/">Aktualności</a></li>
+        <li><a href="/pr/72/pl/community/">Wspólnota</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Polish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Wybierz język</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl" checked><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Ścieżka nawigacji"><div class="container"><ol><li><a href="/pr/72/pl/">Strona główna</a></li><li><a href="/pr/72/pl/docs/">Dokumentacja</a></li><li aria-current="page">Logowanie społeczne</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/social-login.md">Edycja</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="logowanie-społeczne"><span id="social-login"></span>Logowanie społeczne</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p>Od wersji 3.9, G3W-SUITE wspiera uwierzytelnianie społeczne poprzez <a href="https://django-allauth.readthedocs.io/en/latest/">django-allauth</a>.</p>
+<p>Wymagane aplikacje Django i niektóre dostawcy są wstępnie skonfigurowane. Możesz dodać innych dostawców obsługiwanych przez <code>django-allauth</code>.</p>
+<p>Po dodaniu aplikacji społecznych do ustawień Django, na ekranie logowania apartamentu pojawiają się ich przyciski logowania.</p>
+<p>Konfiguracja uwierzytelniania społecznego wymaga uprawnień zarówno superwszechużytkownika, jak i personelu (poziom administracyjny 1). Sprawdź, czy ACL użytkownika pasuje do tego przykładu:</p>
+<p><img src="/pr/72/img/manual-english-socialauth-admin-settings.avif" alt="Zrzut ekranu: Ustawienia systemu Socialauth Admin" loading="lazy"></p>
+<h2 id="dodawanie-niezbędnych-dostawców"><a class="docs-heading-link" href="#dodawanie-niezbędnych-dostawców"><span id="add-necessary-providers"></span>Dodawanie niezbędnych dostawców</a></h2>
+<p>Włącz wymagane moduły dostawcy. Domyślne ustawienia obejmują Google i Microsoft obok modułów allauth:</p>
+<pre><code class="language-python">THIRD_PARTY_APPS = [
+    ...
+    ...
+
+    &quot;allauth&quot;,
+    &quot;allauth.account&quot;,
+    &quot;allauth.socialaccount&quot;,
+    &quot;allauth.socialaccount.providers.microsoft&quot;,
+    &quot;allauth.socialaccount.providers.google&quot;,
+    &quot;allauth.usersessions&quot;
+]
+</code></pre>
+<p>Dodanie dodatkowych dostawców (Gitlab, Github, Twitter, Facebook, itp.) do gry,
+Możemy je po prostu dodać do <code>local_settings.py</code> w <code>G3WADMIN_LOCAL_MORE_APPS</code>
+sectting. Na przykład, aby dodać facebook jako dostawca, po prostu dodać:</p>
+<pre><code class="language-python">G3WADMIN_LOCAL_MORE_APPS = [
+    ...
+    ...
+
+    &quot;allauth.socialaccount.providers.facebook&quot;,
+]
+</code></pre>
+<p>Dodanie tylko dostawców nie zmieni niczego widocznego w strumieniu uwierzytelniania.
+Konieczne będzie również włączenie aplikacji społecznych do ustawień django.</p>
+<h2 id="ustaw-identyfikator-strony"><a class="docs-heading-link" href="#ustaw-identyfikator-strony"><span id="set-the-site-id"></span>Ustaw identyfikator strony</a></h2>
+<p>Ustawienie bazowe apartamentu posiada identyfikator strony skonfigurowany jako 1.</p>
+<pre><code class="language-python">SITE_ID = 1
+</code></pre>
+<p>Chociaż może być w porządku w niektórych przypadkach, zazwyczaj trzeba rozróżnić co najmniej 
+dwa miejsca w środowisku rozwoju i produkcji. </p>
+<p><img src="/pr/72/img/manual-english-socialauth-site-settings.avif" alt="Zrzut ekranu: Ustawienia strony Socialauth" loading="lazy"></p>
+<p>W takich przypadkach należy nadpisać ustawienie strony z aktualnie używanym
+identyfikator strony.</p>
+<h2 id="dodaj-aplikacje-społeczne"><a class="docs-heading-link" href="#dodaj-aplikacje-społeczne"><span id="add-the-social-apps"></span>Dodaj aplikacje społeczne</a></h2>
+<p>Aplikacje społeczne to ustawienia, które umożliwiają w rzeczywistości korzystanie z usług dostawców w celu uwierzytelniania.</p>
+<p>Nie jest możliwe wyjaśnienie, jak umożliwić stosowanie społeczne
+na konsolach chmur dostawcy. Dokumentacja allauth ma niewielki wpis dla każdego </p>
+<ul>
+<li>Tak. <a href="https://docs.allauth.org/en/latest/socialaccount/providers/google.html">Przykład na tym linku</a>, który opisuje jak skonfigurować aplikację społeczną
+korzystanie z Google provider może pomóc czytelnikowi zrozumieć następujące 
+obraz.</li>
+</ul>
+<p><img src="/pr/72/img/manual-english-socialauth-applications-settings.avif" alt="Zrzut ekranu: Ustawienia aplikacji Socialauth" loading="lazy"></p>
+<p>Po dokonaniu odpowiedniej konfiguracji i zapisaniu aplikacji społecznej, przycisk logowania
+wybranego dostawcy pojawi się na ekranie logowania pakietu.</p>
+<p><img src="/pr/72/img/manual-english-socialauth-login-screen.avif" alt="Zrzut ekranu: Socialauth Login Screen" loading="lazy"></p>
+<h2 id="sprawy-w-sprawie-narożników-rachunków-społecznych"><a class="docs-heading-link" href="#sprawy-w-sprawie-narożników-rachunków-społecznych"><span id="social-account-corner-cases"></span>Sprawy w sprawie narożników rachunków społecznych</a></h2>
+<h3 id="automatyczna-rejestracja-użytkownika-poprzez-zalogowanie-konta-społecznościowego"><a class="docs-heading-link" href="#automatyczna-rejestracja-użytkownika-poprzez-zalogowanie-konta-społecznościowego"><span id="automatic-user-registration-via-social-account-login"></span>Automatyczna rejestracja użytkownika poprzez zalogowanie konta społecznościowego</a></h3>
+<p>Autoryzowany użytkownik (przez dostawcę), który po raz pierwszy loguje się do apartamentu,
+przejrzyście są zarejestrowane do systemu. Aby to działać, konieczne jest, aby <strong>przydziel je
+do jednej z ról użytkownika</strong> dostępne w apartamencie:</p>
+<ul>
+<li>Edytor poziomu 1</li>
+<li>Edytor poziomu 2</li>
+<li>Poziom 1 przeglądarki</li>
+</ul>
+<p>Domyślna rola to <em>Viewer Level 1</em>. Adapter akceptuje tylko trzy powyższe role dla <code>SOCIALACCOUNT_USER_ROLE</code>; nieobsługiwane wartości wracają do <em>Viewer Level 1</em>. Przypisz role admin ręcznie.
+Można to zmienić poprzez przekroczenie ustawienia:</p>
+<pre><code class="language-python">SOCIALACCOUNT_USER_ROLE = &#39;Editor Level 1&#39;
+</code></pre>
+<p><strong>Należy zauważyć, że w tym przypadku nazwa użytkownika zostanie odzyskana od dostawcy.</strong></p>
+<p>Zazwyczaj jest również konieczne, aby <strong>przypisz użytkownika do istniejącej grupy</strong>To można zrobić
+poprzez przekroczenie ustawienia:</p>
+<pre><code class="language-python">SOCIALACCOUNT_USER_GROUP = &#39;&lt;existing_user_group&gt;&#39;
+</code></pre>
+<p>Kiedy <code>SOCIALACCOUNT_USER_GROUP</code> jest skonfigurowany, adapter przypisuje tę grupę, jeśli istnieje. Dla <em>Przeglądarka Poziom 1</em> użytkownik, grupa musi mieć rolę przeglądarki; brakujące lub niezgodne przydziały grupowe są logowane i pomijane.</p>
+<h3 id="powiązanie-uwierzytelniania-społecznego-z-istniejącymi-użytkownikami-pakietu"><a class="docs-heading-link" href="#powiązanie-uwierzytelniania-społecznego-z-istniejącymi-użytkownikami-pakietu"><span id="linking-social-authentication-to-existing-suite-users"></span>Powiązanie uwierzytelniania społecznego z istniejącymi użytkownikami pakietu</a></h3>
+<p>Można również połączyć konta społeczne z istniejącymi użytkownikami.
+w tym przypadku pojawia się poprzez adres e-mail. Nazwa użytkownika oryginału 
+użytkownik pakietu jest przechowywany, a w tym przypadku dostawca dostarczonej nazwy użytkownika jest ignorowany.</p>
+<h1 id="śledzenie-sesji-użytkownika"><a class="docs-heading-link" href="#śledzenie-sesji-użytkownika"><span id="user-session-tracking"></span>Śledzenie sesji użytkownika</a></h1>
+<p>Integracja rachunków społecznych daje również możliwość umożliwienia 
+śledzenie sesji użytkowników.</p>
+<p>Aby umożliwić mu następujące ustawienie można cofnąć w local_settings.py:</p>
+<pre><code class="language-python">USERSESSIONS_TRACK_ACTIVITY = True
+</code></pre>
+<p>Po włączeniu admin django wyświetli następujący widok:</p>
+<p><img src="/pr/72/img/manual-english-socialauth-user-sessions.avif" alt="Zrzut ekranu: Sesje użytkowników Socialauth" loading="lazy"></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Nawigacja dokumentacji">
+      <form class="docs-search" role="search" data-index-url="/pr/72/pl/docs/search-index.json"
+        data-searching="Szukając..."
+        data-empty="Nie znaleziono żadnych wyników."
+        data-results="Wyniki wyszukiwania"
+        data-error="Szukaj jest niedostępny. Proszę spróbować ponownie.">
+        <label for="docs-search-input" class="sr-only">Dokumentacja wyszukiwania</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Dokumenty wyszukiwania" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/72/pl/news/v3.11/">Wersja 3.11</a><a href="/pr/72/pl/news/v3.10/">Wersja 3.10</a><a href="/pr/72/pl/news/v3.9/">Wersja 3.9</a><a href="/pr/72/pl/news/v3.8/">Wersja 3.8</a><a href="/pr/72/pl/news/v3.7/">Wersja 3.7</a><a href="/pr/72/pl/news/v3.6/">Wersja 3.6</a><a href="/pr/72/pl/news/v3.5/">Wersja 3.5</a><a href="/pr/72/pl/news/v3.4/">Wersja 3.4</a><a href="/pr/72/pl/news/v3.3/">Wersja 3.3</a><a href="/pr/72/pl/news/v3.2/">Wersja 3.2</a><a href="/pr/72/pl/news/v3.1/">Wersja 3.1</a><a href="/pr/72/pl/news/v3.0/">Wersja 3.0</a></details>
+      <section><details><summary><h2>Rozpoczynanie</h2></summary><a href="/pr/72/pl/docs/">G3W-SUITE 3.11 Podręcznik</a><a href="/pr/72/pl/docs/quick-start/">Szybki start</a><a href="/pr/72/pl/docs/demo/">Demo</a><a href="/pr/72/pl/docs/publish-a-webgis-service/">Publikuj serwis WebGIS</a><a href="/pr/72/pl/docs/try-layer-tools-in-the-demo/">Spróbuj narzędzi warstw w demo</a><a href="/pr/72/pl/docs/try-online-editing/">Spróbuj edycji online</a><a href="/pr/72/pl/docs/components-of-g3w-suite/">Składniki G3W-SUITE</a><a href="/pr/72/pl/docs/versions-and-compatibility/">Wersje i zgodność</a></details></section><section><details open><summary><h2>Instaluj i utrzymaj</h2></summary><a href="/pr/72/pl/docs/docker-installation/">Instalacja dokująca</a><a href="/pr/72/pl/docs/manual-installation/">Instalacja ręczna</a><a href="/pr/72/pl/docs/docker-environment-variables/">Zmienne środowiska dokerów</a><a href="/pr/72/pl/docs/settings/">Ustawienia</a><a href="/pr/72/pl/docs/social-login/" aria-current="page">Logowanie społeczne</a><a href="/pr/72/pl/docs/double-factor-authentication-2fa/">Podwójne uwierzytelnienie czynnika (2FA)</a></details></section><section><details><summary><h2>Przygotowanie i opublikowanie WebGIS</h2></summary><a href="/pr/72/pl/docs/manage-qgis-data/">Zarządzanie QGIS dane</a><a href="/pr/72/pl/docs/qgis-project-settings/">QGIS: ustawienia projektu</a><a href="/pr/72/pl/docs/project-properties/">Właściwości projektu</a><a href="/pr/72/pl/docs/layer-properties/">Właściwości warstwy</a><a href="/pr/72/pl/docs/webgis-roles-and-organization/">Role i organizacja WebGIS</a><a href="/pr/72/pl/docs/access-policy-examples/">Przykłady polityki dostępu</a><a href="/pr/72/pl/docs/administration-panel/">Panel administracyjny</a><a href="/pr/72/pl/docs/users-and-macro-groups/">Użytkownicy i grupy makro-</a><a href="/pr/72/pl/docs/cartographic-groups/">Grupy Cartograficzne</a><a href="/pr/72/pl/docs/manage-cartographic-groups/">Zarządzanie grupami kartograficznymi</a><a href="/pr/72/pl/docs/publish-and-update-webgis-services/">Publikowanie i aktualizacja usług WebGIS</a><a href="/pr/72/pl/docs/g3w-suite-base-layers/">G3W-SUITE Warstwy podstawowe</a><a href="/pr/72/pl/docs/group-base-layers-and-languages/">Warstwy i języki bazowe grup</a><a href="/pr/72/pl/docs/layer-tools/">Narzędzia warstwowe</a><a href="/pr/72/pl/docs/layer-visibility-and-constraints/">Widoczność warstwy i ograniczenia</a><a href="/pr/72/pl/docs/search-widgets/">Szukaj widżetów</a><a href="/pr/72/pl/docs/configure-charts/">Konfiguracja wykresów</a></details></section><section><details><summary><h2>Użyj i dostosuj WebGIS</h2></summary><a href="/pr/72/pl/docs/access-portal/">Portal dostępu</a><a href="/pr/72/pl/docs/map-client/">Mapa klienta</a><a href="/pr/72/pl/docs/map-navigation-and-queries/">Mapa nawigacja i zapytania</a><a href="/pr/72/pl/docs/map-queries-and-results/">Mapa zapytań i wyników</a><a href="/pr/72/pl/docs/layers-and-attribute-table/">Warstwy i tabela atrybutów</a><a href="/pr/72/pl/docs/map-tools/">Narzędzia do mapowania</a><a href="/pr/72/pl/docs/bottom-panel-and-time-series/">Panel dolny i szeregi czasowe</a><a href="/pr/72/pl/docs/online-editing/">Edycja online</a><a href="/pr/72/pl/docs/prepare-a-project-for-editing/">Przygotowanie projektu do edycji</a><a href="/pr/72/pl/docs/editing-permissions/">Edycja uprawnień</a><a href="/pr/72/pl/docs/editing-tools/">Narzędzia edycyjne</a><a href="/pr/72/pl/docs/editing-related-records/">Edycja powiązanych zapisów</a><a href="/pr/72/pl/docs/editing-constraints/">Ograniczenia w zakresie edycji</a><a href="/pr/72/pl/docs/geocoding/">Geokodowanie</a><a href="/pr/72/pl/docs/branding/">Znakowanie</a></details></section><section><details><summary><h2>Integracja i wkład</h2></summary><a href="/pr/72/pl/docs/editing-via-iframe/">Edycja za pośrednictwem IFRAME</a><a href="/pr/72/pl/docs/elasticsearch-integration/">Integracja Elasticsearch</a><a href="/pr/72/pl/docs/translate-g3w-suite/">Przetłumacz G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Pomóc ci?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forum Wspólnoty</h3>
+          <p>Zadawanie pytań, składanie raportów i łączenie się z innymi użytkownikami i deweloperami, jest bezpłatne.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Przejdź na forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Wsparcie zawodowe</h3>
+          <p>Instalacja, szkolenie i rozwój na zamówienie. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, główny sponsor projektu.</p>
+          <a href="mailto:info@gis3w.it?subject=Wsparcie G3W-SUITE" class="btn btn--outline btn--sm mt-2">Zapisz do info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projekt</h5>
+        <nav class="footer-links" aria-label="Powiązania projektów">
+          <a href="/pr/72/pl/about/#open-source-ecosystem">Cechy</a>
+          <a href="/pr/72/pl/about/#g3w-admin">Elementy</a>
+          <a href="/pr/72/pl/news/">Aktualności</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Wsparcie</h5>
+        <nav class="footer-links" aria-label="Linki wsparcia">
+          <a href="/pr/72/pl/docs/">Dokumentacja</a>
+          <a href="/pr/72/pl/docs/quick-start/">Szybki start</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Zgłaszanie problemu</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Powiązania wspólnotowe">
+          <a href="/pr/72/pl/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/pl/community/">Community</a>
+          <a href="/pr/72/pl/sponsors/">Sponsorzy</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosystem</h5>
+        <nav class="footer-links" aria-label="Powiązania ekosystemowe">
+          <a href="/pr/72/pl/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licencja MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/pl/" aria-label="G3W-SUITE dom">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS o otwartym kodzie źródłowym dla QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Powiązania społeczne">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Ogłoszenie o ochronie prywatności</h2>
+    <p>To jest zewnętrzna zawartość, którą hostowano na YouTube. Podczas odtwarzania może ona przechowywać pliki cookie i przetwarzać dane. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Warunki świadczenia usług</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akceptuj i graj</button>
+      <button type="button" data-youtube-consent="remember">Zaakceptuj i nie pytaj ponownie</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

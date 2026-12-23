@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Warstwy i języki bazowe grup</title>
+<meta name="description" content="Dodawanie niestandardowych warstw bazowych i udostępnianie ich na potrzeby poszczególnych usług WebGIS.">
+  <link rel="alternate" href="/pr/72/it/docs/group-base-layers-and-languages/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/docs/group-base-layers-and-languages/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/docs/group-base-layers-and-languages/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/docs/group-base-layers-and-languages/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/docs/group-base-layers-and-languages/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/docs/group-base-layers-and-languages/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/docs/group-base-layers-and-languages/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/docs/group-base-layers-and-languages/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/docs/group-base-layers-and-languages/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/docs/group-base-layers-and-languages/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/docs/group-base-layers-and-languages/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/docs/group-base-layers-and-languages/" hreflang="uk">
+</head>
+<body class="page-docs-group-base-layers-and-languages">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/pl/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Otwórz menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Nawigacja główna">
+      <ul class="nav-list">
+        <li><a href="/pr/72/pl/about/">O projekcie</a></li>
+        <li><a href="/pr/72/pl/docs/" aria-current="page">Dokumentacja</a></li>
+        <li><a href="/pr/72/pl/sponsors/">Sponsorzy</a></li>
+        <li><a href="/pr/72/pl/news/">Aktualności</a></li>
+        <li><a href="/pr/72/pl/community/">Wspólnota</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Polish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Wybierz język</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl" checked><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Ścieżka nawigacji"><div class="container"><ol><li><a href="/pr/72/pl/">Strona główna</a></li><li><a href="/pr/72/pl/docs/">Dokumentacja</a></li><li aria-current="page">Warstwy i języki bazowe grup</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/group-base-layers-and-languages.md">Edycja</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="warstwy-i-języki-bazowe-grup"><span id="group-base-layers-and-languages"></span>Warstwy i języki bazowe grup</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="dodaj-niestandardowe-warstwy-bazowe"><a class="docs-heading-link" href="#dodaj-niestandardowe-warstwy-bazowe"><span id="add-custom-base-layers"></span>Dodaj niestandardowe warstwy bazowe</a></h2>
+<p>Dodawanie niestandardowych warstw bazowych i udostępnianie ich na potrzeby poszczególnych usług WebGIS.</p>
+<p><img src="/pr/72/img/manual-english-g3wadmin-django-administration.avif" alt="Zrzut ekranu: G3W-ADMIN Django Administration" loading="lazy"></p>
+<h3 id="tworzenie-nowych-warstw-bazowych-począwszy-od-usług-zewnętrznych"><a class="docs-heading-link" href="#tworzenie-nowych-warstw-bazowych-począwszy-od-usług-zewnętrznych"><span id="create-new-base-layers-starting-from-external-services"></span>Tworzenie nowych warstw bazowych, począwszy od usług zewnętrznych</a></h3>
+<p>W <strong>Django Administration</strong> sesja, dostęp do <strong>Warstwy bazowe</strong> sesja pod- i kliknij na <strong>Dodaj warstwę bazową</strong> Przycisk.</p>
+<p><img src="/pr/72/img/manual-english-django-base-layers.avif" alt="Zrzut ekranu: Django Base Layers" loading="lazy"></p>
+<p>Aby dodać następujące usługi płytek TMS <a href="http://qgstiles.webmapp.it/">http://qgstiles.webmapp.it</a>, wypełnić formularz w następujący sposób:</p>
+<ul>
+<li><strong>Nazwa:</strong> wewnętrzny identyfikator nowej warstwy bazowej; klient powiązany z G3W-ADMIN 3.11.4 (v4.1.5) wyświetla tę wartość na liście warstw bazowych</li>
+<li><strong>Tytuł:</strong> nazwa opisowa nowej warstwy bazowej; klienci z v4.1.6 wyświetlają tę wartość na liście warstwy bazowej</li>
+<li><strong>Ikona:</strong> opisowy, obiektywny widok z boku nowej warstwy bazowej</li>
+<li><strong>Opis:</strong> opis wewnętrzny nowej warstwy bazowej</li>
+<li><strong>Własność:</strong> specyfikacje nowej warstwy bazowej; na przykład w naszym przypadku:</li>
+</ul>
+<pre><code class="language-python">{
+ &quot;crs&quot;: {
+      &quot;epsg&quot;:3857,
+      &quot;proj4&quot;:&quot;+proj=merc +a=6378137 +b=6378137 +lat_ts=0.0 +lon_0=0.0 +x_0=0.0 +y_0=0 +k=1.0 +units=m +nadgrids=@null +wktext +no_defs&quot;,
+      &quot;geographic&quot;:False,
+      &quot;axisinverted&quot;:False
+   },
+ &quot;url&quot;: &quot;http://qgstiles.webmapp.it/tiles/{z}/{x}/{y}.png&quot;,
+ &quot;servertype&quot;: &quot;TMS&quot;
+}
+</code></pre>
+<p>Patrz <a href="/pr/72/pl/docs/g3w-suite-base-layers/">Konfiguracja warstwy bazowej</a> w przypadku pól KSR i innych przykładów.</p>
+<p><img src="/pr/72/img/manual-english-g3wadmin-django-administration-add.avif" alt="Zrzut ekranu: G3W-ADMIN Administracja Django Dodaj" loading="lazy"></p>
+<p>Nowa warstwa bazowa będzie dostępna i może być aktywowana na poziomie poszczególnych grup Cartographic.</p>
+<h3 id="tworzenie-nowych-warstw-bazowych-zaczynających-się-od-własnych-warstw"><a class="docs-heading-link" href="#tworzenie-nowych-warstw-bazowych-zaczynających-się-od-własnych-warstw"><span id="create-new-base-layers-starting-from-your-own-layers"></span>Tworzenie nowych warstw bazowych zaczynających się od własnych warstw</a></h3>
+<p>Po pierwsze, publikuje usługę WebGIS na podstawie QGIS projekt zawierający warstwę do przekształcenia w warstwę podstawową. Akcja bufora dotyczy tej warstwy, nawet jeśli projekt zawiera inne warstwy.</p>
+<p>Jako przykład, pamiętaj, że możesz opublikować zestaw ortofot jako pojedynczy plik VRT wyprodukowany w QGIS.</p>
+<p>Po opublikowaniu, trzeba będzie aktywować cache na tej konkretnej warstwie i aktywować <strong>Zapisz jako warstwa bazowa</strong> opcja w opcji formularza.</p>
+<p><img src="/pr/72/img/manual-english-g3wsuite-administration-base-layer-cache.avif" alt="Zrzut ekranu: G3W-SUITE Administracja Baza warstwa Cache" loading="lazy"></p>
+<p>Automatycznie nowy <strong>Warstwa podstawowa</strong> zostaną wprowadzone do tych obecnych w podsesji warstwy podstawowej <strong>Django Administration</strong> sesja i będzie dostępna i może być aktywowana na poziomie poszczególnych grup Cartographic.</p>
+<p>Pamiętaj, aby połączyć miniaturę z warstwą bazową, jak opisano w poprzednim akapicie, aby udostępnić ją na poziomie klienta mapy.</p>
+<h2 id="interfejs-wielojęzyczny"><a class="docs-heading-link" href="#interfejs-wielojęzyczny"><span id="multilingual-interface"></span>Interfejs wielojęzyczny</a></h2>
+<p>Apartament jest dostępny w następujących językach:</p>
+<ul>
+<li>Bułgarski</li>
+<li>Deutsch</li>
+<li>Angielski</li>
+<li>Hiszpański</li>
+<li>Finlandia</li>
+<li>Francuski</li>
+<li>Włoski</li>
+<li>Polski</li>
+<li>Portugalski</li>
+<li>Rumuński</li>
+<li>szwedzki</li>
+</ul>
+<p>Inne języki, w których można dodawać poprawki.</p>
+<h3 id="mapa-klienta"><a class="docs-heading-link" href="#mapa-klienta"><span id="map-client"></span>Mapa klienta</a></h3>
+<p>Na górnym pasku możesz wybrać, poprzez menu rozwijane, język całego interfejsu klienta.</p>
+<p><img src="/pr/72/img/manual-english-language-client.avif" alt="Zrzut ekranu: Klient języka" loading="lazy"></p>
+<h3 id="sposób-podania"><a class="docs-heading-link" href="#sposób-podania"><span id="administration"></span>Sposób podania</a></h3>
+<p>Użyj tego samego zrzutu, aby ustawić język panelu administracyjnego.</p>
+<p><img src="/pr/72/img/manual-english-language-admin.avif" alt="Zrzut ekranu: Admin Język" loading="lazy"></p>
+<h3 id="przednie-zakończenie"><a class="docs-heading-link" href="#przednie-zakończenie"><span id="front-end"></span>Przednie zakończenie</a></h3>
+<p>Stała zawartość frontu jest już dostępna w czterech językach podstawowych.</p>
+<p>Zamiast tego przetłumaczone są treści zmienne, tzn. zdefiniowane przez użytkownika:</p>
+<ul>
+<li><p>Sesje <strong><code>Home</code></strong>, <strong><code>About</code></strong>, <strong><code>Maps</code></strong> oraz <strong><code>Login</code></strong>: zawartość, która może być zdefiniowana i przetłumaczona w <a href="/pr/72/pl/docs/administration-panel/"><strong>Edytuj dane ogólne</strong></a> sesja administracji panelu sterowania</p>
+</li>
+<li><p>Sesje <strong><code>Cartographic MacroGroups</code></strong>, <strong><code>Cartographic Groups</code></strong> oraz <strong><code>WebGis Services</code></strong>: zawartość definiowalna i translatowalna w formie definiującej te elementy, ograniczona do pozycji:</p>
+<ul>
+<li><strong>Tytuł publiczny</strong></li>
+<li><strong>Opis</strong></li>
+</ul>
+</li>
+</ul>
+<p>Aby wykonać tłumaczenie tych treści, postępuj następująco:</p>
+<ul>
+<li>dostęp do formularza do tworzenia elementu (<strong>MacroGroup, Grupa lub Serwis WebGis</strong>)</li>
+<li>zdefiniować jeden z dostępnych języków z menu rozwijanego w prawym górnym rogu</li>
+<li>wypełnić formularz w wybranym języku</li>
+<li>Zapisywanie ustawień</li>
+</ul>
+<p><img src="/pr/72/img/manual-english-language-form.avif" alt="Zrzut ekranu: Formularz językowy" loading="lazy"></p>
+<p>Następnie:</p>
+<ul>
+<li>dostęp do formularza ponownie w modyfikacji</li>
+<li>zmienić język</li>
+<li>wypełnić translatowalną zawartość w nowym języku</li>
+<li>Zapisać nowe ustawienia</li>
+</ul>
+<p> <strong>Tytuły i Opisy różnych elementów w zdefiniowanych językach będą dostępne na froncie.</strong></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Nawigacja dokumentacji">
+      <form class="docs-search" role="search" data-index-url="/pr/72/pl/docs/search-index.json"
+        data-searching="Szukając..."
+        data-empty="Nie znaleziono żadnych wyników."
+        data-results="Wyniki wyszukiwania"
+        data-error="Szukaj jest niedostępny. Proszę spróbować ponownie.">
+        <label for="docs-search-input" class="sr-only">Dokumentacja wyszukiwania</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Dokumenty wyszukiwania" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/72/pl/news/v3.11/">Wersja 3.11</a><a href="/pr/72/pl/news/v3.10/">Wersja 3.10</a><a href="/pr/72/pl/news/v3.9/">Wersja 3.9</a><a href="/pr/72/pl/news/v3.8/">Wersja 3.8</a><a href="/pr/72/pl/news/v3.7/">Wersja 3.7</a><a href="/pr/72/pl/news/v3.6/">Wersja 3.6</a><a href="/pr/72/pl/news/v3.5/">Wersja 3.5</a><a href="/pr/72/pl/news/v3.4/">Wersja 3.4</a><a href="/pr/72/pl/news/v3.3/">Wersja 3.3</a><a href="/pr/72/pl/news/v3.2/">Wersja 3.2</a><a href="/pr/72/pl/news/v3.1/">Wersja 3.1</a><a href="/pr/72/pl/news/v3.0/">Wersja 3.0</a></details>
+      <section><details><summary><h2>Rozpoczynanie</h2></summary><a href="/pr/72/pl/docs/">G3W-SUITE 3.11 Podręcznik</a><a href="/pr/72/pl/docs/quick-start/">Szybki start</a><a href="/pr/72/pl/docs/demo/">Demo</a><a href="/pr/72/pl/docs/publish-a-webgis-service/">Publikuj serwis WebGIS</a><a href="/pr/72/pl/docs/try-layer-tools-in-the-demo/">Spróbuj narzędzi warstw w demo</a><a href="/pr/72/pl/docs/try-online-editing/">Spróbuj edycji online</a><a href="/pr/72/pl/docs/components-of-g3w-suite/">Składniki G3W-SUITE</a><a href="/pr/72/pl/docs/versions-and-compatibility/">Wersje i zgodność</a></details></section><section><details><summary><h2>Instaluj i utrzymaj</h2></summary><a href="/pr/72/pl/docs/docker-installation/">Instalacja dokująca</a><a href="/pr/72/pl/docs/manual-installation/">Instalacja ręczna</a><a href="/pr/72/pl/docs/docker-environment-variables/">Zmienne środowiska dokerów</a><a href="/pr/72/pl/docs/settings/">Ustawienia</a><a href="/pr/72/pl/docs/social-login/">Logowanie społeczne</a><a href="/pr/72/pl/docs/double-factor-authentication-2fa/">Podwójne uwierzytelnienie czynnika (2FA)</a></details></section><section><details open><summary><h2>Przygotowanie i opublikowanie WebGIS</h2></summary><a href="/pr/72/pl/docs/manage-qgis-data/">Zarządzanie QGIS dane</a><a href="/pr/72/pl/docs/qgis-project-settings/">QGIS: ustawienia projektu</a><a href="/pr/72/pl/docs/project-properties/">Właściwości projektu</a><a href="/pr/72/pl/docs/layer-properties/">Właściwości warstwy</a><a href="/pr/72/pl/docs/webgis-roles-and-organization/">Role i organizacja WebGIS</a><a href="/pr/72/pl/docs/access-policy-examples/">Przykłady polityki dostępu</a><a href="/pr/72/pl/docs/administration-panel/">Panel administracyjny</a><a href="/pr/72/pl/docs/users-and-macro-groups/">Użytkownicy i grupy makro-</a><a href="/pr/72/pl/docs/cartographic-groups/">Grupy Cartograficzne</a><a href="/pr/72/pl/docs/manage-cartographic-groups/">Zarządzanie grupami kartograficznymi</a><a href="/pr/72/pl/docs/publish-and-update-webgis-services/">Publikowanie i aktualizacja usług WebGIS</a><a href="/pr/72/pl/docs/g3w-suite-base-layers/">G3W-SUITE Warstwy podstawowe</a><a href="/pr/72/pl/docs/group-base-layers-and-languages/" aria-current="page">Warstwy i języki bazowe grup</a><a href="/pr/72/pl/docs/layer-tools/">Narzędzia warstwowe</a><a href="/pr/72/pl/docs/layer-visibility-and-constraints/">Widoczność warstwy i ograniczenia</a><a href="/pr/72/pl/docs/search-widgets/">Szukaj widżetów</a><a href="/pr/72/pl/docs/configure-charts/">Konfiguracja wykresów</a></details></section><section><details><summary><h2>Użyj i dostosuj WebGIS</h2></summary><a href="/pr/72/pl/docs/access-portal/">Portal dostępu</a><a href="/pr/72/pl/docs/map-client/">Mapa klienta</a><a href="/pr/72/pl/docs/map-navigation-and-queries/">Mapa nawigacja i zapytania</a><a href="/pr/72/pl/docs/map-queries-and-results/">Mapa zapytań i wyników</a><a href="/pr/72/pl/docs/layers-and-attribute-table/">Warstwy i tabela atrybutów</a><a href="/pr/72/pl/docs/map-tools/">Narzędzia do mapowania</a><a href="/pr/72/pl/docs/bottom-panel-and-time-series/">Panel dolny i szeregi czasowe</a><a href="/pr/72/pl/docs/online-editing/">Edycja online</a><a href="/pr/72/pl/docs/prepare-a-project-for-editing/">Przygotowanie projektu do edycji</a><a href="/pr/72/pl/docs/editing-permissions/">Edycja uprawnień</a><a href="/pr/72/pl/docs/editing-tools/">Narzędzia edycyjne</a><a href="/pr/72/pl/docs/editing-related-records/">Edycja powiązanych zapisów</a><a href="/pr/72/pl/docs/editing-constraints/">Ograniczenia w zakresie edycji</a><a href="/pr/72/pl/docs/geocoding/">Geokodowanie</a><a href="/pr/72/pl/docs/branding/">Znakowanie</a></details></section><section><details><summary><h2>Integracja i wkład</h2></summary><a href="/pr/72/pl/docs/editing-via-iframe/">Edycja za pośrednictwem IFRAME</a><a href="/pr/72/pl/docs/elasticsearch-integration/">Integracja Elasticsearch</a><a href="/pr/72/pl/docs/translate-g3w-suite/">Przetłumacz G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Pomóc ci?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forum Wspólnoty</h3>
+          <p>Zadawanie pytań, składanie raportów i łączenie się z innymi użytkownikami i deweloperami, jest bezpłatne.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Przejdź na forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Wsparcie zawodowe</h3>
+          <p>Instalacja, szkolenie i rozwój na zamówienie. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, główny sponsor projektu.</p>
+          <a href="mailto:info@gis3w.it?subject=Wsparcie G3W-SUITE" class="btn btn--outline btn--sm mt-2">Zapisz do info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projekt</h5>
+        <nav class="footer-links" aria-label="Powiązania projektów">
+          <a href="/pr/72/pl/about/#open-source-ecosystem">Cechy</a>
+          <a href="/pr/72/pl/about/#g3w-admin">Elementy</a>
+          <a href="/pr/72/pl/news/">Aktualności</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Wsparcie</h5>
+        <nav class="footer-links" aria-label="Linki wsparcia">
+          <a href="/pr/72/pl/docs/">Dokumentacja</a>
+          <a href="/pr/72/pl/docs/quick-start/">Szybki start</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Zgłaszanie problemu</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Powiązania wspólnotowe">
+          <a href="/pr/72/pl/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/pl/community/">Community</a>
+          <a href="/pr/72/pl/sponsors/">Sponsorzy</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosystem</h5>
+        <nav class="footer-links" aria-label="Powiązania ekosystemowe">
+          <a href="/pr/72/pl/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licencja MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/pl/" aria-label="G3W-SUITE dom">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS o otwartym kodzie źródłowym dla QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Powiązania społeczne">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Ogłoszenie o ochronie prywatności</h2>
+    <p>To jest zewnętrzna zawartość, którą hostowano na YouTube. Podczas odtwarzania może ona przechowywać pliki cookie i przetwarzać dane. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityka prywatności</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Warunki świadczenia usług</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akceptuj i graj</button>
+      <button type="button" data-youtube-consent="remember">Zaakceptuj i nie pytaj ponownie</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

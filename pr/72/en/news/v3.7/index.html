@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Changelog 3.7 - G3W-Suite</title>
+<meta name="description" content="Version 3.7 introduces a module for running QGIS ModelDesigner analyses on the web, alongside improvements to filtering, editing and map tools.">
+  <link rel="alternate" href="/pr/72/it/news/v3.7/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/news/v3.7/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/news/v3.7/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/news/v3.7/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/news/v3.7/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/news/v3.7/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/news/v3.7/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/news/v3.7/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/news/v3.7/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/news/v3.7/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/news/v3.7/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/news/v3.7/" hreflang="uk">
+</head>
+<body class="page-news-v3-7">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/en/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="/pr/72/en/about/">About</a></li>
+        <li><a href="/pr/72/en/docs/">Documentation</a></li>
+        <li><a href="/pr/72/en/sponsors/">Sponsors</a></li>
+        <li><a href="/pr/72/en/news/" aria-current="page">News</a></li>
+        <li><a href="/pr/72/en/community/">Community</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">English</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Choose a language</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en" checked><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main-content"><nav class="site-breadcrumb" aria-label="Breadcrumb"><div class="container"><ol><li><a href="/pr/72/en/">Home</a></li><li><a href="/pr/72/en/news/">News</a></li><li aria-current="page">Changelog G3W-Suite 3.7</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/news/2023-12-13-changelog-v3.7.md">Edit</a></div></nav><div class="page-header"><div class="container"><h1>Changelog G3W-Suite 3.7</h1>
+<p class="section-intro">Release date: <strong>13 December 2023</strong></p>
+</div></div><section class="section"><div class="container content-page"><div class="changelog"><p>By <a href="/pr/72/en/about/francesco-boccacci/">Francesco Boccacci</a> • <a href="/pr/72/en/about/leonardo-lami/">Leonardo Lami</a> • <a href="/pr/72/en/about/matteo-tosi/">Matteo Tosi</a> • <a href="/pr/72/en/about/walter-lorenzetti/">Walter Lorenzetti</a></p>
+<h2>Changelog for G3W-SUITE 3.7</h2>
+<h3>Version 3.7 of G3W-SUITE is characterized by the release of a module dedicated to the** integration of analysis models created on QGIS via ModelDesigner**.</h3>
+<h4>This function will allow you to activate analysis models on individual WebGis services and allow such analyzes to be carried out directly in the web environment.</h4>
+<h4>All thanks to the <strong>continuous integration of G3W-SUITE with the QGIS API</strong>.</h4>
+<p>Among the main innovations we also remember:</p>
+<ul>
+<li><strong>possibility for logged in users to create filters on layers and save them to retrieve them when necessary</strong></li>
+<li><strong>editing tables related via join</strong></li>
+<li><strong>management of the Relation reference widget linked to 1:N relations</strong></li>
+<li><strong>integration with the OSM and BING APIs for displaying results on the map and saving them on predefined layers</strong></li>
+<li><strong>user/pwd recovery system</strong></li>
+<li><strong>definition of multi-layer editing permissions</strong></li>
+<li><strong>PostGis ratser supported</strong></li>
+<li><strong>…and much more!</strong></li>
+</ul>
+<img src="/pr/72/img/site-g3wsuite-3-7.avif" alt="Screenshot: G3W-SUITE 3 7" loading="lazy">
+
+<h3><strong>We hope you enjoy this great work!</strong></h3>
+<h3><strong>Happy mapping!</strong></h3>
+<img src="/pr/72/img/site-qprocessing-logo.avif" alt="Logo: Qprocessing" loading="lazy">
+
+<h2>Sponsor and funder</h2>
+<p>G3W-SUITE is an <strong>open source project</strong> and if you are able to, consider supporting our work through donations or contributions to the code documentation, web site and so on.</p>
+<p>Among the <strong>main funder of this version</strong> we remember:</p>
+<div class="changelog-sponsors">
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-arpa-piemonte.avif" alt="Piemonte Regional Environmental Protection Agency" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.arpa.piemonte.it/" target="_blank" rel="noopener noreferrer">Piemonte Regional Environmental Protection Agency</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-qtibia-long.avif" alt="QTIBIA Engineering" loading="lazy">
+    <div class="sponsor-name"><a href="https://qtibia.ro/" target="_blank" rel="noopener noreferrer">QTIBIA Engineering</a></div>
+  </div>
+</div>
+
+<h2>Geographical analysis</h2>
+<h3>Feature: Integration of QGIS Processing API</h3>
+<h5><strong>Thanks to this new integration it is possible to import geographical analysis models created in QGIS via the Model Designer and make them available on your WebGis services!</strong></h5>
+<p><strong>Discover all the news about this feature on the <a href="/pr/72/en/news/model-builder-processing/">dedicated page</a>.</strong></p>
+<div class="video-wrap">
+    <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/9X4A11wqQdg" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Privacy notice</h2>
+    <p>This is external content hosted on YouTube. When you play it, it may store cookies and process your data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy policy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Terms of service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accept and play</button>
+      <button type="button" data-youtube-consent="remember">Accept and don&#39;t ask again</button>
+    </div>
+  </div>
+</div>
+  </div>
+
+<h2>Administration</h2>
+<h3>Feature: Password recovery system**  **</h3>
+<p>It is possible to activate the following functions at user log level:</p>
+<ul>
+<li><strong>user name recovery</strong></li>
+<li><strong>password recovery</strong></li>
+<li><strong>obligation to change password upon first login</strong></li>
+</ul>
+<p>Recovery is carried out via the email associated with the individual user</p>
+<img src="/pr/72/img/site-recovery-pwd.avif" alt="Screenshot: Recovery Pwd" loading="lazy">
+
+<h3>Feature: External user registration system**  **</h3>
+<p><strong>It is possible to activate a viewer-type external user registration system.</strong></p>
+<p>On the Administration side it will be possible to define which user groups to which new users will be automatically associated.</p>
+<p>Recovery is carried out via the email associated with the individual user</p>
+<img src="/pr/72/img/site-external-user.avif" alt="Screenshot: External User" loading="lazy">
+
+<h3>Feature: Creation of user groups****</h3>
+<p><strong>From this version it is possible to define the users belonging to a user group directly when creating the group</strong></p>
+<img src="/pr/72/img/site-users-group.avif" alt="Screenshot: Users Group" loading="lazy">
+
+<h3>Feature: Give permission to upload geo-data into FileManager section to Editor Level 1 users****</h3>
+<p>G3W-SUITE allows you to create cartographic containers of various levels and associate them, for content management, with administrators (Editor 1 and Editor2) of various levels.</p>
+<p>Until now, only the Admin user could upload and manage geographic data on a physical file in the FileManager session.</p>
+<p><strong>With this version, Editor1 will also be able to manage cartographic contents on FileManager in a folder dedicated to it, simplifying content management in situations where it is necessary to set up administrator users of different levels.</strong></p>
+<img src="/pr/72/img/site-webgis-mobile-editing-screen.avif" alt="Screenshot: Webgis Mobile Editing Screen" loading="lazy">
+
+<h3>Feature: Format of WMS GetMap response definition****</h3>
+<p><strong>In the publication form of the webgis service it is possible to define the image format of WMS <em>GetMap</em> request.</strong></p>
+<p>The value available will be the standard formats that QGIS server can manage.</p>
+<img src="/pr/72/img/site-wmsgetmap.avif" alt="Screenshot: Wmsgetmap" loading="lazy">
+
+<h3>Feature: Set geocoding provide for gecoding map control****</h3>
+<p><strong>In the publication form of the webgis service it is possible to define the geocoding endpoints if the project groups have the ‘geocoding’ mapcontrol (ex ‘nominatim’) active.</strong></p>
+<img src="/pr/72/img/site-webgis-group-switcher-screen.avif" alt="Screenshot: Webgis Group Switcher Screen" loading="lazy">
+
+<h2>Supported data types</h2>
+<h3>Feature: PostGis Raster supported****</h3>
+<p><strong>PostGis rasters join the other geographic formats supported by the suite.</strong></p>
+<img src="/pr/72/img/site-postgis-raster.avif" alt="Screenshot: PostGIS Raster" loading="lazy">
+
+<h2>General</h2>
+<h3>Feature: Management of the Relation reference widget (1:N relations)</h3>
+<p><strong>Inherited from QGIS project</strong></p>
+<p>The “Relation references” widget is now managed and inherited by the suite.</p>
+<p>It is therefore possible to define an expression to display in place of the foreign key on which the relationship is based.</p>
+<p>The expression will be displayed:</p>
+<ul>
+<li>in the editing phase of the related table</li>
+<li>in the values shown on searches based on that layer/field</li>
+</ul>
+<img src="/pr/72/img/site-relation-reference.avif" alt="Screenshot: Relation Reference" loading="lazy">
+
+<h3>Feature: 1:N relations based on multi fields</h3>
+<p><strong>Inherited from QGIS project</strong></p>
+<p><strong>From this version the suite also manages 1:N relations based on multiple key fields</strong></p>
+<img src="/pr/72/img/site-multi-fields-relation.avif" alt="Screenshot: Multi Fields Relation" loading="lazy">
+
+<h2>Editing on line</h2>
+<h3>Feature: Editing tables related via join</h3>
+<p><strong>Inherited from QGIS project</strong></p>
+<p><strong>It is now possible to edit tables related with 1:1 and N:1 joins starting from the parent layer.</strong></p>
+<p>The function allows you to:</p>
+<ul>
+<li><strong>modify records already present in the joined table and already related</strong></li>
+<li><strong>add new records in the joined table</strong></li>
+</ul>
+<div class="video-wrap">
+    <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/4edHwHzMvhc" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Privacy notice</h2>
+    <p>This is external content hosted on YouTube. When you play it, it may store cookies and process your data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy policy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Terms of service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accept and play</button>
+      <button type="button" data-youtube-consent="remember">Accept and don&#39;t ask again</button>
+    </div>
+  </div>
+</div>
+  </div>
+
+<h3>Feature: Activation/setting of editing on multiple layers at the same time</h3>
+<p>In case you need to activate online editing on many layers, you can now do it via a new function</p>
+<ul>
+<li><strong>the editing activation scale will be the same for all selected layers</strong></li>
+<li><strong>users and related editing powers will be defined, without differentiation, on all selected layers</strong></li>
+<li><strong>the fields to be used for feature insertion/modification logs can be defined manually</strong></li>
+<li><strong>log recording will only occur for those layers that have fields with that name.</strong></li>
+</ul>
+<div class="video-wrap">
+    <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/OW9Bl-s6DOg" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Privacy notice</h2>
+    <p>This is external content hosted on YouTube. When you play it, it may store cookies and process your data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy policy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Terms of service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accept and play</button>
+      <button type="button" data-youtube-consent="remember">Accept and don&#39;t ask again</button>
+    </div>
+  </div>
+</div>
+  </div>
+
+<h2>Searches</h2>
+<h3>Feature: Search values based on editing widgets</h3>
+<p><strong>Inherited from QGIS project</strong></p>
+<p>The preparation of a search based on a field of a layer on which one of these widgets is active, on the QGIS side, determines the display of the values defined in the widget also at the level of the values on which the searches are based:</p>
+<ul>
+<li><strong>Value relations</strong></li>
+<li><strong>Value map</strong></li>
+<li><strong>Relation reference</strong></li>
+</ul>
+<img src="/pr/72/img/site-search-widget-relation.avif" alt="Screenshot: Search Widget Relation" loading="lazy">
+
+<h2>Interaction with the map</h2>
+<h3>Feature: Filters on layers</h3>
+<p>The function allowing users to set up filters on layers has been enriched.</p>
+<p>All the filters created would propagate, with a view to consistency, on:</p>
+<ul>
+<li>features displayed on the map</li>
+<li>attribute table contents</li>
+<li>data underlying the charts</li>
+<li>editable geometries</li>
+</ul>
+<p>Furthermore, if the user is logged in, it will be possible to save the filters created and recover them in any other work session.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/MgDMKJ1Fp_s" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Privacy notice</h2>
+    <p>This is external content hosted on YouTube. When you play it, it may store cookies and process your data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy policy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Terms of service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accept and play</button>
+      <button type="button" data-youtube-consent="remember">Accept and don&#39;t ask again</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Feature: 1:N relations between geometric layers</h3>
+<p>In the case of a 1:N relation between layers, both geometric, it will be possible to zoom in on the individual child following their visualization starting from the parent</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/LWih5ICaNPo" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Privacy notice</h2>
+    <p>This is external content hosted on YouTube. When you play it, it may store cookies and process your data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy policy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Terms of service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accept and play</button>
+      <button type="button" data-youtube-consent="remember">Accept and don&#39;t ask again</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="cta-box">
+  <p>For complete details, see the <a href="https://g3w-suite.readthedocs.io" target="_blank" rel="noopener">official ReadTheDocs documentation</a>.</p>
+  <div class="btn-group">
+    <a class="btn btn--primary" href="/pr/72/en/docs/demo/#try-the-live-demo">Try the current demo</a>
+    <a class="btn btn--outline" href="/pr/72/en/docs/quick-start/">Quick Start</a>
+  </div>
+</div>
+</div></div></section></main>
+<footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Need help?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Community forum</h3>
+          <p>Ask questions, report issues and connect with other users and developers, it&#39;s free.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Go to the forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Professional support</h3>
+          <p>Installation, training and custom development. By <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, main sponsor of the project.</p>
+          <a href="mailto:info@gis3w.it?subject=Support G3W-SUITE" class="btn btn--outline btn--sm mt-2">Write to info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Project</h5>
+        <nav class="footer-links" aria-label="Project links">
+          <a href="/pr/72/en/about/#open-source-ecosystem">Features</a>
+          <a href="/pr/72/en/about/#g3w-admin">Components</a>
+          <a href="/pr/72/en/news/">News</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <nav class="footer-links" aria-label="Support links">
+          <a href="/pr/72/en/docs/">Documentation</a>
+          <a href="/pr/72/en/docs/quick-start/">Quick Start</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Report an issue</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Community links">
+          <a href="/pr/72/en/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/en/community/">Community</a>
+          <a href="/pr/72/en/sponsors/">Sponsors</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosystem</h5>
+        <nav class="footer-links" aria-label="Ecosystem links">
+          <a href="/pr/72/en/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 License</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/en/" aria-label="G3W-SUITE home">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open source WebGIS for QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Social links">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

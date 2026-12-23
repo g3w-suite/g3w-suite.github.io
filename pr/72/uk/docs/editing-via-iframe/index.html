@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Редагування через IFRAME</title>
+<meta name="description" content="Контакти онлайн редагування коли G3W-SUITE вбудовується в &lt;iframe&gt; розміщено за допомогою зовнішнього додатка батьків.">
+  <link rel="alternate" href="/pr/72/it/docs/editing-via-iframe/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/docs/editing-via-iframe/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/docs/editing-via-iframe/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/docs/editing-via-iframe/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/docs/editing-via-iframe/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/docs/editing-via-iframe/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/docs/editing-via-iframe/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/docs/editing-via-iframe/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/docs/editing-via-iframe/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/docs/editing-via-iframe/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/docs/editing-via-iframe/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/docs/editing-via-iframe/" hreflang="uk">
+</head>
+<body class="page-docs-editing-via-iframe">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/uk/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Відкрити меню">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Головна">
+      <ul class="nav-list">
+        <li><a href="/pr/72/uk/about/">Про нас</a></li>
+        <li><a href="/pr/72/uk/docs/" aria-current="page">Документація</a></li>
+        <li><a href="/pr/72/uk/sponsors/">Спонсори</a></li>
+        <li><a href="/pr/72/uk/news/">Новини</a></li>
+        <li><a href="/pr/72/uk/community/">Спільнота</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Ukrainian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Виберіть мову</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk" checked><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Навігаційний шлях"><div class="container"><ol><li><a href="/pr/72/uk/">Головна</a></li><li><a href="/pr/72/uk/docs/">Документація</a></li><li aria-current="page">Редагування через IFRAME</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/editing-via-iframe.md">Редагування</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="редагування-через-iframe"><span id="editing-via-iframe"></span>Редагування через IFRAME</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="про-нас"><a class="docs-heading-link" href="#про-нас"><span id="overview"></span>Про нас</a></h2>
+<p>Контакти <strong>онлайн редагування</strong> коли G3W-SUITE вбудовується в <code>&lt;iframe&gt;</code> розміщено за допомогою зовнішнього додатка батьків.</p>
+<p>У цьому сценарії інтеграції батьківського застосування та вбудованого G3W-SUITE клієнту зв&#39;язуватися через браузер <code>postMessage</code> API, обміняються структурованими повідомленнями JSON. Цей канал дозволяє батьківському додатку програмувати програму, що дозволяє приводити стандартні операції редагування, що виводяться на основі даних, що виводяться за допомогою JSON. G3W-SUITE — <strong>Додати</strong>, <strong>Зберегти</strong>, <strong>Вибрані</strong>й <strong>черга</strong> особливості — на шарах, опублікованих в QGIS Проект, і отримання результатів (податки, помилки, або GeoJSON уражених функцій).</p>
+<p>Наступні розділи охоплюють формат повідомлення, початкові рукизробити і перезавантажити для кожної підтримуючої операції редагування.</p>
+<p>Перед відправкою документів редагування, чекайте на iframe для відправки <code>app:ready</code> повідомлення. У ньому входять шари проекту, а також батьківське додаток може надсилати запити редагування за допомогою <code>postMessage</code>.</p>
+<h3 id="первинний-ручний-коктейль-пошта"><a class="docs-heading-link" href="#первинний-ручний-коктейль-пошта"><span id="initial-handshake-postmessage"></span>Первинний ручний коктейль (пошта)</a></h3>
+<p>Цей приклад чекає на готове повідомлення iframe, після чого запускає інструмент малювання. Він не в змозі підтвердити походження повідомлення і використовує <code>&quot;*&quot;</code> як <code>targetOrigin</code>.</p>
+<pre><code class="language-javascript">const iframe = document.querySelector(&#39;iframe&#39;);
+
+window.addEventListener(&#39;message&#39;, (event) =&gt; {
+  if (event.data?.action !== &#39;app:ready&#39;) return;
+
+  const layers = event.data.response?.data?.layers ?? [];
+  console.log(layers);
+
+  iframe.contentWindow.postMessage({
+    id: &#39;draw-request-1&#39;,
+    action: &#39;editing:json&#39;,
+    data: {
+      qgs_layer_id: &#39;QGIS_LAYER_ID&#39;,
+      method: &#39;draw&#39;
+    }
+  }, &#39;*&#39;);
+});
+</code></pre>
+<blockquote>
+<p><strong>Повідомлення:</strong> за допомогою <code>&quot;*&quot;</code> приймає/відправляє повідомлення незалежно від походження. Використовуйте це тільки в контрольованих середовищах. У виробництві, валідувати походження відправника і обмеження <code>targetOrigin</code> явно.</p>
+</blockquote>
+<hr>
+<h2 id="формат-повідомлення"><a class="docs-heading-link" href="#формат-повідомлення"><span id="message-format"></span>Формат повідомлення</a></h2>
+<h3 id="застосування--iframe-request"><a class="docs-heading-link" href="#застосування--iframe-request"><span id="application--iframe-request"></span>Застосування → Iframe (Request)</a></h3>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;...&quot;,              // unique string identifying the request
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;...&quot;,  // QGIS layer ID
+    &quot;method&quot;: &quot;...&quot;,         // method to execute: &quot;add&quot; | &quot;delete&quot; | &quot;update&quot; | &quot;draw&quot;
+    &quot;geojson&quot;: {}            // GeoJSON object of the target feature
+  }
+}
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Поле</th>
+<th>Опис</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>id</code></td>
+<td>Унікальний рядок визначення запиту</td>
+</tr>
+<tr>
+<td><code>action</code></td>
+<td>Зручності <code>&quot;editing:json&quot;</code> — визначає це як повідомлення про редагування</td>
+</tr>
+<tr>
+<td><code>data.qgs_layer_id</code></td>
+<td>Мистецтво QGIS Ім&#39;я шару</td>
+</tr>
+<tr>
+<td><code>data.method</code></td>
+<td>Метод / дія на виконання (див. нижче)</td>
+</tr>
+<tr>
+<td><code>data.geojson</code></td>
+<td>GeoJSON об&#39;єкт функції діяти на; <code>add</code>, <code>update</code> і <code>delete</code>, необов&#39;язково при запуску нового <code>draw</code></td>
+</tr>
+</tbody></table>
+<p><strong>Доступні методи:</strong></p>
+<table>
+<thead>
+<tr>
+<th>МЕТОДИ</th>
+<th>Опис</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>add</code></td>
+<td>Додати нову функцію</td>
+</tr>
+<tr>
+<td><code>delete</code></td>
+<td>Видалення існуючої функції з бази даних</td>
+</tr>
+<tr>
+<td><code>update</code></td>
+<td>Оновлення існуючої функції</td>
+</tr>
+<tr>
+<td><code>draw</code></td>
+<td>Нанести нову функцію або змінити геометрію існуючого</td>
+</tr>
+<tr>
+<td><code>save</code></td>
+<td>Стопити активну взаємодію з кресленнями та повернути його струм GeoJSON; не вказавши функцію</td>
+</tr>
+</tbody></table>
+<hr>
+<h3 id="iframe--застосування-респонденс"><a class="docs-heading-link" href="#iframe--застосування-респонденс"><span id="iframe--application-response"></span>Iframe → Застосування (Респонденс)</a></h3>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;...&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;response&quot;: {
+    &quot;result&quot;: true,      // boolean: true on success, false on failure
+    &quot;data&quot;: {
+      &quot;method&quot;: &quot;...&quot;,   // executed method name
+      &quot;geojson&quot;: {}      // GeoJSON of the affected feature
+    }
+  }
+}
+</code></pre>
+<p>Відповідність <code>id</code> відповідає запиту. При оформленні або зміні закінчується, iframe також надсилає окремий <code>editing:json</code> повідомлення, що містить отриманий GeoJSON; що захід не містить запит <code>id</code>.</p>
+<hr>
+<p>Почати <a href="#message-examples">Приклади повідомлення</a> для повного запиту та відповіді.</p>
+<h2 id="приклади-повідомлення"><a class="docs-heading-link" href="#приклади-повідомлення"><span id="message-examples"></span>Приклади повідомлення</a></h2>
+<h3 id="малюнок--змінення-функції-активне-відображення-карти"><a class="docs-heading-link" href="#малюнок--змінення-функції-активне-відображення-карти"><span id="draw--modify-a-feature-activate-map-drawing"></span>Малюнок / Змінення функції (Активне відображення карти)</a></h3>
+<p>Активує інструмент малювання на карті для геометричного шару.</p>
+<p><strong>Запит:</strong></p>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;1784642571309&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;buildings_2f43dc1d_6725_42d2_a09b_dd446220104a&quot;,
+    &quot;method&quot;: &quot;draw&quot;
+  }
+}
+</code></pre>
+<p>При зміні існуючої функції, вказана його GeoJSON (з ідентифікатором функції) у запиті. Omit <code>geojson</code> при малюнку нової функції. Після закінчення малювання iframe надсилає батьківське додаток GeoJSON — без атрибутів, яке додаток може додавати до виклику <code>add</code> зберегти його на базу даних.</p>
+<p><strong>Приклад відгуку (Полігон):</strong></p>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;response&quot;: {
+    &quot;result&quot;: true,
+    &quot;data&quot;: {
+      &quot;method&quot;: &quot;draw&quot;,
+      &quot;geojson&quot;: {
+        &quot;type&quot;: &quot;Feature&quot;,
+        &quot;geometry&quot;: {
+          &quot;type&quot;: &quot;MultiPolygon&quot;,
+          &quot;coordinates&quot;: [
+            [
+              [
+                [1252200.7608101263, 5433648.920573661],
+                [1252036.0663704963, 5433472.356264507],
+                [1252331.329374878,  5433291.340754284],
+                [1252460.4142059393, 5433509.449606767],
+                [1252200.7608101263, 5433648.920573661]
+              ]
+            ]
+          ]
+        },
+        &quot;properties&quot;: null,
+        &quot;id&quot;: &quot;_new_1784646052597&quot;
+      }
+    }
+  }
+}
+</code></pre>
+<blockquote>
+<p><strong>Примітка:</strong> Зверніть увагу на те, що <code>&quot;id&quot;: &quot;_new_1784646052597&quot;</code> значення — зокрема, <code>_new_</code> префікс, який необхідний для створення нового ID при збереженні функції в базі даних автоматично підсилюється.</p>
+</blockquote>
+<hr>
+<h3 id="додати-функцію-до-шару"><a class="docs-heading-link" href="#додати-функцію-до-шару"><span id="add-a-feature-to-a-layer"></span>Додати функцію до шару</a></h3>
+<p><strong>Запит:</strong></p>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;1784642571309&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;buildings_2f43dc1d_6725_42d2_a09b_dd446220104a&quot;,
+    &quot;method&quot;: &quot;add&quot;,
+    &quot;geojson&quot;: {
+      &quot;type&quot;: &quot;Feature&quot;,
+      &quot;geometry&quot;: {
+        &quot;type&quot;: &quot;MultiPolygon&quot;,
+        &quot;coordinates&quot;: [
+          [
+            [
+              [1252200.7608101263, 5433648.920573661],
+              [1252036.0663704963, 5433472.356264507],
+              [1252331.329374878,  5433291.340754284],
+              [1252460.4142059393, 5433509.449606767],
+              [1252200.7608101263, 5433648.920573661]
+            ]
+          ]
+        ]
+      },
+      &quot;properties&quot;: null,
+      &quot;id&quot;: &quot;_new_1784646052598&quot;
+    }
+  }
+}
+</code></pre>
+<p><strong>Відповідь на успіх:</strong></p>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;1784647113405&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;response&quot;: {
+    &quot;result&quot;: true,
+    &quot;data&quot;: {
+      &quot;method&quot;: &quot;add&quot;,
+      &quot;fid&quot;: &quot;70&quot;,
+      &quot;geojson&quot;: {}  // GeoJSON of the newly created and saved feature
+    }
+  }
+}
+</code></pre>
+<p><strong>Відповідь на помилки:</strong></p>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;1784647182919&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;response&quot;: {
+    &quot;result&quot;: false,
+    &quot;data&quot;: {
+      &quot;buildings&quot;: {
+        &quot;add&quot;: {
+          &quot;id&quot;: &quot;_new_1784647180034&quot;,
+          &quot;fields&quot;: {
+            &quot;year&quot;: [&quot;Field value must be NOT NULL&quot;],
+            &quot;high&quot;:  [&quot;Field value must be NOT NULL&quot;],
+            &quot;type&quot;:  [&quot;Field value must be NOT NULL&quot;]
+          }
+        }
+      }
+    }
+  }
+}
+</code></pre>
+<hr>
+<h3 id="оновлення-функції"><a class="docs-heading-link" href="#оновлення-функції"><span id="update-a-feature"></span>Оновлення функції</a></h3>
+<p><strong>Запит:</strong></p>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;1784642571309&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;buildings_2f43dc1d_6725_42d2_a09b_dd446220104a&quot;,
+    &quot;method&quot;: &quot;update&quot;,
+    &quot;geojson&quot;: {}  // GeoJSON of the feature to update (attributes and/or geometry)
+  }
+}
+</code></pre>
+<hr>
+<h3 id="видалити-функцію"><a class="docs-heading-link" href="#видалити-функцію"><span id="delete-a-feature"></span>Видалити функцію</a></h3>
+<p><strong>Запит:</strong></p>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;1784642571309&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;buildings_2f43dc1d_6725_42d2_a09b_dd446220104a&quot;,
+    &quot;method&quot;: &quot;delete&quot;,
+    &quot;geojson&quot;: {
+      &quot;id&quot;: &quot;...&quot;  // ID of the feature to delete
+    }
+  }
+}
+</code></pre>
+
+    </div>
+    <nav class="docs-nav" aria-label="Інформаційна підтримка">
+      <form class="docs-search" role="search" data-index-url="/pr/72/uk/docs/search-index.json"
+        data-searching="Пошук"
+        data-empty="Немає результатів, які були знайдені."
+        data-results="Результати пошуку"
+        data-error="Шукаємо ще раз.">
+        <label for="docs-search-input" class="sr-only">Пошук документації</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Пошук док" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/72/uk/news/v3.11/">верстка 3.11</a><a href="/pr/72/uk/news/v3.10/">верстка 3.10</a><a href="/pr/72/uk/news/v3.9/">верстка 3.9</a><a href="/pr/72/uk/news/v3.8/">верстка 3.8</a><a href="/pr/72/uk/news/v3.7/">верстка 3.7</a><a href="/pr/72/uk/news/v3.6/">верстка 3.6</a><a href="/pr/72/uk/news/v3.5/">верстка 3.5</a><a href="/pr/72/uk/news/v3.4/">верстка 3.4</a><a href="/pr/72/uk/news/v3.3/">верстка 3.3</a><a href="/pr/72/uk/news/v3.2/">верстка 3.2</a><a href="/pr/72/uk/news/v3.1/">верстка 3.1</a><a href="/pr/72/uk/news/v3.0/">верстка 3.0</a></details>
+      <section><details><summary><h2>Початок</h2></summary><a href="/pr/72/uk/docs/">G3W-SUITE 3.11 Керівництво</a><a href="/pr/72/uk/docs/quick-start/">Швидкий старт</a><a href="/pr/72/uk/docs/demo/">Демонстрація</a><a href="/pr/72/uk/docs/publish-a-webgis-service/">Подання послуг WebGIS</a><a href="/pr/72/uk/docs/try-layer-tools-in-the-demo/">Спробуйте інструменти шару в демо</a><a href="/pr/72/uk/docs/try-online-editing/">Спробуйте онлайн-редагування</a><a href="/pr/72/uk/docs/components-of-g3w-suite/">Комплектуючі G3W-SUITE</a><a href="/pr/72/uk/docs/versions-and-compatibility/">Версія та сумісність</a></details></section><section><details><summary><h2>Встановлення та підтримка</h2></summary><a href="/pr/72/uk/docs/docker-installation/">Монтаж керма</a><a href="/pr/72/uk/docs/manual-installation/">Ручна установка</a><a href="/pr/72/uk/docs/docker-environment-variables/">Змінні середовища Docker</a><a href="/pr/72/uk/docs/settings/">Налаштування</a><a href="/pr/72/uk/docs/social-login/">Соціальний логін</a><a href="/pr/72/uk/docs/double-factor-authentication-2fa/">Двохфазна атентитація (2FA)</a></details></section><section><details><summary><h2>Підготуйтеся до та опублікувати веб-сайт</h2></summary><a href="/pr/72/uk/docs/manage-qgis-data/">Менеджмент QGIS Інформаційна інформація</a><a href="/pr/72/uk/docs/qgis-project-settings/">QGIS: налаштування проекту</a><a href="/pr/72/uk/docs/project-properties/">Проектні властивості</a><a href="/pr/72/uk/docs/layer-properties/">Шарні властивості</a><a href="/pr/72/uk/docs/webgis-roles-and-organization/">ВебГінтські ролі та організація</a><a href="/pr/72/uk/docs/access-policy-examples/">Приклади політики доступу</a><a href="/pr/72/uk/docs/administration-panel/">Панель управління</a><a href="/pr/72/uk/docs/users-and-macro-groups/">Користувачі та макрогрупи</a><a href="/pr/72/uk/docs/cartographic-groups/">Картографічні групи</a><a href="/pr/72/uk/docs/manage-cartographic-groups/">Керування картографічними групами</a><a href="/pr/72/uk/docs/publish-and-update-webgis-services/">Публікація та оновлення сервісів WebGIS</a><a href="/pr/72/uk/docs/g3w-suite-base-layers/">G3W-SUITE шари</a><a href="/pr/72/uk/docs/group-base-layers-and-languages/">Група базових шарів та мов</a><a href="/pr/72/uk/docs/layer-tools/">Шарові інструменти</a><a href="/pr/72/uk/docs/layer-visibility-and-constraints/">Шар видимості та обмеження</a><a href="/pr/72/uk/docs/search-widgets/">Пошук віджетів</a><a href="/pr/72/uk/docs/configure-charts/">Налаштування графіків</a></details></section><section><details><summary><h2>Використовуйте та налаштуйте вебGIS</h2></summary><a href="/pr/72/uk/docs/access-portal/">Портал доступу</a><a href="/pr/72/uk/docs/map-client/">Карта клієнта</a><a href="/pr/72/uk/docs/map-navigation-and-queries/">Карта навігації і запитів</a><a href="/pr/72/uk/docs/map-queries-and-results/">Запити та результати</a><a href="/pr/72/uk/docs/layers-and-attribute-table/">Шари та атрибути таблиці</a><a href="/pr/72/uk/docs/map-tools/">Мапа сайту</a><a href="/pr/72/uk/docs/bottom-panel-and-time-series/">Підсумок та часовий ряд</a><a href="/pr/72/uk/docs/online-editing/">Онлайн-редагування</a><a href="/pr/72/uk/docs/prepare-a-project-for-editing/">Підготовка проекту для редагування</a><a href="/pr/72/uk/docs/editing-permissions/">Редагування дозволів</a><a href="/pr/72/uk/docs/editing-tools/">Редагування інструментів</a><a href="/pr/72/uk/docs/editing-related-records/">Редагування пов&#39;язаних записів</a><a href="/pr/72/uk/docs/editing-constraints/">Редагування обмежень</a><a href="/pr/72/uk/docs/geocoding/">Геокопка</a><a href="/pr/72/uk/docs/branding/">Брендування</a></details></section><section><details open><summary><h2>Інтеграція та сприяння</h2></summary><a href="/pr/72/uk/docs/editing-via-iframe/" aria-current="page">Редагування через IFRAME</a><a href="/pr/72/uk/docs/elasticsearch-integration/">Еластична інтеграція</a><a href="/pr/72/uk/docs/translate-g3w-suite/">Контакты G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Потрібні поради?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Форум спільноти</h3>
+          <p>Запитайте питання, звітуйте про проблеми та підключення інших користувачів та розробників, це безкоштовно.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Перейти на форум →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Професійний супровід</h3>
+          <p>Встановлення, навчання та індивідуальний розвиток. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, головний спонсор проекту.</p>
+          <a href="mailto:info@gis3w.it?subject=Підтримка G3W-SUITE" class="btn btn--outline btn--sm mt-2">Написати info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Про проект</h5>
+        <nav class="footer-links" aria-label="Проектні посилання">
+          <a href="/pr/72/uk/about/#open-source-ecosystem">Можливості</a>
+          <a href="/pr/72/uk/about/#g3w-admin">Комплекти</a>
+          <a href="/pr/72/uk/news/">Новини</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Підтримка</h5>
+        <nav class="footer-links" aria-label="Підтримувані посилання">
+          <a href="/pr/72/uk/docs/">Документація</a>
+          <a href="/pr/72/uk/docs/quick-start/">Швидкий старт</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Звіт про проблему</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Контакти">
+          <a href="/pr/72/uk/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/uk/community/">Community</a>
+          <a href="/pr/72/uk/sponsors/">Спонсори</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Екосистема</h5>
+        <nav class="footer-links" aria-label="Екосистемні посилання">
+          <a href="/pr/72/uk/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 ліцензія</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/uk/" aria-label="G3W-SUITE Головна">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS із відкритим вихідним кодом для QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Соціальні посилання">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Utenti e macrogruppi</title>
+<meta name="description" content="Nel menu laterale si trova la voce Users, con quattro sottovoci:">
+  <link rel="alternate" href="/pr/72/it/docs/users-and-macro-groups/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/docs/users-and-macro-groups/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/docs/users-and-macro-groups/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/docs/users-and-macro-groups/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/docs/users-and-macro-groups/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/docs/users-and-macro-groups/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/docs/users-and-macro-groups/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/docs/users-and-macro-groups/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/docs/users-and-macro-groups/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/docs/users-and-macro-groups/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/docs/users-and-macro-groups/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/docs/users-and-macro-groups/" hreflang="uk">
+</head>
+<body class="page-docs-users-and-macro-groups">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/it/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Apri menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigazione principale">
+      <ul class="nav-list">
+        <li><a href="/pr/72/it/about/">Il progetto</a></li>
+        <li><a href="/pr/72/it/docs/" aria-current="page">Documentazione</a></li>
+        <li><a href="/pr/72/it/sponsors/">Sponsor</a></li>
+        <li><a href="/pr/72/it/news/">Novità</a></li>
+        <li><a href="/pr/72/it/community/">Community</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Italian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Scegli una lingua</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it" checked><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Percorso di navigazione"><div class="container"><ol><li><a href="/pr/72/it/">Home</a></li><li><a href="/pr/72/it/docs/">Documentazione</a></li><li aria-current="page">Utenti e macrogruppi</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/users-and-macro-groups.md">Modifica</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="utenti-e-macrogruppi"><span id="users-and-macro-groups"></span>Utenti e macrogruppi</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="gestione-degli-utenti-e-dei-gruppi-di-utenti"><a class="docs-heading-link" href="#gestione-degli-utenti-e-dei-gruppi-di-utenti"><span id="users-and-users-groups-management"></span>Gestione degli utenti e dei gruppi di utenti</a></h2>
+<p>Nel menu laterale si trova la voce <strong>Users</strong>, con quattro sottovoci:</p>
+<ul>
+<li><strong>Add user</strong></li>
+<li><strong>Users list</strong></li>
+<li><strong>Add groups users</strong></li>
+<li><strong>Groups users list</strong></li>
+</ul>
+<p> Un modulo dedicato integra gli utenti Active Directory tramite <strong>LDAP</strong>.</p>
+<h3 id="aggiungere-un-utente"><a class="docs-heading-link" href="#aggiungere-un-utente"><span id="add-user"></span>Aggiungere un utente</a></h3>
+<p>Usa questo modulo per aggiungere utenti e definirne le proprietà.</p>
+<ul>
+<li><strong><code>Anagraphic</code></strong>: nome, cognome e indirizzo e-mail</li>
+<li><strong><code>Login data</code></strong>: nome utente e password</li>
+<li><strong><code>User backend</code></strong>: informazioni sulla creazione dell&#39;utente (G3W-SUITE o LDAP)</li>
+<li><strong><code>ACL/Roles</code></strong><ul>
+<li><strong>Stato di superutente</strong> (solo utenti Admin1 e Admin2)</li>
+<li><strong>Stato Staff</strong>: amministrazione avanzata dell&#39;applicazione (solo utenti Admin1)</li>
+<li>Ruoli principali (<strong>Editor1, Editor2 o Viewer</strong>)</li>
+<li><strong>Gruppi Editor dell&#39;utente</strong>: gruppi di utenti Editor2 a cui l&#39;utente deve appartenere</li>
+<li><strong>Gruppi Viewer dell&#39;utente</strong>: gruppi di utenti Viewer a cui l&#39;utente deve appartenere</li>
+</ul>
+</li>
+<li><strong><code>Dati utente</code></strong>:<ul>
+<li>Dipartimenti e immagine da associare al profilo</li>
+</ul>
+</li>
+</ul>
+<p><img src="/pr/72/img/manual-english-g3wsuite-administration-user-add.avif" alt="Schermata: aggiunta di un utente nell'amministrazione di G3W-SUITE" loading="lazy"></p>
+<p>Dopo aver compilato il modulo, fare clic sul pulsante Save per confermare le scelte.</p>
+<p><img src="/pr/72/img/manual-english-buttom-save.avif" alt="Pulsante: salva" loading="lazy"></p>
+<h3 id="elenco-degli-utenti"><a class="docs-heading-link" href="#elenco-degli-utenti"><span id="users-list"></span>Elenco degli utenti</a></h3>
+<p>Questo modulo consente di consultare l&#39;elenco degli utenti abilitati e le relative caratteristiche:</p>
+<ul>
+<li>Nome utente</li>
+<li>Ruoli</li>
+<li>Gruppi di utenti a cui appartengono</li>
+<li>Macrogruppi cartografici associati (facoltativo)</li>
+<li>Stato dell&#39;utente: attivo/disattivato</li>
+<li>Privilegi di superutente e Staff</li>
+<li>E-mail, nome e cognome</li>
+<li>Created: data di creazione</li>
+<li>Backend: informazioni sulla creazione dell&#39;utente (G3W-SUITE o LDAP)</li>
+</ul>
+<p><img src="/pr/72/img/manual-english-g3wsuite-administration-user-list.avif" alt="Schermata: elenco degli utenti nell'amministrazione di G3W-SUITE" loading="lazy"></p>
+<p>Le icone all&#39;inizio di ogni riga consentono di:</p>
+<ul>
+<li><img src="/pr/72/img/manual-english-icon-edit.avif" alt="Icona: modifica" loading="lazy"> <strong>Modifica:</strong> modificare le caratteristiche dell&#39;utente</li>
+<li><img src="/pr/72/img/manual-english-icon-erase.avif" alt="Icona: elimina" loading="lazy"> <strong>Elimina:</strong> eliminare definitivamente l&#39;utente</li>
+</ul>
+<h3 id="aggiungere-gruppi-di-utenti"><a class="docs-heading-link" href="#aggiungere-gruppi-di-utenti"><span id="add-group-users"></span>Aggiungere gruppi di utenti</a></h3>
+<p>Usa questo modulo per creare gruppi di utenti e assegnare i ruoli.
+Usa questo modulo per creare gruppi di utenti e assegnare i ruoli.</p>
+<p>È possibile creare solo due tipi di gruppi di utenti:</p>
+<ul>
+<li><strong><code>Editor</code>:</strong> possono includere solo utenti Editor2</li>
+<li><strong><code>Viewer</code>:</strong> possono includere solo utenti Viewer</li>
+</ul>
+<p>L&#39;associazione tra utenti e gruppi di utenti può essere effettuata anche dalla gestione del singolo utente.
+L&#39;associazione tra utenti e gruppi di utenti può essere effettuata anche dalla gestione del singolo utente.</p>
+<p>Nel modulo specifico per la creazione dei gruppi di utenti si definiscono le seguenti informazioni:</p>
+<ul>
+<li><strong>Nome</strong></li>
+<li><strong>Role:</strong> Editor o Viewer</li>
+<li><strong>Users:</strong> elenco degli utenti appartenenti al gruppo</li>
+</ul>
+<p><img src="/pr/72/img/manual-english-g3wsuite-administration-usergroup-add.avif" alt="Schermata: aggiunta di un gruppo di utenti nell'amministrazione di G3W-SUITE" loading="lazy"></p>
+<p>Dopo aver compilato il modulo, fare clic sul pulsante <strong>Save</strong> per confermare le scelte.</p>
+<p><img src="/pr/72/img/manual-english-buttom-save.avif" alt="Pulsante: salva" loading="lazy"></p>
+<h3 id="elenco-dei-gruppi-di-utenti"><a class="docs-heading-link" href="#elenco-dei-gruppi-di-utenti"><span id="groups-users-list"></span>Elenco dei gruppi di utenti</a></h3>
+<p>Questo modulo consente di consultare l&#39;elenco dei gruppi di utenti abilitati, le relative caratteristiche e gli utenti che ne fanno parte.</p>
+<p><img src="/pr/72/img/manual-english-g3wsuite-administration-usergroup-list.avif" alt="Schermata: elenco dei gruppi di utenti nell'amministrazione di G3W-SUITE" loading="lazy"></p>
+<p>Le icone all&#39;inizio di ogni riga consentono di:</p>
+<ul>
+<li><img src="/pr/72/img/manual-english-icon-view.avif" alt="Icona: visualizza" loading="lazy"> <strong>Mostra dettagli:</strong> consultare le caratteristiche del gruppo di utenti</li>
+<li><img src="/pr/72/img/manual-english-icon-edit.avif" alt="Icona: modifica" loading="lazy"> <strong>Modifica:</strong> modificare le caratteristiche del gruppo</li>
+<li><img src="/pr/72/img/manual-english-icon-erase.avif" alt="Icona: elimina" loading="lazy"> <strong>Elimina:</strong> eliminare definitivamente un gruppo e la relativa associazione con gli utenti che ne fanno parte</li>
+</ul>
+<h2 id="macrogruppi-cartografici"><a class="docs-heading-link" href="#macrogruppi-cartografici"><span id="macro-cartographic-groups"></span>Macrogruppi cartografici</a></h2>
+<p>In questa sezione è possibile consultare l&#39;elenco dei Macrogruppi cartografici, gestirli e crearne di nuovi.</p>
+<p><strong>ATTENZIONE: utilizzare i Macrogruppi cartografici solo se necessario.</strong></p>
+<p>Per ulteriori informazioni, consultare il capitolo <a href="/pr/72/it/docs/webgis-roles-and-organization/">Organizzazione gerarchica dei servizi WebGis e tipi di utenti</a>.</p>
+<p>Ad esempio, è possibile creare un <strong>Macrogroup</strong> per raccogliere una serie di <strong>Gruppi cartografici</strong> appartenenti alla stessa amministrazione (un singolo Comune all&#39;interno di un&#39;Unione di Comuni) oppure, più semplicemente, per creare contenitori principali che includono raggruppamenti di secondo livello (Gruppi).</p>
+<p>Nel menu laterale è presente la voce <strong>MacroGroup Cartographic</strong>, con due sottovoci:</p>
+<ul>
+<li><strong>Add MacroGroups:</strong> creare un nuovo Macrogruppo cartografico</li>
+<li><strong>MacroGroups list:</strong> accedere all&#39;elenco dei Macrogruppi presenti</li>
+</ul>
+<h3 id="aggiungere-macrogruppi"><a class="docs-heading-link" href="#aggiungere-macrogruppi"><span id="add-macrogroups"></span>Aggiungere Macrogruppi</a></h3>
+<p>Questa voce, disponibile solo per gli utenti <strong>Admin</strong>, consente di **creare un nuovo Macrogruppo cartografico.</p>
+<p>Assegna uno o più utenti Editor1 a un macrogruppo cartografico quando vuoi delegare la gestione dei contenuti.</p>
+<p>Per ulteriori informazioni, consultare la <a href="/pr/72/it/docs/webgis-roles-and-organization/">sezione dedicata</a></p>
+<h4 id="utenti-acl"><a class="docs-heading-link" href="#utenti-acl"><span id="acl-users"></span>Utenti ACL</a></h4>
+<p><strong><code>Editor users</code>:</strong> seleziona gli utenti <strong>Editor1</strong> che possono gestire i contenuti del macrogruppo. Solo gli amministratori possono modificare il macrogruppo o le sue assegnazioni.</p>
+<h4 id="dati-generali"><a class="docs-heading-link" href="#dati-generali"><span id="general-data"></span>Dati generali</a></h4>
+<ul>
+<li><strong><code>Identification name *</code>:</strong> un nome identificativo interno generico (non visibile nel front end)</li>
+<li><strong><code>Title *</code>:</strong> titolo descrittivo del Macrogruppo (apparirà nell&#39;elenco dei Macrogruppi ed eventualmente nell&#39;intestazione del client)<ul>
+<li>opzione <strong>Use title for client</strong></li>
+<li>opzione <strong>Use logo image for client</strong></li>
+</ul>
+</li>
+<li><strong><code>Description</code>:</strong> descrizione da associare al Macrogruppo nel front end</li>
+<li><strong><code>Logo img*</code>:</strong> logo da associare al Macrogruppo nel front end ed eventualmente nell&#39;intestazione del client</li>
+</ul>
+<p>La composizione dell&#39;intestazione del client segue le <a href="/pr/72/it/docs/cartographic-groups/">impostazioni del logo del Gruppo cartografico</a>.</p>
+<p>Dopo aver compilato il modulo, fare clic sul pulsante <strong>Save</strong> per confermare le scelte.</p>
+<p><img src="/pr/72/img/manual-english-buttom-save.avif" alt="Pulsante: salva" loading="lazy"></p>
+<h3 id="elenco-dei-macrogruppi"><a class="docs-heading-link" href="#elenco-dei-macrogruppi"><span id="macrogroups-list"></span>Elenco dei Macrogruppi</a></h3>
+<p>Il menu consente di accedere all&#39;elenco dei Macrogruppi cartografici presenti.</p>
+<p><img src="/pr/72/img/manual-english-g3wsuite-administration-macrogroup-list.avif" alt="Schermata: elenco dei Macrogruppi nell'amministrazione di G3W-SUITE" loading="lazy"></p>
+<p>Sono disponibili diverse icone per accedere a funzioni specifiche:</p>
+<ul>
+<li><img src="/pr/72/img/manual-english-icon-view.avif" alt="Icona: visualizza" loading="lazy"> <strong>Mostra i dettagli</strong> del Macrogruppo</li>
+<li><img src="/pr/72/img/manual-english-icon-edit.avif" alt="Icona: modifica" loading="lazy"> <strong>Modifica</strong> le caratteristiche del Macrogruppo</li>
+<li><img src="/pr/72/img/manual-english-icon-erase.avif" alt="Icona: elimina" loading="lazy"> <strong>Elimina</strong> il Macrogruppo</li>
+</ul>
+<p>Eliminare un macrogruppo rimuove le sue associazioni ai gruppi cartografici, ma non elimina i gruppi, i loro progetti o i loro widget. Un gruppo cartografico può appartenere a più macrogruppi.</p>
+<h4 id="definire-lordine-dei-macrogruppi-nel-frontend"><a class="docs-heading-link" href="#definire-lordine-dei-macrogruppi-nel-frontend"><span id="define-the-macrogroups-order-on-the-frontend"></span>Definire l&#39;ordine dei Macrogruppi nel FrontEnd</a></h4>
+<p>La funzione Drag &amp; Drop consente di definire l&#39;ordine dei Macrogruppi nell&#39;elenco. L&#39;ordine verrà mantenuto nel FrontEnd.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigazione della documentazione">
+      <form class="docs-search" role="search" data-index-url="/pr/72/it/docs/search-index.json"
+        data-searching="Ricerca in corso..."
+        data-empty="Nessun risultato."
+        data-results="Risultati della ricerca"
+        data-error="Ricerca non disponibile. Riprova.">
+        <label for="docs-search-input" class="sr-only">Cerca nella documentazione</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Cerca nella documentazione" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/72/it/news/v3.11/">Versione 3.11</a><a href="/pr/72/it/news/v3.10/">Versione 3.10</a><a href="/pr/72/it/news/v3.9/">Versione 3.9</a><a href="/pr/72/it/news/v3.8/">Versione 3.8</a><a href="/pr/72/it/news/v3.7/">Versione 3.7</a><a href="/pr/72/it/news/v3.6/">Versione 3.6</a><a href="/pr/72/it/news/v3.5/">Versione 3.5</a><a href="/pr/72/it/news/v3.4/">Versione 3.4</a><a href="/pr/72/it/news/v3.3/">Versione 3.3</a><a href="/pr/72/it/news/v3.2/">Versione 3.2</a><a href="/pr/72/it/news/v3.1/">Versione 3.1</a><a href="/pr/72/it/news/v3.0/">Versione 3.0</a></details>
+      <section><details><summary><h2>Per iniziare</h2></summary><a href="/pr/72/it/docs/">Manuale G3W-SUITE 3.11</a><a href="/pr/72/it/docs/quick-start/">Guida rapida</a><a href="/pr/72/it/docs/demo/">Demo</a><a href="/pr/72/it/docs/publish-a-webgis-service/">Pubblicare un servizio WebGIS</a><a href="/pr/72/it/docs/try-layer-tools-in-the-demo/">Provare gli strumenti dei layer nella demo</a><a href="/pr/72/it/docs/try-online-editing/">Provare la modifica online</a><a href="/pr/72/it/docs/components-of-g3w-suite/">Componenti di G3W-SUITE</a><a href="/pr/72/it/docs/versions-and-compatibility/">Versioni e compatibilità</a></details></section><section><details><summary><h2>Installare e mantenere</h2></summary><a href="/pr/72/it/docs/docker-installation/">Installazione con Docker</a><a href="/pr/72/it/docs/manual-installation/">Installazione manuale</a><a href="/pr/72/it/docs/docker-environment-variables/">Variabili d&#39;ambiente di Docker</a><a href="/pr/72/it/docs/settings/">Impostazioni</a><a href="/pr/72/it/docs/social-login/">Accesso con account social</a><a href="/pr/72/it/docs/double-factor-authentication-2fa/">Autenticazione a due fattori (2FA)</a></details></section><section><details open><summary><h2>Preparare e pubblicare un WebGIS</h2></summary><a href="/pr/72/it/docs/manage-qgis-data/">Gestire i dati QGIS</a><a href="/pr/72/it/docs/qgis-project-settings/">QGIS: impostazioni del progetto</a><a href="/pr/72/it/docs/project-properties/">Proprietà del progetto</a><a href="/pr/72/it/docs/layer-properties/">Proprietà dei layer</a><a href="/pr/72/it/docs/webgis-roles-and-organization/">Ruoli e organizzazione WebGIS</a><a href="/pr/72/it/docs/access-policy-examples/">Esempi di criteri di accesso</a><a href="/pr/72/it/docs/administration-panel/">Pannello di amministrazione</a><a href="/pr/72/it/docs/users-and-macro-groups/" aria-current="page">Utenti e macrogruppi</a><a href="/pr/72/it/docs/cartographic-groups/">Gruppi cartografici</a><a href="/pr/72/it/docs/manage-cartographic-groups/">Gestire i gruppi cartografici</a><a href="/pr/72/it/docs/publish-and-update-webgis-services/">Pubblicare e aggiornare i servizi WebGIS</a><a href="/pr/72/it/docs/g3w-suite-base-layers/">Livelli di base di G3W-SUITE</a><a href="/pr/72/it/docs/group-base-layers-and-languages/">Layer di base e lingue dei gruppi</a><a href="/pr/72/it/docs/layer-tools/">Strumenti dei layer</a><a href="/pr/72/it/docs/layer-visibility-and-constraints/">Visibilità e vincoli dei layer</a><a href="/pr/72/it/docs/search-widgets/">Widget di ricerca</a><a href="/pr/72/it/docs/configure-charts/">Configurare i grafici</a></details></section><section><details><summary><h2>Usare e personalizzare il WebGIS</h2></summary><a href="/pr/72/it/docs/access-portal/">Portale di accesso</a><a href="/pr/72/it/docs/map-client/">Client cartografico</a><a href="/pr/72/it/docs/map-navigation-and-queries/">Navigazione e interrogazione della mappa</a><a href="/pr/72/it/docs/map-queries-and-results/">Interrogazioni e risultati della mappa</a><a href="/pr/72/it/docs/layers-and-attribute-table/">Layer e tabella degli attributi</a><a href="/pr/72/it/docs/map-tools/">Strumenti della mappa</a><a href="/pr/72/it/docs/bottom-panel-and-time-series/">Pannello inferiore e serie temporali</a><a href="/pr/72/it/docs/online-editing/">Modifica online</a><a href="/pr/72/it/docs/prepare-a-project-for-editing/">Preparare un progetto per la modifica</a><a href="/pr/72/it/docs/editing-permissions/">Permessi di modifica</a><a href="/pr/72/it/docs/editing-tools/">Strumenti di modifica</a><a href="/pr/72/it/docs/editing-related-records/">Modificare i record correlati</a><a href="/pr/72/it/docs/editing-constraints/">Vincoli per la modifica</a><a href="/pr/72/it/docs/geocoding/">Geocodifica</a><a href="/pr/72/it/docs/branding/">Personalizzazione del marchio</a></details></section><section><details><summary><h2>Integrare e contribuire</h2></summary><a href="/pr/72/it/docs/editing-via-iframe/">Modifica tramite IFRAME</a><a href="/pr/72/it/docs/elasticsearch-integration/">Integrazione Elasticsearch</a><a href="/pr/72/it/docs/translate-g3w-suite/">Tradurre G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Hai bisogno di aiuto?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forum della comunità</h3>
+          <p>Fai domande, segnala problemi e confrontati con altri utenti e sviluppatori: è gratuito.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Vai al forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Assistenza professionale</h3>
+          <p>Installazione, formazione e sviluppo su misura. A cura di <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, main sponsor del progetto.</p>
+          <a href="mailto:info@gis3w.it?subject=Supporto G3W-SUITE" class="btn btn--outline btn--sm mt-2">Scrivi a info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Progetto</h5>
+        <nav class="footer-links" aria-label="Link progetto">
+          <a href="/pr/72/it/about/#open-source-ecosystem">Funzionalità</a>
+          <a href="/pr/72/it/about/#g3w-admin">Componenti</a>
+          <a href="/pr/72/it/news/">Novità</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Supporto</h5>
+        <nav class="footer-links" aria-label="Link supporto">
+          <a href="/pr/72/it/docs/">Documentazione</a>
+          <a href="/pr/72/it/docs/quick-start/">Guida rapida</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Segnala un problema</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Link community">
+          <a href="/pr/72/it/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/it/community/">Community</a>
+          <a href="/pr/72/it/sponsors/">Sponsor</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistema</h5>
+        <nav class="footer-links" aria-label="Link ecosistema">
+          <a href="/pr/72/it/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licenza MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/it/" aria-label="Home G3W-SUITE">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open source WebGIS per QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Link social">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Avviso privacy</h2>
+    <p>Questo è un contenuto esterno ospitato su YouTube. Quando lo riproduci, può memorizzare cookie e trattare i tuoi dati. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Informativa privacy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termini di servizio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accetta e riproduci</button>
+      <button type="button" data-youtube-consent="remember">Accetta e non chiedere più</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

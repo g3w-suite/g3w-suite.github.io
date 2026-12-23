@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Социален вход</title>
+<meta name="description" content="От версия 3.9 G3W-SUITE поддържа социалната автентичност чрез данджо-аллаут.">
+  <link rel="alternate" href="/pr/72/it/docs/social-login/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/docs/social-login/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/docs/social-login/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/docs/social-login/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/docs/social-login/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/docs/social-login/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/docs/social-login/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/docs/social-login/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/docs/social-login/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/docs/social-login/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/docs/social-login/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/docs/social-login/" hreflang="uk">
+</head>
+<body class="page-docs-social-login">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/bg/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Отваряне на менюто">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Основна навигация">
+      <ul class="nav-list">
+        <li><a href="/pr/72/bg/about/">Относно</a></li>
+        <li><a href="/pr/72/bg/docs/" aria-current="page">Документация</a></li>
+        <li><a href="/pr/72/bg/sponsors/">Спонсори</a></li>
+        <li><a href="/pr/72/bg/news/">Новини</a></li>
+        <li><a href="/pr/72/bg/community/">Общност</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Bulgarian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Избор на език</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg" checked><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Навигационна пътека"><div class="container"><ol><li><a href="/pr/72/bg/">Начало</a></li><li><a href="/pr/72/bg/docs/">Документация</a></li><li aria-current="page">Социален вход</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/social-login.md">Редактиране</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="социален-вход"><span id="social-login"></span>Социален вход</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p>От версия 3.9 G3W-SUITE поддържа социалната автентичност чрез <a href="https://django-allauth.readthedocs.io/en/latest/"> данджо-аллаут</a>.</p>
+<p>Необходимите приложения за Django и някои доставчици са предварително конфигурирани. Можете да добавите и други доставчици, подкрепени от <code>django-allauth</code>.</p>
+<p>След добавяне на социални приложения към настройките на Django, бутоните им за вход се появяват на екрана за вход на апартамента.</p>
+<p>Настройването на социалното удостоверяване изисква както привилегии на суперпотребител, така и на персонал (на ниво admin). Проверете дали ACL на потребителя отговаря на този пример:</p>
+<p><img src="/pr/72/img/manual-english-socialauth-admin-settings.avif" alt="Снимки: Настройки на администрацията на социалните партньори" loading="lazy"></p>
+<h2 id="добавяне-на-необходимите-доставчици"><a class="docs-heading-link" href="#добавяне-на-необходимите-доставчици"><span id="add-necessary-providers"></span>Добавяне на необходимите доставчици</a></h2>
+<p>Включване на необходимите модули на доставчика. Настройките по подразбиране включват Google и Microsoft заедно с всички модули:</p>
+<pre><code class="language-python">THIRD_PARTY_APPS = [
+    ...
+    ...
+
+    &quot;allauth&quot;,
+    &quot;allauth.account&quot;,
+    &quot;allauth.socialaccount&quot;,
+    &quot;allauth.socialaccount.providers.microsoft&quot;,
+    &quot;allauth.socialaccount.providers.google&quot;,
+    &quot;allauth.usersessions&quot;
+]
+</code></pre>
+<p>За да добавите допълнителни доставчици (Gitlab, Gitub, Twitter, Facebook и т.н.) към играта,
+Можем просто да ги добавим в <code>local_settings.py</code> под <code>G3WADMIN_LOCAL_MORE_APPS</code>
+например, за да добавите Facebook като доставчик, просто добавете:</p>
+<pre><code class="language-python">G3WADMIN_LOCAL_MORE_APPS = [
+    ...
+    ...
+
+    &quot;allauth.socialaccount.providers.facebook&quot;,
+]
+</code></pre>
+<p>Добавянето на доставчици само няма да промени нищо видимо в работния процес по удостоверяване на автентичността.
+Ще бъде необходимо също така да се направят социални приложения към настройките на django.</p>
+<h2 id="задаване-на-id-на-сайта"><a class="docs-heading-link" href="#задаване-на-id-на-сайта"><span id="set-the-site-id"></span>Задаване на ID на сайта</a></h2>
+<p>Базовите настройки на апартамента имат сайт ID конфигуриран като 1.</p>
+<pre><code class="language-python">SITE_ID = 1
+</code></pre>
+<p>Въпреки че това може да бъде добре за някои случаи, обикновено трябва да се направи разграничение най-малко 
+две места в областта на развитието и производството. </p>
+<p><img src="/pr/72/img/manual-english-socialauth-site-settings.avif" alt="Снимки: Настройки на сайта на Socialauth" loading="lazy"></p>
+<p>В тези случаи е необходимо да се отмени настройките на сайта с използваните в момента
+Идентифициране на мястото.</p>
+<h2 id="добавяне-на-социалните-приложения"><a class="docs-heading-link" href="#добавяне-на-социалните-приложения"><span id="add-the-social-apps"></span>Добавяне на социалните приложения</a></h2>
+<p>Социалните приложения са настройките, които всъщност позволяват доставчиците да бъдат използвани за удостоверяване на автентичността.</p>
+<p>Извън обхвата на това ръководство е да се обясни как да се даде възможност за социални приложения
+на клауд конзолите на доставчика. Аллаут документацията има малък запис за всеки 
+доставчик. <a href="https://docs.allauth.org/en/latest/socialaccount/providers/google.html"> Примерът на тази връзка</a>, който описва как да конфигурирате социално приложение
+използването на Google доставчик може да помогне на читателя да разбере следното: 
+образ.</p>
+<p><img src="/pr/72/img/manual-english-socialauth-applications-settings.avif" alt="Снимки: Настройки на приложения за социални мрежи" loading="lazy"></p>
+<p>След като социалната програма е (правилно конфигурирана и) запаметена, бутонът за вход
+на избрания доставчик ще се появи на екрана на апартамента за вход.</p>
+<p><img src="/pr/72/img/manual-english-socialauth-login-screen.avif" alt="Екран: Социално-информационен екран" loading="lazy"></p>
+<h2 id="ъглови-случаи-по-социална-сметка"><a class="docs-heading-link" href="#ъглови-случаи-по-социална-сметка"><span id="social-account-corner-cases"></span>Ъглови случаи по социална сметка</a></h2>
+<h3 id="автоматична-регистрация-на-потребителя-чрез-вход-в-социалната-сметка"><a class="docs-heading-link" href="#автоматична-регистрация-на-потребителя-чрез-вход-в-социалната-сметка"><span id="automatic-user-registration-via-social-account-login"></span>Автоматична регистрация на потребителя чрез вход в социалната сметка</a></h3>
+<p>Оторизирани потребители (от доставчика) които влизат за първи път в апартамента,
+За да работи това, е необходимо да се <strong>- Да ги назначим.
+за една от ролите на потребителя</strong> на разположение в апартамента:</p>
+<ul>
+<li>Редактор 1</li>
+<li>Редактор 2</li>
+<li>Ниво на преглед 1</li>
+</ul>
+<p>Ролята по подразбиране е <em>Viewer Level 1</em>. Адаптерът приема само трите роли по-горе за <code>SOCIALACCOUNT_USER_ROLE</code>; неподкрепени стойности се връщат на ниво 1 _Viewer. Назначете администраторски роли ръчно.
+Възможно е да се промени тази настройка чрез премахване на настройката:</p>
+<pre><code class="language-python">SOCIALACCOUNT_USER_ROLE = &#39;Editor Level 1&#39;
+</code></pre>
+<p><strong>Имайте предвид, че потребителското име в този случай ще бъде извлечено от доставчика.</strong></p>
+<p>Обикновено е необходимо също така да <strong>присвояване на потребителя към съществуваща група</strong> Това може да се направи.
+чрез премахване на настройката:</p>
+<pre><code class="language-python">SOCIALACCOUNT_USER_GROUP = &#39;&lt;existing_user_group&gt;&#39;
+</code></pre>
+<p>Кога <code>SOCIALACCOUNT_USER_GROUP</code> За потребител от ниво 1__Viewer, групата трябва да има роля на зрител; липсващи или несъвместими групови задачи са записани и пропуснати.</p>
+<h3 id="свързване-на-социалната-автентичност-към-съществуващите-потребители-на-апартаменти"><a class="docs-heading-link" href="#свързване-на-социалната-автентичност-към-съществуващите-потребители-на-апартаменти"><span id="linking-social-authentication-to-existing-suite-users"></span>Свързване на социалната автентичност към съществуващите потребители на апартаменти</a></h3>
+<p>Възможно е също така да се свържат социалните сметки със съществуващите потребители.
+в този случай се появяват чрез имейл адреса. Потребителското име на оригинала 
+потребител на апартамент се съхранява и доставчикът доставя потребителско име се игнорира в този случай.</p>
+<h1 id="проследяване-на-потребителската-сесия"><a class="docs-heading-link" href="#проследяване-на-потребителската-сесия"><span id="user-session-tracking"></span>Проследяване на потребителската сесия</a></h1>
+<p>Социалната интеграция също така дава възможност за това 
+проследяване на потребителски сесии.</p>
+<p>За да се даде възможност за следните настройки могат да бъдат отменени в local_settings.py:</p>
+<pre><code class="language-python">USERSESSIONS_TRACK_ACTIVITY = True
+</code></pre>
+<p>След като бъде активиран, django администратор ще предостави следния изглед:</p>
+<p><img src="/pr/72/img/manual-english-socialauth-user-sessions.avif" alt="Снимки: Потребителски сесии на Socialauth" loading="lazy"></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Навигация на документацията">
+      <form class="docs-search" role="search" data-index-url="/pr/72/bg/docs/search-index.json"
+        data-searching="Търсене..."
+        data-empty="Не са открити резултати."
+        data-results="Резултати от търсенето"
+        data-error="Не може да се търси.">
+        <label for="docs-search-input" class="sr-only">Документи за търсене</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Търсене на документи" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/72/bg/news/v3.11/">Версия 3.11</a><a href="/pr/72/bg/news/v3.10/">Версия 3.10</a><a href="/pr/72/bg/news/v3.9/">Версия 3.9</a><a href="/pr/72/bg/news/v3.8/">Версия 3.8</a><a href="/pr/72/bg/news/v3.7/">Версия 3.7</a><a href="/pr/72/bg/news/v3.6/">Версия 3.6</a><a href="/pr/72/bg/news/v3.5/">Версия 3.5</a><a href="/pr/72/bg/news/v3.4/">Версия 3.4</a><a href="/pr/72/bg/news/v3.3/">Версия 3.3</a><a href="/pr/72/bg/news/v3.2/">Версия 3.2</a><a href="/pr/72/bg/news/v3.1/">Версия 3.1</a><a href="/pr/72/bg/news/v3.0/">Версия 3.0</a></details>
+      <section><details><summary><h2>Започване</h2></summary><a href="/pr/72/bg/docs/">G3W-SUITE 3.11 Ръчно</a><a href="/pr/72/bg/docs/quick-start/">Бърз старт</a><a href="/pr/72/bg/docs/demo/">Демо</a><a href="/pr/72/bg/docs/publish-a-webgis-service/">Публикуване на услуга WebGIS</a><a href="/pr/72/bg/docs/try-layer-tools-in-the-demo/">Опитайте пласт инструменти в демото</a><a href="/pr/72/bg/docs/try-online-editing/">Онлайн редактиране</a><a href="/pr/72/bg/docs/components-of-g3w-suite/">Компоненти на G3W-SUITE</a><a href="/pr/72/bg/docs/versions-and-compatibility/">Версии и съвместимост</a></details></section><section><details open><summary><h2>Инсталиране и поддръжка</h2></summary><a href="/pr/72/bg/docs/docker-installation/">Монтаж на докер</a><a href="/pr/72/bg/docs/manual-installation/">Ръчна инсталация</a><a href="/pr/72/bg/docs/docker-environment-variables/">Променливи за средата на докера</a><a href="/pr/72/bg/docs/settings/">Настройки</a><a href="/pr/72/bg/docs/social-login/" aria-current="page">Социален вход</a><a href="/pr/72/bg/docs/double-factor-authentication-2fa/">Двойна идентификация на фактора (2FA)</a></details></section><section><details><summary><h2>Подгответе и публикувайте WebGIS</h2></summary><a href="/pr/72/bg/docs/manage-qgis-data/">Управление QGIS данни</a><a href="/pr/72/bg/docs/qgis-project-settings/">QGIS: настройки на проекта</a><a href="/pr/72/bg/docs/project-properties/">Свойства на проекта</a><a href="/pr/72/bg/docs/layer-properties/">Характеристики на слой</a><a href="/pr/72/bg/docs/webgis-roles-and-organization/">WebGIS роли и организация</a><a href="/pr/72/bg/docs/access-policy-examples/">Примери за политиката за достъп</a><a href="/pr/72/bg/docs/administration-panel/">Административен панел</a><a href="/pr/72/bg/docs/users-and-macro-groups/">Потребители и макрогрупи</a><a href="/pr/72/bg/docs/cartographic-groups/">Картографски групи</a><a href="/pr/72/bg/docs/manage-cartographic-groups/">Управление на картографски групи</a><a href="/pr/72/bg/docs/publish-and-update-webgis-services/">Публикуване и актуализиране на услугите на WebGIS</a><a href="/pr/72/bg/docs/g3w-suite-base-layers/">G3W-SUITE Основни слоеве</a><a href="/pr/72/bg/docs/group-base-layers-and-languages/">Основни слоеве на групата и езици</a><a href="/pr/72/bg/docs/layer-tools/">Инструменти за нанасяне на слой</a><a href="/pr/72/bg/docs/layer-visibility-and-constraints/">Видимост и ограничения на слоевете</a><a href="/pr/72/bg/docs/search-widgets/">Търсене на джаджи</a><a href="/pr/72/bg/docs/configure-charts/">Настройване на диаграми</a></details></section><section><details><summary><h2>Използване и персонализиране на уеб GIS</h2></summary><a href="/pr/72/bg/docs/access-portal/">Портал за достъп</a><a href="/pr/72/bg/docs/map-client/">Клиент карта</a><a href="/pr/72/bg/docs/map-navigation-and-queries/">Навигация и запитвания на картата</a><a href="/pr/72/bg/docs/map-queries-and-results/">Запитвания и резултати от картата</a><a href="/pr/72/bg/docs/layers-and-attribute-table/">Слоеве и таблица с атрибути</a><a href="/pr/72/bg/docs/map-tools/">Инструменти за карти</a><a href="/pr/72/bg/docs/bottom-panel-and-time-series/">Долно табло и времеви серии</a><a href="/pr/72/bg/docs/online-editing/">Онлайн редактиране</a><a href="/pr/72/bg/docs/prepare-a-project-for-editing/">Подготовка на проект за редактиране</a><a href="/pr/72/bg/docs/editing-permissions/">Редактиране на разрешения</a><a href="/pr/72/bg/docs/editing-tools/">Инструменти за редактиране</a><a href="/pr/72/bg/docs/editing-related-records/">Редактиране на свързани записи</a><a href="/pr/72/bg/docs/editing-constraints/">Редактиращи ограничения</a><a href="/pr/72/bg/docs/geocoding/">Геокодиране</a><a href="/pr/72/bg/docs/branding/">Маркиране</a></details></section><section><details><summary><h2>Интеграция и принос</h2></summary><a href="/pr/72/bg/docs/editing-via-iframe/">Редактиране чрез IFRAME</a><a href="/pr/72/bg/docs/elasticsearch-integration/">Интеграция на Еластико търсене</a><a href="/pr/72/bg/docs/translate-g3w-suite/">Превод G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Трябва ли ти помощ?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Общностен форум</h3>
+          <p>Задавайте въпроси, докладвайте въпроси и се свържете с други потребители и разработчици, безплатно е.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Отидете на форума →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Професионална подкрепа</h3>
+          <p>Монтаж, обучение и персонализиране. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, главен спонсор на проекта.</p>
+          <a href="mailto:info@gis3w.it?subject=Подкрепа G3W-SUITE" class="btn btn--outline btn--sm mt-2">Запис на info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Проект</h5>
+        <nav class="footer-links" aria-label="Връзки с проекти">
+          <a href="/pr/72/bg/about/#open-source-ecosystem">Характеристики</a>
+          <a href="/pr/72/bg/about/#g3w-admin">Компоненти</a>
+          <a href="/pr/72/bg/news/">Новини</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Подкрепа</h5>
+        <nav class="footer-links" aria-label="Поддръжка на връзки">
+          <a href="/pr/72/bg/docs/">Документация</a>
+          <a href="/pr/72/bg/docs/quick-start/">Бърз старт</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Докладвайте за проблем</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Връзки с обществеността">
+          <a href="/pr/72/bg/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/bg/community/">Community</a>
+          <a href="/pr/72/bg/sponsors/">Спонсори</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Екосистем</h5>
+        <nav class="footer-links" aria-label="Връзки към екосистемни системи">
+          <a href="/pr/72/bg/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Лиценз</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/bg/" aria-label="G3W-SUITE У дома.">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS за отворен код QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Социални връзки">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Обявление за поверителност</h2>
+    <p>Това е външно съдържание, което се намира в YouTube. Когато го пускате, може да съхранява бисквитки и да обработва Вашите данни. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Политика за поверителност</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Условия за ползване</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Приеми и игра</button>
+      <button type="button" data-youtube-consent="remember">Приеми и не питай отново.</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

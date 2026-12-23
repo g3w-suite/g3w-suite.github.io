@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Vincoli per la modifica</title>
+<meta name="description" content="I vincoli alfanumerici (SQL) e basati su espressioni QGIS consentono di definire, per ogni layer pubblicato, il sottoinsieme di elementi che ciascun utente o gruppo può visualizzare e/o modificare.">
+  <link rel="alternate" href="/pr/72/it/docs/editing-constraints/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/docs/editing-constraints/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/docs/editing-constraints/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/docs/editing-constraints/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/docs/editing-constraints/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/docs/editing-constraints/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/docs/editing-constraints/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/docs/editing-constraints/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/docs/editing-constraints/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/docs/editing-constraints/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/docs/editing-constraints/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/docs/editing-constraints/" hreflang="uk">
+</head>
+<body class="page-docs-editing-constraints">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/it/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Apri menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigazione principale">
+      <ul class="nav-list">
+        <li><a href="/pr/72/it/about/">Il progetto</a></li>
+        <li><a href="/pr/72/it/docs/" aria-current="page">Documentazione</a></li>
+        <li><a href="/pr/72/it/sponsors/">Sponsor</a></li>
+        <li><a href="/pr/72/it/news/">Novità</a></li>
+        <li><a href="/pr/72/it/community/">Community</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Italian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Scegli una lingua</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it" checked><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Percorso di navigazione"><div class="container"><ol><li><a href="/pr/72/it/">Home</a></li><li><a href="/pr/72/it/docs/">Documentazione</a></li><li aria-current="page">Vincoli per la modifica</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/editing-constraints.md">Modifica</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="vincoli-per-la-modifica"><span id="editing-constraints"></span>Vincoli per la modifica</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="impostazione-dei-vincoli"><a class="docs-heading-link" href="#impostazione-dei-vincoli"><span id="constraints-setting"></span>Impostazione dei vincoli</a></h2>
+<p><strong>G3W-SUITE supporta due tipi di vincoli:</strong></p>
+<ul>
+<li><strong>vincoli alfanumerici (SQL) / espressioni QGIS</strong></li>
+<li><strong>vincoli geografici</strong></li>
+</ul>
+<p>Entrambi possono agire sulla visualizzazione e/o sulla modifica.</p>
+<p>Per ogni vincolo, fai clic sull’<strong>icona Salva</strong> <img src="/pr/72/img/manual-english-icon-save.avif" alt="Icona: salva" loading="lazy"> per convalidarne le regole, quindi fai clic su <strong>Close</strong> per confermare.</p>
+<h3 id="vincoli-alfanumerici-sql--espressioni-qgis"><a class="docs-heading-link" href="#vincoli-alfanumerici-sql--espressioni-qgis"><span id="alphanumeric-sql--qgis-expressions-constraints"></span>Vincoli alfanumerici (SQL) / espressioni QGIS</a></h3>
+<p><strong>I vincoli alfanumerici (SQL) e basati su espressioni QGIS consentono di definire, per ogni layer pubblicato, il sottoinsieme di elementi che ciascun utente o gruppo può visualizzare e/o modificare.</strong></p>
+<p>Questa impostazione è disponibile anche per l’utente AnonymousUser.</p>
+<p>Per attivare questo tipo di vincolo, fai clic sull’<strong>icona <code>Elenco vincoli alfanumerici</code></strong> <img src="/pr/72/img/manual-english-icon-alpha-constraints.avif" alt="Icona: vincoli alfanumerici" loading="lazy"> nell’elenco dei layer del progetto.</p>
+<p>Facendo clic sull’icona viene mostrato l’elenco dei vincoli alfanumerici esistenti e la voce <strong><code>+ Nuovo vincolo alfanumerico</code></strong> per crearne uno.</p>
+<p><img src="/pr/72/img/manual-english-editing-alpha-constrain-layer.avif" alt="Schermata: vincolo alfanumerico sul layer" loading="lazy"></p>
+<p>Facendo clic sulla voce <strong><code>+ Nuovo vincolo</code></strong> si apre una finestra modale in cui è possibile definire il nome e la descrizione del nuovo vincolo.</p>
+<p>Scegli dove applicare il filtro:</p>
+<ul>
+<li>sola visualizzazione</li>
+<li>sola modifica</li>
+<li>entrambi</li>
+</ul>
+<p><img src="/pr/72/img/manual-english-editing-alpha-constrain-layer-init.avif" alt="Schermata: configurazione iniziale del vincolo alfanumerico" loading="lazy"></p>
+<p>Dopo aver fatto clic su OK, il vincolo appare nell’elenco e può essere configurato definendo le regole in due modi:  </p>
+<ul>
+<li><img src="/pr/72/img/manual-english-icon-alphaconstraints-setting.avif" alt="Icona: impostazioni vincoli alfanumerici" loading="lazy"> <strong>Linguaggio del provider / dialetto SQL</strong></li>
+<li><img src="/pr/72/img/manual-english-icon-qgisconstraints-setting.avif" alt="Icona: impostazioni vincoli QGIS" loading="lazy"> <strong>Espressione QGIS</strong></li>
+</ul>
+<h4 id="regole-in-linguaggio-del-provider--dialetto-sql"><a class="docs-heading-link" href="#regole-in-linguaggio-del-provider--dialetto-sql"><span id="providers-language--sql-dialect-rules"></span>Regole in linguaggio del provider / dialetto SQL</a></h4>
+<p>Facendo clic sull’icona <img src="/pr/72/img/manual-english-icon-alphaconstraints-setting.avif" alt="Icona: impostazioni vincoli alfanumerici" loading="lazy"> si apre una finestra modale in cui, premendo il pulsante verde <img src="/pr/72/img/manual-english-button-add.avif" alt="Pulsante: aggiungi" loading="lazy">, è possibile <strong>definire le regole dei vincoli per ogni utente e/o gruppo di utenti</strong>.</p>
+<p>Le singole regole devono essere definite usando il <strong><code>linguaggio del provider</code></strong> o le <strong><code>regole del dialetto SQL</code></strong> associate al formato del layer con vincoli geografici (ad esempio, usa SQL standard se il layer è PostGIS).</p>
+<p>Ogni regola deve fare riferimento agli attributi e ai valori del layer.</p>
+<p><img src="/pr/72/img/manual-english-editing-alpha-constrain-setting.avif" alt="Schermata: impostazioni del vincolo alfanumerico" loading="lazy"></p>
+<h4 id="regole-basate-su-espressioni-qgis"><a class="docs-heading-link" href="#regole-basate-su-espressioni-qgis"><span id="qgis-expressions-rules"></span>Regole basate su espressioni QGIS</a></h4>
+<p>Facendo clic sull’icona <strong>Regole con espressioni QGIS</strong> <img src="/pr/72/img/manual-english-icon-qgisconstraints-setting.avif" alt="Icona: impostazioni vincoli QGIS" loading="lazy"> si apre una finestra modale in cui, premendo il pulsante verde <img src="/pr/72/img/manual-english-button-add.avif" alt="Pulsante: aggiungi" loading="lazy">, è possibile <strong>definire le regole dei vincoli per ogni utente e/o gruppo di utenti</strong>.</p>
+<p>Le singole regole devono essere definite tramite <strong><code>espressioni QGIS</code></strong>, che offrono ampia flessibilità nella loro configurazione.</p>
+<p>Consulta il paragrafo dedicato alle funzioni disponibili nel <a href="https://docs.qgis.org/3.16/en/docs/user_manual/working_with_vector/expression.html">manuale di QGIS</a>.</p>
+<p><img src="/pr/72/img/manual-english-editing-qgisconstrain-setting.avif" alt="Schermata: impostazioni dei vincoli QGIS" loading="lazy"></p>
+<p>Nel pannello dedicato è possibile verificare, modificare ed eliminare le regole definite.</p>
+<p><img src="/pr/72/img/manual-english-alpha-constrain-list.avif" alt="Schermata: elenco dei vincoli alfanumerici" loading="lazy"></p>
+<h3 id="vincoli-geografici"><a class="docs-heading-link" href="#vincoli-geografici"><span id="geo-constraints"></span>Vincoli geografici</a></h3>
+<p><strong>La funzione di modifica online consente di gestire vincoli geografici che permettono all’utente di visualizzare e/o modificare gli elementi solo se intersecano o sono contenuti in elementi specifici di un secondo layer poligonale.</strong></p>
+<p>Questa impostazione è disponibile anche per l’utente AnonymousUser.</p>
+<p>Per attivare un vincolo geografico, fai clic sull’<strong>icona <code>Gestisci vincoli geografici</code></strong> <img src="/pr/72/img/manual-english-icon-constraints.avif" alt="Icona: vincoli" loading="lazy"> nell’elenco dei layer del progetto; l’icona appare dopo aver attivato la funzione di modifica online.</p>
+<p>Facendo clic sull’icona viene mostrato l’elenco dei vincoli esistenti e la voce <strong><code>+ Nuovo vincolo geografico</code></strong> per crearne uno.</p>
+<p><img src="/pr/72/img/manual-english-editing-constrain-layer.avif" alt="Schermata: vincoli sul layer" loading="lazy"></p>
+<p>Facendo clic sulla voce <strong><code>+ Nuovo vincolo geografico</code></strong> si apre una finestra modale che consente di <strong>definire il layer poligonale</strong> (tra quelli presenti nel progetto) <strong>su cui basare il vincolo</strong>.</p>
+<p>Scegli dove applicare il filtro:</p>
+<ul>
+<li>sola visualizzazione</li>
+<li>sola modifica</li>
+<li>entrambi</li>
+</ul>
+<p><img src="/pr/72/img/manual-english-geo-constrain-layer-init.avif" alt="Schermata: configurazione iniziale del vincolo geografico" loading="lazy"></p>
+<p>Dopo aver definito il layer, il vincolo appare nell’elenco e può essere configurato tramite l’<strong>icona Regole</strong> <img src="/pr/72/img/manual-english-icon-constraints-setting.avif" alt="Icona: impostazioni dei vincoli" loading="lazy"></p>
+<p>Facendo clic su questa icona si apre una finestra modale in cui, premendo il pulsante verde <img src="/pr/72/img/manual-english-button-add.avif" alt="Pulsante: aggiungi" loading="lazy">, è possibile <strong>definire le regole dei vincoli per ogni utente e/o gruppo di utenti</strong>.</p>
+<p>Le singole regole devono essere definite usando il <strong><code>linguaggio del provider</code></strong> o le <strong><code>regole del dialetto SQL</code></strong> associate al formato del layer con vincoli geografici (ad esempio, usa SQL standard se il layer è PostGIS).</p>
+<p>Ogni regola deve fare riferimento agli attributi e ai valori del layer.</p>
+<p><img src="/pr/72/img/manual-english-editing-geoconstrain-setting.avif" alt="Schermata: impostazioni del vincolo geografico" loading="lazy"></p>
+<p>Nell’elenco dei vincoli alfanumerici è possibile consultare un riepilogo delle regole impostate.</p>
+<p><img src="/pr/72/img/manual-english-editing-geoconstrain-layer-summary.avif" alt="Schermata: riepilogo dei vincoli geografici sul layer" loading="lazy"></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigazione della documentazione">
+      <form class="docs-search" role="search" data-index-url="/pr/72/it/docs/search-index.json"
+        data-searching="Ricerca in corso..."
+        data-empty="Nessun risultato."
+        data-results="Risultati della ricerca"
+        data-error="Ricerca non disponibile. Riprova.">
+        <label for="docs-search-input" class="sr-only">Cerca nella documentazione</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Cerca nella documentazione" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/72/it/news/v3.11/">Versione 3.11</a><a href="/pr/72/it/news/v3.10/">Versione 3.10</a><a href="/pr/72/it/news/v3.9/">Versione 3.9</a><a href="/pr/72/it/news/v3.8/">Versione 3.8</a><a href="/pr/72/it/news/v3.7/">Versione 3.7</a><a href="/pr/72/it/news/v3.6/">Versione 3.6</a><a href="/pr/72/it/news/v3.5/">Versione 3.5</a><a href="/pr/72/it/news/v3.4/">Versione 3.4</a><a href="/pr/72/it/news/v3.3/">Versione 3.3</a><a href="/pr/72/it/news/v3.2/">Versione 3.2</a><a href="/pr/72/it/news/v3.1/">Versione 3.1</a><a href="/pr/72/it/news/v3.0/">Versione 3.0</a></details>
+      <section><details><summary><h2>Per iniziare</h2></summary><a href="/pr/72/it/docs/">Manuale G3W-SUITE 3.11</a><a href="/pr/72/it/docs/quick-start/">Guida rapida</a><a href="/pr/72/it/docs/demo/">Demo</a><a href="/pr/72/it/docs/publish-a-webgis-service/">Pubblicare un servizio WebGIS</a><a href="/pr/72/it/docs/try-layer-tools-in-the-demo/">Provare gli strumenti dei layer nella demo</a><a href="/pr/72/it/docs/try-online-editing/">Provare la modifica online</a><a href="/pr/72/it/docs/components-of-g3w-suite/">Componenti di G3W-SUITE</a><a href="/pr/72/it/docs/versions-and-compatibility/">Versioni e compatibilità</a></details></section><section><details><summary><h2>Installare e mantenere</h2></summary><a href="/pr/72/it/docs/docker-installation/">Installazione con Docker</a><a href="/pr/72/it/docs/manual-installation/">Installazione manuale</a><a href="/pr/72/it/docs/docker-environment-variables/">Variabili d&#39;ambiente di Docker</a><a href="/pr/72/it/docs/settings/">Impostazioni</a><a href="/pr/72/it/docs/social-login/">Accesso con account social</a><a href="/pr/72/it/docs/double-factor-authentication-2fa/">Autenticazione a due fattori (2FA)</a></details></section><section><details><summary><h2>Preparare e pubblicare un WebGIS</h2></summary><a href="/pr/72/it/docs/manage-qgis-data/">Gestire i dati QGIS</a><a href="/pr/72/it/docs/qgis-project-settings/">QGIS: impostazioni del progetto</a><a href="/pr/72/it/docs/project-properties/">Proprietà del progetto</a><a href="/pr/72/it/docs/layer-properties/">Proprietà dei layer</a><a href="/pr/72/it/docs/webgis-roles-and-organization/">Ruoli e organizzazione WebGIS</a><a href="/pr/72/it/docs/access-policy-examples/">Esempi di criteri di accesso</a><a href="/pr/72/it/docs/administration-panel/">Pannello di amministrazione</a><a href="/pr/72/it/docs/users-and-macro-groups/">Utenti e macrogruppi</a><a href="/pr/72/it/docs/cartographic-groups/">Gruppi cartografici</a><a href="/pr/72/it/docs/manage-cartographic-groups/">Gestire i gruppi cartografici</a><a href="/pr/72/it/docs/publish-and-update-webgis-services/">Pubblicare e aggiornare i servizi WebGIS</a><a href="/pr/72/it/docs/g3w-suite-base-layers/">Livelli di base di G3W-SUITE</a><a href="/pr/72/it/docs/group-base-layers-and-languages/">Layer di base e lingue dei gruppi</a><a href="/pr/72/it/docs/layer-tools/">Strumenti dei layer</a><a href="/pr/72/it/docs/layer-visibility-and-constraints/">Visibilità e vincoli dei layer</a><a href="/pr/72/it/docs/search-widgets/">Widget di ricerca</a><a href="/pr/72/it/docs/configure-charts/">Configurare i grafici</a></details></section><section><details open><summary><h2>Usare e personalizzare il WebGIS</h2></summary><a href="/pr/72/it/docs/access-portal/">Portale di accesso</a><a href="/pr/72/it/docs/map-client/">Client cartografico</a><a href="/pr/72/it/docs/map-navigation-and-queries/">Navigazione e interrogazione della mappa</a><a href="/pr/72/it/docs/map-queries-and-results/">Interrogazioni e risultati della mappa</a><a href="/pr/72/it/docs/layers-and-attribute-table/">Layer e tabella degli attributi</a><a href="/pr/72/it/docs/map-tools/">Strumenti della mappa</a><a href="/pr/72/it/docs/bottom-panel-and-time-series/">Pannello inferiore e serie temporali</a><a href="/pr/72/it/docs/online-editing/">Modifica online</a><a href="/pr/72/it/docs/prepare-a-project-for-editing/">Preparare un progetto per la modifica</a><a href="/pr/72/it/docs/editing-permissions/">Permessi di modifica</a><a href="/pr/72/it/docs/editing-tools/">Strumenti di modifica</a><a href="/pr/72/it/docs/editing-related-records/">Modificare i record correlati</a><a href="/pr/72/it/docs/editing-constraints/" aria-current="page">Vincoli per la modifica</a><a href="/pr/72/it/docs/geocoding/">Geocodifica</a><a href="/pr/72/it/docs/branding/">Personalizzazione del marchio</a></details></section><section><details><summary><h2>Integrare e contribuire</h2></summary><a href="/pr/72/it/docs/editing-via-iframe/">Modifica tramite IFRAME</a><a href="/pr/72/it/docs/elasticsearch-integration/">Integrazione Elasticsearch</a><a href="/pr/72/it/docs/translate-g3w-suite/">Tradurre G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Hai bisogno di aiuto?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forum della comunità</h3>
+          <p>Fai domande, segnala problemi e confrontati con altri utenti e sviluppatori: è gratuito.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Vai al forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Assistenza professionale</h3>
+          <p>Installazione, formazione e sviluppo su misura. A cura di <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, main sponsor del progetto.</p>
+          <a href="mailto:info@gis3w.it?subject=Supporto G3W-SUITE" class="btn btn--outline btn--sm mt-2">Scrivi a info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Progetto</h5>
+        <nav class="footer-links" aria-label="Link progetto">
+          <a href="/pr/72/it/about/#open-source-ecosystem">Funzionalità</a>
+          <a href="/pr/72/it/about/#g3w-admin">Componenti</a>
+          <a href="/pr/72/it/news/">Novità</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Supporto</h5>
+        <nav class="footer-links" aria-label="Link supporto">
+          <a href="/pr/72/it/docs/">Documentazione</a>
+          <a href="/pr/72/it/docs/quick-start/">Guida rapida</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Segnala un problema</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Link community">
+          <a href="/pr/72/it/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/it/community/">Community</a>
+          <a href="/pr/72/it/sponsors/">Sponsor</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistema</h5>
+        <nav class="footer-links" aria-label="Link ecosistema">
+          <a href="/pr/72/it/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licenza MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/it/" aria-label="Home G3W-SUITE">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open source WebGIS per QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Link social">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Avviso privacy</h2>
+    <p>Questo è un contenuto esterno ospitato su YouTube. Quando lo riproduci, può memorizzare cookie e trattare i tuoi dati. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Informativa privacy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termini di servizio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accetta e riproduci</button>
+      <button type="button" data-youtube-consent="remember">Accetta e non chiedere più</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Pruebe herramientas de capa en la demo</title>
+<meta name="description" content="Una vez publicado su proyecto, puede acceder a la lista de widgets y funciones adicionales para enriquecer su servicio WebGis.">
+  <link rel="alternate" href="/pr/72/it/docs/try-layer-tools-in-the-demo/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/docs/try-layer-tools-in-the-demo/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/docs/try-layer-tools-in-the-demo/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/docs/try-layer-tools-in-the-demo/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/docs/try-layer-tools-in-the-demo/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/docs/try-layer-tools-in-the-demo/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/docs/try-layer-tools-in-the-demo/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/docs/try-layer-tools-in-the-demo/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/docs/try-layer-tools-in-the-demo/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/docs/try-layer-tools-in-the-demo/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/docs/try-layer-tools-in-the-demo/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/docs/try-layer-tools-in-the-demo/" hreflang="uk">
+</head>
+<body class="page-docs-try-layer-tools-in-the-demo">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/es/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+      <ul class="nav-list">
+        <li><a href="/pr/72/es/about/">Acerca de</a></li>
+        <li><a href="/pr/72/es/docs/" aria-current="page">Documentación</a></li>
+        <li><a href="/pr/72/es/sponsors/">Patrocinadores</a></li>
+        <li><a href="/pr/72/es/news/">Noticias</a></li>
+        <li><a href="/pr/72/es/community/">Comunidad</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Spanish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Elija un idioma</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es" checked><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Ruta de navegación"><div class="container"><ol><li><a href="/pr/72/es/">Inicio</a></li><li><a href="/pr/72/es/docs/">Documentación</a></li><li aria-current="page">Pruebe herramientas de capa en la demo</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/try-layer-tools-in-the-demo.md">Editar</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="pruebe-herramientas-de-capa-en-la-demo"><span id="try-layer-tools-in-the-demo"></span>Pruebe herramientas de capa en la demo</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="herramientas-de-capa"><a class="docs-heading-link" href="#herramientas-de-capa"><span id="layer-tools"></span>Herramientas de capa</a></h2>
+<p>Una vez publicado su proyecto, puede acceder a la lista de widgets y funciones adicionales para enriquecer su servicio WebGis.</p>
+<p>Usar el <strong><code>Layers list</code> icono</strong> <img src="/pr/72/img/manual-english-iconsmall-layerlist.avif" alt="Captura de Pantalla: Iconsmall Layerlist" loading="lazy"> para ver capas de proyecto y configurar sus funciones de cliente.</p>
+<p><img src="/pr/72/img/manual-english-demo-project-manage.avif" alt="Captura de Pantalla: Manage del proyecto de demostración" loading="lazy"></p>
+<p>El panel enumera los <strong>capas</strong> publicado en el QGIS proyecto.</p>
+<p><img src="/pr/72/img/manual-english-g3wsuite-administration-project-layer-list.avif" alt="Captura de Pantalla: G3W-SUITE Lista de capas de proyectos de administración" loading="lazy"></p>
+<p>Pruebe habilitar un formato de descarga para una capa. A continuación, abra el mapa, seleccione esa capa y compruebe que el formato aparece en las opciones de descarga. <a href="/pr/72/es/docs/layer-tools/">herramientas de capa</a> para todos los ajustes disponibles.</p>
+<h2 id="búsqueda-de-creación-de-widget"><a class="docs-heading-link" href="#búsqueda-de-creación-de-widget"><span id="search-widget-creation"></span>Búsqueda de creación de widget</a></h2>
+<p>Para crear una herramienta de búsqueda disponible a nivel WebGis, <strong>elegir la capa vectorial</strong> sobre la cual aplicar la herramienta y <strong>haga clic en <code>Widget list icon</code> <img src="/pr/72/img/manual-english-icon-widget.avif" alt="Icon: Widget" loading="lazy"></strong></p>
+<p><strong>NB:</strong> puede haber una serie de búsquedas creadas por otros usuarios para la misma capa.</p>
+<p>Puedes activarlos <strong>haciendo clic en <code>Linked</code> chekbox</strong>.</p>
+<p><img src="/pr/72/img/manual-english-g3wsuite-administration-project-widget-list.avif" alt="Captura de Pantalla: G3W-SUITE Administración Proyecto Widget Lista" loading="lazy"></p>
+<p>Las búsquedas listadas pueden ser <strong>modificadas, eliminadas o no vinculadas</strong> usando los iconos apropiados.</p>
+<p>A <strong>crear una nueva búsqueda</strong>, haga clic en el enlace azul <strong><code>New widget</code></strong>.</p>
+<p>Usar el <a href="/pr/72/es/docs/search-widgets/">referencia widget de búsqueda</a> para elegir los campos, widgets de entrada y operadores de comparación.</p>
+<p>El ejemplo a continuación muestra la recopilación de la forma para crear un widget de búsqueda dedicado a una capa de cartografía catastral.</p>
+<p><img src="/pr/72/img/manual-english-g3wsuite-administration-project-search-form.avif" alt="Captura de Pantalla: G3W-SUITE Formulario de búsqueda de proyectos de administración" loading="lazy"></p>
+<p>Una vez que el formulario se haya rellenado, haga clic en <strong><code>OK button</code> para salvar</strong> la configuración.</p>
+<p>Una vez que se guardan los ajustes, el widget creado aparecerá en la lista de Widgets asociados con la capa.</p>
+<p><strong>El widget ya será <strong><code>linked</code></strong> y por lo tanto disponible en la interfaz WebGis en el panel izquierdo.</strong></p>
+<p><img src="/pr/72/img/manual-english-demo-search-result.avif" alt="Captura de Pantalla: Demo Buscar Resultado" loading="lazy"></p>
+<h2 id="plots-widget"><a class="docs-heading-link" href="#plots-widget">Plots widget</a></h2>
+<p><strong>Agregar parcelas creadas usando QGIS <a href="https://github.com/ghtmtt/DataPlotly">DataPlotly</a> (un gran plugin desarrollado por <a href="https://github.com/ghtmtt">Matteo Ghetta</a>) en el cliente cartográfico.</strong></p>
+<p>El módulo, basado en <a href="https://plotly.com/">Biblioteca de parcelas</a>, maneja <strong>parcelas guardadas como xml</strong>.</p>
+<p>Las parcelas están conectadas a las capas definidas en las QGIS proyecto, de esta manera, en cuanto a las búsquedas y las limitaciones, es posible activar las mismas parcelas en todos los servicios WebGis en los que está presente la capa de referencia.</p>
+<p>Por esta razón, puede haber algunas parcelas creadas por otros usuarios para la misma capa.
+Puedes activarlos <strong>haciendo clic en <code>Linked</code> chekbox</strong>.</p>
+<p><img src="/pr/72/img/manual-english-g3wsuite-administration-plots.avif" alt="Captura de Pantalla: G3W-SUITE Parcelas de administración" loading="lazy"></p>
+<p>El título de la gráfica, definido en el nivel de plugin, será el identificador único.</p>
+<p>Intenta crear tus parcelas en las QGIS proyecto, guardarlos como .xml y subirlos para ver los reslutos en los webgis.</p>
+<p><img src="/pr/72/img/manual-english-g3wsuite-qgis-plots.avif" alt="Captura de Pantalla: G3W-SUITE QGIS Parcelas" loading="lazy"></p>
+<p><img src="/pr/72/img/manual-english-g3wsuite-client-plots.avif" alt="Captura de Pantalla: G3W-SUITE Parcelas de cliente" loading="lazy"></p>
+<p>En el cliente, trate de filtrar las tablas por características visibles o seleccionadas. <a href="/pr/72/es/docs/map-tools/#charts">Filtros de gráfico</a> para los controles y su efecto en los datos relacionados.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navegación de documentación">
+      <form class="docs-search" role="search" data-index-url="/pr/72/es/docs/search-index.json"
+        data-searching="Buscando..."
+        data-empty="No se han encontrado resultados."
+        data-results="Resultados de la búsqueda"
+        data-error="La búsqueda no está disponible. Por favor, inténtelo de nuevo.">
+        <label for="docs-search-input" class="sr-only">Buscar en la documentación</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Buscar en la documentación" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/72/es/news/v3.11/">Versión 3.11</a><a href="/pr/72/es/news/v3.10/">Versión 3.10</a><a href="/pr/72/es/news/v3.9/">Versión 3.9</a><a href="/pr/72/es/news/v3.8/">Versión 3.8</a><a href="/pr/72/es/news/v3.7/">Versión 3.7</a><a href="/pr/72/es/news/v3.6/">Versión 3.6</a><a href="/pr/72/es/news/v3.5/">Versión 3.5</a><a href="/pr/72/es/news/v3.4/">Versión 3.4</a><a href="/pr/72/es/news/v3.3/">Versión 3.3</a><a href="/pr/72/es/news/v3.2/">Versión 3.2</a><a href="/pr/72/es/news/v3.1/">Versión 3.1</a><a href="/pr/72/es/news/v3.0/">Versión 3.0</a></details>
+      <section><details open><summary><h2>Comenzar</h2></summary><a href="/pr/72/es/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/72/es/docs/quick-start/">Inicio rápido</a><a href="/pr/72/es/docs/demo/">Demo</a><a href="/pr/72/es/docs/publish-a-webgis-service/">Publicar un servicio WebGIS</a><a href="/pr/72/es/docs/try-layer-tools-in-the-demo/" aria-current="page">Pruebe herramientas de capa en la demo</a><a href="/pr/72/es/docs/try-online-editing/">Pruebe la edición en línea</a><a href="/pr/72/es/docs/components-of-g3w-suite/">Componentes de G3W-SUITE</a><a href="/pr/72/es/docs/versions-and-compatibility/">Versiones y compatibilidad</a></details></section><section><details><summary><h2>Instalar y mantener</h2></summary><a href="/pr/72/es/docs/docker-installation/">Instalación de muelles</a><a href="/pr/72/es/docs/manual-installation/">Instalación manual</a><a href="/pr/72/es/docs/docker-environment-variables/">Variables de entorno de Docker</a><a href="/pr/72/es/docs/settings/">Ajustes</a><a href="/pr/72/es/docs/social-login/">Acceso social</a><a href="/pr/72/es/docs/double-factor-authentication-2fa/">Autenticación de doble factor (2FA)</a></details></section><section><details><summary><h2>Preparar y publicar un WebGIS</h2></summary><a href="/pr/72/es/docs/manage-qgis-data/">Gestionaje QGIS datos</a><a href="/pr/72/es/docs/qgis-project-settings/">QGIS: configuración del proyecto</a><a href="/pr/72/es/docs/project-properties/">Propiedades del proyecto</a><a href="/pr/72/es/docs/layer-properties/">Propiedades de capa</a><a href="/pr/72/es/docs/webgis-roles-and-organization/">Funciones y organización de la WebGIS</a><a href="/pr/72/es/docs/access-policy-examples/">Ejemplos de política de acceso</a><a href="/pr/72/es/docs/administration-panel/">Grupo de administración</a><a href="/pr/72/es/docs/users-and-macro-groups/">Usuarios y macrogrupos</a><a href="/pr/72/es/docs/cartographic-groups/">Grupos cartográficos</a><a href="/pr/72/es/docs/manage-cartographic-groups/">Gestionar grupos cartográficos</a><a href="/pr/72/es/docs/publish-and-update-webgis-services/">Publicar y actualizar los servicios WebGIS</a><a href="/pr/72/es/docs/g3w-suite-base-layers/">G3W-SUITE capas de base</a><a href="/pr/72/es/docs/group-base-layers-and-languages/">capas e idiomas de base de grupos</a><a href="/pr/72/es/docs/layer-tools/">Herramientas de capa</a><a href="/pr/72/es/docs/layer-visibility-and-constraints/">Visibilidad y limitaciones de la capa</a><a href="/pr/72/es/docs/search-widgets/">Buscar widgets</a><a href="/pr/72/es/docs/configure-charts/">Gráficos de configuración</a></details></section><section><details><summary><h2>Utilice y personalizar el WebGIS</h2></summary><a href="/pr/72/es/docs/access-portal/">Portal de acceso</a><a href="/pr/72/es/docs/map-client/">Map client</a><a href="/pr/72/es/docs/map-navigation-and-queries/">Mapa de navegación y consultas</a><a href="/pr/72/es/docs/map-queries-and-results/">Consultas y resultados de mapa</a><a href="/pr/72/es/docs/layers-and-attribute-table/">Capas y tabla de atributos</a><a href="/pr/72/es/docs/map-tools/">Herramientas de mapa</a><a href="/pr/72/es/docs/bottom-panel-and-time-series/">Panel de fondo y series de tiempo</a><a href="/pr/72/es/docs/online-editing/">Edición en línea</a><a href="/pr/72/es/docs/prepare-a-project-for-editing/">Preparar un proyecto para la edición</a><a href="/pr/72/es/docs/editing-permissions/">Edición de permisos</a><a href="/pr/72/es/docs/editing-tools/">Herramientas de edición</a><a href="/pr/72/es/docs/editing-related-records/">Edición de los registros conexos</a><a href="/pr/72/es/docs/editing-constraints/">Modificación de las limitaciones</a><a href="/pr/72/es/docs/geocoding/">Geocoding</a><a href="/pr/72/es/docs/branding/">Marcas</a></details></section><section><details><summary><h2>Integrar y contribuir</h2></summary><a href="/pr/72/es/docs/editing-via-iframe/">Edición mediante NIIF</a><a href="/pr/72/es/docs/elasticsearch-integration/">Integración de la investigación elástica</a><a href="/pr/72/es/docs/translate-g3w-suite/">Traducido G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">¿Necesitas ayuda?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Foro comunitario</h3>
+          <p>Hacer preguntas, informar sobre problemas y conectarse con otros usuarios y desarrolladores, es gratis.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Vaya al foro →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Apoyo profesional</h3>
+          <p>Instalación, entrenamiento y desarrollo personalizado. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, patrocinador principal del proyecto.</p>
+          <a href="mailto:info@gis3w.it?subject=Apoyo G3W-SUITE" class="btn btn--outline btn--sm mt-2">Escribe info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Proyecto</h5>
+        <nav class="footer-links" aria-label="Enlaces de proyectos">
+          <a href="/pr/72/es/about/#open-source-ecosystem">Características</a>
+          <a href="/pr/72/es/about/#g3w-admin">Componentes</a>
+          <a href="/pr/72/es/news/">Noticias</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Apoyo</h5>
+        <nav class="footer-links" aria-label="Enlaces de apoyo">
+          <a href="/pr/72/es/docs/">Documentación</a>
+          <a href="/pr/72/es/docs/quick-start/">Inicio rápido</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Informe una cuestión</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Enlaces comunitarios">
+          <a href="/pr/72/es/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/es/community/">Community</a>
+          <a href="/pr/72/es/sponsors/">Patrocinadores</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosystem</h5>
+        <nav class="footer-links" aria-label="Enlaces ecosistémicos">
+          <a href="/pr/72/es/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Licencia</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/es/" aria-label="G3W-SUITE casa">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS de código abierto para QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Enlaces sociales">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Aviso de privacidad</h2>
+    <p>Este es contenido externo hospedado en YouTube. Cuando lo reproduces, puede almacenar cookies y procesar tus datos. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidad</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Términos de servicio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Aceptar y jugar</button>
+      <button type="button" data-youtube-consent="remember">Aceptar y no preguntar de nuevo</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

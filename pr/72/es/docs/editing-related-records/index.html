@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Edición de los registros conexos</title>
+<meta name="description" content="La activación, a nivel de cliente cartográfico, del modo de edición en la capa de padre determina automáticamente la posibilidad de gestionar también la información sobre la tabla relacionada.">
+  <link rel="alternate" href="/pr/72/it/docs/editing-related-records/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/docs/editing-related-records/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/docs/editing-related-records/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/docs/editing-related-records/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/docs/editing-related-records/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/docs/editing-related-records/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/docs/editing-related-records/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/docs/editing-related-records/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/docs/editing-related-records/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/docs/editing-related-records/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/docs/editing-related-records/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/docs/editing-related-records/" hreflang="uk">
+</head>
+<body class="page-docs-editing-related-records">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/es/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+      <ul class="nav-list">
+        <li><a href="/pr/72/es/about/">Acerca de</a></li>
+        <li><a href="/pr/72/es/docs/" aria-current="page">Documentación</a></li>
+        <li><a href="/pr/72/es/sponsors/">Patrocinadores</a></li>
+        <li><a href="/pr/72/es/news/">Noticias</a></li>
+        <li><a href="/pr/72/es/community/">Comunidad</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Spanish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Elija un idioma</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es" checked><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Ruta de navegación"><div class="container"><ol><li><a href="/pr/72/es/">Inicio</a></li><li><a href="/pr/72/es/docs/">Documentación</a></li><li aria-current="page">Edición de los registros conexos</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/editing-related-records.md">Editar</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="edición-de-los-registros-conexos"><span id="editing-related-records"></span>Edición de los registros conexos</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="1n-y-nm-cuadros-relacionados-edición"><a class="docs-heading-link" href="#1n-y-nm-cuadros-relacionados-edición"><span id="1n-and-nm-related-tables-editing"></span>1:N y N:M cuadros relacionados edición</a></h2>
+<p><strong>Edición relacional</strong> requiere:</p>
+<ul>
+<li>sobre el tema publicado QGIS proyecto hay una o más capas geográficas relacionadas (1:N) con una o más tablas alfanuméricas</li>
+<li>en el panel de administración se ha activado la función de edición tanto en la capa de padres como en las capas de niños</li>
+<li>el usuario del operador está habilitado para la función de edición en estas capas</li>
+</ul>
+<p><strong>La activación, a nivel de cliente cartográfico, del modo de edición en la capa de padre determina automáticamente la posibilidad de gestionar también la información sobre la tabla relacionada.</strong></p>
+<p><strong>Importante:</strong> para poder editar datos relacionados, las relaciones deben ser insertadas en la forma de la capa de padres, definidas utilizando el método de diseño de Drag y Drop en las Propiedades de capa.</p>
+<p>Después de que la edición se haya activado en un registro en la tabla matriz, aparecerá un icono de edición (pen) en el nivel de las referencias de relaciones.</p>
+<p><img src="/pr/72/img/manual-english-editing-form2.avif" alt="Captura de Pantalla: Editar formulario2" loading="lazy"></p>
+<p>A partir de la pestaña macro relacionada con una de las capas infantiles, se mostrará la lista de registros ya asociados con la función editada.</p>
+<p><img src="/pr/72/img/manual-english-editing-form-relations.avif" alt="Captura de Pantalla: Editar relaciones de formulario" loading="lazy"></p>
+<p>Al hacer clic en él el interruptor de formulario en una sesión dedicada a la edición de la tabla relacional donde será posible: <strong>crear y agregar nuevos registros</strong> relacionado con la función editada</p>
+<ul>
+<li><strong>asociar los registros existentes</strong> (enlazado a otras características o huérfano) a la función editada</li>
+<li><strong>modificar los registros</strong> actualmente asociado con la función editada</li>
+</ul>
+<h3 id="creación-de-nuevos-registros-infantiles-relacionados"><a class="docs-heading-link" href="#creación-de-nuevos-registros-infantiles-relacionados"><span id="creation-of-a-new-related-child-records"></span>Creación de nuevos registros infantiles relacionados</a></h3>
+<p>Para añadir un nuevo registro en la capa infantil, primero es necesario acceder a las relaciones en sí.</p>
+<p>Haciendo clic en el icono <strong><code>Create and link a new relation</code></strong> <img src="/pr/72/img/manual-english-icon-plus.avif" alt="Icon: Plus" loading="lazy">(ubicado en la parte superior derecha) se mostrará el formulario de atributo para insertar un nuevo registro.</p>
+<p>Puedes rellenar los atributos individuales y guardar el nuevo registro. <strong>El cambio debe ser validado haciendo clic en el <code>Save</code> botón en la parte inferior de la forma.</strong></p>
+<p>Si la capa infantil es de tipo geométrico, será posible añadir una nueva característica de dos maneras:</p>
+<ul>
+<li><strong>edición clásica de geometría</strong></li>
+<li><strong>copiar y pegar una característica de otras capas (WFS incluido)</strong> presente en el proyecto y caracterizado por el mismo tipo de geometría</li>
+</ul>
+<p><img src="/pr/72/img/manual-english-editing-form-relations.avif" alt="Captura de Pantalla: Editar relaciones de formulario" loading="lazy"></p>
+<p>Para copiar una geometría de otra capa, se opera en este orden:</p>
+<ul>
+<li>elegir la capa desde la cual copiar la función de la <strong>Función de copia de otra capa</strong> menú desplegable<ul>
+<li>las capas mostradas se ajustarán a la geometría de la capa editada</li>
+<li>las capas fijables no querables en QGIS proyecto no se mostrará</li>
+<li>las capas mostradas también incluyen las que se añaden al mapa por el usuario utilizando el <strong>AddLayer</strong> herramienta </li>
+<li>ni la capa que se edita (hijo de la relación) ni la capa madre de la relación se mostrará en la lista</li>
+</ul>
+</li>
+<li>haga clic en <strong>Copiado</strong> botón debajo</li>
+<li>en el mapa, haga clic en la función para copiar en relación con la capa elegida</li>
+<li>rellenar los atributos asociados con la nueva función creada</li>
+<li>haga clic en el verde <strong>Guardar y salir</strong> botón</li>
+</ul>
+<h3 id="asociación-de-un-registro-existente"><a class="docs-heading-link" href="#asociación-de-un-registro-existente"><span id="association-of-an-existing-record"></span>Asociación de un registro existente</a></h3>
+<p>Haciendo clic en el icono <strong><code>Join a relation to this feature</code></strong> <img src="/pr/72/img/manual-english-icon-join.avif" alt="Icon: Únete" loading="lazy"> (ubicado en la parte superior derecha) puede asociar un registro, ya vinculado a otras características o huérfanos, a la función editada.</p>
+<p>En la nueva ventana mostrada:</p>
+<ul>
+<li>se mostrará la lista de todos los registros huérfanos o ya asociados;</li>
+<li>un filtro genérico le permitirá localizar el registro de interés;</li>
+<li>haciendo clic en los registros individuales estos se asociarán con las funciones editadas y, posiblemente, se disocian de otras características</li>
+</ul>
+<h3 id="modificación-de-un-registro-ya-asociado"><a class="docs-heading-link" href="#modificación-de-un-registro-ya-asociado"><span id="modification-of-an-already-associated-record"></span>Modificación de un registro ya asociado</a></h3>
+<p>Una serie de iconos aparecen a la derecha de cada registro asociado con la función editada.</p>
+<p>En el caso de 1:N relaciones con capas alfanuméricas:</p>
+<ul>
+<li><img src="/pr/72/img/manual-english-icon-record-attribute.avif" alt="Icon: Record Attribute" loading="lazy"><strong>Atributo de actualización de funciones:</strong> modificar los valores asociados con los atributos de este registro; el cambio debe ser validado haciendo clic en el <strong>Guardar</strong> botón en la parte inferior de la forma.</li>
+<li><img src="/pr/72/img/manual-english-icon-record-copy.avif" alt="Icon: Grabación de copia" loading="lazy"><strong>Función de copia:</strong> duplicar un registro con la posibilidad de cambiar los valores en el nuevo registro; el cambio debe ser validado haciendo clic en el <strong>Guardar</strong> botón en la parte inferior de la forma.</li>
+<li><img src="/pr/72/img/manual-english-icon-record-erase.avif" alt="Icon: Record Erase" loading="lazy"> <strong>Función de eliminación:</strong> eliminar permanentemente el registro</li>
+</ul>
+<p>En el caso de 1:N relaciones con capas vectoriales:</p>
+<ul>
+<li><img src="/pr/72/img/manual-english-icon-record-attribute.avif" alt="Icon: Record Attribute" loading="lazy"> <strong>Atributo de actualización de funciones:</strong> modificar los valores asociados con los atributos de esta función; el cambio debe ser validado haciendo clic en el <strong>Guardar</strong> botón en la parte inferior de la forma.</li>
+<li><img src="/pr/72/img/manual-english-icon-record-erase.avif" alt="Icon: Record Erase" loading="lazy"> <strong>Función de eliminación:</strong> eliminar permanentemente el registro</li>
+<li><img src="/pr/72/img/manual-english-icon-feature-modify.avif" alt="Icono: Modificar la función" loading="lazy"> <strong>Actualización de la deatura vertex:</strong> modificar la forma de la geometría</li>
+<li><img src="/pr/72/img/manual-english-icon-feature-move.avif" alt="Icono: movimiento de la fuerza" loading="lazy"> <strong>Función de movimiento:</strong> mover la geometría</li>
+<li><img src="/pr/72/img/manual-english-icon-join-erase.avif" alt="Icon: Únete a Borse" loading="lazy"> <strong>Relación unlink:</strong> para disociar el registro de la función editada, el registro no será eliminado, sino que se convertirá en un huérfano</li>
+</ul>
+<h3 id="cambios-de-ahorro"><a class="docs-heading-link" href="#cambios-de-ahorro"><span id="saving-changes"></span>Cambios de ahorro</a></h3>
+<p>Ahorrar todos los cambios realizados en una sesión de edición puede hacerse de tres maneras:</p>
+<ul>
+<li>haciendo clic en <strong><code>diskette icon</code></strong> <img src="/pr/72/img/manual-english-icon-save-all.avif" alt="Icon: Guardar todo" loading="lazy"> colocado en la parte superior derecha. Este icono es muy útil en el caso de proyectos complejos con datos relacionados en varios niveles, ya que le permite <strong>guardar cualquier cambio hecho independientemente de la forma en la que usted está en el momento de guardar.</strong> No se le pedirá que confirme la salva.</li>
+<li>haciendo clic en <strong><code>diskette icon</code></strong> <img src="/pr/72/img/manual-english-icon-disk.avif" alt="Icono: Disk" loading="lazy"> colocado en la parte superior izquierda del TOC. El icono sólo estará activo una vez que salga del formulario de edición de atributos. Los cambios realizados se guardarán y se puede continuar haciendo nuevos cambios. No se le pedirá que confirme el ahorro.</li>
+<li>salida del modo de edición haciendo clic en <strong><code>Edit layer icon</code></strong> <img src="/pr/72/img/manual-english-icon-editing.avif" alt="Icon: Editar" loading="lazy">.</li>
+</ul>
+<p>Salida del modo de edición, se mostrará una ventana modal que mostrará la lista de cambios realizados y la solicitud de confirmación o no de guardarlos.</p>
+<p><img src="/pr/72/img/manual-english-editing-client-save.avif" alt="Captura de Pantalla: Editar cliente Guardar" loading="lazy"></p>
+<p>Recuerde que durante la fase de edición de la <strong>iconos de deshacer/redo</strong> le permite eliminar/restore los últimos cambios realizados.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navegación de documentación">
+      <form class="docs-search" role="search" data-index-url="/pr/72/es/docs/search-index.json"
+        data-searching="Buscando..."
+        data-empty="No se han encontrado resultados."
+        data-results="Resultados de la búsqueda"
+        data-error="La búsqueda no está disponible. Por favor, inténtelo de nuevo.">
+        <label for="docs-search-input" class="sr-only">Buscar en la documentación</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Buscar en la documentación" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/72/es/news/v3.11/">Versión 3.11</a><a href="/pr/72/es/news/v3.10/">Versión 3.10</a><a href="/pr/72/es/news/v3.9/">Versión 3.9</a><a href="/pr/72/es/news/v3.8/">Versión 3.8</a><a href="/pr/72/es/news/v3.7/">Versión 3.7</a><a href="/pr/72/es/news/v3.6/">Versión 3.6</a><a href="/pr/72/es/news/v3.5/">Versión 3.5</a><a href="/pr/72/es/news/v3.4/">Versión 3.4</a><a href="/pr/72/es/news/v3.3/">Versión 3.3</a><a href="/pr/72/es/news/v3.2/">Versión 3.2</a><a href="/pr/72/es/news/v3.1/">Versión 3.1</a><a href="/pr/72/es/news/v3.0/">Versión 3.0</a></details>
+      <section><details><summary><h2>Comenzar</h2></summary><a href="/pr/72/es/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/72/es/docs/quick-start/">Inicio rápido</a><a href="/pr/72/es/docs/demo/">Demo</a><a href="/pr/72/es/docs/publish-a-webgis-service/">Publicar un servicio WebGIS</a><a href="/pr/72/es/docs/try-layer-tools-in-the-demo/">Pruebe herramientas de capa en la demo</a><a href="/pr/72/es/docs/try-online-editing/">Pruebe la edición en línea</a><a href="/pr/72/es/docs/components-of-g3w-suite/">Componentes de G3W-SUITE</a><a href="/pr/72/es/docs/versions-and-compatibility/">Versiones y compatibilidad</a></details></section><section><details><summary><h2>Instalar y mantener</h2></summary><a href="/pr/72/es/docs/docker-installation/">Instalación de muelles</a><a href="/pr/72/es/docs/manual-installation/">Instalación manual</a><a href="/pr/72/es/docs/docker-environment-variables/">Variables de entorno de Docker</a><a href="/pr/72/es/docs/settings/">Ajustes</a><a href="/pr/72/es/docs/social-login/">Acceso social</a><a href="/pr/72/es/docs/double-factor-authentication-2fa/">Autenticación de doble factor (2FA)</a></details></section><section><details><summary><h2>Preparar y publicar un WebGIS</h2></summary><a href="/pr/72/es/docs/manage-qgis-data/">Gestionaje QGIS datos</a><a href="/pr/72/es/docs/qgis-project-settings/">QGIS: configuración del proyecto</a><a href="/pr/72/es/docs/project-properties/">Propiedades del proyecto</a><a href="/pr/72/es/docs/layer-properties/">Propiedades de capa</a><a href="/pr/72/es/docs/webgis-roles-and-organization/">Funciones y organización de la WebGIS</a><a href="/pr/72/es/docs/access-policy-examples/">Ejemplos de política de acceso</a><a href="/pr/72/es/docs/administration-panel/">Grupo de administración</a><a href="/pr/72/es/docs/users-and-macro-groups/">Usuarios y macrogrupos</a><a href="/pr/72/es/docs/cartographic-groups/">Grupos cartográficos</a><a href="/pr/72/es/docs/manage-cartographic-groups/">Gestionar grupos cartográficos</a><a href="/pr/72/es/docs/publish-and-update-webgis-services/">Publicar y actualizar los servicios WebGIS</a><a href="/pr/72/es/docs/g3w-suite-base-layers/">G3W-SUITE capas de base</a><a href="/pr/72/es/docs/group-base-layers-and-languages/">capas e idiomas de base de grupos</a><a href="/pr/72/es/docs/layer-tools/">Herramientas de capa</a><a href="/pr/72/es/docs/layer-visibility-and-constraints/">Visibilidad y limitaciones de la capa</a><a href="/pr/72/es/docs/search-widgets/">Buscar widgets</a><a href="/pr/72/es/docs/configure-charts/">Gráficos de configuración</a></details></section><section><details open><summary><h2>Utilice y personalizar el WebGIS</h2></summary><a href="/pr/72/es/docs/access-portal/">Portal de acceso</a><a href="/pr/72/es/docs/map-client/">Map client</a><a href="/pr/72/es/docs/map-navigation-and-queries/">Mapa de navegación y consultas</a><a href="/pr/72/es/docs/map-queries-and-results/">Consultas y resultados de mapa</a><a href="/pr/72/es/docs/layers-and-attribute-table/">Capas y tabla de atributos</a><a href="/pr/72/es/docs/map-tools/">Herramientas de mapa</a><a href="/pr/72/es/docs/bottom-panel-and-time-series/">Panel de fondo y series de tiempo</a><a href="/pr/72/es/docs/online-editing/">Edición en línea</a><a href="/pr/72/es/docs/prepare-a-project-for-editing/">Preparar un proyecto para la edición</a><a href="/pr/72/es/docs/editing-permissions/">Edición de permisos</a><a href="/pr/72/es/docs/editing-tools/">Herramientas de edición</a><a href="/pr/72/es/docs/editing-related-records/" aria-current="page">Edición de los registros conexos</a><a href="/pr/72/es/docs/editing-constraints/">Modificación de las limitaciones</a><a href="/pr/72/es/docs/geocoding/">Geocoding</a><a href="/pr/72/es/docs/branding/">Marcas</a></details></section><section><details><summary><h2>Integrar y contribuir</h2></summary><a href="/pr/72/es/docs/editing-via-iframe/">Edición mediante NIIF</a><a href="/pr/72/es/docs/elasticsearch-integration/">Integración de la investigación elástica</a><a href="/pr/72/es/docs/translate-g3w-suite/">Traducido G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">¿Necesitas ayuda?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Foro comunitario</h3>
+          <p>Hacer preguntas, informar sobre problemas y conectarse con otros usuarios y desarrolladores, es gratis.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Vaya al foro →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Apoyo profesional</h3>
+          <p>Instalación, entrenamiento y desarrollo personalizado. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, patrocinador principal del proyecto.</p>
+          <a href="mailto:info@gis3w.it?subject=Apoyo G3W-SUITE" class="btn btn--outline btn--sm mt-2">Escribe info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Proyecto</h5>
+        <nav class="footer-links" aria-label="Enlaces de proyectos">
+          <a href="/pr/72/es/about/#open-source-ecosystem">Características</a>
+          <a href="/pr/72/es/about/#g3w-admin">Componentes</a>
+          <a href="/pr/72/es/news/">Noticias</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Apoyo</h5>
+        <nav class="footer-links" aria-label="Enlaces de apoyo">
+          <a href="/pr/72/es/docs/">Documentación</a>
+          <a href="/pr/72/es/docs/quick-start/">Inicio rápido</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Informe una cuestión</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Enlaces comunitarios">
+          <a href="/pr/72/es/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/es/community/">Community</a>
+          <a href="/pr/72/es/sponsors/">Patrocinadores</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosystem</h5>
+        <nav class="footer-links" aria-label="Enlaces ecosistémicos">
+          <a href="/pr/72/es/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Licencia</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/es/" aria-label="G3W-SUITE casa">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS de código abierto para QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Enlaces sociales">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Aviso de privacidad</h2>
+    <p>Este es contenido externo hospedado en YouTube. Cuando lo reproduces, puede almacenar cookies y procesar tus datos. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidad</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Términos de servicio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Aceptar y jugar</button>
+      <button type="button" data-youtube-consent="remember">Aceptar y no preguntar de nuevo</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

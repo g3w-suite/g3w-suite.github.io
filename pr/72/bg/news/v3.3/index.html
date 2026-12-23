@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Changelog 3.3 - G3W-suite</title>
+<meta name="description" content="Версия 3.3 въвежда разрешения за редактиране на потребител, QGIS Изрази в онлайн редактиране, Oracle Пространствено редактиране и повече API интеграция.">
+  <link rel="alternate" href="/pr/72/it/news/v3.3/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/news/v3.3/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/news/v3.3/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/news/v3.3/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/news/v3.3/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/news/v3.3/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/news/v3.3/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/news/v3.3/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/news/v3.3/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/news/v3.3/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/news/v3.3/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/news/v3.3/" hreflang="uk">
+</head>
+<body class="page-news-v3-3">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/bg/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Отваряне на менюто">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Основна навигация">
+      <ul class="nav-list">
+        <li><a href="/pr/72/bg/about/">Относно</a></li>
+        <li><a href="/pr/72/bg/docs/">Документация</a></li>
+        <li><a href="/pr/72/bg/sponsors/">Спонсори</a></li>
+        <li><a href="/pr/72/bg/news/" aria-current="page">Новини</a></li>
+        <li><a href="/pr/72/bg/community/">Общност</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Bulgarian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Избор на език</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg" checked><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main-content"><nav class="site-breadcrumb" aria-label="Навигационна пътека"><div class="container"><ol><li><a href="/pr/72/bg/">Начало</a></li><li><a href="/pr/72/bg/news/">Новини</a></li><li aria-current="page">Changelog G3W-Апартамент 3.3</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/news/2021-10-07-changelog-v3.3.md">Редактиране</a></div></nav><div class="page-header"><div class="container"><h1>Changelog G3W-Апартамент 3.3</h1>
+<p class="section-intro">Дата на излизане: <strong>07 октомври 2021 г.</strong></p>
+</div></div><section class="section"><div class="container content-page"><div class="changelog"><p>От <a href="/pr/72/bg/about/francesco-boccacci/">Франческо Бочачи</a> • <a href="/pr/72/bg/about/leonardo-lami/">Леонардо Лами</a> • <a href="/pr/72/bg/about/walter-lorenzetti/">Уолтър Лоренцети</a></p>
+<h2>Changelog for G3W-SUITE 3.3</h2>
+<p>G3W-SUITE 3.3 предлага богат списък на <strong>нови и подобрени характеристики</strong> – най-важното показано тук.</p>
+<p>По-специално, новото издание изпълнява:</p>
+<ul>
+<li>способност <strong>дефиниране на единното редактиране</strong> (създаване, промяна, изтриване) на отделни слоеве <strong>за всеки потребител</strong></li>
+<li><strong>QGIS управление на изразяването на нивото на онлайн редактиране</strong>, за автоматизираното изчисляване на стойностите, които трябва да бъдат свързани с отделните полета</li>
+<li><strong>Поддръжка за редактиране на пространствения оракул</strong></li>
+<li><strong>нови ограничения</strong>, въз основа на потребителите, върху слой и атрибут таблици видимост</li>
+<li>По-нататък <strong>интегриране на QGIS API</strong></li>
+</ul>
+<p>До момента,** модули/функции се управляват чрез API** са:</p>
+<ul>
+<li><p>внос на проекти</p>
+</li>
+<li><p>Редактиране</p>
+</li>
+<li><p>ОУС сървър (WMS, WFS и WCS)</p>
+</li>
+<li><p>търсене (по избор, стандарт чрез WMS услуги)</p>
+</li>
+<li><p>altas печат оформление</p>
+</li>
+<li><p>Ограничения при редактиране и визуализация</p>
+</li>
+<li><p>векторен слой API (изглед на таблицата)</p>
+</li>
+</ul>
+<p>Надяваме се да се насладите на тази чудесна работа!</p>
+<p><strong>Честито картиране!</strong></p>
+<h2>Спонсор и спонсор</h2>
+<p>G3W-SUITE е <strong>Проект с отворен код</strong> и ако сте в състояние да, помисли за подкрепа на нашата работа чрез дарения или принос към кодова документация, уеб сайт и т.н. <strong>основен спонсор на тази версия</strong> Помним:</p>
+<div class="changelog-sponsors">
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-planetek.avif" alt="Planetek Italia" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.planetek.it/" target="_blank" rel="noopener noreferrer">Planetek Italia</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-bonifica-renana.avif" alt="Consorzio Bonifica Renana" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.bonificarenana.it" target="_blank" rel="noopener noreferrer">Consorzio Bonifica Renana</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-arpal.avif" alt="ARPA Liguria" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.arpal.liguria.it/" target="_blank" rel="noopener noreferrer">ARPA Liguria</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-palermo.avif" alt="Comune di Palermo" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.comune.palermo.it/" target="_blank" rel="noopener noreferrer">Comune di Palermo</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-trento.avif" alt="Comune di Trento" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.comune.trento.it/" target="_blank" rel="noopener noreferrer">Comune di Trento</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-bari.avif" alt="Comune di Bari" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.comune.bari.it/" target="_blank" rel="noopener noreferrer">Comune di Bari</a></div>
+  </div>
+</div>
+
+<h2>Общи положения</h2>
+<h3>Feature: Ред на слой**  **</h3>
+<h4>Настройка на наследени от QGIS Проект</h4>
+<p>Определението за <strong>QGIS Проект</strong> от <strong>ред на слоевете в картата</strong>, <strong>независимо от реда на слоевете в ТОП</strong> Сега се управлява.</p>
+<img src="/pr/72/img/site-layer-order.avif" alt="Screenshot: Layer Order" loading="lazy">
+
+<h3>Feature: 1:N връзка, базирана на много полета**  **</h3>
+<h4>Настройка на наследени от QGIS Проект</h4>
+<p>Способността да се създава <strong>отношения, основани на повече от една област</strong> се управлява сега, но <strong>ограничени до аспектите на консултацията с данните</strong> (няма търсене и редактиране)</p>
+<img src="/pr/72/img/site-multi-fields-relation.avif" alt="Screenshot: Multi Fields Relation" loading="lazy">
+
+<h2>Филтри и ограничения</h2>
+<h3>Feature: Скриване на слоевете от един потребител/group</h3>
+<p>Възможно е. <strong>Скриване на специфични слоеве</strong> от базата TOC <strong>относно конкретни потребители или групи потребители</strong></p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/z1yymF7EgII" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Обявление за поверителност</h2>
+    <p>Това е външно съдържание, което се намира в YouTube. Когато го пускате, може да съхранява бисквитки и да обработва Вашите данни. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Политика за поверителност</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Условия за ползване</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Приеми и игра</button>
+      <button type="button" data-youtube-consent="remember">Приеми и не питай отново.</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Feature: Всички филтри разширени до анонимен потребител****</h3>
+<p>Възможно е основата <strong>различни филтри и на анонимния потребител</strong> (публични карти:</p>
+<ul>
+<li><strong>скрит слой</strong></li>
+<li><strong>географски ограничения</strong> (визуализация и редактиране)</li>
+<li><strong>буквено-цифрови ограничения</strong> въз основа на <strong>SQL</strong> както и <strong>QGIS Изрази</strong> (визуализация и редактиране)</li>
+</ul>
+<img src="/pr/72/img/site-anonymous-user-filter.avif" alt="Screenshot: Anonymous User Filter" loading="lazy">
+
+<h3>Feature: Филтри на слоеве за еластичност</h3>
+<p>Възможно е.** да се скрият автоматично слоевете от TOC, когато нямат записи**.</p>
+<p><strong>Полезно</strong> когато <strong>използване на филтри върху слоеве или географски възгледи</strong>.</p>
+<img src="/pr/72/img/site-mappa.avif" alt="Screenshot: Mappa" loading="lazy">
+
+<h3>Feature: Скриване на атрибути таблица**  **</h3>
+<p>Сега можеш. <strong>таблица с атрибути за специфични слоеве</strong>.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/NkBNxZyvUzg" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Обявление за поверителност</h2>
+    <p>Това е външно съдържание, което се намира в YouTube. Когато го пускате, може да съхранява бисквитки и да обработва Вашите данни. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Политика за поверителност</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Условия за ползване</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Приеми и игра</button>
+      <button type="button" data-youtube-consent="remember">Приеми и не питай отново.</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2>Инструмент за търсене</h2>
+<h3>Feature: Търсене на 1:N данни за връзката**  **</h3>
+<p>Сега е възможно да се извърши <strong>търсене въз основа на свързана таблица 1:N (дете)</strong> и получаване на <strong>в резултат на това свързаните с тях геометрии</strong>.</p>
+<p>Тя работи само на 1:N връзка въз основа на едно поле</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/Wfmzlrp-aQM" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Обявление за поверителност</h2>
+    <p>Това е външно съдържание, което се намира в YouTube. Когато го пускате, може да съхранява бисквитки и да обработва Вашите данни. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Политика за поверителност</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Условия за ползване</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Приеми и игра</button>
+      <button type="button" data-youtube-consent="remember">Приеми и не питай отново.</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Характеристики: Многослойни търсения**  **</h3>
+<p>Възможно е да се създаде <strong>Търсене въз основа на множество слоеве с хомоложни полета</strong>.</p>
+<p>Резултатите ще бъдат диференцирани според съответния слой.</p>
+<p><strong>Особено полезно при многогеометрични слоеве</strong>.</p>
+<img src="/pr/72/img/site-search-multi-layer.avif" alt="Screenshot: Search Multi Layer" loading="lazy">
+
+<h2>Доставчици на данни</h2>
+<h3>Feature: Повече поддръжка на типа данни</h3>
+<p>Четене/<strong>editing</strong> подкрепа за <strong>Oracle Пространствен DB</strong> е удължен</p>
+<img src="/pr/72/img/site-oracle-spatial.avif" alt="Screenshot: Oracle Spatial" loading="lazy">
+
+<h2>Картографски клиент</h2>
+<h3>Характеристики: QGIS Управление на темите</h3>
+<h4>Настройка на наследени от QGIS Проект</h4>
+<p>Чрез падащото меню е възможно да се види <strong>различни комбинации от слоеве</strong> (превключва и изключва) <strong>въз основа на теми</strong> определени в <strong>QGIS Проект</strong>.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/MFyTm9NVvmY" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Обявление за поверителност</h2>
+    <p>Това е външно съдържание, което се намира в YouTube. Когато го пускате, може да съхранява бисквитки и да обработва Вашите данни. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Политика за поверителност</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Условия за ползване</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Приеми и игра</button>
+      <button type="button" data-youtube-consent="remember">Приеми и не питай отново.</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Feature: Добавяне на слой инструмент за изпълнение</h3>
+<p>На <strong>Добавяне на слой</strong> инструмент сега подкрепа:</p>
+<ul>
+<li>GML</li>
+<li>GeoJson</li>
+<li>KML</li>
+<li>GPX</li>
+<li>SHP</li>
+<li>CSV (с X/Y координати)</li>
+</ul>
+<p>Възможно е също <strong>дефиниране на поле</strong> в внесения файл, за който трябва да се използва <strong>етикети</strong>,</p>
+<img src="/pr/72/img/site-add-layer-from-csv.avif" alt="Screenshot: Add Layer From CSV" loading="lazy">
+
+<h3>Feature: Добавяне на GeoTIFF инструмент за експортиране</h3>
+<p>Инструментите позволяват <strong>износна площ на платното като GeoTIFF</strong>.</p>
+<img src="/pr/72/img/site-geotiff.avif" alt="Screenshot: Geotiff" loading="lazy">
+
+<h3>Feature: Legend позиция</h3>
+<p>Вариант на ниво публикуване QGIS проект, позволява да зададете <strong>местоположение на легендата</strong>:</p>
+<ul>
+<li><strong>TAB</strong> (стойност по подразбиране, легендата се превръща в отделен раздел)</li>
+<li><strong>TOS</strong> (Легендата се предава вътре слоеве Toc)</li>
+</ul>
+<img src="/pr/72/img/site-legend-toc.avif" alt="Screenshot: Legend Toc" loading="lazy">
+
+<h3>Feature: Ръчно определяне на съдържанието на резултатите от търсенето****</h3>
+<p>След заявка (единична, чрез Bbox или чрез многоъгълник) или търсене е възможно <strong>Ръчно добавяне/remove Цветове от списъка с резултатите</strong>.</p>
+<p>Това ви позволява да <strong>дефинират по-точно списъка на съдържанието за износ</strong> в различни формати или <strong>да се използва като основа за филтри</strong> на маси и диаграми.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/ZCYfo-DqdJo" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Обявление за поверителност</h2>
+    <p>Това е външно съдържание, което се намира в YouTube. Когато го пускате, може да съхранява бисквитки и да обработва Вашите данни. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Политика за поверителност</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Условия за ползване</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Приеми и игра</button>
+      <button type="button" data-youtube-consent="remember">Приеми и не питай отново.</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Feature: Допълнителна информация за изтегляне</h3>
+<p>Вече е възможно. <strong>сътрудник</strong> (на нивото на изтегляне) <strong>информацията, свързана с многоъгълника за търсене на геометриите в резултат на QueryByPoligon</strong></p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/MYULK6o_240" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Обявление за поверителност</h2>
+    <p>Това е външно съдържание, което се намира в YouTube. Когато го пускате, може да съхранява бисквитки и да обработва Вашите данни. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Политика за поверителност</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Условия за ползване</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Приеми и игра</button>
+      <button type="button" data-youtube-consent="remember">Приеми и не питай отново.</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Feature: Създаване на връзки за директно увеличение на индивидуалните функции</h3>
+<p>След запитване на слой е възможно да се копира, за всеки резултат функции, л<strong>мастило, посветено на прякото увеличение на обекта.</strong></p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/o6oqJzlmUpU" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Обявление за поверителност</h2>
+    <p>Това е външно съдържание, което се намира в YouTube. Когато го пускате, може да съхранява бисквитки и да обработва Вашите данни. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Политика за поверителност</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Условия за ползване</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Приеми и игра</button>
+      <button type="button" data-youtube-consent="remember">Приеми и не питай отново.</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2>Редактиране</h2>
+<h3>Feature: Диференциация на ресурсите за редактиране, базирани на потребителя</h3>
+<p>Възможност за определяне <strong>редактиране на правомощия на отделни слоеве за всеки потребител</strong> (единична/група):</p>
+<ul>
+<li><strong>създаване</strong></li>
+<li><strong>промяна на геометрията</strong></li>
+<li><strong>промяна на атрибута</strong></li>
+<li><strong>Изтриване</strong></li>
+</ul>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/DIw7PJdEWTM" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Обявление за поверителност</h2>
+    <p>Това е външно съдържание, което се намира в YouTube. Когато го пускате, може да съхранява бисквитки и да обработва Вашите данни. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Политика за поверителност</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Условия за ползване</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Приеми и игра</button>
+      <button type="button" data-youtube-consent="remember">Приеми и не питай отново.</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Характеристики: QGIS Управление на изразите</h3>
+<h4>Настройка на наследени от QGIS Проект</h4>
+<p>Сега формата за редактиране управлява <strong>QGIS изрази, използвани като стойности по подразбиране</strong> за отделни полета в QGIS проект.</p>
+<p>Много полезно във всички случаи, когато искаме <strong>стойности на полето, които се изчисляват автоматично</strong> чрез потенциала на QGIS Изражения.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/y2PE1hwQQIA" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Обявление за поверителност</h2>
+    <p>Това е външно съдържание, което се намира в YouTube. Когато го пускате, може да съхранява бисквитки и да обработва Вашите данни. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Политика за поверителност</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Условия за ползване</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Приеми и игра</button>
+      <button type="button" data-youtube-consent="remember">Приеми и не питай отново.</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2>Малки подобрения</h2>
+<h3>Feature: Повече езикова поддръжка</h3>
+<p>Карта клиент и административна панел са на разположение на допълнителни езици:</p>
+<ul>
+<li><strong>Френски</strong></li>
+</ul>
+<img src="/pr/72/img/site-french-flag.avif" alt="Screenshot: French Flag" loading="lazy">
+
+<h3>Feature: Search system for project and cartographic groups</h3>
+<p>В административната сесия, инструмент за търсене ще** ви позволява да намерите проекти и картографски групи** без да се налага ръчно да се консултирате с цялото съдържание.</p>
+<img src="/pr/72/img/site-search-project.avif" alt="Screenshot: Search Project" loading="lazy">
+
+<div class="cta-box">
+  <p>За пълни подробности вижте <a href="https://g3w-suite.readthedocs.io" target="_blank" rel="noopener">официална документация ReadTheDocs</a>.</p>
+  <div class="btn-group">
+    <a class="btn btn--primary" href="/pr/72/bg/docs/demo/#try-the-live-demo">Опитайте настоящото демо</a>
+    <a class="btn btn--outline" href="/pr/72/bg/docs/quick-start/">Бърз старт</a>
+  </div>
+</div>
+</div></div></section></main>
+<footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Трябва ли ти помощ?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Общностен форум</h3>
+          <p>Задавайте въпроси, докладвайте въпроси и се свържете с други потребители и разработчици, безплатно е.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Отидете на форума →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Професионална подкрепа</h3>
+          <p>Монтаж, обучение и персонализиране. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, главен спонсор на проекта.</p>
+          <a href="mailto:info@gis3w.it?subject=Подкрепа G3W-SUITE" class="btn btn--outline btn--sm mt-2">Запис на info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Проект</h5>
+        <nav class="footer-links" aria-label="Връзки с проекти">
+          <a href="/pr/72/bg/about/#open-source-ecosystem">Характеристики</a>
+          <a href="/pr/72/bg/about/#g3w-admin">Компоненти</a>
+          <a href="/pr/72/bg/news/">Новини</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Подкрепа</h5>
+        <nav class="footer-links" aria-label="Поддръжка на връзки">
+          <a href="/pr/72/bg/docs/">Документация</a>
+          <a href="/pr/72/bg/docs/quick-start/">Бърз старт</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Докладвайте за проблем</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Връзки с обществеността">
+          <a href="/pr/72/bg/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/bg/community/">Community</a>
+          <a href="/pr/72/bg/sponsors/">Спонсори</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Екосистем</h5>
+        <nav class="footer-links" aria-label="Връзки към екосистемни системи">
+          <a href="/pr/72/bg/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Лиценз</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/bg/" aria-label="G3W-SUITE У дома.">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS за отворен код QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Социални връзки">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

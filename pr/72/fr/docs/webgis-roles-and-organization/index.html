@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Rôles et organisation du WebGIS</title>
+<meta name="description" content="G3W-SUITE organise des services WebGIS à deux niveaux thématiques ou fonctionnels:">
+  <link rel="alternate" href="/pr/72/it/docs/webgis-roles-and-organization/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/docs/webgis-roles-and-organization/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/docs/webgis-roles-and-organization/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/docs/webgis-roles-and-organization/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/docs/webgis-roles-and-organization/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/docs/webgis-roles-and-organization/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/docs/webgis-roles-and-organization/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/docs/webgis-roles-and-organization/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/docs/webgis-roles-and-organization/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/docs/webgis-roles-and-organization/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/docs/webgis-roles-and-organization/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/docs/webgis-roles-and-organization/" hreflang="uk">
+</head>
+<body class="page-docs-webgis-roles-and-organization">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/fr/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <ul class="nav-list">
+        <li><a href="/pr/72/fr/about/">À propos</a></li>
+        <li><a href="/pr/72/fr/docs/" aria-current="page">Documentation</a></li>
+        <li><a href="/pr/72/fr/sponsors/">Parrains</a></li>
+        <li><a href="/pr/72/fr/news/">Nouvelles</a></li>
+        <li><a href="/pr/72/fr/community/">Communauté</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">French</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Choisir une langue</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr" checked><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Fil d’Ariane"><div class="container"><ol><li><a href="/pr/72/fr/">Accueil</a></li><li><a href="/pr/72/fr/docs/">Documentation</a></li><li aria-current="page">Rôles et organisation du WebGIS</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/webgis-roles-and-organization.md">Modifier</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="rôles-et-organisation-du-webgis"><span id="webgis-roles-and-organization"></span>Rôles et organisation du WebGIS</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p>G3W-SUITE organise des services WebGIS à deux niveaux thématiques ou fonctionnels:</p>
+<ul>
+<li><strong><code>Cartographic MacroGroups</code></strong></li>
+<li><strong><code>Cartographic groups</code></strong></li>
+</ul>
+<p><strong>Ces niveaux organisationnels peuvent être associés à différents types d&#39;utilisateurs (Editor 1, Editor2 et Viewer) afin de gérer les pouvoirs d&#39;accès/gestion des éléments individuels de manière granulaire.</strong></p>
+<p>Le diagramme suivant montre un exemple de l&#39;utilisation fonctionnelle de ces niveaux organisationnels au sein d&#39;une Union des municipalités.</p>
+<p>Les politiques d&#39;accès et les modules fonctionnels individuels peuvent être associés à chaque service WebGis.</p>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="Deux administrations municipales ont des macrogroupes distincts; chacune contient des groupes cartographiques pouvant contenir des services WebGIS"><pre class="mermaid" aria-hidden="true">flowchart TB
+  a[&quot;Groupe macro: Administration A&quot;] --&gt; a1[&quot;Services A&quot;] &amp; a2[&quot;Services B&quot;] &amp; a3[&quot;Services C&quot;]
+  b[&quot;Groupe macro: Administration B&quot;] --&gt; b1[&quot;Services A&quot;] &amp; b2[&quot;Services B&quot;] &amp; b3[&quot;Services C&quot;]
+  a2 --&gt; a2w1[&quot;WebGIS 1&quot;] &amp; a2w2[&quot;WebGIS 2&quot;] &amp; a2w3[&quot;WebGIS 3&quot;]
+  a3 --&gt; a3w1[&quot;WebGIS 1&quot;] &amp; a3w2[&quot;WebGIS 2&quot;]
+  b2 --&gt; b2w1[&quot;WebGIS 1&quot;] &amp; b2w2[&quot;WebGIS 2&quot;] &amp; b2w3[&quot;WebGIS 3&quot;]</pre></figure>
+
+
+
+<h2 id="types-dutilisateurs-roles"><a class="docs-heading-link" href="#types-dutilisateurs-roles"><span id="types-of-users-roles"></span>Types d&#39;utilisateurs (Roles)</a></h2>
+<p>Dans G3W-SUITE vous pouvez créer <strong>Utilisateurs</strong> et <strong>Groupes d&#39;utilisateurs</strong> et les associer à des rôles spécifiques:</p>
+<ul>
+<li><strong><code>Admin</code>:</strong> Si l&#39;option &quot;Staff status&quot; est également active pour cet utilisateur, l&#39;administrateur peut également accéder à la session de l&#39;administration Django (configuration de base de la suite)</li>
+<li><strong><code>Editor1*</code>:</strong> <strong>administrateur d&#39;un ou de plusieurs macrogroupes cartographiques</strong> pour lesquelles il sera possible:<ul>
+<li>créer des utilisateurs et/ou des groupes d&#39;utilisateurs</li>
+<li>créer des groupes cartographiques et, si nécessaire, les assigner à un utilisateur de l&#39;éditeur 2</li>
+<li>publier les services WebGis et définir leur politique d&#39;accès</li>
+<li>activer et configurer certains modules fonctionnels</li>
+</ul>
+</li>
+<li><strong><code>Editor2</code>:</strong> <strong>administrateur d&#39;un ou de plusieurs groupes cartographiques</strong> pour lesquelles il sera possible:<ul>
+<li>publier/actualiser les services WebGis et définir leur politique d&#39;accès</li>
+<li>activer et configurer certains modules fonctionnels</li>
+</ul>
+</li>
+<li><strong><code>Viewer</code>:</strong> utilisateur avec autorisation d&#39;accès dans <strong>consultation sur le service WebGis</strong>s caractérisé par l&#39;authentification. Cet utilisateur peut également utiliser des Modules fonctionnels individuels si les permissions relatives lui ont été attribuées</li>
+<li><strong>Utilisateur anonyme :</strong> un visiteur qui n&#39;a pas signé. L&#39;accès public est accordé en attribuant des autorisations à l&#39;utilisateur anonyme.</li>
+</ul>
+<p><strong>Faites attention:</strong> L&#39;utilisation de la <strong>Éditeur1</strong> utilisateur et <strong>Groupes macro</strong> est recommandé uniquement dans des cas précis ou lorsque vous souhaitez gérer des environnements de travail autonomes (par exemple, une administration publique unique) dans un contexte multi-environnement (par exemple, Union des administrations publiques).</p>
+<h2 id="organisation-hiérarchique-des-contenus"><a class="docs-heading-link" href="#organisation-hiérarchique-des-contenus"><span id="hierarchical-organization-of-contents"></span>Organisation hiérarchique des contenus</a></h2>
+<p><em><strong>Le paragraphe suivant est consacré à une meilleure compréhension des relations entre les différents types d&#39;utilisateurs et les différents éléments de la suite (MacroGroups, Groupes de cartes, Services WebGis...).</strong></em></p>
+<p>Dans G3W-SUITE il est possible de gérer les services Webgis de manière plus ou moins structurée</p>
+<ul>
+<li><strong>d &#39; un niveau organisationnel</strong> (Groupes cartographiques) :</li>
+<li><strong>deux niveaux organisationnels</strong> (Groupes de macro-entreprises et groupes cartographiques)</li>
+</ul>
+<p>Ces niveaux hiérarchiques peuvent être utilisés pour <strong>objectifs organisationnels</strong> (contenants thématiques) et/ou <strong>fonctionnelle</strong> (conteneurs gérés par différents utilisateurs/rôles).</p>
+<p>Il est en effet possible d&#39;associer les deux types de conteneurs (Groupes Macro et Groupes cartographiques) à des utilisateurs ayant différents rôles/pouvoirs (Editor1 et Editor2) qui deviendront ainsi les Administrateurs de tous leurs contenus.</p>
+<p>En particulier <strong>Les utilisateurs de Editor1 pourront également créer/gérer des utilisateurs qui peuvent être associés aux groupes cartographiques et aux services WebGis présents dans le MacroGroup de référence</strong>.</p>
+<p>Les cas concernant un ou deux niveaux organisationnels seront mieux décrits ci-après.</p>
+<h3 id="un-niveau-dorganisation-absence-de-macrogroupes"><a class="docs-heading-link" href="#un-niveau-dorganisation-absence-de-macrogroupes"><span id="one-organization-level-absence-of-macrogroups"></span>Un niveau d&#39;organisation (absence de macrogroupes)</a></h3>
+<p>Sans macro-groupes, les administrateurs gèrent la suite directement et peuvent :</p>
+<ul>
+<li>créer des utilisateurs (individuels et/ou groupes) de différents types</li>
+<li>créer <strong>Groupes cartographiques</strong></li>
+<li>publier <strong>Services WebGis</strong> au sein de l&#39;individu <strong>Groupes cartographiques</strong></li>
+<li>active certains modules spécifiques sur les différents services WebGis</li>
+</ul>
+<p>Lors de la création d&#39;un groupe cartographique, l&#39;utilisateur Admin peut définir :</p>
+<ul>
+<li>l&#39;utilisateur éventuel (individu/groupe) <strong>Éditeur 2</strong> d &#39; associer le Groupe à</li>
+<li><strong>Affichages</strong> utilisateurs (individus/groupes) qui auront accès à ce conteneur</li>
+</ul>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="Sans macro-groupes, Admin gère tous les groupes cartographiques et peut déléguer la gestion de groupe à Editor2; les téléspectateurs peuvent accéder aux services WebGIS autorisés"><pre class="mermaid" aria-hidden="true">flowchart TB
+  admin[&quot;Admin&quot;] --&gt; groups[&quot;Groupes cartographiques&lt;br/&gt;Editor2&quot;]
+  groups --&gt; a1[&quot;Services A&quot;] &amp; a2[&quot;Services B&quot;] &amp; a3[&quot;Services C&quot;] &amp; b1[&quot;Services A&quot;] &amp; b2[&quot;Services B&quot;] &amp; b3[&quot;Services C&quot;]
+  a2 --&gt; a2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; a2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]
+  a3 --&gt; a3w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a3w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;]
+  b2 --&gt; b2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; b2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; b2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]</pre></figure>
+
+
+
+<p>Dans le cas où le groupe cartographique est affecté à <strong>Éditeur 2</strong> (utilisateurs uniques ou de groupe), ils pourront publier/mise à jour de façon autonome les services WebGis à l&#39;intérieur de ce conteneur. </p>
+<p><strong>Éditeur 2</strong> Les utilisateurs pourront également définir les politiques d&#39;accès aux services WebGis publiés, limités aux utilisateurs des visionneurs associés au groupe cartographique par l&#39;utilisateur Admin.</p>
+<p>Même les <strong>Administrateur</strong> l&#39;utilisateur peut publier <strong>Services WebGis</strong> au sein d&#39;un groupe cartographique et, si nécessaire, les associer à un utilisateur (un seul et/ou un groupe) <strong>Éditeur 2</strong> Type.</p>
+<h3 id="deux-niveaux-dorganisation-présence-de-macrogroupes"><a class="docs-heading-link" href="#deux-niveaux-dorganisation-présence-de-macrogroupes"><span id="two-organization-levels-presence-of-macrogroups"></span>Deux niveaux d&#39;organisation (présence de macrogroupes)</a></h3>
+<p><strong>Macrogroupes</strong> ne peut être créé que par <strong>Administrateur</strong> utilisateurs.</p>
+<p>Un macrogroupe peut avoir zéro, un ou plusieurs <strong>Éditeur1</strong> utilisateurs. <strong>Éditeur1</strong> Les attributions délèguent la gestion du contenu; elles ne créent pas de répertoires ou d&#39;installations distincts pour les utilisateurs. Les administrateurs conservent l&#39;accès à tous les groupes.</p>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="L&amp;#39;administrateur supervise les deux macrogroupes; chacun a son propre éditeur1, avec Editor2 au niveau du groupe et Accès Viewer au niveau du service WebGIS"><pre class="mermaid" aria-hidden="true">flowchart TB
+  admin[&quot;Admin&quot;] --&gt; a[&quot;Groupe macro: Administration A&lt;br/&gt;Editor1&quot;] &amp; b[&quot;Groupe macro: Administration B&lt;br/&gt;Editor1&quot;]
+  a --&gt; a1[&quot;Services A&lt;br/&gt;Editor2&quot;] &amp; a2[&quot;Services B&lt;br/&gt;Editor2&quot;] &amp; a3[&quot;Services C&lt;br/&gt;Editor2&quot;]
+  b --&gt; b1[&quot;Services A&lt;br/&gt;Editor2&quot;] &amp; b2[&quot;Services B&lt;br/&gt;Editor2&quot;] &amp; b3[&quot;Services C&lt;br/&gt;Editor2&quot;]
+  a2 --&gt; a2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; a2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]
+  a3 --&gt; a3w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a3w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;]
+  b2 --&gt; b2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; b2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; b2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]</pre></figure>
+
+
+
+<p>Comme indiqué précédemment, <strong>Éditeur 1</strong> l&#39;utilisateur pourra:</p>
+<ul>
+<li>créer <strong>utilisateurs</strong> (simple et/ou groupe) de type Editor2 et Viewer</li>
+<li>créer <strong>Groupes cartographiques</strong> dans les limites de <strong>Groupe Macro</strong></li>
+<li>publier <strong>Services WebGis</strong> dans son <strong>Groupes cartographiques</strong></li>
+<li>active <strong>modules spécifiques</strong> concernant les personnes physiques <strong>Services WebGis</strong></li>
+</ul>
+<p>Lorsque l&#39;utilisateur de l&#39;éditeur 1 crée un groupe cartographique, il peut définir :</p>
+<ul>
+<li>l&#39;éventuel <strong>Éditeur2</strong> utilisateur (individu/groupe) à associer à ce groupe</li>
+<li><strong>Affichages</strong> utilisateurs (individus/groupes) qui auront accès à ce conteneur</li>
+</ul>
+<h2 id="a-consulté-loutil-gestionnaire-de-fichiers"><a class="docs-heading-link" href="#a-consulté-loutil-gestionnaire-de-fichiers"><span id="accessed-the-file-manager-tool"></span>A consulté l&#39;outil Gestionnaire de fichiers</a></h2>
+<p>Comme décrit dans le chapitre précédent, les utilisateurs qui peuvent accéder au gestionnaire de fichiers sont les suivants :</p>
+<ul>
+<li><strong>Administrateurs utilisateurs de rôles</strong></li>
+<li><strong>Utilisateurs de rôles Editor1</strong></li>
+</ul>
+<p><strong>Administrateurs utilisateurs de rôles</strong> sera en mesure d&#39;accéder à/éditer/uploader tous les contenus du gestionnaire de fichiers.</p>
+<p>Lorsque le gestionnaire de fichiers est activé, <strong>Éditeur1</strong> les utilisateurs travaillent dans un sous-dossier nommé d&#39;après leur nom d&#39;utilisateur, pas après le macro-groupe. Enregistrer un utilisateur Editor1 dans le panneau d&#39;administration crée ce dossier sous <code>DATASOURCE_PATH</code> (typiquement <code>project_data</code> dans Docker). <code>FILEMANAGER_ROOT_PATH</code> point ailleurs, fournir le sous-dossier correspondant du nom d&#39;utilisateur là aussi.</p>
+<p><a href="/pr/72/fr/docs/access-policy-examples/">Politiques d&#39;accès et exemples d&#39;organisation</a></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigation des documents">
+      <form class="docs-search" role="search" data-index-url="/pr/72/fr/docs/search-index.json"
+        data-searching="Recherche..."
+        data-empty="Aucun résultat trouvé."
+        data-results="Résultats de la recherche"
+        data-error="La recherche n&#39;est pas disponible. Veuillez réessayer.">
+        <label for="docs-search-input" class="sr-only">Rechercher dans la documentation</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Rechercher dans la documentation" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/72/fr/news/v3.11/">Version 3.11</a><a href="/pr/72/fr/news/v3.10/">Version 3.10</a><a href="/pr/72/fr/news/v3.9/">Version 3.9</a><a href="/pr/72/fr/news/v3.8/">Version 3.8</a><a href="/pr/72/fr/news/v3.7/">Version 3.7</a><a href="/pr/72/fr/news/v3.6/">Version 3.6</a><a href="/pr/72/fr/news/v3.5/">Version 3.5</a><a href="/pr/72/fr/news/v3.4/">Version 3.4</a><a href="/pr/72/fr/news/v3.3/">Version 3.3</a><a href="/pr/72/fr/news/v3.2/">Version 3.2</a><a href="/pr/72/fr/news/v3.1/">Version 3.1</a><a href="/pr/72/fr/news/v3.0/">Version 3.0</a></details>
+      <section><details><summary><h2>Début</h2></summary><a href="/pr/72/fr/docs/">G3W-SUITE 3.11 Manuel</a><a href="/pr/72/fr/docs/quick-start/">Démarrage rapide</a><a href="/pr/72/fr/docs/demo/">Démo</a><a href="/pr/72/fr/docs/publish-a-webgis-service/">Publier un service WebGIS</a><a href="/pr/72/fr/docs/try-layer-tools-in-the-demo/">Essayez les outils de calque dans la démo</a><a href="/pr/72/fr/docs/try-online-editing/">Essayez de modifier en ligne</a><a href="/pr/72/fr/docs/components-of-g3w-suite/">Éléments G3W-SUITE</a><a href="/pr/72/fr/docs/versions-and-compatibility/">Versions et compatibilité</a></details></section><section><details><summary><h2>Installer et entretenir</h2></summary><a href="/pr/72/fr/docs/docker-installation/">Installation Docker</a><a href="/pr/72/fr/docs/manual-installation/">Installation manuelle</a><a href="/pr/72/fr/docs/docker-environment-variables/">Variables d&#39;environnement Docker</a><a href="/pr/72/fr/docs/settings/">Paramètres</a><a href="/pr/72/fr/docs/social-login/">Connexion sociale</a><a href="/pr/72/fr/docs/double-factor-authentication-2fa/">Authentification des facteurs doubles (2FA)</a></details></section><section><details open><summary><h2>Préparer et publier un WebGIS</h2></summary><a href="/pr/72/fr/docs/manage-qgis-data/">Gérer QGIS données</a><a href="/pr/72/fr/docs/qgis-project-settings/">QGIS: paramètres du projet</a><a href="/pr/72/fr/docs/project-properties/">Propriétés du projet</a><a href="/pr/72/fr/docs/layer-properties/">Propriétés des calques</a><a href="/pr/72/fr/docs/webgis-roles-and-organization/" aria-current="page">Rôles et organisation du WebGIS</a><a href="/pr/72/fr/docs/access-policy-examples/">Exemples de politiques d&#39;accès</a><a href="/pr/72/fr/docs/administration-panel/">Groupe de l &#39; administration</a><a href="/pr/72/fr/docs/users-and-macro-groups/">Utilisateurs et macrogroupes</a><a href="/pr/72/fr/docs/cartographic-groups/">Groupes cartographiques</a><a href="/pr/72/fr/docs/manage-cartographic-groups/">Gérer les groupes cartographiques</a><a href="/pr/72/fr/docs/publish-and-update-webgis-services/">Publier et mettre à jour les services WebGIS</a><a href="/pr/72/fr/docs/g3w-suite-base-layers/">G3W-SUITE couches de base</a><a href="/pr/72/fr/docs/group-base-layers-and-languages/">Les couches de base et les langues de groupe</a><a href="/pr/72/fr/docs/layer-tools/">Outils de calque</a><a href="/pr/72/fr/docs/layer-visibility-and-constraints/">Visibilité et contraintes de la couche</a><a href="/pr/72/fr/docs/search-widgets/">Recherche de widgets</a><a href="/pr/72/fr/docs/configure-charts/">Configurer les graphiques</a></details></section><section><details><summary><h2>Utiliser et personnaliser le WebGIS</h2></summary><a href="/pr/72/fr/docs/access-portal/">Portail d&#39;accès</a><a href="/pr/72/fr/docs/map-client/">Client Map</a><a href="/pr/72/fr/docs/map-navigation-and-queries/">Navigation et requêtes de cartes</a><a href="/pr/72/fr/docs/map-queries-and-results/">Demandes de cartes et résultats</a><a href="/pr/72/fr/docs/layers-and-attribute-table/">Calque et tableau d&#39;attributs</a><a href="/pr/72/fr/docs/map-tools/">Outils de cartographie</a><a href="/pr/72/fr/docs/bottom-panel-and-time-series/">Panneau bas et séries chronologiques</a><a href="/pr/72/fr/docs/online-editing/">Édition en ligne</a><a href="/pr/72/fr/docs/prepare-a-project-for-editing/">Préparer un projet de révision</a><a href="/pr/72/fr/docs/editing-permissions/">Modifier les permissions</a><a href="/pr/72/fr/docs/editing-tools/">Édition d&#39;outils</a><a href="/pr/72/fr/docs/editing-related-records/">Édition des dossiers connexes</a><a href="/pr/72/fr/docs/editing-constraints/">Modification des contraintes</a><a href="/pr/72/fr/docs/geocoding/">Codage géographique</a><a href="/pr/72/fr/docs/branding/">Marque</a></details></section><section><details><summary><h2>Intégrer et contribuer</h2></summary><a href="/pr/72/fr/docs/editing-via-iframe/">Édition via IFRAME</a><a href="/pr/72/fr/docs/elasticsearch-integration/">Intégration Elasticsearch</a><a href="/pr/72/fr/docs/translate-g3w-suite/">Traduire G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Besoin d&#39;aide ?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forum communautaire</h3>
+          <p>Posez des questions, rapportez des problèmes et connectez-vous avec d&#39;autres utilisateurs et développeurs, c&#39;est gratuit.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Aller au forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Appui professionnel</h3>
+          <p>Installation, formation et développement personnalisé. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, principal sponsor du projet.</p>
+          <a href="mailto:info@gis3w.it?subject=Appui G3W-SUITE" class="btn btn--outline btn--sm mt-2">Écrivez à info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projet</h5>
+        <nav class="footer-links" aria-label="Liens vers le projet">
+          <a href="/pr/72/fr/about/#open-source-ecosystem">Caractéristiques</a>
+          <a href="/pr/72/fr/about/#g3w-admin">Composantes</a>
+          <a href="/pr/72/fr/news/">Nouvelles</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Appui</h5>
+        <nav class="footer-links" aria-label="Liens de soutien">
+          <a href="/pr/72/fr/docs/">Documentation</a>
+          <a href="/pr/72/fr/docs/quick-start/">Démarrage rapide</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Signaler un problème</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Liens communautaires">
+          <a href="/pr/72/fr/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/fr/community/">Community</a>
+          <a href="/pr/72/fr/sponsors/">Parrains</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Écosystèmes</h5>
+        <nav class="footer-links" aria-label="Liens entre écosystèmes">
+          <a href="/pr/72/fr/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licence MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/fr/" aria-label="G3W-SUITE chez soi">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open source WebGIS pour QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Liens sociaux">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Avis de confidentialité</h2>
+    <p>Il s&#39;agit de contenu externe hébergé sur YouTube. Lorsque vous le jouez, il peut stocker des cookies et traiter vos données. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politique de confidentialité</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Conditions d&#39;utilisation</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accepter et jouer</button>
+      <button type="button" data-youtube-consent="remember">Acceptez et ne demandez plus</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

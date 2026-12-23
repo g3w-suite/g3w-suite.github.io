@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Инструменти за нанасяне на слой</title>
+<meta name="description" content="Щом бъде публикуван картографски проект, ти ще си иконата възможно е да се влезе в списъка на географските държави, които го композират и определят някои функционални аспекти, които ще бъдат активирани на картографските нива на клиента.">
+  <link rel="alternate" href="/pr/72/it/docs/layer-tools/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/docs/layer-tools/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/docs/layer-tools/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/docs/layer-tools/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/docs/layer-tools/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/docs/layer-tools/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/docs/layer-tools/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/docs/layer-tools/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/docs/layer-tools/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/docs/layer-tools/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/docs/layer-tools/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/docs/layer-tools/" hreflang="uk">
+</head>
+<body class="page-docs-layer-tools">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/bg/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Отваряне на менюто">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Основна навигация">
+      <ul class="nav-list">
+        <li><a href="/pr/72/bg/about/">Относно</a></li>
+        <li><a href="/pr/72/bg/docs/" aria-current="page">Документация</a></li>
+        <li><a href="/pr/72/bg/sponsors/">Спонсори</a></li>
+        <li><a href="/pr/72/bg/news/">Новини</a></li>
+        <li><a href="/pr/72/bg/community/">Общност</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Bulgarian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Избор на език</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg" checked><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Навигационна пътека"><div class="container"><ol><li><a href="/pr/72/bg/">Начало</a></li><li><a href="/pr/72/bg/docs/">Документация</a></li><li aria-current="page">Инструменти за нанасяне на слой</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/layer-tools.md">Редактиране</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="инструменти-за-нанасяне-на-слой"><span id="layer-tools"></span>Инструменти за нанасяне на слой</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="управление-на-джаджите"><a class="docs-heading-link" href="#управление-на-джаджите"><span id="widgets-management"></span>Управление на джаджите</a></h2>
+<p>Щом бъде публикуван картографски проект, ти ще си иконата<img src="/pr/72/img/manual-english-iconsmall-layerlist.avif" alt=" Снимки на екрана: Iconmall Layerlist" loading="lazy"> възможно е да се влезе в списъка на географските държави, които го композират и определят някои функционални аспекти, които ще бъдат активирани на картографските нива на клиента.</p>
+<p><img src="/pr/72/img/manual-english-g3wsuite-administration-project-layer-list.avif" alt=" Снимки на екрана: G3W-SUITE Списък на административните проекти" loading="lazy"></p>
+<p>До всеки слой има поредица от икони и кутии:</p>
+<ul>
+<li><p><strong>Етикет:</strong> псевдоним на слой, приложен в QGIS Ниво на проекта</p>
+<ul>
+<li>Очната икона показва ID на слой, използван в параметризирани URL адреси.</li>
+</ul>
+</li>
+<li><p><strong>Име:</strong> име на слоя (файл или таблица DB)</p>
+</li>
+<li><p><img src="/pr/72/img/manual-english-icon-layertype.avif" alt=" Икона: тип слой" loading="lazy"> <strong>Тип:</strong> илюстрира вида на данните (WMS, PostGis, SpatiaLite, GDAL / ogR ...)</p>
+</li>
+<li><p><strong>Вградени:</strong> Ако слойът идва от вграден проект, клетката показва името на вградения проект. Щракнете върху линка ви води към страницата за управление на проекта.</p>
+</li>
+<li><p><strong>WMS външен:</strong> за ускоряване на зареждането, WMS слой в а QGIS Проектът се управлява директно от Джанго, а не от QGIS- Сервер.</p>
+<ul>
+<li>В случай на външни WMS, услугата се управлява от Джанго и това елиминира проблеми с кръстосаните домейни, но единственият управляван GetFeatureInfo отговор тип е GML.</li>
+<li>Външният WMS опция позволява получаване на отговор на запитването (GetFeatureInfo) дори ако отговорът не е в GML, но също и в HTML или текст/обикновен формат.</li>
+<li>Опцията е достъпна само ако WMS заредена на QGIS Проектът е свързан със същата проекция като проекта.</li>
+</ul>
+</li>
+<li><p><strong>WFS:</strong> Проверката показва дали слойът е публикуван като WFS услуги или не</p>
+</li>
+<li><p><strong>Действия:</strong> серия от икони, посветени на различни функции</p>
+<ul>
+<li><img src="/pr/72/img/manual-english-icon-cache.avif" alt=" Икона: кеш" loading="lazy"> <strong>Слой за изтегляне:</strong> ви позволява да активирате и управлявате кеша на единния слой на ниво проект</li>
+<li><img src="/pr/72/img/manual-english-icon-editing.avif" alt=" Икона: Редактиране" loading="lazy"> <strong>Редактиране на слой:</strong> показва дали функцията за онлайн редактиране е активна на слой и ви позволява да активирате и да го дефинирате</li>
+<li><img src="/pr/72/img/manual-english-icon-filter-layer.avif" alt=" Икона: филтърен слой" loading="lazy"> <strong>Скриване на слой от потребителя/групите:</strong> да се скрият специфични слоеве от ТОС въз основа на конкретни потребители или групи потребители</li>
+<li><img src="/pr/72/img/manual-english-icon-dataplotly.avif" alt=" Икона: Dataplotly" loading="lazy"> <strong>QPlotly джаджа:</strong> добавяне или управление на сюжети, създадени с DataPlotly QGIS приставка</li>
+<li><img src="/pr/72/img/manual-english-icon-geoconstraints.avif" alt=" Икона: геоконструкции" loading="lazy"> <strong>Геоконструкция на потребителите/групата:</strong> създаване или управление на редактиране и визуализация гео-конструкции въз основа на полигониални слоеве</li>
+<li><img src="/pr/72/img/manual-english-icon-alpha-constraints.avif" alt=" Икона: Алфа Ограничения" loading="lazy"> <strong>Буквено-цифрови и QGIS ограничения за изразяването от потребителя/групите:</strong> създаване или управление на ограничения за редактиране и визуализация на основата на SLQ език или QGIS Изрази</li>
+<li><img src="/pr/72/img/manual-english-icon-hide-columns.avif" alt=" Икона: Скриване на колоните" loading="lazy"> <strong>Скриване на колоните по Потребител/Групи:</strong> създава или управлява ограничения върху една или повече полета на слой, базирани на един или повече потребители/и на група</li>
+<li><img src="/pr/72/img/manual-english-icon-widget.avif" alt=" Икона: джаджа" loading="lazy"> <strong>Списък с джаджи:</strong> показва колко джаджи (напр. търсене) са свързани с този слой и ви позволява да активирате нови</li>
+<li><img src="/pr/72/img/manual-english-icon-styles.avif" alt=" Икона: стилове" loading="lazy"> <strong>Управление на стиловете на слой:</strong> Управление на многомодов слой</li>
+<li><img src="/pr/72/img/manual-english-icon-scale-visibility.avif" alt=" Икона: Видимост на мащабите" loading="lazy"> <strong>Мащабиране на слой за видимост от потребители/групи:</strong> позволява да се определи скала за видимост, диференцирана от потребителските и/или потребителските групи. Активирането на тази опция ще презапише, за съответните слоеве, всички дисплейни везни, определени в QGIS Ниво на проекта</li>
+<li><img src="/pr/72/img/manual-english-icon-fields-number.avif" alt=" Икона: Номер на полетата" loading="lazy"> <strong>Полета за преглед (макс.):</strong> позволява да се определи броят на полетата, показани в прегледа на резултатите от търсенето и запитването. HTML форматирането и прегледите на изображенията се управляват в полетата за преглед.</li>
+</ul>
+</li>
+<li><p><strong>Изтегляне на възможности:</strong> позволява изтеглянето на географските и не географски слоеве в различни формати</p>
+<ul>
+<li><strong>Изтегляне като шп/геотик:</strong> за векторни и растерни слоеве</li>
+<li><strong>Изтегляне като GBKG (GeoPackage):</strong> за поддържани векторни слоеве, включително слоеве без геометрия</li>
+<li><strong>Изтегляне като xls:</strong> за поддържани векторни слоеве, във формат .xls</li>
+<li><strong>Изтегляне като csv:</strong> за поддържани векторни слоеве, във формат .csv</li>
+<li><strong>Изтегляне като gpx:</strong> за съвместими векторни слоеве във формат .gpx</li>
+<li><strong>Изтегляне като PDF:</strong> за поддържани векторни слоеве, във формат .pdf (ограничен до атрибутите, свързани с отделните функции)</li>
+</ul>
+</li>
+<li><p><strong>Възможности за видимост:</strong> ви позволява да дефинирате някои елементи по общ начин, т.е. без разлика между потребителите.</p>
+<ul>
+<li><strong>Скриване на таблицата с атрибути:</strong> да направи таблицата с атрибути непроследима</li>
+<li><strong>Скриване на легендата:</strong> Не показвайте легендата.</li>
+<li><strong>Скриване на TOS:</strong> Скриване на слоя в ТОН</li>
+</ul>
+</li>
+</ul>
+<p><strong>Числото над всяка икона на действие показва дали и колко свързани обекти са налице.</strong></p>
+<p>Функциите, присъстващи в <strong>Сесия на действията</strong> са описани по- долу.</p>
+<h3 id="-кашингов-слой"><a class="docs-heading-link" href="#-кашингов-слой"><span id="-caching-layer"></span><img src="/pr/72/img/manual-english-icon-cache.avif" alt=" Икона: кеш" loading="lazy"> Кашингов слой</a></h3>
+<p>С тази икона е възможно <strong>Активиране/управление на кеша на единичните слоеве</strong> както и <strong>създаване на слой XYZ Tiles</strong> които можете да използвате като <strong>Базов слой</strong> в твоята уеб-гиза.</p>
+<p>Форматът ви позволява да:</p>
+<ul>
+<li><strong>Активно</strong>: позволява кеш на слой</li>
+<li><strong>Действие</strong>:<ul>
+<li><strong>Рестартиране на кеша:</strong> ограничен до конкретния слой</li>
+<li><strong>Рестартиране на кеша за проекта:</strong> да се рестартира кешът на всички слоеве в проекта</li>
+</ul>
+</li>
+</ul>
+<p>Кешът за избрания слой може да бъде записан като базов слой, включително когато публикуваният проект съдържа други слоеве.</p>
+<p>За да направите това, трябва да активирате <strong>Опция за основния слой</strong> да се обозначат и попълват втората част на формуляра:</p>
+<ul>
+<li>Заглавие на основния слой</li>
+<li>Описание на основния слой</li>
+<li>Приспадане на основния слой</li>
+</ul>
+<p>Новосъздаденият основен слой ще бъде на разположение, за да бъде свързан с тези, които са достъпни за различните картографски групи.</p>
+<p>Научете повече за това как да създадете нов основен слой в <a href="/pr/72/bg/docs/group-base-layers-and-languages/"> специализиран раздел</a>.</p>
+<h3 id="-редактиране-на-слой"><a class="docs-heading-link" href="#-редактиране-на-слой"><span id="-editing-layer"></span><img src="/pr/72/img/manual-english-icon-editing.avif" alt=" Икона: Редактиране" loading="lazy"> Редактиране на слой</a></h3>
+<p>Използвайте тази икона, за да активирате редактирането на отделни слоеве и да зададете разрешения за потребители или групи.</p>
+<p>Вижте раздела за специалност <a href="/pr/72/bg/docs/editing-permissions/"> Редактиране на настройките на администрацията</a>.</p>
+<h3 id="-скриване-на-слой-от-потребителягрупите"><a class="docs-heading-link" href="#-скриване-на-слой-от-потребителягрупите"><span id="-hide-layer-by-usergroups"></span><img src="/pr/72/img/manual-english-icon-filter-layer.avif" alt=" Икона: филтърен слой" loading="lazy"> Скриване на слой от потребителя/групите</a></h3>
+<p>С тази икона ще бъде възможно да се определи списъкът на потребителите (единични и/или групи), които ще могат да видят този слой на ниво ТОН и карта.</p>
+<p><img src="/pr/72/img/manual-english-g3wsuite-administration-hide-layer.avif" alt="Снимки на екрана: G3W-SUITE Приложение Скриване на слой" loading="lazy"></p>
+<p><a href="/pr/72/bg/docs/configure-charts/">Настройване на диаграми</a></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Навигация на документацията">
+      <form class="docs-search" role="search" data-index-url="/pr/72/bg/docs/search-index.json"
+        data-searching="Търсене..."
+        data-empty="Не са открити резултати."
+        data-results="Резултати от търсенето"
+        data-error="Не може да се търси.">
+        <label for="docs-search-input" class="sr-only">Документи за търсене</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Търсене на документи" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/72/bg/news/v3.11/">Версия 3.11</a><a href="/pr/72/bg/news/v3.10/">Версия 3.10</a><a href="/pr/72/bg/news/v3.9/">Версия 3.9</a><a href="/pr/72/bg/news/v3.8/">Версия 3.8</a><a href="/pr/72/bg/news/v3.7/">Версия 3.7</a><a href="/pr/72/bg/news/v3.6/">Версия 3.6</a><a href="/pr/72/bg/news/v3.5/">Версия 3.5</a><a href="/pr/72/bg/news/v3.4/">Версия 3.4</a><a href="/pr/72/bg/news/v3.3/">Версия 3.3</a><a href="/pr/72/bg/news/v3.2/">Версия 3.2</a><a href="/pr/72/bg/news/v3.1/">Версия 3.1</a><a href="/pr/72/bg/news/v3.0/">Версия 3.0</a></details>
+      <section><details><summary><h2>Започване</h2></summary><a href="/pr/72/bg/docs/">G3W-SUITE 3.11 Ръчно</a><a href="/pr/72/bg/docs/quick-start/">Бърз старт</a><a href="/pr/72/bg/docs/demo/">Демо</a><a href="/pr/72/bg/docs/publish-a-webgis-service/">Публикуване на услуга WebGIS</a><a href="/pr/72/bg/docs/try-layer-tools-in-the-demo/">Опитайте пласт инструменти в демото</a><a href="/pr/72/bg/docs/try-online-editing/">Онлайн редактиране</a><a href="/pr/72/bg/docs/components-of-g3w-suite/">Компоненти на G3W-SUITE</a><a href="/pr/72/bg/docs/versions-and-compatibility/">Версии и съвместимост</a></details></section><section><details><summary><h2>Инсталиране и поддръжка</h2></summary><a href="/pr/72/bg/docs/docker-installation/">Монтаж на докер</a><a href="/pr/72/bg/docs/manual-installation/">Ръчна инсталация</a><a href="/pr/72/bg/docs/docker-environment-variables/">Променливи за средата на докера</a><a href="/pr/72/bg/docs/settings/">Настройки</a><a href="/pr/72/bg/docs/social-login/">Социален вход</a><a href="/pr/72/bg/docs/double-factor-authentication-2fa/">Двойна идентификация на фактора (2FA)</a></details></section><section><details open><summary><h2>Подгответе и публикувайте WebGIS</h2></summary><a href="/pr/72/bg/docs/manage-qgis-data/">Управление QGIS данни</a><a href="/pr/72/bg/docs/qgis-project-settings/">QGIS: настройки на проекта</a><a href="/pr/72/bg/docs/project-properties/">Свойства на проекта</a><a href="/pr/72/bg/docs/layer-properties/">Характеристики на слой</a><a href="/pr/72/bg/docs/webgis-roles-and-organization/">WebGIS роли и организация</a><a href="/pr/72/bg/docs/access-policy-examples/">Примери за политиката за достъп</a><a href="/pr/72/bg/docs/administration-panel/">Административен панел</a><a href="/pr/72/bg/docs/users-and-macro-groups/">Потребители и макрогрупи</a><a href="/pr/72/bg/docs/cartographic-groups/">Картографски групи</a><a href="/pr/72/bg/docs/manage-cartographic-groups/">Управление на картографски групи</a><a href="/pr/72/bg/docs/publish-and-update-webgis-services/">Публикуване и актуализиране на услугите на WebGIS</a><a href="/pr/72/bg/docs/g3w-suite-base-layers/">G3W-SUITE Основни слоеве</a><a href="/pr/72/bg/docs/group-base-layers-and-languages/">Основни слоеве на групата и езици</a><a href="/pr/72/bg/docs/layer-tools/" aria-current="page">Инструменти за нанасяне на слой</a><a href="/pr/72/bg/docs/layer-visibility-and-constraints/">Видимост и ограничения на слоевете</a><a href="/pr/72/bg/docs/search-widgets/">Търсене на джаджи</a><a href="/pr/72/bg/docs/configure-charts/">Настройване на диаграми</a></details></section><section><details><summary><h2>Използване и персонализиране на уеб GIS</h2></summary><a href="/pr/72/bg/docs/access-portal/">Портал за достъп</a><a href="/pr/72/bg/docs/map-client/">Клиент карта</a><a href="/pr/72/bg/docs/map-navigation-and-queries/">Навигация и запитвания на картата</a><a href="/pr/72/bg/docs/map-queries-and-results/">Запитвания и резултати от картата</a><a href="/pr/72/bg/docs/layers-and-attribute-table/">Слоеве и таблица с атрибути</a><a href="/pr/72/bg/docs/map-tools/">Инструменти за карти</a><a href="/pr/72/bg/docs/bottom-panel-and-time-series/">Долно табло и времеви серии</a><a href="/pr/72/bg/docs/online-editing/">Онлайн редактиране</a><a href="/pr/72/bg/docs/prepare-a-project-for-editing/">Подготовка на проект за редактиране</a><a href="/pr/72/bg/docs/editing-permissions/">Редактиране на разрешения</a><a href="/pr/72/bg/docs/editing-tools/">Инструменти за редактиране</a><a href="/pr/72/bg/docs/editing-related-records/">Редактиране на свързани записи</a><a href="/pr/72/bg/docs/editing-constraints/">Редактиращи ограничения</a><a href="/pr/72/bg/docs/geocoding/">Геокодиране</a><a href="/pr/72/bg/docs/branding/">Маркиране</a></details></section><section><details><summary><h2>Интеграция и принос</h2></summary><a href="/pr/72/bg/docs/editing-via-iframe/">Редактиране чрез IFRAME</a><a href="/pr/72/bg/docs/elasticsearch-integration/">Интеграция на Еластико търсене</a><a href="/pr/72/bg/docs/translate-g3w-suite/">Превод G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Трябва ли ти помощ?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Общностен форум</h3>
+          <p>Задавайте въпроси, докладвайте въпроси и се свържете с други потребители и разработчици, безплатно е.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Отидете на форума →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Професионална подкрепа</h3>
+          <p>Монтаж, обучение и персонализиране. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, главен спонсор на проекта.</p>
+          <a href="mailto:info@gis3w.it?subject=Подкрепа G3W-SUITE" class="btn btn--outline btn--sm mt-2">Запис на info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Проект</h5>
+        <nav class="footer-links" aria-label="Връзки с проекти">
+          <a href="/pr/72/bg/about/#open-source-ecosystem">Характеристики</a>
+          <a href="/pr/72/bg/about/#g3w-admin">Компоненти</a>
+          <a href="/pr/72/bg/news/">Новини</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Подкрепа</h5>
+        <nav class="footer-links" aria-label="Поддръжка на връзки">
+          <a href="/pr/72/bg/docs/">Документация</a>
+          <a href="/pr/72/bg/docs/quick-start/">Бърз старт</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Докладвайте за проблем</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Връзки с обществеността">
+          <a href="/pr/72/bg/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/bg/community/">Community</a>
+          <a href="/pr/72/bg/sponsors/">Спонсори</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Екосистем</h5>
+        <nav class="footer-links" aria-label="Връзки към екосистемни системи">
+          <a href="/pr/72/bg/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Лиценз</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/bg/" aria-label="G3W-SUITE У дома.">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS за отворен код QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Социални връзки">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Обявление за поверителност</h2>
+    <p>Това е външно съдържание, което се намира в YouTube. Когато го пускате, може да съхранява бисквитки и да обработва Вашите данни. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Политика за поверителност</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Условия за ползване</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Приеми и игра</button>
+      <button type="button" data-youtube-consent="remember">Приеми и не питай отново.</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

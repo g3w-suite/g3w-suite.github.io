@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Редактиране на свързани записи</title>
+<meta name="description" content="** Активирането на картографския клиент на режим на редактиране на родителския слой автоматично определя възможността за управление на информацията на съответната таблица.**">
+  <link rel="alternate" href="/pr/72/it/docs/editing-related-records/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/docs/editing-related-records/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/docs/editing-related-records/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/docs/editing-related-records/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/docs/editing-related-records/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/docs/editing-related-records/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/docs/editing-related-records/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/docs/editing-related-records/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/docs/editing-related-records/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/docs/editing-related-records/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/docs/editing-related-records/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/docs/editing-related-records/" hreflang="uk">
+</head>
+<body class="page-docs-editing-related-records">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/bg/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Отваряне на менюто">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Основна навигация">
+      <ul class="nav-list">
+        <li><a href="/pr/72/bg/about/">Относно</a></li>
+        <li><a href="/pr/72/bg/docs/" aria-current="page">Документация</a></li>
+        <li><a href="/pr/72/bg/sponsors/">Спонсори</a></li>
+        <li><a href="/pr/72/bg/news/">Новини</a></li>
+        <li><a href="/pr/72/bg/community/">Общност</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Bulgarian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Избор на език</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg" checked><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Навигационна пътека"><div class="container"><ol><li><a href="/pr/72/bg/">Начало</a></li><li><a href="/pr/72/bg/docs/">Документация</a></li><li aria-current="page">Редактиране на свързани записи</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/editing-related-records.md">Редактиране</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="редактиране-на-свързани-записи"><span id="editing-related-records"></span>Редактиране на свързани записи</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="1n-и-nm-свързано-редактиране-на-таблици"><a class="docs-heading-link" href="#1n-и-nm-свързано-редактиране-на-таблици"><span id="1n-and-nm-related-tables-editing"></span>1:N и N:M свързано редактиране на таблици</a></h2>
+<p><strong>Референтна редакция</strong> изисква:</p>
+<ul>
+<li>относно публикуваното QGIS проект, който има един или повече географски слоеве, свързани (1:N) с една или повече буквено-цифрови таблици</li>
+<li>върху административния панел функцията за редактиране е активирана както на базовия слой, така и на детския слой</li>
+<li>потребителят на оператора е включен за редактирането на функцията на тези слоеве</li>
+</ul>
+<p><strong>Активирането на картографския клиент на режим на редактиране на родителския слой автоматично определя възможността за управление на информацията на съответната таблица.</strong></p>
+<p><strong>Важно:</strong> за да могат да редактират свързани с тях данни, отношенията трябва да бъдат поставени под формата на родителския слой, определен чрез метода Drag и Drop designer в свойствата на слой.</p>
+<p>След като редактирането е активирано на запис в родителската таблица, на нивото на препратките за отношенията ще се появи икона за редактиране (пен).</p>
+<p><img src="/pr/72/img/manual-english-editing-form2.avif" alt="Снимка на екрана: Редактираща форма2" loading="lazy"></p>
+<p>Преместване в макро раздела, свързан с един от слоевете на детето, списъкът на записи, вече свързани с редактираната функция, ще бъде показан</p>
+<p><img src="/pr/72/img/manual-english-editing-form-relations.avif" alt="Снимки: Редактиране на форма за връзки" loading="lazy"></p>
+<p>Кликнете върху него на превключване на формата в сесия, посветена на редактирането на релативната таблица, където ще бъде възможно: <strong>създаване и добавяне на нови записи</strong> свързана с редактираната функция</p>
+<ul>
+<li><strong>асоциира съществуващи записи</strong> (свързан с други функции или сирак) към редактираната функция</li>
+<li><strong>да променя записите</strong> в момента свързана с редактираната функция</li>
+</ul>
+<h3 id="създаване-на-нов-свързан-детски-архив"><a class="docs-heading-link" href="#създаване-на-нов-свързан-детски-архив"><span id="creation-of-a-new-related-child-records"></span>Създаване на нов свързан детски архив</a></h3>
+<p>За да добавите нов рекорд в детския слой, първо трябва да получите достъп до самите отношения.</p>
+<p>Кликнете върху иконата <strong><code>Create and link a new relation</code></strong> <img src="/pr/72/img/manual-english-icon-plus.avif" alt=" Икона: Плюс" loading="lazy">(находящ се в горния десен ъгъл) ще бъде показване на формата за атрибути, за да се въведе нов запис.</p>
+<p>Можете да попълните индивидуалните атрибути и да запазите новия запис. <strong>Промяната трябва да бъде потвърдена чрез щракване върху <code>Save</code> бутон в долната част на формуляра.</strong></p>
+<p>Ако детският слой е от геометрични тип, ще бъде възможно да се добави нова функция по два начина:</p>
+<ul>
+<li><strong>редактиране на класическа геометрия</strong></li>
+<li><strong>копиране и поставяне на функция от други слоеве (WFS включена)</strong> присъства в проекта и се характеризира със същия тип геометрия</li>
+</ul>
+<p><img src="/pr/72/img/manual-english-editing-form-relations.avif" alt="Снимки: Редактиране на форма за връзки" loading="lazy"></p>
+<p>За да копирате геометрия от друг слой работи в този ред:</p>
+<ul>
+<li>изберете слой, от който да копирате функцията от <strong>Копиране на функция от друг слой</strong> меню за пускане<ul>
+<li>Показаните слоеве ще бъдат в съответствие с геометрията на редактирания слой</li>
+<li>слоевете, които не могат да се облекчат QGIS няма да бъде показан проект</li>
+<li>Показаните слоеве включват и тези, добавени към картата от потребителя, като се използва <strong>AddLayer</strong> инструмент </li>
+<li>нито редактираният слой (дете на връзката), нито родният слой на връзката ще бъдат показани в списъка</li>
+</ul>
+</li>
+<li>кликнете върху <strong>Копиране</strong> бутон долу</li>
+<li>На картата кликнете върху функцията за копиране на избрания слой</li>
+<li>Попълнете атрибутите, свързани с новата създадена функция</li>
+<li>Кликнете върху зеленото <strong>Запис и изход</strong> бутон</li>
+</ul>
+<h3 id="асоциация-на-съществуващ-запис"><a class="docs-heading-link" href="#асоциация-на-съществуващ-запис"><span id="association-of-an-existing-record"></span>Асоциация на съществуващ запис</a></h3>
+<p>Кликнете върху иконата <strong><code>Join a relation to this feature</code></strong> <img src="/pr/72/img/manual-english-icon-join.avif" alt=" Икона: Присъединете се" loading="lazy"> (находящ се в горния десен ъгъл) можете да свържете запис, вече свързан с други функции или осиротели, към редактираната функция.</p>
+<p>В новия прозорец, показан:</p>
+<ul>
+<li>ще бъде показан списъкът на всички сираци или вече свързани с тях записи;</li>
+<li>общ филтър ще ви позволи да намерите записа на интерес;</li>
+<li>чрез кликване върху отделните записи, те ще бъдат свързани с редактираните функции и, вероятно, дисоциирани от други функции</li>
+</ul>
+<h3 id="промяна-на-вече-асоцииран-запис"><a class="docs-heading-link" href="#промяна-на-вече-асоцииран-запис"><span id="modification-of-an-already-associated-record"></span>Промяна на вече асоцииран запис</a></h3>
+<p>Поредица от икони се появяват вдясно от всеки запис, свързан с редактираната функция.</p>
+<p>В случай на 1:N отношения с буквено-цифрови слоеве:</p>
+<ul>
+<li><img src="/pr/72/img/manual-english-icon-record-attribute.avif" alt=" Икона: Атрибут на запис" loading="lazy"><strong>Обновяване на атрибута на функцията:</strong> да се променят стойностите, свързани с атрибутите на този запис; промяната трябва да бъде потвърдена чрез щракване върху <strong>Запис</strong> бутон в долната част на формуляра.</li>
+<li><img src="/pr/72/img/manual-english-icon-record-copy.avif" alt=" Икона: копие от запис" loading="lazy"><strong>Копиране на функция:</strong> да дублира запис с възможност за промяна на стойностите в новия запис; промяната трябва да бъде потвърдена чрез щракване върху <strong>Запис</strong> бутон в долната част на формуляра.</li>
+<li><img src="/pr/72/img/manual-english-icon-record-erase.avif" alt=" Икона: запис на изтриване" loading="lazy"> <strong>Изтриване на функция:</strong> постоянно изтриване на записа</li>
+</ul>
+<p>В случай на 1:N отношения с векторни слоеве:</p>
+<ul>
+<li><img src="/pr/72/img/manual-english-icon-record-attribute.avif" alt=" Икона: Атрибут на запис" loading="lazy"> <strong>Обновяване на атрибута на функцията:</strong> промяна на стойностите, свързани с атрибутите на тази функция; промяната трябва да бъде потвърдена чрез щракване върху <strong>Запис</strong> бутон в долната част на формуляра.</li>
+<li><img src="/pr/72/img/manual-english-icon-record-erase.avif" alt=" Икона: запис на изтриване" loading="lazy"> <strong>Изтриване на функция:</strong> постоянно изтриване на записа</li>
+<li><img src="/pr/72/img/manual-english-icon-feature-modify.avif" alt=" Икона: Feature Modify" loading="lazy"> <strong>Обновяване на върха на deature:</strong> промяна на формата на геометрията</li>
+<li><img src="/pr/72/img/manual-english-icon-feature-move.avif" alt=" Икона: Feature Move" loading="lazy"> <strong>Преместване на функция:</strong> Преместване на геометрията</li>
+<li><img src="/pr/72/img/manual-english-icon-join-erase.avif" alt=" Икона: Присъединете се към е-изтрий" loading="lazy"> <strong>Връзка към връзката:</strong> за да се разграничат записите от редактираната функция, записът няма да бъде изтрит, а ще стане сирак</li>
+</ul>
+<h3 id="запис-на-промените"><a class="docs-heading-link" href="#запис-на-промените"><span id="saving-changes"></span>Запис на промените</a></h3>
+<p>Запазването на всички промени, направени в сесия за редактиране, може да бъде направено по три начина:</p>
+<ul>
+<li>като кликнете върху <strong><code>diskette icon</code></strong> <img src="/pr/72/img/manual-english-icon-save-all.avif" alt=" Икона: Спасяване на всички" loading="lazy"> Тази икона е много полезна при сложни проекти със свързани данни на различни нива, тъй като ви позволява да <strong>да запазите всички промени, направени независимо от формата, в която сте по време на спасяването.</strong> Няма да бъдете помолен да потвърдите спасяването.</li>
+<li>като кликнете върху <strong><code>diskette icon</code></strong> <img src="/pr/72/img/manual-english-icon-disk.avif" alt=" Икона: Диск" loading="lazy"> иконата ще бъде активна само след като излезете от формата за редактиране на атрибута. Направените промени ще бъдат записани и можете да продължите да правите нови промени. Няма да бъдете помолени да потвърдите записа.</li>
+<li>изходен режим за редактиране, като кликнете върху <strong><code>Edit layer icon</code></strong> <img src="/pr/72/img/manual-english-icon-editing.avif" alt=" Икона: Редактиране" loading="lazy">.</li>
+</ul>
+<p>Режимът за излизане от редактиране ще бъде показан модерен прозорец, който ще покаже списъка с направените промени и искането за потвърждение или не за запазване на тях.</p>
+<p><img src="/pr/72/img/manual-english-editing-client-save.avif" alt="Снимки: Редактиране на клиент" loading="lazy"></p>
+<p>Не забравяйте, че по време на фазата на редактиране <strong>Икони за отмяна/редо</strong> позволява да изтриете/ възстановите последните направени промени.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Навигация на документацията">
+      <form class="docs-search" role="search" data-index-url="/pr/72/bg/docs/search-index.json"
+        data-searching="Търсене..."
+        data-empty="Не са открити резултати."
+        data-results="Резултати от търсенето"
+        data-error="Не може да се търси.">
+        <label for="docs-search-input" class="sr-only">Документи за търсене</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Търсене на документи" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/72/bg/news/v3.11/">Версия 3.11</a><a href="/pr/72/bg/news/v3.10/">Версия 3.10</a><a href="/pr/72/bg/news/v3.9/">Версия 3.9</a><a href="/pr/72/bg/news/v3.8/">Версия 3.8</a><a href="/pr/72/bg/news/v3.7/">Версия 3.7</a><a href="/pr/72/bg/news/v3.6/">Версия 3.6</a><a href="/pr/72/bg/news/v3.5/">Версия 3.5</a><a href="/pr/72/bg/news/v3.4/">Версия 3.4</a><a href="/pr/72/bg/news/v3.3/">Версия 3.3</a><a href="/pr/72/bg/news/v3.2/">Версия 3.2</a><a href="/pr/72/bg/news/v3.1/">Версия 3.1</a><a href="/pr/72/bg/news/v3.0/">Версия 3.0</a></details>
+      <section><details><summary><h2>Започване</h2></summary><a href="/pr/72/bg/docs/">G3W-SUITE 3.11 Ръчно</a><a href="/pr/72/bg/docs/quick-start/">Бърз старт</a><a href="/pr/72/bg/docs/demo/">Демо</a><a href="/pr/72/bg/docs/publish-a-webgis-service/">Публикуване на услуга WebGIS</a><a href="/pr/72/bg/docs/try-layer-tools-in-the-demo/">Опитайте пласт инструменти в демото</a><a href="/pr/72/bg/docs/try-online-editing/">Онлайн редактиране</a><a href="/pr/72/bg/docs/components-of-g3w-suite/">Компоненти на G3W-SUITE</a><a href="/pr/72/bg/docs/versions-and-compatibility/">Версии и съвместимост</a></details></section><section><details><summary><h2>Инсталиране и поддръжка</h2></summary><a href="/pr/72/bg/docs/docker-installation/">Монтаж на докер</a><a href="/pr/72/bg/docs/manual-installation/">Ръчна инсталация</a><a href="/pr/72/bg/docs/docker-environment-variables/">Променливи за средата на докера</a><a href="/pr/72/bg/docs/settings/">Настройки</a><a href="/pr/72/bg/docs/social-login/">Социален вход</a><a href="/pr/72/bg/docs/double-factor-authentication-2fa/">Двойна идентификация на фактора (2FA)</a></details></section><section><details><summary><h2>Подгответе и публикувайте WebGIS</h2></summary><a href="/pr/72/bg/docs/manage-qgis-data/">Управление QGIS данни</a><a href="/pr/72/bg/docs/qgis-project-settings/">QGIS: настройки на проекта</a><a href="/pr/72/bg/docs/project-properties/">Свойства на проекта</a><a href="/pr/72/bg/docs/layer-properties/">Характеристики на слой</a><a href="/pr/72/bg/docs/webgis-roles-and-organization/">WebGIS роли и организация</a><a href="/pr/72/bg/docs/access-policy-examples/">Примери за политиката за достъп</a><a href="/pr/72/bg/docs/administration-panel/">Административен панел</a><a href="/pr/72/bg/docs/users-and-macro-groups/">Потребители и макрогрупи</a><a href="/pr/72/bg/docs/cartographic-groups/">Картографски групи</a><a href="/pr/72/bg/docs/manage-cartographic-groups/">Управление на картографски групи</a><a href="/pr/72/bg/docs/publish-and-update-webgis-services/">Публикуване и актуализиране на услугите на WebGIS</a><a href="/pr/72/bg/docs/g3w-suite-base-layers/">G3W-SUITE Основни слоеве</a><a href="/pr/72/bg/docs/group-base-layers-and-languages/">Основни слоеве на групата и езици</a><a href="/pr/72/bg/docs/layer-tools/">Инструменти за нанасяне на слой</a><a href="/pr/72/bg/docs/layer-visibility-and-constraints/">Видимост и ограничения на слоевете</a><a href="/pr/72/bg/docs/search-widgets/">Търсене на джаджи</a><a href="/pr/72/bg/docs/configure-charts/">Настройване на диаграми</a></details></section><section><details open><summary><h2>Използване и персонализиране на уеб GIS</h2></summary><a href="/pr/72/bg/docs/access-portal/">Портал за достъп</a><a href="/pr/72/bg/docs/map-client/">Клиент карта</a><a href="/pr/72/bg/docs/map-navigation-and-queries/">Навигация и запитвания на картата</a><a href="/pr/72/bg/docs/map-queries-and-results/">Запитвания и резултати от картата</a><a href="/pr/72/bg/docs/layers-and-attribute-table/">Слоеве и таблица с атрибути</a><a href="/pr/72/bg/docs/map-tools/">Инструменти за карти</a><a href="/pr/72/bg/docs/bottom-panel-and-time-series/">Долно табло и времеви серии</a><a href="/pr/72/bg/docs/online-editing/">Онлайн редактиране</a><a href="/pr/72/bg/docs/prepare-a-project-for-editing/">Подготовка на проект за редактиране</a><a href="/pr/72/bg/docs/editing-permissions/">Редактиране на разрешения</a><a href="/pr/72/bg/docs/editing-tools/">Инструменти за редактиране</a><a href="/pr/72/bg/docs/editing-related-records/" aria-current="page">Редактиране на свързани записи</a><a href="/pr/72/bg/docs/editing-constraints/">Редактиращи ограничения</a><a href="/pr/72/bg/docs/geocoding/">Геокодиране</a><a href="/pr/72/bg/docs/branding/">Маркиране</a></details></section><section><details><summary><h2>Интеграция и принос</h2></summary><a href="/pr/72/bg/docs/editing-via-iframe/">Редактиране чрез IFRAME</a><a href="/pr/72/bg/docs/elasticsearch-integration/">Интеграция на Еластико търсене</a><a href="/pr/72/bg/docs/translate-g3w-suite/">Превод G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Трябва ли ти помощ?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Общностен форум</h3>
+          <p>Задавайте въпроси, докладвайте въпроси и се свържете с други потребители и разработчици, безплатно е.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Отидете на форума →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Професионална подкрепа</h3>
+          <p>Монтаж, обучение и персонализиране. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, главен спонсор на проекта.</p>
+          <a href="mailto:info@gis3w.it?subject=Подкрепа G3W-SUITE" class="btn btn--outline btn--sm mt-2">Запис на info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Проект</h5>
+        <nav class="footer-links" aria-label="Връзки с проекти">
+          <a href="/pr/72/bg/about/#open-source-ecosystem">Характеристики</a>
+          <a href="/pr/72/bg/about/#g3w-admin">Компоненти</a>
+          <a href="/pr/72/bg/news/">Новини</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Подкрепа</h5>
+        <nav class="footer-links" aria-label="Поддръжка на връзки">
+          <a href="/pr/72/bg/docs/">Документация</a>
+          <a href="/pr/72/bg/docs/quick-start/">Бърз старт</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Докладвайте за проблем</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Връзки с обществеността">
+          <a href="/pr/72/bg/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/bg/community/">Community</a>
+          <a href="/pr/72/bg/sponsors/">Спонсори</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Екосистем</h5>
+        <nav class="footer-links" aria-label="Връзки към екосистемни системи">
+          <a href="/pr/72/bg/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Лиценз</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/bg/" aria-label="G3W-SUITE У дома.">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS за отворен код QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Социални връзки">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Обявление за поверителност</h2>
+    <p>Това е външно съдържание, което се намира в YouTube. Когато го пускате, може да съхранява бисквитки и да обработва Вашите данни. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Политика за поверителност</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Условия за ползване</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Приеми и игра</button>
+      <button type="button" data-youtube-consent="remember">Приеми и не питай отново.</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Changelog 3.7 - G3W-Suit</title>
+<meta name="description" content="Versiunea 3.7 introduce un modul de funcționare QGIS ModelDesigner analizează pe web, alături de îmbunătățiri la filtrare, editare și instrumente de hartă.">
+  <link rel="alternate" href="/pr/72/it/news/v3.7/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/news/v3.7/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/news/v3.7/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/news/v3.7/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/news/v3.7/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/news/v3.7/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/news/v3.7/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/news/v3.7/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/news/v3.7/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/news/v3.7/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/news/v3.7/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/news/v3.7/" hreflang="uk">
+</head>
+<body class="page-news-v3-7">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/ro/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Deschide meniul">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigare principală">
+      <ul class="nav-list">
+        <li><a href="/pr/72/ro/about/">Despre</a></li>
+        <li><a href="/pr/72/ro/docs/">Documentație</a></li>
+        <li><a href="/pr/72/ro/sponsors/">Sponsori</a></li>
+        <li><a href="/pr/72/ro/news/" aria-current="page">Ştiri</a></li>
+        <li><a href="/pr/72/ro/community/">Comunitate</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Romanian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Alege o limbă</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro" checked><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main-content"><nav class="site-breadcrumb" aria-label="Traseu de navigare"><div class="container"><ol><li><a href="/pr/72/ro/">Acasă</a></li><li><a href="/pr/72/ro/news/">Ştiri</a></li><li aria-current="page">Schimbare jurnal G3W-Apartament 3.7</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/news/2023-12-13-changelog-v3.7.md">Editare</a></div></nav><div class="page-header"><div class="container"><h1>Schimbare jurnal G3W-Apartament 3.7</h1>
+<p class="section-intro">Data de lansare: <strong>13 decembrie 2023</strong></p>
+</div></div><section class="section"><div class="container content-page"><div class="changelog"><p>De <a href="/pr/72/ro/about/francesco-boccacci/">Francesco Boccacci</a> • <a href="/pr/72/ro/about/leonardo-lami/">Leonardo Lami</a> • <a href="/pr/72/ro/about/matteo-tosi/">Matteo Tosi</a> • <a href="/pr/72/ro/about/walter-lorenzetti/">Walter Lorenzetti</a></p>
+<h2>&amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; G3W-SUITE 3.7</h2>
+<h3>Versiunea 3.7 a G3W-SUITE este caracterizat prin eliberarea unui modul dedicat** integrarea modelelor de analiză create pe QGIS prin ModelDesigner**.</h3>
+<h4>Această funcție vă va permite să activați modele de analiză pe servicii webGis individuale și să permiteți ca astfel de analize să fie efectuate direct în mediul web.</h4>
+<h4>Toate datorită <strong>integrarea continuă a G3W-SUITE cu QGIS API</strong>.</h4>
+<p>Printre principalele inovații ne amintim, de asemenea:</p>
+<ul>
+<li><strong>posibilitatea logat in utilizatori de a crea filtre pe straturi si de a le salva pentru a le recupera atunci cand este necesar</strong></li>
+<li><strong>tabele de editare legate prin alăturare</strong></li>
+<li><strong>gestionarea widget-ului de referință pentru relații legate de relațiile 1:N</strong></li>
+<li><strong>integrarea cu OSM și API BING pentru afișarea rezultatelor pe hartă și salvarea acestora pe straturi predefinite</strong></li>
+<li><strong>sistem de recuperare utilizator/pwd</strong></li>
+<li><strong>definirea permisiunilor de editare multistrate</strong></li>
+<li><strong>Suport postGis pentru șobolani</strong></li>
+<li><strong>... şi mult mai mult!</strong></li>
+</ul>
+<img src="/pr/72/img/site-g3wsuite-3-7.avif" alt="Screenshot: G3W-SUITE 3 7" loading="lazy">
+
+<h3><strong>Sperăm să vă bucuraţi de această lucrare minunată!</strong></h3>
+<h3><strong>Cartografiere fericită!</strong></h3>
+<img src="/pr/72/img/site-qprocessing-logo.avif" alt="Logo: Qprocessing" loading="lazy">
+
+<h2>Sponsor și finanțator</h2>
+<p>G3W-SUITE este <strong>proiect open source</strong> si daca sunteti capabil sa, ia in considerare sprijinirea munca noastra prin donatii sau contributii la documentatia de cod, site-ul web si asa mai departe.</p>
+<p>Printre <strong>principalul fondator al acestei versiuni</strong> ne amintim:</p>
+<div class="changelog-sponsors">
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-arpa-piemonte.avif" alt="Piemonte Regional Environmental Protection Agency" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.arpa.piemonte.it/" target="_blank" rel="noopener noreferrer">Piemonte Regional Environmental Protection Agency</a></div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/72/img/site-qtibia-long.avif" alt="QTIBIA Engineering" loading="lazy">
+    <div class="sponsor-name"><a href="https://qtibia.ro/" target="_blank" rel="noopener noreferrer">QTIBIA Engineering</a></div>
+  </div>
+</div>
+
+<h2>Analiza geografică</h2>
+<h3>Caracteristici: Integrarea QGIS Prelucrarea API</h3>
+<h5><strong>Datorită acestei noi integrări, este posibilă importul modelelor de analiză geografică create în QGIS prin intermediul Model Designer-ului si puneti-le la dispozitie pe WebGis!</strong></h5>
+<p><strong>Descoperiți toate știrile despre această caracteristică pe <a href="/pr/72/ro/news/model-builder-processing/">pagina dedicată</a>.</strong></p>
+<div class="video-wrap">
+    <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/9X4A11wqQdg" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Anunț de confidențialitate</h2>
+    <p>Acesta este conținutul extern găzduit pe YouTube. Când îl joci, poate stoca cookie-uri și procesa datele. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politica de confidențialitate</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termeni de serviciu</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptă şi joacă</button>
+      <button type="button" data-youtube-consent="remember">Acceptă şi nu mai întreba încă o dată.</button>
+    </div>
+  </div>
+</div>
+  </div>
+
+<h2>Administrare</h2>
+<h3>Caracteristici: Sistem de recuperare parolă** **</h3>
+<p>Este posibil să activați următoarele funcții la nivelul jurnalului utilizatorului:</p>
+<ul>
+<li><strong>recuperare nume utilizator</strong></li>
+<li><strong>recuperare parolă</strong></li>
+<li><strong>obligaţia de a modifica parola la prima autentificare</strong></li>
+</ul>
+<p>Recuperarea se face prin intermediul email-ului asociat cu utilizatorul individual</p>
+<img src="/pr/72/img/site-recovery-pwd.avif" alt="Screenshot: Recovery Pwd" loading="lazy">
+
+<h3>Caracteristici: Sistem extern de înregistrare a utilizatorilor** **</h3>
+<p><strong>Este posibil să activați un sistem extern de înregistrare a utilizatorilor de tip vizualizator.</strong></p>
+<p>Pe partea de administrare va fi posibil să se definească grupurile de utilizatori la care noi utilizatori vor fi asociați automat.</p>
+<p>Recuperarea se face prin intermediul email-ului asociat cu utilizatorul individual</p>
+<img src="/pr/72/img/site-external-user.avif" alt="Screenshot: External User" loading="lazy">
+
+<h3>Caracteristici: Crearea grupurilor de utilizatori****</h3>
+<p><strong>Din această versiune este posibilă definirea utilizatorilor care aparțin unui grup de utilizatori direct atunci când se creează grupul</strong></p>
+<img src="/pr/72/img/site-users-group.avif" alt="Screenshot: Users Group" loading="lazy">
+
+<h3>Caracteristici: Dați permisiunea de a încărca datele geo în secțiunea FileManager către utilizatorii Editor Level 1****</h3>
+<p>G3W-SUITE permite crearea de containere cartografice de diferite niveluri și asocierea lor, pentru gestionarea conținutului, cu administratorii (Editor 1 și Editor2) de diferite niveluri.</p>
+<p>Până acum, doar utilizatorul admin putea încărca și administra date geografice pe un fișier fizic în sesiunea FileManager.</p>
+<p><strong>Cu această versiune, Editor1 va fi capabil să gestioneze conținutul cartografic de pe FileManager într-un dosar dedicat acestuia, simplificând gestionarea conținutului în situațiile în care este necesar să se stabilească utilizatori administratori de diferite niveluri.</strong></p>
+<img src="/pr/72/img/site-webgis-mobile-editing-screen.avif" alt="Screenshot: Webgis Mobile Editing Screen" loading="lazy">
+
+<h3>Caracteristici: Format WMS Definiţia răspunsului la GettMap****</h3>
+<p><strong>În forma de publicare a serviciului webgis este posibil să se definească formatul imaginii WMS <em>GetMap</em> cerere.</strong></p>
+<p>Valoarea disponibilă va fi formatele standard care QGIS Serverul se poate administra.</p>
+<img src="/pr/72/img/site-wmsgetmap.avif" alt="Screenshot: Wmsgetmap" loading="lazy">
+
+<h3>Caracteristici: Set geocoding asigura controlul hărții de geocodare****</h3>
+<p><strong>În forma de publicare a serviciului webgis este posibilă definirea obiectivelor geocoding dacă grupurile de proiect au</strong></p>
+<img src="/pr/72/img/site-webgis-group-switcher-screen.avif" alt="Screenshot: Webgis Group Switcher Screen" loading="lazy">
+
+<h2>Tipuri de date susținute</h2>
+<h3>Caracteristici: PostGis Raster susținut****</h3>
+<p><strong>PostGis rasters se alătură celorlalte formate geografice susținute de suită.</strong></p>
+<img src="/pr/72/img/site-postgis-raster.avif" alt="Screenshot: PostGIS Raster" loading="lazy">
+
+<h2>Generalități</h2>
+<h3>Caracteristici: Managementul widget-ului de referință pentru relații (1:N relations)</h3>
+<p><strong>Moştenire din QGIS proiect</strong></p>
+<p>The “Relation references” widget is now managed and inherited by the suite.</p>
+<p>Prin urmare, este posibil să se definească o expresie care să fie afișată în locul cheii străine pe care se bazează relația.</p>
+<p>Expresia va fi afișată:</p>
+<ul>
+<li>în faza de editare a tabelului aferent</li>
+<li>în valorile indicate pe baza căutărilor bazate pe acest strat/câmp</li>
+</ul>
+<img src="/pr/72/img/site-relation-reference.avif" alt="Screenshot: Relation Reference" loading="lazy">
+
+<h3>Caracteristici: 1:N relatii bazate pe mai multe domenii</h3>
+<p><strong>Moştenire din QGIS proiect</strong></p>
+<p><strong>Din această versiune suita gestionează, de asemenea, 1:N relații bazate pe mai multe domenii cheie</strong></p>
+<img src="/pr/72/img/site-multi-fields-relation.avif" alt="Screenshot: Multi Fields Relation" loading="lazy">
+
+<h2>Editare on-line</h2>
+<h3>Caracteristici: Editarea tabelelor legate prin alăturare</h3>
+<p><strong>Moştenire din QGIS proiect</strong></p>
+<p><strong>Acum este posibil să editați tabele legate de 1:1 și N:1 se unește începând de la stratul părinte.</strong></p>
+<p>Funcția vă permite:</p>
+<ul>
+<li><strong>modificarea înregistrărilor deja prezente în tabelul alăturat și deja legate</strong></li>
+<li><strong>adăugați noi înregistrări în tabelul alăturat</strong></li>
+</ul>
+<div class="video-wrap">
+    <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/4edHwHzMvhc" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Anunț de confidențialitate</h2>
+    <p>Acesta este conținutul extern găzduit pe YouTube. Când îl joci, poate stoca cookie-uri și procesa datele. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politica de confidențialitate</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termeni de serviciu</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptă şi joacă</button>
+      <button type="button" data-youtube-consent="remember">Acceptă şi nu mai întreba încă o dată.</button>
+    </div>
+  </div>
+</div>
+  </div>
+
+<h3>Caracteristici: Activarea/setarea editării pe mai multe straturi în același timp</h3>
+<p>În cazul în care aveți nevoie pentru a activa editarea online pe mai multe straturi, puteți face acum printr-o nouă funcție</p>
+<ul>
+<li><strong>scala de activare a editării va fi aceeași pentru toate straturile selectate</strong></li>
+<li><strong>utilizatorii și competențele de editare aferente vor fi definite, fără diferențiere, pe toate straturile selectate</strong></li>
+<li><strong>câmpurile care trebuie utilizate pentru elementele de inserție/modificare pot fi definite manual</strong></li>
+<li><strong>înregistrarea jurnalului va avea loc doar pentru acele straturi care au câmpuri cu acest nume.</strong></li>
+</ul>
+<div class="video-wrap">
+    <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/OW9Bl-s6DOg" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Anunț de confidențialitate</h2>
+    <p>Acesta este conținutul extern găzduit pe YouTube. Când îl joci, poate stoca cookie-uri și procesa datele. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politica de confidențialitate</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termeni de serviciu</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptă şi joacă</button>
+      <button type="button" data-youtube-consent="remember">Acceptă şi nu mai întreba încă o dată.</button>
+    </div>
+  </div>
+</div>
+  </div>
+
+<h2>Cautări</h2>
+<h3>Caracteristici: Valori de căutare bazate pe editarea widget-urilor</h3>
+<p><strong>Moştenire din QGIS proiect</strong></p>
+<p>Pregătirea unei căutări bazate pe un câmp de strat pe care unul dintre aceste widget-uri este activ, pe QGIS latura, determină afișarea valorilor definite în widget, de asemenea, la nivelul valorilor pe care se bazează căutările:</p>
+<ul>
+<li><strong>Relaţii de valoare</strong></li>
+<li><strong>Hartă valoare</strong></li>
+<li><strong>Referință relație</strong></li>
+</ul>
+<img src="/pr/72/img/site-search-widget-relation.avif" alt="Screenshot: Search Widget Relation" loading="lazy">
+
+<h2>Interacţiunea cu harta</h2>
+<h3>Caracteristici: Filtre pe straturi</h3>
+<p>Funcția care permite utilizatorilor să seteze filtre pe straturi a fost îmbogățită.</p>
+<p>Toate filtrele create se propaga, in vederea consistentei, pe:</p>
+<ul>
+<li>caracteristici afișate pe hartă</li>
+<li>conținut tabel atribut</li>
+<li>date care stau la baza hărților</li>
+<li>Geometrii editabile</li>
+</ul>
+<p>Mai mult, dacă utilizatorul este conectat, va fi posibil să se salveze filtrele create și să le recupereze în orice altă sesiune de lucru.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/MgDMKJ1Fp_s" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Anunț de confidențialitate</h2>
+    <p>Acesta este conținutul extern găzduit pe YouTube. Când îl joci, poate stoca cookie-uri și procesa datele. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politica de confidențialitate</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termeni de serviciu</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptă şi joacă</button>
+      <button type="button" data-youtube-consent="remember">Acceptă şi nu mai întreba încă o dată.</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h3>Caracteristici: 1:N relatii intre straturi geometrice</h3>
+<p>In cazul unei relatii 1:N intre straturi, ambele geometrice, va fi posibil sa mariti in pe copilul individual in urma vizualizarii lor pornind de la parinte</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/LWih5ICaNPo" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Anunț de confidențialitate</h2>
+    <p>Acesta este conținutul extern găzduit pe YouTube. Când îl joci, poate stoca cookie-uri și procesa datele. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politica de confidențialitate</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termeni de serviciu</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptă şi joacă</button>
+      <button type="button" data-youtube-consent="remember">Acceptă şi nu mai întreba încă o dată.</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="cta-box">
+  <p>Pentru detalii complete, a se vedea <a href="https://g3w-suite.readthedocs.io" target="_blank" rel="noopener">Documentaţie oficială ReadTheDocs</a>.</p>
+  <div class="btn-group">
+    <a class="btn btn--primary" href="/pr/72/ro/docs/demo/#try-the-live-demo">Încearcă demo-ul curent</a>
+    <a class="btn btn--outline" href="/pr/72/ro/docs/quick-start/">Pornire rapidă</a>
+  </div>
+</div>
+</div></div></section></main>
+<footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Ai nevoie de ajutor?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forumul comunitar</h3>
+          <p>Pune întrebări, raportează probleme și conectează-te cu alți utilizatori și dezvoltatori, este gratuit.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Du-te la forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Sprijin profesional</h3>
+          <p>Instalare, formare și dezvoltare personalizată. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, sponsor principal al proiectului.</p>
+          <a href="mailto:info@gis3w.it?subject=Sprijin G3W-SUITE" class="btn btn--outline btn--sm mt-2">Scrie info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Proiect</h5>
+        <nav class="footer-links" aria-label="Legături de proiect">
+          <a href="/pr/72/ro/about/#open-source-ecosystem">Caracteristici</a>
+          <a href="/pr/72/ro/about/#g3w-admin">Componente</a>
+          <a href="/pr/72/ro/news/">Ştiri</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Sprijin</h5>
+        <nav class="footer-links" aria-label="Legături de sprijin">
+          <a href="/pr/72/ro/docs/">Documentație</a>
+          <a href="/pr/72/ro/docs/quick-start/">Pornire rapidă</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Raportează o problemă</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Legături comunitare">
+          <a href="/pr/72/ro/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/ro/community/">Community</a>
+          <a href="/pr/72/ro/sponsors/">Sponsori</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistem</h5>
+        <nav class="footer-links" aria-label="Legături ecosistemice">
+          <a href="/pr/72/ro/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licență MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/ro/" aria-label="G3W-SUITE acasă">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS cu sursă deschisă pentru QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Legături sociale">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

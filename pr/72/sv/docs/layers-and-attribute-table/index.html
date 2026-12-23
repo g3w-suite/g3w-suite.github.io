@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Lager och attributbord</title>
+<meta name="description" content="Denna session visar lagren förberedda på QGIS projekt med samma organisation grupper och undergrupper.">
+  <link rel="alternate" href="/pr/72/it/docs/layers-and-attribute-table/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/docs/layers-and-attribute-table/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/docs/layers-and-attribute-table/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/docs/layers-and-attribute-table/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/docs/layers-and-attribute-table/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/docs/layers-and-attribute-table/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/docs/layers-and-attribute-table/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/docs/layers-and-attribute-table/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/docs/layers-and-attribute-table/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/docs/layers-and-attribute-table/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/docs/layers-and-attribute-table/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/docs/layers-and-attribute-table/" hreflang="uk">
+</head>
+<body class="page-docs-layers-and-attribute-table">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/sv/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Öppna menyn">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Huvudnavigering">
+      <ul class="nav-list">
+        <li><a href="/pr/72/sv/about/">Om</a></li>
+        <li><a href="/pr/72/sv/docs/" aria-current="page">Dokumentation</a></li>
+        <li><a href="/pr/72/sv/sponsors/">Sponsorer</a></li>
+        <li><a href="/pr/72/sv/news/">Nyheter</a></li>
+        <li><a href="/pr/72/sv/community/">Gemenskap</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Swedish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Välj ett språk</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv" checked><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Brödsmulenavigering"><div class="container"><ol><li><a href="/pr/72/sv/">Startsida</a></li><li><a href="/pr/72/sv/docs/">Dokumentation</a></li><li aria-current="page">Lager och attributbord</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/layers-and-attribute-table.md">Redigera</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="lager-och-attributbord"><span id="layers-and-attribute-table"></span>Lager och attributbord</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="toc-session"><a class="docs-heading-link" href="#toc-session">TOC session</a></h2>
+<p>Midle delen av vänsterfältet innehåller följande objekt:</p>
+<p><strong>Denna session visar lagren förberedda på QGIS projekt med samma organisation grupper och undergrupper.</strong></p>
+<p>Om <strong><code>Show features count</code></strong> funktionen aktiveras i projektet, lagret kommer att visa antalet totala funktioner och baserat på underavdelningen kopplad till symbologi.</p>
+<p>Vid multi-stil i samband med lagret varierar antalet geometrier som rapporteras efter passagen från en stil till en annan.</p>
+<p><img src="/pr/72/img/manual-english-g3wclient-features-count.avif" alt="Skärmdump: G3wclient Funktioner Greve" loading="lazy"></p>
+<p>I listan över lager, högerklicka på namnet på det enskilda lagret visar följande objekt:</p>
+<ul>
+<li><strong>Namn och geometri typ</strong> av lagret</li>
+<li><strong>Metadata:</strong> beskrivande information som ärvts från vad som har definierats, QGIS projektnivå, i den &quot;abstrakta&quot; formen av &quot;QGIS Server-sessionen för &quot;Layer Properties&quot;</li>
+<li><strong>Edit layer:</strong> meny tillgänglig efter aktivering och baserat på användarbehörigheter</li>
+<li><strong>Legend:</strong> Att se legenden fliken</li>
+<li><strong>Zooma till lager:</strong> att zooma in på förlängningen av lagret</li>
+<li><strong>Öppen attributtabell:</strong> att samråda med tillhörande attributtabell</li>
+<li><strong>Stilar:</strong> välja den stil som ska tillämpas på lagret, i fallet med flerstil lager</li>
+<li><strong>Opacity:</strong> förvaltning av nivån av öppenhet/opacitet</li>
+<li><strong>Filter:</strong> hantering, baserat på den inloggade användaren, av de filter som är förknippade med lagret</li>
+<li><strong>Export:</strong> nedladdning av lagret i olika format, baserat på vad som definieras i administrationssessionen</li>
+<li><strong>Layer inställningar:</strong> länk till lageradministrationsavsnittet (endast tillgängligt om det är inloggat som administratörsanvändare)</li>
+</ul>
+<p><img src="/pr/72/img/manual-english-g3wclient-layer-function.avif" alt="Skärmdump: G3wclient Layer Function" loading="lazy"></p>
+<p>Dubbelklickning på lagret eller Layer Group zoomar i omfattningen av lagret eller gruppinnehållet.</p>
+<p>Dölj lager utan poster från TOC automatiskt.</p>
+<p>Användbart när du använder filter på lager eller geografiska vyer. </p>
+<h3 id="attributera-bord"><a class="docs-heading-link" href="#attributera-bord"><span id="attribute-table"></span>Attributera bord</a></h3>
+<p>Arkitektbordet (resiserbart) är utrustat med <strong>Pappfunktion, markera funktion och zoomning</strong> till de associerade funktionerna.</p>
+<p>För länkar till <strong>multimediainnehåll</strong> visas förhandsvisningar av bilder och/eller knappen <strong>Öppna</strong>, så att olika typer av innehåll kan visas.</p>
+<p>Till vänster om varje post i tabellen finns det två/tre verktyg:</p>
+<ul>
+<li>checkbox för att välja poster/funktioner</li>
+<li>ikonen &quot;Form View&quot; för att öppna funktionsattributformen</li>
+<li>I fallet med ett lager som redigeras av användaren, en redigeringsikon för att möjliggöra direkt ändring av funktionen</li>
+<li>ikonen &quot;Visa relationer&quot; för att öppna listan över 1:N relationer (om det finns) av den förälder rekord</li>
+</ul>
+<p><img src="/pr/72/img/manual-english-g3wclient-table-view.avif" alt="Skärmdump: G3wclient Tabellvy" loading="lazy"></p>
+<p>A <strong>generiskt filter</strong>, placerad högst upp till höger, appliceras generiskt på innehållet i alla fält, och det gör att du kan filtrera listan över visade poster. </p>
+<p><strong>Filter baserade på innehållet i de enskilda fälten</strong> finns på toppen av varje kolumn.</p>
+<p>Den som <strong>Uppdatera resultat när kartflyttningar</strong> Ikon<img src="/pr/72/img/manual-english-g3wclient-mapfilter-table.avif" alt="Skärmdump: G3wclient Mapfilter Table" loading="lazy">, som ligger i det nedre vänstra hörnet, låter dig filtrera tabellens poster enligt de funktioner som är synliga på kartan.</p>
+<p>Det är möjligt att <strong>Välj funktionerna i de enskilda lagren och tillämpa filter</strong> Detta kommer att påverka:</p>
+<ul>
+<li>på kartinnehållet</li>
+<li>på attributet tabellinnehåll</li>
+<li>på innehållet i tomten</li>
+<li>på print contents</li>
+<li>på de redigerbara geometrierna</li>
+</ul>
+<p>Urvalet av funktioner kan göras:</p>
+<ul>
+<li>vid attributbordsnivån (genom kryssrutorna till vänster om varje post)</li>
+<li>resultaten av en fråga (lägg till/ta bort från aktuellt urval)</li>
+<li>resultaten av en fråga (lägg till/ta bort från aktuellt urval)</li>
+</ul>
+<p>Samtidigt visas ytterligare ikoner:</p>
+<ul>
+<li>på lager attributbordet, i det nedre vänstra hörnet</li>
+<li>till rätten till lagret på TOC</li>
+<li>på nivån av relevanta tomter</li>
+</ul>
+<p>Ikonerna, som är inriktade i det vänstra mentoma hörnet av attributet, kan du:</p>
+<ul>
+<li><img src="/pr/72/img/manual-english-g3wclient-selection-table-clear.avif" alt="Skärmdump: G3wclient Selection Table Clear" loading="lazy"> Clear urval</li>
+<li><img src="/pr/72/img/manual-english-g3wclient-selection-table-invert.avif" alt="Skärmdump: G3wclient Selection Table Invert" loading="lazy"> Invert urval</li>
+<li><img src="/pr/72/img/manual-english-g3wclient-selection-table-filter.avif" alt="Skärmdump: G3wclient Selection Table Filter" loading="lazy"> Lägg till/Ta bort filter</li>
+</ul>
+<p>Ikonerna till rätten för lagret på TOC låter dig:</p>
+<ul>
+<li>Clear urval</li>
+<li>Aktivera/Disable filter</li>
+</ul>
+<p><img src="/pr/72/img/manual-english-g3wclient-selection-icon-toc.avif" alt="Ikon: G3wclient Selection Toc" loading="lazy"></p>
+<p>När en eller flera funktioner väljs visas de i rött på kartan.
+Aktivering av filtret återspeglas:</p>
+<ul>
+<li>på kartinnehållet</li>
+<li>på attributet tabellinnehåll</li>
+<li>på de data som visas av tomter</li>
+<li>på det tryckta innehållet</li>
+</ul>
+<p> <img src="/pr/72/img/manual-english-g3wclient-table-select.avif" alt="Skärmdump: G3wclient Table Select" loading="lazy"></p>
+<h4 id="filteranvändare-baserade"><a class="docs-heading-link" href="#filteranvändare-baserade"><span id="filter-users-based"></span>Filteranvändare baserade</a></h4>
+<p><strong>På klienten kan du välja (highlight) och filtrera en delmängd av vektorskiktsgeometrier.</strong></p>
+<p>Det är möjligt att aktivera ett filter på ett lager som börjar från:</p>
+<ul>
+<li>Förfrågan resultat</li>
+<li>Sökresultat</li>
+<li>attribut bordshantering</li>
+</ul>
+<p>För att filtreras måste filtrets geometriobjekt först väljas.</p>
+<p>Efter aktivering av filtret kommer en inloggad användare (inte AnonymosUser) att kunna spara detta filter som ska återkallas i efterföljande arbetssessioner.</p>
+<p>Spara filtret sker via den dedikerade ikonen närvarande på lagernivå i legenden och i resultatformen.</p>
+<p><img src="/pr/72/img/manual-english-filter-save.avif" alt="Skärmdump: Filter Spara" loading="lazy"></p>
+<p>De sparade filtren kan återställas via den dedikerade menyn som kan ses genom att högerklicka på lagrets namn.</p>
+<p><img src="/pr/72/img/manual-english-filter-load.avif" alt="Skärmdump: Filter Load" loading="lazy"></p>
+<p>Närvaron av ett aktivt filter på lagret framhävs av den röda ikonen bredvid lagernamnet.</p>
+<p>För att avaktivera ett aktivt filter klickar du bara på ikonen själv.</p>
+<p><img src="/pr/72/img/manual-english-filter-loaded.avif" alt="Skärmdump: Filter Loaded" loading="lazy"></p>
+<p>Vi påminner dig om att aktivera ett filter påverkar:</p>
+<ul>
+<li>geometrier synliga på kartan</li>
+<li>poster synliga på attributtabellen</li>
+<li>redigerbara geometrier</li>
+<li>funktioner som ligger till grund för graferna</li>
+<li>print contenent</li>
+</ul>
+
+    </div>
+    <nav class="docs-nav" aria-label="Dokumentationsnavigering">
+      <form class="docs-search" role="search" data-index-url="/pr/72/sv/docs/search-index.json"
+        data-searching="Söker..."
+        data-empty="Inga resultat hittades."
+        data-results="Sökresultat"
+        data-error="Sökningen är inte tillgänglig. Försök igen.">
+        <label for="docs-search-input" class="sr-only">Sök i dokumentationen</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Sök i dokumentationen" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/72/sv/news/v3.11/">Version 3.11</a><a href="/pr/72/sv/news/v3.10/">Version 3.10</a><a href="/pr/72/sv/news/v3.9/">Version 3.9</a><a href="/pr/72/sv/news/v3.8/">Version 3.8</a><a href="/pr/72/sv/news/v3.7/">Version 3.7</a><a href="/pr/72/sv/news/v3.6/">Version 3.6</a><a href="/pr/72/sv/news/v3.5/">Version 3.5</a><a href="/pr/72/sv/news/v3.4/">Version 3.4</a><a href="/pr/72/sv/news/v3.3/">Version 3.3</a><a href="/pr/72/sv/news/v3.2/">Version 3.2</a><a href="/pr/72/sv/news/v3.1/">Version 3.1</a><a href="/pr/72/sv/news/v3.0/">Version 3.0</a></details>
+      <section><details><summary><h2>Komma igång</h2></summary><a href="/pr/72/sv/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/72/sv/docs/quick-start/">Snabbstart</a><a href="/pr/72/sv/docs/demo/">Demo</a><a href="/pr/72/sv/docs/publish-a-webgis-service/">Publicera en WebGIS-tjänst</a><a href="/pr/72/sv/docs/try-layer-tools-in-the-demo/">Prova lagerverktyg i demo</a><a href="/pr/72/sv/docs/try-online-editing/">Prova online redigering</a><a href="/pr/72/sv/docs/components-of-g3w-suite/">Komponenter av G3W-SUITE</a><a href="/pr/72/sv/docs/versions-and-compatibility/">Versioner och kompatibilitet</a></details></section><section><details><summary><h2>Installera och underhålla</h2></summary><a href="/pr/72/sv/docs/docker-installation/">Docker installation</a><a href="/pr/72/sv/docs/manual-installation/">Manuell installation</a><a href="/pr/72/sv/docs/docker-environment-variables/">Docker miljö variabler</a><a href="/pr/72/sv/docs/settings/">Inställningar</a><a href="/pr/72/sv/docs/social-login/">Social inloggning</a><a href="/pr/72/sv/docs/double-factor-authentication-2fa/">Dubbelfaktorautentisering (2FA)</a></details></section><section><details><summary><h2>Förbered och publicera en WebGIS</h2></summary><a href="/pr/72/sv/docs/manage-qgis-data/">Hantera QGIS Datadata data</a><a href="/pr/72/sv/docs/qgis-project-settings/">QGIS: projektinställningar</a><a href="/pr/72/sv/docs/project-properties/">Projektegenskaper</a><a href="/pr/72/sv/docs/layer-properties/">Layer egenskaper</a><a href="/pr/72/sv/docs/webgis-roles-and-organization/">WebGIS roller och organisation</a><a href="/pr/72/sv/docs/access-policy-examples/">Access policyexempel</a><a href="/pr/72/sv/docs/administration-panel/">Administration panel</a><a href="/pr/72/sv/docs/users-and-macro-groups/">Användare och makrogrupper</a><a href="/pr/72/sv/docs/cartographic-groups/">Kartografiska grupper</a><a href="/pr/72/sv/docs/manage-cartographic-groups/">Hantera kartografiska grupper</a><a href="/pr/72/sv/docs/publish-and-update-webgis-services/">Publicera och uppdatera WebGIS-tjänster</a><a href="/pr/72/sv/docs/g3w-suite-base-layers/">G3W-SUITE Baslager</a><a href="/pr/72/sv/docs/group-base-layers-and-languages/">Gruppbaslager och språk</a><a href="/pr/72/sv/docs/layer-tools/">Layer verktyg</a><a href="/pr/72/sv/docs/layer-visibility-and-constraints/">Layer synlighet och begränsningar</a><a href="/pr/72/sv/docs/search-widgets/">Sök widgets</a><a href="/pr/72/sv/docs/configure-charts/">Konfigurera diagram</a></details></section><section><details open><summary><h2>Använd och anpassa WebGIS</h2></summary><a href="/pr/72/sv/docs/access-portal/">Access Portal</a><a href="/pr/72/sv/docs/map-client/">Karta klient</a><a href="/pr/72/sv/docs/map-navigation-and-queries/">Karta navigering och frågor</a><a href="/pr/72/sv/docs/map-queries-and-results/">Karta frågor och resultat</a><a href="/pr/72/sv/docs/layers-and-attribute-table/" aria-current="page">Lager och attributbord</a><a href="/pr/72/sv/docs/map-tools/">Kartverktyg</a><a href="/pr/72/sv/docs/bottom-panel-and-time-series/">Bottom panel och tid serie</a><a href="/pr/72/sv/docs/online-editing/">Online redigering</a><a href="/pr/72/sv/docs/prepare-a-project-for-editing/">Förbered ett projekt för redigering</a><a href="/pr/72/sv/docs/editing-permissions/">Redigera behörigheter</a><a href="/pr/72/sv/docs/editing-tools/">Redigera verktyg</a><a href="/pr/72/sv/docs/editing-related-records/">Redigera relaterade poster</a><a href="/pr/72/sv/docs/editing-constraints/">Redigera begränsningar</a><a href="/pr/72/sv/docs/geocoding/">Geocoding</a><a href="/pr/72/sv/docs/branding/">Branding</a></details></section><section><details><summary><h2>Integrera och bidra</h2></summary><a href="/pr/72/sv/docs/editing-via-iframe/">Redigering via IFRAME</a><a href="/pr/72/sv/docs/elasticsearch-integration/">Elasticsearch integration</a><a href="/pr/72/sv/docs/translate-g3w-suite/">Översättning G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Behöver du hjälp?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Gemenskapsforum</h3>
+          <p>Ställ frågor, rapportera problem och kom i kontakt med andra användare och utvecklare, helt gratis.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Gå till forumet →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Professionellt stöd</h3>
+          <p>Installation, utbildning och anpassad utveckling. Av <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, projektets huvudsponsor.</p>
+          <a href="mailto:info@gis3w.it?subject=Support för G3W-SUITE" class="btn btn--outline btn--sm mt-2">Skriv till info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projekt</h5>
+        <nav class="footer-links" aria-label="Projektlänkar">
+          <a href="/pr/72/sv/about/#open-source-ecosystem">Funktioner</a>
+          <a href="/pr/72/sv/about/#g3w-admin">Komponenter</a>
+          <a href="/pr/72/sv/news/">Nyheter</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <nav class="footer-links" aria-label="Supportlänkar">
+          <a href="/pr/72/sv/docs/">Dokumentation</a>
+          <a href="/pr/72/sv/docs/quick-start/">Snabbstart</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Rapportera ett problem</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Gemenskapslänkar">
+          <a href="/pr/72/sv/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/sv/community/">Community</a>
+          <a href="/pr/72/sv/sponsors/">Sponsorer</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosystem</h5>
+        <nav class="footer-links" aria-label="Ekosystemlänkar">
+          <a href="/pr/72/sv/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Licens</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/sv/" aria-label="G3W-SUITE:s startsida">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS med öppen källkod för QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Sociala länkar">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

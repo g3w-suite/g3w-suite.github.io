@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Еластична інтеграція</title>
+<meta name="description" content="починаючи від версії 3.10, G3W-SUITE кораблі з qes модуль (QGIS Еластичне дослідження, необов&#39;язковий компонент, який індексує QGIS особливості шару в Еластичні дослідження Щоб забезпечити швидкий, повнотекстовий пошук у опублікованих проектах WebGIS.">
+  <link rel="alternate" href="/pr/72/it/docs/elasticsearch-integration/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/docs/elasticsearch-integration/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/docs/elasticsearch-integration/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/docs/elasticsearch-integration/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/docs/elasticsearch-integration/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/docs/elasticsearch-integration/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/docs/elasticsearch-integration/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/docs/elasticsearch-integration/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/docs/elasticsearch-integration/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/docs/elasticsearch-integration/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/docs/elasticsearch-integration/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/docs/elasticsearch-integration/" hreflang="uk">
+</head>
+<body class="page-docs-elasticsearch-integration">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/uk/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Відкрити меню">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Головна">
+      <ul class="nav-list">
+        <li><a href="/pr/72/uk/about/">Про нас</a></li>
+        <li><a href="/pr/72/uk/docs/" aria-current="page">Документація</a></li>
+        <li><a href="/pr/72/uk/sponsors/">Спонсори</a></li>
+        <li><a href="/pr/72/uk/news/">Новини</a></li>
+        <li><a href="/pr/72/uk/community/">Спільнота</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Ukrainian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Виберіть мову</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk" checked><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Навігаційний шлях"><div class="container"><ol><li><a href="/pr/72/uk/">Головна</a></li><li><a href="/pr/72/uk/docs/">Документація</a></li><li aria-current="page">Еластична інтеграція</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/elasticsearch-integration.md">Редагування</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="еластична-інтеграція"><span id="elasticsearch-integration"></span>Еластична інтеграція</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p>починаючи від версії 3.10, G3W-SUITE кораблі з <strong><code>qes</code></strong> модуль (QGIS Еластичне дослідження, необов&#39;язковий компонент, який індексує QGIS особливості шару в <a href="https://www.elastic.co/elasticsearch">Еластичні дослідження</a> Щоб забезпечити швидкий, повнотекстовий пошук у опублікованих проектах WebGIS.</p>
+<p>Модуль входить до складу модуля <a href="https://github.com/g3w-suite/g3w-admin">g3w-адміністрування</a> база даних (код-наклад)<code>g3w-admin/qes/</code>) і активується шляхом додавання <code>qes</code> до <code>G3WADMIN_LOCAL_MORE_APPS</code> список у <code>local_settings.py</code>.</p>
+<h2 id="про-нас"><a class="docs-heading-link" href="#про-нас"><span id="overview"></span>Про нас</a></h2>
+<p>Коли модуль ввімкнено, G3W-SUITE буде:</p>
+<ul>
+<li>створити один індекс пошуку для користувача (Easticsearch index)<code>qgis_features_&lt;user_pk&gt;</code>або <code>qgis_features_anonymous</code> для неавтентифікації доступу, що містить функції, уповноважені бачити Користувач;</li>
+<li>значення атрибутів індексу та отримано <code>text_content</code> поле, що використовується для повнотекстового пошуку;</li>
+<li>зберігати індекси синхронізації з операціями редагування через сигнали Django (create / update / видалити на векторних шарах, керованих за допомогою <code>editing</code> модуль;</li>
+<li>Виміряйте кінцеву точку REST, яка повертає пошуки для даного запиту в рамках проекту.</li>
+</ul>
+<p>Індекси пер-користувачів використовуються для поваги G3W-SUITE Дозвіл на роботу: кожен користувач шукає субсет функцій, які вони мають доступ до.</p>
+<h2 id="вимоги"><a class="docs-heading-link" href="#вимоги"><span id="requirements"></span>Вимоги</a></h2>
+<ul>
+<li>Сервер Еластичне дослідження, що досягається від G3W-ADMIN. Посилання на довідку, що використовується офіційними Docker-знімками <strong>Еластичний пошук 8.18.x</strong>.</li>
+<li>Наступні пакети Python (читано в g3w-адміністрації) <code>requirements.txt</code>):<ul>
+<li><code>django-elasticsearch-dsl==8.0</code></li>
+<li><code>elasticsearch</code> (встановлюється як транзитна залежність)</li>
+</ul>
+</li>
+</ul>
+<p>Коли <code>qes</code> Вказаний в <code>G3WADMIN_LOCAL_MORE_APPS</code>, G3W-SUITE автоматично додає <code>django_elasticsearch_dsl</code> до <code>INSTALLED_APPS</code>.</p>
+<h2 id="розгортання-з-docker"><a class="docs-heading-link" href="#розгортання-з-docker"><span id="deploy-with-docker"></span>Розгортання з Docker</a></h2>
+<p>Мистецтво <a href="https://github.com/g3w-suite/g3w-suite-docker/blob/v3.11.x/docker-compose.yml">стандартний компози файл 3.11</a> включає в себе Elasticsearch 8.18.1, але сервіс не на одній мережі Compose, як і раніше, так і в інших країнах. <code>g3w-suite</code>. Додати <code>internal</code> під час <code>services.elasticsearch.networks</code> у файлі Compose ви розгортаєте:</p>
+<pre><code class="language-yaml">services:
+  elasticsearch:
+    networks:
+      - internal
+</code></pre>
+<p>Зберігати інші налаштування сервісу і видалити інші налаштування <code>ports</code> записи, якщо потрібні тільки контейнери. У комплекті конфігурація відключається Ауттентифікація Еластичне дослідження: не публікуйте ці порти на публічному інтерфейсі. Після поділу мережі, G3W-SUITE досягає Еластичне дослідження <code>http://elasticsearch:9200</code>.</p>
+<h2 id="ручна-установка"><a class="docs-heading-link" href="#ручна-установка"><span id="manual-installation"></span>Ручна установка</a></h2>
+<p>Якщо ви не використовуєте надану кнопку композування Docker, встановіть та запустіть Еластичне дослідження 8.x екземпляр на хост, що досягається за допомогою G3W-ADMIN, потім налаштуйте підключення як описано нижче.</p>
+<p>Для установки інструкцій звертайтесь до офіційної документації: <a href="https://www.elastic.co/guide/en/elasticsearch/reference/current/install-elasticsearch.html">https://www.elastic.co/guide/en/elasticsearch/reference/current/install-elasticsearch.html</a>.</p>
+<h2 id="конфігурація"><a class="docs-heading-link" href="#конфігурація"><span id="configuration"></span>Конфігурація</a></h2>
+<p>Додати <code>qes</code> на локальні додатки та налаштовувати підключення до Еластично-дослідного призначення <code>local_settings.py</code>:</p>
+<pre><code class="language-python">G3WADMIN_LOCAL_MORE_APPS = [
+    # ...
+    &#39;qes&#39;,
+]
+
+# Elasticsearch connection
+ELASTICSEARCH_DSL = {
+    &#39;default&#39;: {
+        &#39;hosts&#39;: &#39;http://elasticsearch:9200&#39;,
+        # &#39;http_auth&#39;: (&#39;username&#39;, &#39;password&#39;),  # if security is enabled
+    }
+}
+
+# Activate/deactivate indexing of QGIS projects
+QES_INDEXING_PROJECT = True
+</code></pre>
+<h3 id="доступні-налаштування"><a class="docs-heading-link" href="#доступні-налаштування"><span id="available-settings"></span>Доступні налаштування</a></h3>
+<p><code>ELASTICSEARCH_DSL</code>
+^^^^^^^^^^^^^^^^^^^^^</p>
+<p>Стандарти <a href="https://django-elasticsearch-dsl.readthedocs.io/"><code>django-elasticsearch-dsl</code></a> словник з&#39;єднання. <code>default</code> alias - один, який використовується індексатором QES. Використовуйте <code>http_auth</code> забезпечити ввімкнені облікові дані при ввімкненні безпеки X-Pack.</p>
+<p><code>QES_INDEXING_PROJECT</code>
+^^^^^^^^^^^^^^^^^^^^^^^^</p>
+<p>За замовчуванням: <code>True</code> в G3W-ADMIN. Це глобальний перемикач індексів при необов&#39;язковому <code>es_conf</code> Модуль не встановлений. З <code>es_conf</code>Індексування ввімкнено в проект.</p>
+<p><code>QES_INDEXING_FIELDS</code>
+^^^^^^^^^^^^^^^^^^^^^^^</p>
+<p>Default: <code>{}</code> (index every attribute). Optional dictionary, keyed by QGIS layer id, that restricts the fields that will be indexed. Example:</p>
+<pre><code class="language-python">QES_INDEXING_FIELDS = {
+    &#39;cities10000eu20171228095720113&#39;: [&#39;name&#39;, &#39;country&#39;, &#39;population&#39;],
+}
+</code></pre>
+<p>Шари, які не вказані в <code>QES_INDEXING_FIELDS</code> є повністю індексованими; шари, які вказані, обмежуються заявленими назвами поля.</p>
+<p><code>QES_SEARCH_QUERY</code>
+^^^^^^^^^^^^^^^^^^^^</p>
+<p>Еластичне дослідження шаблону запиту, що використовується кінцевою точкою пошуку. Акціонер місця <code>&#39;$query_text&#39;</code> Замінюється в режимі runtime з текстом, що подається користувачем. Шаблон за замовчуванням поєднує <code>match_phrase</code>, <code>match</code> (з оператором) <code>and</code>), <code>wildcard</code> і нечітки <code>multi_match</code> над <code>text_content</code> поле для балансу точність і згадування. Навизнання його тільки якщо потрібно налаштовувати актуальність.</p>
+<p><code>QES_SEARCH_SORT</code>
+^^^^^^^^^^^^^^^^^^^</p>
+<p>Тип за замовчуванням, що застосовується для перегляду. За замовчуванням, щоб закріпити <code>layer_id</code>:</p>
+<pre><code class="language-python">QES_SEARCH_SORT = {
+    &quot;layer_id&quot;: {&quot;order&quot;: &quot;asc&quot;}
+}
+</code></pre>
+<p><code>QES_INDEXING_CRON_SCHEDULE</code>
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</p>
+<p>За замовчуванням: <code>None</code>. При встановленні до <a href="https://huey.readthedocs.io/">хутор <code>crontab</code></a> вираз, періодичне завдання <code>es_project_cron_indexing</code> заплановано та проводиться повне реіндексування за визначеним графіком. Приклад — повторно індекс кожні чотири години:</p>
+<pre><code class="language-python">from huey import crontab
+QES_INDEXING_CRON_SCHEDULE = crontab(hour=&#39;*/4&#39;)
+</code></pre>
+<p>Для цього потрібен споживач Huey, який працює (див. розділ &quot;Особливості&quot; <em>споживачі</em> Рецепт компози Docker в <a href="/pr/72/uk/docs/docker-installation/">docker-installation.md</a>).</p>
+<p><code>QES_INDEXING_CRON_PRJIDS</code>
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^</p>
+<p>Додатково, використовується разом з <code>QES_INDEXING_CRON_SCHEDULE</code>. Список просторових збірок QGIS Проект подає можливість обмежити перепідхідну передачу даних до підмножини проектів. Якщо ви не вказали, кожен проект переобраний.</p>
+<pre><code class="language-python">QES_INDEXING_CRON_PRJIDS = &#39;1 2 3&#39;
+</code></pre>
+<h2 id="індекси"><a class="docs-heading-link" href="#індекси"><span id="indexing-projects"></span>Індекси</a></h2>
+<h3 id="один-знімок-індексації-з-командного-рядка"><a class="docs-heading-link" href="#один-знімок-індексації-з-командного-рядка"><span id="one-shot-indexing-from-the-command-line"></span>Один-знімок індексації з командного рядка</a></h3>
+<p>Мистецтво <code>qes_indexer</code> Команда управління виконує повне індексування одного або декількох QGIS Проекти для кожного користувача, що має дозвіл на доступ до них:</p>
+<pre><code class="language-bash"># Index every project
+python manage.py qes_indexer
+
+# Index only the given project ids
+python manage.py qes_indexer --prj_ids 1 2 3
+</code></pre>
+<p>Окремий індекс замка <code>qgis_features_&lt;user_pk&gt;</code> створений для кожного користувача <code>view_project</code> дозвіл на індексовані проекти.</p>
+<h3 id="автоматичне-врахування-індексу"><a class="docs-heading-link" href="#автоматичне-врахування-індексу"><span id="automatic-incremental-indexing"></span>Автоматичне врахування індексу</a></h3>
+<p>Коли <code>QES_INDEXING_PROJECT = True</code>, G3W-SUITE слухайте проект збереження / видалення та редагування комів на векторних шарах та оновленнях відповідних документів автоматично. Немає ручного дії необхідно після початкового індексування.</p>
+<h3 id="графік-роботи"><a class="docs-heading-link" href="#графік-роботи"><span id="scheduled-re-indexing"></span>Графік роботи</a></h3>
+<p>Набори <code>QES_INDEXING_CRON_SCHEDULE</code> (див. вище) для виконання повного перезнедування на регулярній основі через споживача Huey.</p>
+<h2 id="пошук-api"><a class="docs-heading-link" href="#пошук-api"><span id="search-api"></span>Пошук API</a></h2>
+<p>Модуль виводить кінцеву точку пошуку за проектом <code>QesSearchAPIView</code>. Видання <code>GET</code> запит на URL-адресу пошуку проекту з <code>q</code> параметр запиту, наприклад:</p>
+<pre><code>GET /api/qes/search/&lt;project_type&gt;/&lt;project_id&gt;/?q=&lt;text&gt;
+</code></pre>
+<p>На честь ендбука G3W-SUITE Дозвіл на проект: анонімні користувачі можуть бачити результати з проектів, що діляться анонімним користувачем, а також авторизовані користувачі дивляться на підбір функцій, які відповідають їх грантам.</p>
+<p>Відповідь - список JSON хітів. Кожен удар містить:</p>
+<ul>
+<li><code>score</code> — Набір актуальної інформації</li>
+<li><code>project_id</code>, <code>project_name</code></li>
+<li><code>layer_id</code>, <code>layer_name</code></li>
+<li><code>feature_id</code></li>
+<li><code>attributes</code> — значення індексованого атрибуту</li>
+<li><code>highlights</code> — Еластичні дослідження, що висвітлюють на <code>text_content</code> і <code>attributes.*</code></li>
+</ul>
+<h2 id="виправлення-несправностей"><a class="docs-heading-link" href="#виправлення-несправностей"><span id="troubleshooting"></span>Виправлення несправностей</a></h2>
+<ul>
+<li><strong>Немає результатів / порожні індекси</strong> — перевірте, що <code>QES_INDEXING_PROJECT</code> має значення <code>True</code>, сервіс Elasticsearch доступний за налаштованою адресою, а команда <code>qes_indexer</code> завершується без помилок. Модуль записує повідомлення через реєстратор Python <code>elasticsearch</code> (тег журналу <code>[QES-elasticsearch]</code>).</li>
+<li><strong>Похибки аутентифікації</strong> — якщо ваш екземпляр має можливість забезпечити безпеку, встановити <code>http_auth</code> в <code>ELASTICSEARCH_DSL[&#39;default&#39;]</code>.</li>
+<li><strong>Продание даних після редагування</strong> — ресивери тільки оновлення документів для проекту / шару, що змінюють. Для відновлення з нуля <code>python manage.py qes_indexer --prj_ids &lt;id&gt;</code>.</li>
+</ul>
+
+    </div>
+    <nav class="docs-nav" aria-label="Інформаційна підтримка">
+      <form class="docs-search" role="search" data-index-url="/pr/72/uk/docs/search-index.json"
+        data-searching="Пошук"
+        data-empty="Немає результатів, які були знайдені."
+        data-results="Результати пошуку"
+        data-error="Шукаємо ще раз.">
+        <label for="docs-search-input" class="sr-only">Пошук документації</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Пошук док" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/72/uk/news/v3.11/">верстка 3.11</a><a href="/pr/72/uk/news/v3.10/">верстка 3.10</a><a href="/pr/72/uk/news/v3.9/">верстка 3.9</a><a href="/pr/72/uk/news/v3.8/">верстка 3.8</a><a href="/pr/72/uk/news/v3.7/">верстка 3.7</a><a href="/pr/72/uk/news/v3.6/">верстка 3.6</a><a href="/pr/72/uk/news/v3.5/">верстка 3.5</a><a href="/pr/72/uk/news/v3.4/">верстка 3.4</a><a href="/pr/72/uk/news/v3.3/">верстка 3.3</a><a href="/pr/72/uk/news/v3.2/">верстка 3.2</a><a href="/pr/72/uk/news/v3.1/">верстка 3.1</a><a href="/pr/72/uk/news/v3.0/">верстка 3.0</a></details>
+      <section><details><summary><h2>Початок</h2></summary><a href="/pr/72/uk/docs/">G3W-SUITE 3.11 Керівництво</a><a href="/pr/72/uk/docs/quick-start/">Швидкий старт</a><a href="/pr/72/uk/docs/demo/">Демонстрація</a><a href="/pr/72/uk/docs/publish-a-webgis-service/">Подання послуг WebGIS</a><a href="/pr/72/uk/docs/try-layer-tools-in-the-demo/">Спробуйте інструменти шару в демо</a><a href="/pr/72/uk/docs/try-online-editing/">Спробуйте онлайн-редагування</a><a href="/pr/72/uk/docs/components-of-g3w-suite/">Комплектуючі G3W-SUITE</a><a href="/pr/72/uk/docs/versions-and-compatibility/">Версія та сумісність</a></details></section><section><details><summary><h2>Встановлення та підтримка</h2></summary><a href="/pr/72/uk/docs/docker-installation/">Монтаж керма</a><a href="/pr/72/uk/docs/manual-installation/">Ручна установка</a><a href="/pr/72/uk/docs/docker-environment-variables/">Змінні середовища Docker</a><a href="/pr/72/uk/docs/settings/">Налаштування</a><a href="/pr/72/uk/docs/social-login/">Соціальний логін</a><a href="/pr/72/uk/docs/double-factor-authentication-2fa/">Двохфазна атентитація (2FA)</a></details></section><section><details><summary><h2>Підготуйтеся до та опублікувати веб-сайт</h2></summary><a href="/pr/72/uk/docs/manage-qgis-data/">Менеджмент QGIS Інформаційна інформація</a><a href="/pr/72/uk/docs/qgis-project-settings/">QGIS: налаштування проекту</a><a href="/pr/72/uk/docs/project-properties/">Проектні властивості</a><a href="/pr/72/uk/docs/layer-properties/">Шарні властивості</a><a href="/pr/72/uk/docs/webgis-roles-and-organization/">ВебГінтські ролі та організація</a><a href="/pr/72/uk/docs/access-policy-examples/">Приклади політики доступу</a><a href="/pr/72/uk/docs/administration-panel/">Панель управління</a><a href="/pr/72/uk/docs/users-and-macro-groups/">Користувачі та макрогрупи</a><a href="/pr/72/uk/docs/cartographic-groups/">Картографічні групи</a><a href="/pr/72/uk/docs/manage-cartographic-groups/">Керування картографічними групами</a><a href="/pr/72/uk/docs/publish-and-update-webgis-services/">Публікація та оновлення сервісів WebGIS</a><a href="/pr/72/uk/docs/g3w-suite-base-layers/">G3W-SUITE шари</a><a href="/pr/72/uk/docs/group-base-layers-and-languages/">Група базових шарів та мов</a><a href="/pr/72/uk/docs/layer-tools/">Шарові інструменти</a><a href="/pr/72/uk/docs/layer-visibility-and-constraints/">Шар видимості та обмеження</a><a href="/pr/72/uk/docs/search-widgets/">Пошук віджетів</a><a href="/pr/72/uk/docs/configure-charts/">Налаштування графіків</a></details></section><section><details><summary><h2>Використовуйте та налаштуйте вебGIS</h2></summary><a href="/pr/72/uk/docs/access-portal/">Портал доступу</a><a href="/pr/72/uk/docs/map-client/">Карта клієнта</a><a href="/pr/72/uk/docs/map-navigation-and-queries/">Карта навігації і запитів</a><a href="/pr/72/uk/docs/map-queries-and-results/">Запити та результати</a><a href="/pr/72/uk/docs/layers-and-attribute-table/">Шари та атрибути таблиці</a><a href="/pr/72/uk/docs/map-tools/">Мапа сайту</a><a href="/pr/72/uk/docs/bottom-panel-and-time-series/">Підсумок та часовий ряд</a><a href="/pr/72/uk/docs/online-editing/">Онлайн-редагування</a><a href="/pr/72/uk/docs/prepare-a-project-for-editing/">Підготовка проекту для редагування</a><a href="/pr/72/uk/docs/editing-permissions/">Редагування дозволів</a><a href="/pr/72/uk/docs/editing-tools/">Редагування інструментів</a><a href="/pr/72/uk/docs/editing-related-records/">Редагування пов&#39;язаних записів</a><a href="/pr/72/uk/docs/editing-constraints/">Редагування обмежень</a><a href="/pr/72/uk/docs/geocoding/">Геокопка</a><a href="/pr/72/uk/docs/branding/">Брендування</a></details></section><section><details open><summary><h2>Інтеграція та сприяння</h2></summary><a href="/pr/72/uk/docs/editing-via-iframe/">Редагування через IFRAME</a><a href="/pr/72/uk/docs/elasticsearch-integration/" aria-current="page">Еластична інтеграція</a><a href="/pr/72/uk/docs/translate-g3w-suite/">Контакты G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Потрібні поради?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Форум спільноти</h3>
+          <p>Запитайте питання, звітуйте про проблеми та підключення інших користувачів та розробників, це безкоштовно.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Перейти на форум →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Професійний супровід</h3>
+          <p>Встановлення, навчання та індивідуальний розвиток. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, головний спонсор проекту.</p>
+          <a href="mailto:info@gis3w.it?subject=Підтримка G3W-SUITE" class="btn btn--outline btn--sm mt-2">Написати info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Про проект</h5>
+        <nav class="footer-links" aria-label="Проектні посилання">
+          <a href="/pr/72/uk/about/#open-source-ecosystem">Можливості</a>
+          <a href="/pr/72/uk/about/#g3w-admin">Комплекти</a>
+          <a href="/pr/72/uk/news/">Новини</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Підтримка</h5>
+        <nav class="footer-links" aria-label="Підтримувані посилання">
+          <a href="/pr/72/uk/docs/">Документація</a>
+          <a href="/pr/72/uk/docs/quick-start/">Швидкий старт</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Звіт про проблему</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Контакти">
+          <a href="/pr/72/uk/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/uk/community/">Community</a>
+          <a href="/pr/72/uk/sponsors/">Спонсори</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Екосистема</h5>
+        <nav class="footer-links" aria-label="Екосистемні посилання">
+          <a href="/pr/72/uk/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 ліцензія</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/uk/" aria-label="G3W-SUITE Головна">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS із відкритим вихідним кодом для QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Соціальні посилання">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

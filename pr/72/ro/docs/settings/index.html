@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Configurări</title>
+<meta name="description" content="Următoarele variabile pot fi adăugate sau editate în cadrul proiectului local_settings.py:">
+  <link rel="alternate" href="/pr/72/it/docs/settings/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/docs/settings/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/docs/settings/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/docs/settings/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/docs/settings/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/docs/settings/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/docs/settings/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/docs/settings/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/docs/settings/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/docs/settings/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/docs/settings/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/docs/settings/" hreflang="uk">
+</head>
+<body class="page-docs-settings">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/ro/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Deschide meniul">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigare principală">
+      <ul class="nav-list">
+        <li><a href="/pr/72/ro/about/">Despre</a></li>
+        <li><a href="/pr/72/ro/docs/" aria-current="page">Documentație</a></li>
+        <li><a href="/pr/72/ro/sponsors/">Sponsori</a></li>
+        <li><a href="/pr/72/ro/news/">Ştiri</a></li>
+        <li><a href="/pr/72/ro/community/">Comunitate</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Romanian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Alege o limbă</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro" checked><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Traseu de navigare"><div class="container"><ol><li><a href="/pr/72/ro/">Acasă</a></li><li><a href="/pr/72/ro/docs/">Documentație</a></li><li aria-current="page">Configurări</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/settings.md">Editare</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="configurări"><span id="settings"></span>Configurări</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p>Următoarele variabile pot fi adăugate sau editate în cadrul proiectului <code>local_settings.py</code>:</p>
+<p><strong>În această pagină</strong></p>
+<ul>
+<li><a href="#base-settings">Configurări bază</a></li>
+<li><a href="#database-logging">Înregistrarea bazei de date</a></li>
+<li><a href="#frontend-portal-setting">Setarea portalului de frontend</a></li>
+<li><a href="#map-client-settings">Configurări client hartă</a></li>
+<li><a href="#editing-settings">Editare configurări</a></li>
+<li><a href="#caching-settings">Setări cache</a></li>
+<li><a href="#file-manager-settings">Configurări administrator de fișiere</a></li>
+<li><a href="#qplotly-settings">Configurări Qplotly</a></li>
+<li><a href="#openrouteservice-settings">Configurări servicii de rută deschisă</a></li>
+<li><a href="#vendors-settings">Configurări vendori</a></li>
+<li><a href="#google-recaptcha">Google reCAPTCHA</a></li>
+<li><a href="#registration">Înregistrare</a></li>
+</ul>
+<h2 id="configurări-bază"><a class="docs-heading-link" href="#configurări-bază"><span id="base-settings"></span>Configurări bază</a></h2>
+<h3 id="g3wadmin_project_apps"><a class="docs-heading-link" href="#g3wadmin_project_apps"><code>G3WADMIN_PROJECT_APPS</code></a></h3>
+<p>Modul personalizat de server django, altul decât <code>qdjango</code> (QGIS- Furnizor de servicii)</p>
+<h3 id="g3wadmin_local_more_apps"><a class="docs-heading-link" href="#g3wadmin_local_more_apps"><code>G3WADMIN_LOCAL_MORE_APPS</code></a></h3>
+<p>Module django personalizate care pot fi adăugate, și anume <code>g3w-admin-portal</code> (<a href="https://github.com/g3w-suite/g3w-admin-portal">https://github.com/g3w-suite/g3w-admin-portal</a>) modul și alte module django din a treia parte.
+G3W-SUITE module accesorii:</p>
+<ul>
+<li><code>g3w-admin-portal</code> (<a href="https://github.com/g3w-suite/g3w-admin-portal">https://github.com/g3w-suite/g3w-admin-portal</a>)</li>
+<li><code>caching</code></li>
+<li><code>filemanager</code></li>
+<li><code>editing</code></li>
+</ul>
+<h3 id="datasource_path"><a class="docs-heading-link" href="#datasource_path"><code>DATASOURCE_PATH</code></a></h3>
+<p>Calea către directorul geode date (shp, spatialit, raster etc.).</p>
+<blockquote>
+<p><strong>Important</strong>
+Ultima parte a căii ar putea fi comună cu QGIS calea de sursă de date a proiectului.</p>
+<p><em>QGIS proiect</em>:
+<code>&lt;datasource&gt;/&lt;path&gt;/&lt;to&gt;/project_data/&lt;geodata&gt;.shp</code></p>
+<p><em>local_settings.py</em>:
+<code>DATASOURCE_PATH = /&lt;local_server_&lt;path&gt;/&lt;to&gt;/project_data</code></p>
+</blockquote>
+<p>Obligatoriu.</p>
+<h3 id="g3wfile_form_upload_formats"><a class="docs-heading-link" href="#g3wfile_form_upload_formats"><code>G3WFILE_FORM_UPLOAD_FORMATS</code></a></h3>
+<p>Lista de formate ale fișierului care <code>file form ajax uploader</code> se poate gestiona la nivel global.
+Implicit este <code>[&#39;qgs&#39;, &#39;qgz&#39;, &#39;png&#39;, &#39;jpg&#39;, &#39;jpeg&#39;, &#39;pdf&#39;, &#39;doc&#39;, &#39;docx&#39;, &#39;xls&#39;, &#39;xlsx&#39;, &#39;ods&#39;]</code></p>
+<h3 id="g3wadmin_vector_layer_download_formats"><a class="docs-heading-link" href="#g3wadmin_vector_layer_download_formats"><code>G3WADMIN_VECTOR_LAYER_DOWNLOAD_FORMATS</code></a></h3>
+<p>Implicit este <code>[&#39;shp&#39;, &#39;xls&#39;, &#39;csv&#39;, &#39;gpkg&#39;, &#39;pdf&#39;]</code>, setează formatul de date de descărcare. Valori posibile:</p>
+<ul>
+<li><em>shp</em>: descărcare în format Esri Shape.</li>
+<li><em>xls</em>: descărcare în format Excel</li>
+<li><em>gpx</em>: descărcare în format GPS (numai pentru straturile Point and Line)</li>
+<li><em>csv</em>: descărcare ca CSV</li>
+<li><em>gpkg</em>: descarca ca GeoPackage</li>
+<li><em>pdf</em>: descărcare ca PDF</li>
+</ul>
+<h3 id="reset_user_password"><a class="docs-heading-link" href="#reset_user_password"><code>RESET_USER_PASSWORD</code></a></h3>
+<p>Implicit este <code>False</code>, set tot <code>True</code> pentru a activa parola de resetare a utilizatorului prin e-mail workflow.
+Dacă setați pentru True amintiți-vă să setați setările de email Django (<a href="https://docs.djangoproject.com/en/2.2/topics/email/">https://docs.djangoproject.com/en/2.2/topics/email/</a>).</p>
+<h3 id="client_ows_method"><a class="docs-heading-link" href="#client_ows_method"><code>CLIENT_OWS_METHOD</code></a></h3>
+<p>Implicit este <code>&#39;GET&#39;</code>, setat la <code>&#39;POST&#39;</code> pentru a modifica metoda implicită a apelului http.</p>
+<h2 id="înregistrarea-bazei-de-date"><a class="docs-heading-link" href="#înregistrarea-bazei-de-date"><span id="database-logging"></span>Înregistrarea bazei de date</a></h2>
+<p>Cu versiunea v3.6.x G3W-SUITE poate salva jurnalele mesajelor din baza de date.
+Pentru a activa este suficient să adăugați un nou jurnal <code>handler</code> în interiorul Django <code>LOGGING</code> Setări și utilizați-l pentru a <code>logger</code>:</p>
+<pre><code>LOGGING = {
+    ...
+    &#39;handlers&#39;: {
+        ...
+        &#39;db_log&#39;: {
+            &#39;level&#39;: &#39;DEBUG&#39;,
+            &#39;class&#39;: &#39;core.utils.logs.db_handler.DatabaseLogHandler&#39;
+            },
+        ...
+    }
+    ...
+    &#39;loggers&#39;: {
+        ...
+        &#39;&#39;: {
+            &#39;handlers&#39;: [&#39;db_log&#39;],
+            &#39;level&#39;: &#39;DEBUG&#39;,
+        },
+        ...
+    }
+}
+</code></pre>
+<blockquote>
+<p><strong>Important</strong>
+Acest sistem de exploatare forestieră continuă să salveze înregistrările jurnalului fără limită superioară. Pentru a păstra masa de la obtinerea prea mare, există o <code>django command</code> care elimină înregistrările mai vechi decât un număr de zile.
+Este posibil să se stabilească un cronjob cu următoarea comandă:</p>
+<p><code>python3 manage.py clear_db_logs --days 30</code></p>
+<p>În acest caz, înregistrările mai vechi de 30 de zile vor fi șterse.</p>
+</blockquote>
+<h2 id="setarea-portalului-de-frontend"><a class="docs-heading-link" href="#setarea-portalului-de-frontend"><span id="frontend-portal-setting"></span>Setarea portalului de frontend</a></h2>
+<h3 id="frontend"><a class="docs-heading-link" href="#frontend"><code>FRONTEND</code></a></h3>
+<p>Implicit este <code>False</code>, setat la <code>True</code> pentru activare <strong>G3W-SUITE</strong> portal frontend ca <code>g3w-admin-portal</code>.
+Dacă e setat să <code>True</code> calea url bază pentru G3W-SUITE secţiunea admin a deveni <code>/admin/</code>.</p>
+<h3 id="frontend_app"><a class="docs-heading-link" href="#frontend_app"><code>FRONTEND_APP</code></a></h3>
+<p>Denumirea modulului adăugată <code>G3WADMIN_LOCAL_MORE_APPS</code> a se utiliza ca <code>portal-frontend</code>. I.e.</p>
+<pre><code>G3WADMIN_LOCAL_MORE_APPS = [
+    ...
+    &#39;frontend&#39;,
+    ...
+]
+
+FRONTEND = True
+FRONTEND_APP = &#39;frontend&#39;
+</code></pre>
+<p>Vezi? <a href="/pr/72/ro/docs/branding/"> Marcare</a> pentru logo-uri, stiluri, și aspectul clientului.</p>
+<h2 id="configurări-client-hartă"><a class="docs-heading-link" href="#configurări-client-hartă"><span id="map-client-settings"></span>Configurări client hartă</a></h2>
+<h3 id="g3w_client_search_endpoint"><a class="docs-heading-link" href="#g3w_client_search_endpoint"><code>G3W_CLIENT_SEARCH_ENDPOINT</code></a></h3>
+<p>Depreciat de la 3.8. În 3.11 obiectivul de căutare este forţat să <code>api</code>.</p>
+<h3 id="g3w_client_not_show_empty_vectorlayer"><a class="docs-heading-link" href="#g3w_client_not_show_empty_vectorlayer"><code>G3W_CLIENT_NOT_SHOW_EMPTY_VECTORLAYER</code></a></h3>
+<p>Implicit este <code>False</code>Setat la <code>True</code> pentru îndepărtarea din stratul vectorial webgis TOC gol, fără date.</p>
+<h3 id="geocoding_providers"><a class="docs-heading-link" href="#geocoding_providers"><code>GEOCODING_PROVIDERS</code></a></h3>
+<p>Setează furnizorii de geocodare disponibili pentru serviciile webgis:</p>
+<pre><code>GEOCODING_PROVIDERS = {
+  &quot;nominatim&quot;: {
+    &quot;label&quot;: &quot;Nominatim (OSM)&quot;,
+    &quot;url&quot;: &quot;https://nominatim.openstreetmap.org/search&quot;
+  },
+}
+</code></pre>
+<p>De asemenea, puteți adăuga furnizori personalizați (sau edita cele existente în cadrul <code>static/client/geocoding-providers</code> Dosarul), reţineţi doar să utilizaţi numele de fişier Javascript ca identificator &quot;furnizor&quot;:</p>
+<pre><code>https://dev.g3wsuite.it/static/client/geocoding-providers/nominatim.js
+https://dev.g3wsuite.it/static/client/geocoding-providers/bing_streets.js
+https://dev.g3wsuite.it/static/client/geocoding-providers/bing_places.js
+https://dev.g3wsuite.it/static/client/geocoding-providers/your_custom_provider.js
+</code></pre>
+<pre><code>VENDOR_KEYS[&#39;bing&#39;] = &#39;bing.secret.key&#39;
+
+GEOCODING_PROVIDERS = {
+ &quot;nominatim&quot;: {
+   &quot;label&quot;: &quot;Nominatim (OSM)&quot;,
+   &quot;url&quot;: &quot;https://nominatim.openstreetmap.org/search&quot;,
+   # &quot;icon&quot;: &quot;road&quot;,
+ },
+ &quot;bing_streets&quot;: {
+    &quot;label&quot;: &quot;Bing Streets&quot;,
+    &quot;url&quot;: &quot;https://dev.virtualearth.net/REST/v1/Locations/?key=&quot; + VENDOR_KEYS[&#39;bing&#39;],
+    # &quot;icon&quot;: &quot;road&quot;,
+  },
+ &quot;bing_places&quot;: {
+    &quot;label&quot;: &quot;Bing Places&quot;,
+    &quot;url&quot;: &quot;https://dev.virtualearth.net/REST/v1/LocalSearch/?key=&quot; + VENDOR_KEYS[&#39;bing&#39;],
+    # &quot;icon&quot;: &quot;poi&quot;,
+  },
+  &quot;your_custom_provider&quot;: {
+    &quot;label&quot;: &quot;Custom Provider&quot;,
+    &quot;url&quot;: &quot;https://your-custom-server.com/Search/?key=example&quot;,
+    &quot;icon&quot;: &quot;poi&quot;,
+  },
+}
+</code></pre>
+<p>NB: pentru mai multe informații, consultați: <code>Getting a Bing maps key &lt;https://learn.microsoft.com/en-us/bingmaps/getting-started/bing-maps-dev-center-help/getting-a-bing-maps-key&gt;</code></p>
+<h2 id="editare-configurări"><a class="docs-heading-link" href="#editare-configurări"><span id="editing-settings"></span>Editare configurări</a></h2>
+<p>Configurări params pentru <code>editing</code> modul.</p>
+<h3 id="editing_show_active_button"><a class="docs-heading-link" href="#editing_show_active_button"><code>EDITING_SHOW_ACTIVE_BUTTON</code></a></h3>
+<p>Implicit este <code>True</code>Setat la <code>False</code> pentru a nu afișa butonul de editare activați/dezactivați în straturi lista de proiecte.</p>
+<h3 id="editing_anonymous"><a class="docs-heading-link" href="#editing_anonymous"><code>EDITING_ANONYMOUS</code></a></h3>
+<p>Implicit este <code>False</code>Setat la <code>True</code> să facă posibilă da <code>anonymous user</code> editarea permisiunilor.</p>
+<h3 id="editing_logging"><a class="docs-heading-link" href="#editing_logging"><code>EDITING_LOGGING</code></a></h3>
+<p>Implicit este <code>False</code>Setat la <code>True</code> să acceseze utilizatorii editând acţiunea în baza de date.</p>
+<h2 id="setări-cache"><a class="docs-heading-link" href="#setări-cache"><span id="caching-settings"></span>Setări cache</a></h2>
+<h3 id="cache-ul-de-configurare-a-proiectului"><a class="docs-heading-link" href="#cache-ul-de-configurare-a-proiectului"><span id="project-configuration-cache"></span>Cache-ul de configurare a proiectului</a></h3>
+<p>, <code>/api/config</code> răspunsul este cached separat de plăcile de hartă, de proiect și utilizator. Modificările de configurare și asociate nu invalidează cache-ul afectat.</p>
+<p><code>QDJANGO_PRJ_CACHE</code> permite acest cache și implicit să <code>True</code>; setați-l <code>False</code> Docker configurază Redis ca suport.</p>
+<h3 id="cache-ul-de-tigle"><a class="docs-heading-link" href="#cache-ul-de-tigle"><span id="tile-cache"></span>Cache-ul de tigle</a></h3>
+<p>Configurări params pentru <code>caching</code> modul</p>
+<h3 id="tilestache_cache_name"><a class="docs-heading-link" href="#tilestache_cache_name"><code>TILESTACHE_CACHE_NAME</code></a></h3>
+<p>Un nume pentru identificarea caching-ului</p>
+<h3 id="tilestache_cache_type"><a class="docs-heading-link" href="#tilestache_cache_type"><code>TILESTACHE_CACHE_TYPE</code></a></h3>
+<p>Implicit este <code>Disk</code> pentru a salva faianţa pe un disc. Setaţi la <code>Memcache</code> pentru utilizare <em>Memcache</em> cadru de cache (<a href="https://www.memcached.org/">https://www.memcached.org/</a>)</p>
+<h3 id="tilestache_cache_disk_path"><a class="docs-heading-link" href="#tilestache_cache_disk_path"><code>TILESTACHE_CACHE_DISK_PATH</code></a></h3>
+<p>Calea către spaţiul discului unde se poate salva faianţa creată de tigla dacă <code>TILESTACHE_CACHE_TYPE</code> este setat la <code>Disk</code>.</p>
+<h3 id="tilestache_cache_token"><a class="docs-heading-link" href="#tilestache_cache_token"><code>TILESTACHE_CACHE_TOKEN</code></a></h3>
+<p>Obligatoriu, strig de utilizat ca simbol pentru interior WMS Apel pentru modulul de cache.</p>
+<h2 id="configurări-administrator-de-fișiere"><a class="docs-heading-link" href="#configurări-administrator-de-fișiere"><span id="file-manager-settings"></span>Configurări administrator de fișiere</a></h2>
+<p>Configurări params pentru <code>filemanager</code> modul.</p>
+<h3 id="filemanager_root_path"><a class="docs-heading-link" href="#filemanager_root_path"><code>FILEMANAGER_ROOT_PATH</code></a></h3>
+<p>Obligatoriu, calea către spaţiul discului unde către fişierele de date geo CRUD, adică Shp Raster, etc.</p>
+<h3 id="filemanager_max_upload_n_files"><a class="docs-heading-link" href="#filemanager_max_upload_n_files"><code>FILEMANAGER_MAX_UPLOAD_N_FILES</code></a></h3>
+<p>Implicit este 10, fișierele cu număr maxim de încărcat simultan.</p>
+<h2 id="configurări-qplotly"><a class="docs-heading-link" href="#configurări-qplotly"><span id="qplotly-settings"></span>Configurări Qplotly</a></h2>
+<h3 id="load_qplotly_from_project"><a class="docs-heading-link" href="#load_qplotly_from_project"><code>LOAD_QPLOTLY_FROM_PROJECT</code></a></h3>
+<p>Implicit este <code>False</code>, setat la <code>True</code> import DataPlotly setările din QGIS Proiect.</p>
+<h2 id="configurări-servicii-de-rută-deschisă"><a class="docs-heading-link" href="#configurări-servicii-de-rută-deschisă"><span id="openrouteservice-settings"></span>Configurări servicii de rută deschisă</a></h2>
+<h3 id="ors_api_endpoint"><a class="docs-heading-link" href="#ors_api_endpoint"><code>ORS_API_ENDPOINT</code></a></h3>
+<p>Exemplul de setări locale utiliza <code>http://localhost:8080/ors/v2/</code> ca serviciu de rută deschisă API Criteriul final.</p>
+<h3 id="ors_api_key"><a class="docs-heading-link" href="#ors_api_key"><code>ORS_API_KEY</code></a></h3>
+<p>Serviciu de rută deschisă API cheia, opțională, poate fi necompletată dacă cheia nu este cerută de obiectivul final.</p>
+<h3 id="ors_profiles"><a class="docs-heading-link" href="#ors_profiles"><code>ORS_PROFILES</code></a></h3>
+<p>The example local settings define a dictionary of Openrouteservice profiles: <code>{&quot;driving-car&quot;: {&quot;name&quot;: &quot;Car&quot;}, &quot;driving-hgv&quot;: {&quot;name&quot;: &quot;Heavy Goods Vehicle&quot;}}</code>.</p>
+<h2 id="configurări-vendori"><a class="docs-heading-link" href="#configurări-vendori"><span id="vendors-settings"></span>Configurări vendori</a></h2>
+<p>Setări variabile despre serviciile din partea a treia, adică Google API etc..</p>
+<h3 id="vendor_keys"><a class="docs-heading-link" href="#vendor_keys"><code>VENDOR_KEYS</code></a></h3>
+<p>O listă cu servicii API Cheile.
+I.e.</p>
+<pre><code>VENDOR_KEYS = {
+ &#39;google&#39;: &#39;fhgnrjwipòflsjhjjdhjdhashhabs&#39;,
+ &#39;bing&#39;: &#39;agbsgtrkADgstejaaklkklkds8irncdfk&#39;
+}
+</code></pre>
+<p>Doar în acest moment <code>Google</code> şi <code>Bing</code> serviciile sunt sprijinite, pentru harta bazei de fundal și pentru geocondiționarea Google
+serviciu plus <code>Nominatim</code> Serviciul implicit.</p>
+<h2 id="google-recaptcha"><a class="docs-heading-link" href="#google-recaptcha">Google reCAPTCHA</a></h2>
+<p>Sistemul Google reCAPTCHA poate fi adăugat la <em>formular de autentificare</em> şi <em>formular de resetare a parolei</em> ((este activat)) și <em>Formularul de înregistrare</em> (este activat)</p>
+<h3 id="recaptcha"><a class="docs-heading-link" href="#recaptcha"><code>RECAPTCHA</code></a></h3>
+<p>Implicit este <em>Fals</em>, activ sau inactiv Google reCAPTCHA checkbox.</p>
+<h3 id="recaptcha_version"><a class="docs-heading-link" href="#recaptcha_version"><code>RECAPTCHA_VERSION</code></a></h3>
+<p>Implicit este <code>&#39;3&#39;</code>, versiune reCAPTCHA <code>&#39;2&#39;</code> sau <code>&#39;3&#39;</code>.</p>
+<h3 id="recaptcha_public_key"><a class="docs-heading-link" href="#recaptcha_public_key"><code>RECAPTCHA_PUBLIC_KEY</code></a></h3>
+<p>Necesar dacă RECAPTCHA este adevărat, Google reCAPATCHA cheie publică.</p>
+<h3 id="recaptcha_private_key"><a class="docs-heading-link" href="#recaptcha_private_key"><code>RECAPTCHA_PRIVATE_KEY</code></a></h3>
+<p>Necesar dacă RECAPTCHA este adevărat, Google reCAPATCHA cheie privată.</p>
+<h2 id="înregistrare"><a class="docs-heading-link" href="#înregistrare"><span id="registration"></span>Înregistrare</a></h2>
+<p>Setări variabile pentru sistemul de înregistrare a utilizatorului.</p>
+<h3 id="registration_open"><a class="docs-heading-link" href="#registration_open"><code>REGISTRATION_OPEN</code></a></h3>
+<p>Implicit este <em>Fals</em>, Activați/ dezactivați sistemul de înregistrare al utilizatorului.</p>
+<h3 id="registration_active_by_admin"><a class="docs-heading-link" href="#registration_active_by_admin"><code>REGISTRATION_ACTIVE_BY_ADMIN</code></a></h3>
+<p>Implicit este <em>Fals</em>, dacă <em>Adevărat.</em> activarea unui utilizator autosemnat trebuie efectuată de către utilizatorul administratorului.</p>
+<h3 id="account_activation_days"><a class="docs-heading-link" href="#account_activation_days"><code>ACCOUNT_ACTIVATION_DAYS</code></a></h3>
+<p>Implicit este <em>2</em>, acesta este numărul de zile pe care utilizatorii vor trebui să le activeze după înregistrare. Dacă un utilizator nu se activează în acest interval, contul va rămâne inactiv permanent, cu excepția cazului în care un administrator de site îl activează manual.</p>
+<h3 id="registration_email_subject_prefix"><a class="docs-heading-link" href="#registration_email_subject_prefix"><code>REGISTRATION_EMAIL_SUBJECT_PREFIX</code></a></h3>
+<p>Implicit <em>[G3W-SUITE]</em>, Prefix pentru e-mail subiecți de flux de lucru de înregistrare: activare, activat și activation admin e-mail.</p>
+<h3 id="registration_email_body_sign"><a class="docs-heading-link" href="#registration_email_body_sign"><code>REGISTRATION_EMAIL_BODY_SIGN</code></a></h3>
+<p>Implicit <em>G3Wsuise.</em>, Emailul de e-mailuri de inregistrare flux de lucru: activare, activat si activare admin e-mail.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigare documentație">
+      <form class="docs-search" role="search" data-index-url="/pr/72/ro/docs/search-index.json"
+        data-searching="Caut..."
+        data-empty="Nu s-au găsit rezultate."
+        data-results="Rezultate căutare"
+        data-error="Căutarea nu este disponibilă.">
+        <label for="docs-search-input" class="sr-only">Caută în documentație</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Caută în documentație" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/72/ro/news/v3.11/">Versiune 3.11</a><a href="/pr/72/ro/news/v3.10/">Versiune 3.10</a><a href="/pr/72/ro/news/v3.9/">Versiune 3.9</a><a href="/pr/72/ro/news/v3.8/">Versiune 3.8</a><a href="/pr/72/ro/news/v3.7/">Versiune 3.7</a><a href="/pr/72/ro/news/v3.6/">Versiune 3.6</a><a href="/pr/72/ro/news/v3.5/">Versiune 3.5</a><a href="/pr/72/ro/news/v3.4/">Versiune 3.4</a><a href="/pr/72/ro/news/v3.3/">Versiune 3.3</a><a href="/pr/72/ro/news/v3.2/">Versiune 3.2</a><a href="/pr/72/ro/news/v3.1/">Versiune 3.1</a><a href="/pr/72/ro/news/v3.0/">Versiune 3.0</a></details>
+      <section><details><summary><h2>Începutul</h2></summary><a href="/pr/72/ro/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/72/ro/docs/quick-start/">Pornire rapidă</a><a href="/pr/72/ro/docs/demo/">DemoName</a><a href="/pr/72/ro/docs/publish-a-webgis-service/">Publică un serviciu WebGIS</a><a href="/pr/72/ro/docs/try-layer-tools-in-the-demo/">Încearcă unelte de strat în demo</a><a href="/pr/72/ro/docs/try-online-editing/">Încercați editarea online</a><a href="/pr/72/ro/docs/components-of-g3w-suite/">Componentele G3W-SUITE</a><a href="/pr/72/ro/docs/versions-and-compatibility/">Variante și compatibilitate</a></details></section><section><details open><summary><h2>Instalați și mențineți</h2></summary><a href="/pr/72/ro/docs/docker-installation/">Instalare Docker</a><a href="/pr/72/ro/docs/manual-installation/">Instalare manuală</a><a href="/pr/72/ro/docs/docker-environment-variables/">Variabilele mediului Docker</a><a href="/pr/72/ro/docs/settings/" aria-current="page">Configurări</a><a href="/pr/72/ro/docs/social-login/">Autentificare socială</a><a href="/pr/72/ro/docs/double-factor-authentication-2fa/">Autentificare dublă a factorului (2FA)</a></details></section><section><details><summary><h2>Pregătește și publică un WebGIS</h2></summary><a href="/pr/72/ro/docs/manage-qgis-data/">Gestionează QGIS date</a><a href="/pr/72/ro/docs/qgis-project-settings/">QGIS: setările proiectului</a><a href="/pr/72/ro/docs/project-properties/">Proprietățile proiectului</a><a href="/pr/72/ro/docs/layer-properties/">Proprietăți plan</a><a href="/pr/72/ro/docs/webgis-roles-and-organization/">Roluri și organizare WebGIS</a><a href="/pr/72/ro/docs/access-policy-examples/">Exemple de politici de acces</a><a href="/pr/72/ro/docs/administration-panel/">Panou de administrare</a><a href="/pr/72/ro/docs/users-and-macro-groups/">Utilizatori și macrogrupuri</a><a href="/pr/72/ro/docs/cartographic-groups/">Grupuri cartografice</a><a href="/pr/72/ro/docs/manage-cartographic-groups/">Gestionează grupuri cartografice</a><a href="/pr/72/ro/docs/publish-and-update-webgis-services/">Publică și actualizează serviciile WebGIS</a><a href="/pr/72/ro/docs/g3w-suite-base-layers/">G3W-SUITE straturi de bază</a><a href="/pr/72/ro/docs/group-base-layers-and-languages/">Straturi de bază și limbi de grup</a><a href="/pr/72/ro/docs/layer-tools/">Unelte plan</a><a href="/pr/72/ro/docs/layer-visibility-and-constraints/">Vizibilitatea și constrângerile straturilor</a><a href="/pr/72/ro/docs/search-widgets/">Căutare widget-uri</a><a href="/pr/72/ro/docs/configure-charts/">Configurează diagrame</a></details></section><section><details><summary><h2>Folosirea și personalizarea WebGIS</h2></summary><a href="/pr/72/ro/docs/access-portal/">Portalul de acces</a><a href="/pr/72/ro/docs/map-client/">Client hartă</a><a href="/pr/72/ro/docs/map-navigation-and-queries/">Navigare pe hartă și întrebări</a><a href="/pr/72/ro/docs/map-queries-and-results/">Interogările și rezultatele hărții</a><a href="/pr/72/ro/docs/layers-and-attribute-table/">Straturi și tabel atribut</a><a href="/pr/72/ro/docs/map-tools/">Unelte de hărți</a><a href="/pr/72/ro/docs/bottom-panel-and-time-series/">Panou de jos și serie de timp</a><a href="/pr/72/ro/docs/online-editing/">Editare online</a><a href="/pr/72/ro/docs/prepare-a-project-for-editing/">Pregătește un proiect de editare</a><a href="/pr/72/ro/docs/editing-permissions/">Editare permisiuni</a><a href="/pr/72/ro/docs/editing-tools/">Unelte de editare</a><a href="/pr/72/ro/docs/editing-related-records/">Editare înregistrări aferente</a><a href="/pr/72/ro/docs/editing-constraints/">Editarea constrângerilor</a><a href="/pr/72/ro/docs/geocoding/">Geocodare</a><a href="/pr/72/ro/docs/branding/">Marcare</a></details></section><section><details><summary><h2>Integrarea și contribuția</h2></summary><a href="/pr/72/ro/docs/editing-via-iframe/">Editare prin intermediul IFRAME</a><a href="/pr/72/ro/docs/elasticsearch-integration/">Integrarea cercetării elastică</a><a href="/pr/72/ro/docs/translate-g3w-suite/">Tradu G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Ai nevoie de ajutor?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forumul comunitar</h3>
+          <p>Pune întrebări, raportează probleme și conectează-te cu alți utilizatori și dezvoltatori, este gratuit.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Du-te la forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Sprijin profesional</h3>
+          <p>Instalare, formare și dezvoltare personalizată. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, sponsor principal al proiectului.</p>
+          <a href="mailto:info@gis3w.it?subject=Sprijin G3W-SUITE" class="btn btn--outline btn--sm mt-2">Scrie info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Proiect</h5>
+        <nav class="footer-links" aria-label="Legături de proiect">
+          <a href="/pr/72/ro/about/#open-source-ecosystem">Caracteristici</a>
+          <a href="/pr/72/ro/about/#g3w-admin">Componente</a>
+          <a href="/pr/72/ro/news/">Ştiri</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Sprijin</h5>
+        <nav class="footer-links" aria-label="Legături de sprijin">
+          <a href="/pr/72/ro/docs/">Documentație</a>
+          <a href="/pr/72/ro/docs/quick-start/">Pornire rapidă</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Raportează o problemă</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Legături comunitare">
+          <a href="/pr/72/ro/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/ro/community/">Community</a>
+          <a href="/pr/72/ro/sponsors/">Sponsori</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistem</h5>
+        <nav class="footer-links" aria-label="Legături ecosistemice">
+          <a href="/pr/72/ro/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licență MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/ro/" aria-label="G3W-SUITE acasă">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS cu sursă deschisă pentru QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Legături sociale">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Anunț de confidențialitate</h2>
+    <p>Acesta este conținutul extern găzduit pe YouTube. Când îl joci, poate stoca cookie-uri și procesa datele. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politica de confidențialitate</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termeni de serviciu</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptă şi joacă</button>
+      <button type="button" data-youtube-consent="remember">Acceptă şi nu mai întreba încă o dată.</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

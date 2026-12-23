@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Malli Builder Processing - G3W-Suite</title>
+<meta name="description" content="Juokse QGIS Käsittelemme malleja verkkoasiakkaassa ja käytämme niiden tuloksia WebGIS-projekteissa.">
+  <link rel="alternate" href="/pr/72/it/news/model-builder-processing/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/news/model-builder-processing/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/news/model-builder-processing/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/news/model-builder-processing/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/news/model-builder-processing/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/news/model-builder-processing/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/news/model-builder-processing/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/news/model-builder-processing/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/news/model-builder-processing/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/news/model-builder-processing/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/news/model-builder-processing/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/news/model-builder-processing/" hreflang="uk">
+</head>
+<body class="page-news-model-builder-processing">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/fi/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Avaa valikko">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Päänavigointi">
+      <ul class="nav-list">
+        <li><a href="/pr/72/fi/about/">Tietoja</a></li>
+        <li><a href="/pr/72/fi/docs/">Asiakirjat</a></li>
+        <li><a href="/pr/72/fi/sponsors/">Sponsorit</a></li>
+        <li><a href="/pr/72/fi/news/" aria-current="page">Uutiset</a></li>
+        <li><a href="/pr/72/fi/community/">Yhteisö</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Finnish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Valitse kieli</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi" checked><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main-content"><nav class="site-breadcrumb" aria-label="Murupolku"><div class="container"><ol><li><a href="/pr/72/fi/">Etusivu</a></li><li><a href="/pr/72/fi/news/">Uutiset</a></li><li aria-current="page">G3W-SUITE QPROCESSING: Malli Rakentaja &amp; Process</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/news/2023-12-13-model-builder-processing.md">Muokkaa</a></div></nav><div class="page-header"><div class="container"><h1>G3W-SUITE QPROCESSING: Malli Rakentaja &amp; Process</h1>
+<p class="section-intro">Julkaisupäivä: <strong>joulukuuta 2023</strong></p>
+</div></div><section class="section"><div class="container content-page"><div class="changelog"><p>By <a href="/pr/72/fi/about/leonardo-lami/">Leonardo Lami</a></p>
+<h3><strong>Moduuli omistettu luomiseen maantieteellisten analyysien verkossa perustuu automatisoitu analyysi malleja valmisteltu QGIS Processing ModelDesignerin kautta.</strong></h3>
+<p><img src="/pr/72/img/site-g3wsuite-processing.avif" alt="G3W-Sviittien käsittely" loading="lazy"></p>
+<h4>Asennusvirta on hyvin yksinkertainen:</h4>
+<ol>
+<li><strong>Aseta analyysimallisi QGIS ModelDesignerin käyttäminen</strong></li>
+<li><strong>Lataa mallitiedosto (.malli3) G3W-SUITE ja liitä se yhteen tai useampaan WebGis-projektiin</strong></li>
+<li><strong>Mallia käytetään suoraan web-sivulla, näyttämään ja lataamaan luotuja tuloksia</strong></li>
+</ol>
+<p>Analysointi suoritetaan &quot;online&quot;-tilassa. Analyysivirran lopussa tulokset ladataan karttaan (jos maantieteellinen) ja ladataan.</p>
+<p>Vaikka suoritettavat analyysitoiminnot rajoittuisivat yhden analyysimoduulin tekemiin, on tarpeen ottaa käyttöön malli ModelDesignerin avulla. Tämä tarkoittaa myös etukäteen asetettujen vaihtoehtojen erottamista käyttäjän käytettävissä olevista vaihtoehdoista.</p>
+<p><img src="/pr/72/img/site-model-builder-overview.avif" alt="Kuvakaappaus: Malli rakentaja yleiskatsaus" loading="lazy"> <img src="/pr/72/img/site-model-output.avif" alt="Kuvakaappaus: Mallin tuloste" loading="lazy"></p>
+<h2>QGIS Mallin rakentajan ominaisuudet ja asetukset</h2>
+<h3>Syöttötyyppi</h3>
+<ul>
+<li><strong>BooleanCity name (optional, probably does not need a translation)</strong></li>
+<li><strong>Etäisyys</strong></li>
+<li><strong>Kentät Mapper</strong></li>
+<li><strong>Numero</strong></li>
+<li><strong>Rasteritasot</strong></li>
+<li><strong>Vektoriominaisuudet (valittu ominaisuus kerros)</strong></li>
+<li><strong>Vektoritasot</strong></li>
+</ul>
+<p>On myös mahdollista määritellä projektitasot yksittäisten moduulien oletussyötteeksi.</p>
+<p>Tässä vaihtoehdossa mallin käyttö rajoitetaan tiettyyn hankkeeseen tai hankkeisiin, jotka sisältävät syöttöinä määriteltyjä kerroksia.</p>
+<p><strong>Lisäpanostyypit integroidaan moduulin seuraavaan versioon!</strong></p>
+<p><img src="/pr/72/img/site-inputs.avif" alt="Kuvakaappaus: Panokset" loading="lazy"></p>
+<h3>Hallitut algoritmit</h3>
+<p><strong>Kaikki QGIS moduulit, joissa otetaan huomioon hallittuun syöttötyyppiin liittyvät käsittelyvaihtoehtojen/panosten rajoittamiset</strong></p>
+<p><img src="/pr/72/img/site-algoritmi.avif" alt="Kuvan kuvaus: Algoritmi" loading="lazy"></p>
+<h3>Lisäasetukset</h3>
+<ul>
+<li><strong>Syöttöjärjestys mallilomakkeessa</strong></li>
+</ul>
+<p><img src="/pr/72/img/site-reorder-model-inputs.avif" alt="Kuvakaappaus: Järjestä malli syötteet" loading="lazy"></p>
+<h2>G3W-SUITE: ominaisuudet ja asetukset</h2>
+<h3>Miten tuoda analyysimalleja luotu QGIS - G3W-SUITE</h3>
+<p>ADD-MALLI-ositteen valinta:</p>
+<ul>
+<li><strong>Lataa .malli 3 tiedosto liittyvät analyysimalli tuoda</strong></li>
+<li><strong>Valitse projektit, joihin malli liitetään</strong></li>
+<li><strong>Valitse käyttäjät (joista on pääsyoikeus valittuihin hankkeisiin), jotka voivat käyttää mallia WebGis</strong></li>
+</ul>
+<p><img src="/pr/72/img/site-model-builder-model-import-settings.avif" alt="Kuvakaappaus: Malli Builder Model Import Settings" loading="lazy"></p>
+<h3>Syöttökerroksen tyyppi</h3>
+<ul>
+<li><strong>Projektitasot</strong> (kaikki tai vain valitut ominaisuudet)</li>
+<li><strong>Tasot ladattu kärpäseen</strong></li>
+<li><strong>Kartalle piirretyt geometriat</strong></li>
+</ul>
+<p><img src="/pr/72/img/site-model-builder-project-input-settings.avif" alt="Kuvakaappaus: Malli Builder Project Input Settings" loading="lazy"></p>
+<h3>Tuetut tulostustyypit</h3>
+<ul>
+<li><strong>vektorit (Shapefile, GeoJSON, KML, KMZ)</strong></li>
+<li><strong>CSV</strong></li>
+<li><strong>roskat</strong></li>
+<li><strong>PDF vienti (tulostus pohjapiirustus yksinkertainen ja kartasto)</strong></li>
+<li><strong>HTML- palstoja</strong></li>
+</ul>
+<p><img src="/pr/72/img/site-model-output.avif" alt="Kuvakaappaus: Mallin tuloste" loading="lazy"></p>
+<h2>Yritä ajaa QGIS - Prosessointia verkossa!</h2>
+<p><a class="btn btn--primary" href="https://v310.g3wsuite.it/it/#/it/group/30" target="_blank" rel="noopener">Kokeile demoa!</a></p>
+</div></div></section></main>
+<footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Tarvitsetko apua?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Yhteisön foorumi</h3>
+          <p>Kysy kysymyksiä, raportoi ongelmia ja yhteyden muiden käyttäjien ja kehittäjien, se on ilmainen.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Mene foorumille →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Ammattimainen tuki</h3>
+          <p>Asennus, koulutus ja räätälöity kehitys. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, hankkeen pääsponsori.</p>
+          <a href="mailto:info@gis3w.it?subject=Tuki G3W-SUITE" class="btn btn--outline btn--sm mt-2">Kirjoita info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Hanke</h5>
+        <nav class="footer-links" aria-label="Projektilinkit">
+          <a href="/pr/72/fi/about/#open-source-ecosystem">Ominaisuudet</a>
+          <a href="/pr/72/fi/about/#g3w-admin">Osat</a>
+          <a href="/pr/72/fi/news/">Uutiset</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Tuki</h5>
+        <nav class="footer-links" aria-label="Tukilinkit">
+          <a href="/pr/72/fi/docs/">Asiakirjat</a>
+          <a href="/pr/72/fi/docs/quick-start/">Pikaopas</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Raportoi asia</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Yhteisön yhteydet">
+          <a href="/pr/72/fi/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/fi/community/">Community</a>
+          <a href="/pr/72/fi/sponsors/">Sponsorit</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosysteemi</h5>
+        <nav class="footer-links" aria-label="Ekosysteemin yhteydet">
+          <a href="/pr/72/fi/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 lisenssi</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/fi/" aria-label="G3W-SUITE koti">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Avoimen lähdekoodin WebGIS-järjestelmä QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Sosiaaliset yhteydet">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

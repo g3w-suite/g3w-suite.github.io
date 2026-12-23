@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Prepare a project for editing</title>
+<meta name="description" content="In the QGIS project, define the attribute display form structure for each layer.">
+  <link rel="alternate" href="/pr/72/it/docs/prepare-a-project-for-editing/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/docs/prepare-a-project-for-editing/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/docs/prepare-a-project-for-editing/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/docs/prepare-a-project-for-editing/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/docs/prepare-a-project-for-editing/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/docs/prepare-a-project-for-editing/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/docs/prepare-a-project-for-editing/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/docs/prepare-a-project-for-editing/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/docs/prepare-a-project-for-editing/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/docs/prepare-a-project-for-editing/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/docs/prepare-a-project-for-editing/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/docs/prepare-a-project-for-editing/" hreflang="uk">
+</head>
+<body class="page-docs-prepare-a-project-for-editing">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/en/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="/pr/72/en/about/">About</a></li>
+        <li><a href="/pr/72/en/docs/" aria-current="page">Documentation</a></li>
+        <li><a href="/pr/72/en/sponsors/">Sponsors</a></li>
+        <li><a href="/pr/72/en/news/">News</a></li>
+        <li><a href="/pr/72/en/community/">Community</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">English</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Choose a language</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en" checked><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Breadcrumb"><div class="container"><ol><li><a href="/pr/72/en/">Home</a></li><li><a href="/pr/72/en/docs/">Documentation</a></li><li aria-current="page">Prepare a project for editing</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/prepare-a-project-for-editing.md">Edit</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="prepare-a-project-for-editing">Prepare a project for editing</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="activation-and-configuration"><a class="docs-heading-link" href="#activation-and-configuration">Activation and configuration</a></h2>
+<h3 id="qgis-project-settings"><a class="docs-heading-link" href="#qgis-project-settings">QGIS project settings</a></h3>
+<h4 id="definition-of-editing-widgets-associated-with-individual-attributes"><a class="docs-heading-link" href="#definition-of-editing-widgets-associated-with-individual-attributes">Definition of editing widgets associated with individual attributes</a></h4>
+<p>In the QGIS project, <strong>define the attribute display form structure</strong> for each layer.</p>
+<p>The same structure will be used in the cartographic client when editing attributes.</p>
+<p>The definition of the form structure can be managed, on QGIS, from the <strong><code>Properties of the vector</code>, in the <code>Attributes Form section</code></strong>.</p>
+<p><img src="/pr/72/img/manual-english-editing-qgis-form-widget.avif" alt="Screenshot: Editing QGIS Form Widget" loading="lazy"></p>
+<h5 id="conditionals-forms-based-on-qgis-expressions"><a class="docs-heading-link" href="#conditionals-forms-based-on-qgis-expressions">Conditionals forms based on QGIS expressions</a></h5>
+<p>Conditional forms based on QGIS expressions are supported and implemented for online editing/consulting.</p>
+<p>It is therefore possible to define the visibility of a forms (form or group) and of the fields it contains, on the basis of the values defined on further fields when filling in the attributes.</p>
+<h5 id="drill-down-cascading-forms"><a class="docs-heading-link" href="#drill-down-cascading-forms">Drill-down (cascading) forms</a></h5>
+<p>Drill-down (cascading) forms <strong>based on QGIS expressions</strong> are supported and implemented for online editing.</p>
+<p>The functionality can be used to implement “drill-down” within editing forms, where the values available in one field depend on the values of other fields.</p>
+<p>This function will be reflected in the consultation side.</p>
+<h4 id="definition-of-editing-widgets-associated-with-individual-attributes-1"><a class="docs-heading-link" href="#definition-of-editing-widgets-associated-with-individual-attributes-1">Definition of editing widgets associated with individual attributes</a></h4>
+<p>In the QGIS project&#39;s <strong><code>Vector Properties</code></strong> → <strong><code>Attribute Form</code></strong>, define an alias and editing widget for each attribute.</p>
+<p>The alias and editing widgets defined at the project level will be available during web editing with some limitations.</p>
+<p>Below are the available widgets and any limitations:</p>
+<ul>
+<li><strong><code>Relation reference:</code></strong> with some option limitation</li>
+<li><strong><code>Checkbox</code></strong></li>
+<li><strong><code>Date/time</code>:</strong> with Display format supported</li>
+<li><strong><code>Attachment</code></strong></li>
+<li><strong><code>Range</code>:</strong> with default, minimum and maximum values supported</li>
+<li><strong><code>Text edit</code>:</strong> multiline and html included</li>
+<li><strong><code>Unique values</code>:</strong>: this widget will be equipped with a <strong>pick layer</strong> tool at the cartographic client level</li>
+<li><strong><code>Value map</code></strong></li>
+<li><strong><code>Value relations</code>:</strong><ul>
+<li>Order value option supported</li>
+<li>Allow multiple selections supported</li>
+<li>QGIS filter expression supported</li>
+<li>the widget will be equipped with a pick layer tool at the cartographic client level</li>
+</ul>
+</li>
+</ul>
+<p> <strong>The expression-based filter can also be dependent on the values of other fields on the form and useful to create cascading drill down.</strong></p>
+<p>With regard to the <strong><code>Attachment widget</code></strong>, it is necessary to specify that the association of a multimedia file with a feature requires that this file is uploaded to a dedicated space (exposed on the web) on the server and that the association takes place via a URL that refers to that file.</p>
+<p>This solution allows you to consult the associated attachments also from QGIS or from other GIS software.</p>
+<p><strong>Additional settings at single layer level</strong></p>
+<p>In the <strong><code>Attribute Form</code></strong> section of the <strong><code>Layer Properties</code></strong> it is also possible to define for every field:</p>
+<ul>
+<li><strong>field editable or not</strong></li>
+<li><strong>mandatory constraints</strong></li>
+<li><strong>unique constraints</strong></li>
+<li><strong>default values:</strong> also based on QGIS expression and with <strong>Apply default value</strong> on update option supported</li>
+<li><strong>conditional forms</strong></li>
+</ul>
+<h4 id="qgis-expressions-and-default-values"><a class="docs-heading-link" href="#qgis-expressions-and-default-values">QGIS expressions and default values</a></h4>
+<p><strong>All the QGIS expressions can be used as default values.</strong></p>
+<p>The default values defined for individual fields at the QGIS project level are inherited from the suite.</p>
+<p>In this case, at the online edit level, the form relating to the field thus defined will be self-calculated and can be set not editable by the user.</p>
+<p><strong>The result of the expression can also be dependent on the values of other fields on the form.</strong></p>
+<p>Very useful in all cases where we want the values of a field to be calculated automatically through the potential of QGIS expressions.</p>
+<p>The <code>Apply the default value also to the update</code> option is supported.</p>
+<p>As in QGIS the default values are displayed in the form during editing and not only after saving.</p>
+<h4 id="definition-of-1n-relations"><a class="docs-heading-link" href="#definition-of-1n-relations">Definition of 1:n relations</a></h4>
+<p>In the event that, at the QGIS project level, one or more 1: n type relationships have been associated with a layer (<strong><code>Project menu → Properties…</code>, <code>Relations</code> section</strong>), it will be possible to carry out relational editing also on the webgis platform.</p>
+<p>Also for the tables related in 1:n mode it will be possible to define the <strong>attribute form structure, aliases and editing widgets</strong> in the QGIS project.</p>
+<p>These configurations and tools will automatically available  on the webgis platform.</p>
+<h4 id="transaction-group"><a class="docs-heading-link" href="#transaction-group">Transaction Group</a></h4>
+<p><strong>Use transaction group to edit, save or rollback multiple layers changes at once</strong></p>
+<p>When working with layers with the same source (es. layer from the same PostGreSQL database), activate the <strong><code>Automatically create transaction groups where possible</code></strong> option in <strong><code>Project → Properties… → Data Sources</code></strong> to sync their behavior (enter or exit the edit mode, save or rollback changes at the same time).</p>
+<p><img src="/pr/72/img/manual-english-datasources.avif" alt="Screenshot: Datasources" loading="lazy"></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Documentation navigation">
+      <form class="docs-search" role="search" data-index-url="/pr/72/en/docs/search-index.json"
+        data-searching="Searching..."
+        data-empty="No results found."
+        data-results="Search results"
+        data-error="Search is unavailable. Please try again.">
+        <label for="docs-search-input" class="sr-only">Search documentation</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Search docs" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/72/en/news/v3.11/">Version 3.11</a><a href="/pr/72/en/news/v3.10/">Version 3.10</a><a href="/pr/72/en/news/v3.9/">Version 3.9</a><a href="/pr/72/en/news/v3.8/">Version 3.8</a><a href="/pr/72/en/news/v3.7/">Version 3.7</a><a href="/pr/72/en/news/v3.6/">Version 3.6</a><a href="/pr/72/en/news/v3.5/">Version 3.5</a><a href="/pr/72/en/news/v3.4/">Version 3.4</a><a href="/pr/72/en/news/v3.3/">Version 3.3</a><a href="/pr/72/en/news/v3.2/">Version 3.2</a><a href="/pr/72/en/news/v3.1/">Version 3.1</a><a href="/pr/72/en/news/v3.0/">Version 3.0</a></details>
+      <section><details><summary><h2>Getting started</h2></summary><a href="/pr/72/en/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/72/en/docs/quick-start/">Quick Start</a><a href="/pr/72/en/docs/demo/">Demo</a><a href="/pr/72/en/docs/publish-a-webgis-service/">Publish a WebGIS service</a><a href="/pr/72/en/docs/try-layer-tools-in-the-demo/">Try layer tools in the demo</a><a href="/pr/72/en/docs/try-online-editing/">Try online editing</a><a href="/pr/72/en/docs/components-of-g3w-suite/">Components of G3W-SUITE</a><a href="/pr/72/en/docs/versions-and-compatibility/">Versions and compatibility</a></details></section><section><details><summary><h2>Install and maintain</h2></summary><a href="/pr/72/en/docs/docker-installation/">Docker installation</a><a href="/pr/72/en/docs/manual-installation/">Manual installation</a><a href="/pr/72/en/docs/docker-environment-variables/">Docker environment variables</a><a href="/pr/72/en/docs/settings/">Settings</a><a href="/pr/72/en/docs/social-login/">Social login</a><a href="/pr/72/en/docs/double-factor-authentication-2fa/">Double Factor Authentication (2FA)</a></details></section><section><details><summary><h2>Prepare and publish a WebGIS</h2></summary><a href="/pr/72/en/docs/manage-qgis-data/">Manage QGIS data</a><a href="/pr/72/en/docs/qgis-project-settings/">QGIS: project settings</a><a href="/pr/72/en/docs/project-properties/">Project properties</a><a href="/pr/72/en/docs/layer-properties/">Layer properties</a><a href="/pr/72/en/docs/webgis-roles-and-organization/">WebGIS roles and organization</a><a href="/pr/72/en/docs/access-policy-examples/">Access policy examples</a><a href="/pr/72/en/docs/administration-panel/">Administration panel</a><a href="/pr/72/en/docs/users-and-macro-groups/">Users and macro-groups</a><a href="/pr/72/en/docs/cartographic-groups/">Cartographic groups</a><a href="/pr/72/en/docs/manage-cartographic-groups/">Manage cartographic groups</a><a href="/pr/72/en/docs/publish-and-update-webgis-services/">Publish and update WebGIS services</a><a href="/pr/72/en/docs/g3w-suite-base-layers/">G3W-SUITE base layers</a><a href="/pr/72/en/docs/group-base-layers-and-languages/">Group base layers and languages</a><a href="/pr/72/en/docs/layer-tools/">Layer tools</a><a href="/pr/72/en/docs/layer-visibility-and-constraints/">Layer visibility and constraints</a><a href="/pr/72/en/docs/search-widgets/">Search widgets</a><a href="/pr/72/en/docs/configure-charts/">Configure charts</a></details></section><section><details open><summary><h2>Use and customize the WebGIS</h2></summary><a href="/pr/72/en/docs/access-portal/">Access portal</a><a href="/pr/72/en/docs/map-client/">Map client</a><a href="/pr/72/en/docs/map-navigation-and-queries/">Map navigation and queries</a><a href="/pr/72/en/docs/map-queries-and-results/">Map queries and results</a><a href="/pr/72/en/docs/layers-and-attribute-table/">Layers and attribute table</a><a href="/pr/72/en/docs/map-tools/">Map tools</a><a href="/pr/72/en/docs/bottom-panel-and-time-series/">Bottom panel and time series</a><a href="/pr/72/en/docs/online-editing/">Online editing</a><a href="/pr/72/en/docs/prepare-a-project-for-editing/" aria-current="page">Prepare a project for editing</a><a href="/pr/72/en/docs/editing-permissions/">Editing permissions</a><a href="/pr/72/en/docs/editing-tools/">Editing tools</a><a href="/pr/72/en/docs/editing-related-records/">Editing related records</a><a href="/pr/72/en/docs/editing-constraints/">Editing constraints</a><a href="/pr/72/en/docs/geocoding/">Geocoding</a><a href="/pr/72/en/docs/branding/">Branding</a></details></section><section><details><summary><h2>Integrate and contribute</h2></summary><a href="/pr/72/en/docs/editing-via-iframe/">Editing via IFRAME</a><a href="/pr/72/en/docs/elasticsearch-integration/">Elasticsearch integration</a><a href="/pr/72/en/docs/translate-g3w-suite/">Translate G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Need help?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Community forum</h3>
+          <p>Ask questions, report issues and connect with other users and developers, it&#39;s free.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Go to the forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Professional support</h3>
+          <p>Installation, training and custom development. By <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, main sponsor of the project.</p>
+          <a href="mailto:info@gis3w.it?subject=Support G3W-SUITE" class="btn btn--outline btn--sm mt-2">Write to info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Project</h5>
+        <nav class="footer-links" aria-label="Project links">
+          <a href="/pr/72/en/about/#open-source-ecosystem">Features</a>
+          <a href="/pr/72/en/about/#g3w-admin">Components</a>
+          <a href="/pr/72/en/news/">News</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <nav class="footer-links" aria-label="Support links">
+          <a href="/pr/72/en/docs/">Documentation</a>
+          <a href="/pr/72/en/docs/quick-start/">Quick Start</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Report an issue</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Community links">
+          <a href="/pr/72/en/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/en/community/">Community</a>
+          <a href="/pr/72/en/sponsors/">Sponsors</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosystem</h5>
+        <nav class="footer-links" aria-label="Ecosystem links">
+          <a href="/pr/72/en/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 License</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/en/" aria-label="G3W-SUITE home">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open source WebGIS for QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Social links">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Privacy notice</h2>
+    <p>This is external content hosted on YouTube. When you play it, it may store cookies and process your data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy policy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Terms of service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accept and play</button>
+      <button type="button" data-youtube-consent="remember">Accept and don&#39;t ask again</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>

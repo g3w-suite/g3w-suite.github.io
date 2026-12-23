@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/72/app.css">
+  <title>Modificación de las limitaciones</title>
+<meta name="description" content="Alphanumeric (SQL) / QGIS las limitaciones de expresión le permiten definir, para cada capa publicada, el subconjunto de características que pueden ser visualizadas y/o editadas por usuarios individuales y/o grupos de usuarios.">
+  <link rel="alternate" href="/pr/72/it/docs/editing-constraints/" hreflang="it">
+<link rel="alternate" href="/pr/72/en/docs/editing-constraints/" hreflang="en">
+<link rel="alternate" href="/pr/72/bg/docs/editing-constraints/" hreflang="bg">
+<link rel="alternate" href="/pr/72/de/docs/editing-constraints/" hreflang="de">
+<link rel="alternate" href="/pr/72/es/docs/editing-constraints/" hreflang="es">
+<link rel="alternate" href="/pr/72/fi/docs/editing-constraints/" hreflang="fi">
+<link rel="alternate" href="/pr/72/fr/docs/editing-constraints/" hreflang="fr">
+<link rel="alternate" href="/pr/72/pl/docs/editing-constraints/" hreflang="pl">
+<link rel="alternate" href="/pr/72/pt/docs/editing-constraints/" hreflang="pt">
+<link rel="alternate" href="/pr/72/ro/docs/editing-constraints/" hreflang="ro">
+<link rel="alternate" href="/pr/72/sv/docs/editing-constraints/" hreflang="sv">
+<link rel="alternate" href="/pr/72/uk/docs/editing-constraints/" hreflang="uk">
+</head>
+<body class="page-docs-editing-constraints">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/72/es/" class="site-logo">
+      <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+      <ul class="nav-list">
+        <li><a href="/pr/72/es/about/">Acerca de</a></li>
+        <li><a href="/pr/72/es/docs/" aria-current="page">Documentación</a></li>
+        <li><a href="/pr/72/es/sponsors/">Patrocinadores</a></li>
+        <li><a href="/pr/72/es/news/">Noticias</a></li>
+        <li><a href="/pr/72/es/community/">Comunidad</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Spanish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Elija un idioma</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/72/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/72/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/72/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es" checked><img src="/pr/72/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/72/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/72/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/72/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/72/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/72/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/72/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/72/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/72/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Ruta de navegación"><div class="container"><ol><li><a href="/pr/72/es/">Inicio</a></li><li><a href="/pr/72/es/docs/">Documentación</a></li><li aria-current="page">Modificación de las limitaciones</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/editing-constraints.md">Editar</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="modificación-de-las-limitaciones"><span id="editing-constraints"></span>Modificación de las limitaciones</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="ajuste-de-limitaciones"><a class="docs-heading-link" href="#ajuste-de-limitaciones"><span id="constraints-setting"></span>Ajuste de limitaciones</a></h2>
+<p><strong>G3W-SUITE apoya dos tipos de limitaciones:</strong></p>
+<ul>
+<li><strong>alfanumérico (SQL) / QGIS limitaciones de las expresiones</strong></li>
+<li><strong>limitaciones geográficas</strong></li>
+</ul>
+<p>Ambos trabajos en términos de visualización y/o edición</p>
+<p>Para cada restricción, haga clic en <strong>Guardar icono</strong> <img src="/pr/72/img/manual-english-icon-save.avif" alt="Icon: Save" loading="lazy"> para validar sus reglas, haga clic <strong>Cerca</strong> para confirmar.</p>
+<h3 id="alphanumeric-sql--qgis-expresiones-constraints"><a class="docs-heading-link" href="#alphanumeric-sql--qgis-expresiones-constraints"><span id="alphanumeric-sql--qgis-expressions-constraints"></span>Alphanumeric (SQL) / QGIS expresiones constraints</a></h3>
+<p><strong>Alphanumeric (SQL) / QGIS las limitaciones de expresión le permiten definir, para cada capa publicada, el subconjunto de características que pueden ser visualizadas y/o editadas por usuarios individuales y/o grupos de usuarios.</strong></p>
+<p>Esta configuración también está disponible para el usuario de AnonymousUser</p>
+<p>Para activar este tipo de limitación, debe hacer clic, siempre al nivel de la lista de capas de proyecto, en el <strong><code>Alphanumeric constraints list</code> icono</strong> <img src="/pr/72/img/manual-english-icon-alpha-constraints.avif" alt="Icono: Alpha Constraints" loading="lazy">.</p>
+<p>Al hacer clic en el icono se mostrará la lista de las limitaciones alfanuméricas existentes y el elemento <strong><code>+ New alphanumeric constraint</code></strong> crear nuevas limitaciones.</p>
+<p><img src="/pr/72/img/manual-english-editing-alpha-constrain-layer.avif" alt="Captura de Pantalla: Editar Capa de Constrain Alpha" loading="lazy"></p>
+<p>Haciendo clic en el artículo <strong><code>+ New constraint</code></strong> abrirá una ventana modal que le permitirá definir un nombre y una descripción para la nueva limitación.</p>
+<p>Elija dónde se aplica el filtro:</p>
+<ul>
+<li>pantalla</li>
+<li>edición sólo</li>
+<li>en ambos casos</li>
+</ul>
+<p><img src="/pr/72/img/manual-english-editing-alpha-constrain-layer-init.avif" alt="Captura de Pantalla: Editar Alpha Constrain Layer Init" loading="lazy"></p>
+<p>Después de hacer clic en el botón OK, el límite aparecerá en la lista y puede ser parametizado utilizando dos maneras de definir las reglas:  </p>
+<ul>
+<li><img src="/pr/72/img/manual-english-icon-alphaconstraints-setting.avif" alt="Icono: Configuración de los Alphaconstraints" loading="lazy"> <strong>Idioma del proveedor / dialecto SQL</strong></li>
+<li><img src="/pr/72/img/manual-english-icon-qgisconstraints-setting.avif" alt="Icono: Qgisconstraints Setting" loading="lazy"> <strong>QGIS Expresión</strong></li>
+</ul>
+<h4 id="lenguaje-del-proveedor--reglas-de-dialecto-sql"><a class="docs-heading-link" href="#lenguaje-del-proveedor--reglas-de-dialecto-sql"><span id="providers-language--sql-dialect-rules"></span>Lenguaje del proveedor / Reglas de dialecto SQL</a></h4>
+<p>¡Haciendo clic en el icono<img src="/pr/72/img/manual-english-icon-alphaconstraints-setting.avif" alt="Icono: Configuración de los Alphaconstraints" loading="lazy"> abrirá una ventana modal que, pulsando el botón verde <img src="/pr/72/img/manual-english-button-add.avif" alt="Button: Add" loading="lazy">, te permitirá <strong>definir, para cada usuario y/o grupo de usuarios, las reglas de las limitaciones</strong>.</p>
+<p>Las reglas individuales deben definirse a través de <strong><code>Provider&#39;s language</code></strong> o el <strong><code>SQL dialect Rules</code></strong> asociado con el formato de la capa de geo-constantes (es. use SQL estándar si su capa es una capa PostGis)</p>
+<p>Las reglas individuales deben referirse a los atributos y valores de la capa.</p>
+<p><img src="/pr/72/img/manual-english-editing-alpha-constrain-setting.avif" alt="Captura de Pantalla: Edición de configuración de Alpha Constrain" loading="lazy"></p>
+<h4 id="qgis-reglas-de-expresion"><a class="docs-heading-link" href="#qgis-reglas-de-expresion"><span id="qgis-expressions-rules"></span>QGIS Reglas de expresion</a></h4>
+<p>Haciendo clic en el icono <strong>QGIS reglas de expresión</strong> <img src="/pr/72/img/manual-english-icon-qgisconstraints-setting.avif" alt="Icono: Qgisconstraints Setting" loading="lazy"> abrirá una ventana modal que, pulsando el botón verde <img src="/pr/72/img/manual-english-button-add.avif" alt="Button: Add" loading="lazy">, te permitirá <strong>definir, para cada usuario y/o grupo de usuarios, las reglas de las limitaciones</strong>.</p>
+<p>Las reglas individuales deben definirse a través de <strong><code>QGIS expression</code></strong> y esto permite tener un gran grado de libertad en las formas en que establecer estas reglas.</p>
+<p>Véase el párrafo dedicado a las funciones directamente disponibles en el <a href="https://docs.qgis.org/3.16/en/docs/user_manual/working_with_vector/expression.html">QGIS manual</a>.</p>
+<p><img src="/pr/72/img/manual-english-editing-qgisconstrain-setting.avif" alt="Captura de Pantalla: Edición de Qgisconstrain Setting" loading="lazy"></p>
+<p>En el panel dedicado será posible comprobar, modificar y eliminar las reglas definidas.</p>
+<p><img src="/pr/72/img/manual-english-alpha-constrain-list.avif" alt="Captura de Pantalla: Alpha Constrain List" loading="lazy"></p>
+<h3 id="geo-constraints"><a class="docs-heading-link" href="#geo-constraints">Geo-constraints</a></h3>
+<p><strong>La función de edición online también le permite gestionar geoconstructores que permiten al usuario ver y/o editar características sólo si se intersectan o se contienen dentro de características específicas de una segunda capa poligonal.</strong></p>
+<p>Esta configuración también está disponible para el usuario de AnonymousUser</p>
+<p>Para activar una limitación geográfica, debe hacer clic, siempre al nivel de la lista de capas de proyecto, en el <strong><code>Manage Geo-Constraints</code> icono</strong> <img src="/pr/72/img/manual-english-icon-constraints.avif" alt="Icono: Limitaciones" loading="lazy"> que aparecerá una vez que se active la función de edición en línea.</p>
+<p>Al hacer clic en el icono se mostrará la lista de las limitaciones existentes y el elemento <strong><code>+ New geo-constraint</code></strong> crear un nuevo geoconstructor.</p>
+<p><img src="/pr/72/img/manual-english-editing-constrain-layer.avif" alt="Captura de Pantalla: Editar capa de constrain" loading="lazy"></p>
+<p>Haciendo clic en el artículo <strong><code>+ New geo-constraint</code></strong> abrirá una ventana modal que le permitirá <strong>definir la capa poligonal</strong> (entre los presentes en el proyecto) <strong>sobre la cual debe basarse la limitación misma</strong>.</p>
+<p>Elija dónde se aplica el filtro:</p>
+<ul>
+<li>pantalla</li>
+<li>edición sólo</li>
+<li>en ambos casos</li>
+</ul>
+<p><img src="/pr/72/img/manual-english-geo-constrain-layer-init.avif" alt="Captura de Pantalla: Geo Constrain Layer Init" loading="lazy"></p>
+<p>Una vez que se haya definido la capa, la limitación aparecerá en la lista y puede ser parametizada utilizando la <strong>icono de reglas</strong> <img src="/pr/72/img/manual-english-icon-constraints-setting.avif" alt="Icono: Configuración de las limitaciones" loading="lazy"></p>
+<p>Al hacer clic en este icono se abrirá una ventana modal que, pulsando el botón verde <img src="/pr/72/img/manual-english-button-add.avif" alt="Button: Add" loading="lazy">, te permitirá <strong>definir, para cada usuario y/o grupo de usuarios, las reglas de las limitaciones</strong>.</p>
+<p>Las reglas individuales deben definirse a través de <strong><code>Provider&#39;s language</code></strong> o el <strong><code>SQL dialect Rules</code></strong> asociado con el formato de la capa de geo-constructores (es. utilizar SQL estándar si su capa geo-constructora es una capa PostGis)</p>
+<p>Las reglas individuales deben referirse a los atributos y valores de la capa.</p>
+<p><img src="/pr/72/img/manual-english-editing-geoconstrain-setting.avif" alt="Captura de Pantalla: Editar configuración de geoconstructores" loading="lazy"></p>
+<p>En la lista de restricciones alfanuméricas se puede ver un resumen de las reglas establecidas.</p>
+<p><img src="/pr/72/img/manual-english-editing-geoconstrain-layer-summary.avif" alt="Captura de Pantalla: Editar Geocontrain Layer Resumen" loading="lazy"></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navegación de documentación">
+      <form class="docs-search" role="search" data-index-url="/pr/72/es/docs/search-index.json"
+        data-searching="Buscando..."
+        data-empty="No se han encontrado resultados."
+        data-results="Resultados de la búsqueda"
+        data-error="La búsqueda no está disponible. Por favor, inténtelo de nuevo.">
+        <label for="docs-search-input" class="sr-only">Buscar en la documentación</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Buscar en la documentación" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/72/es/news/v3.11/">Versión 3.11</a><a href="/pr/72/es/news/v3.10/">Versión 3.10</a><a href="/pr/72/es/news/v3.9/">Versión 3.9</a><a href="/pr/72/es/news/v3.8/">Versión 3.8</a><a href="/pr/72/es/news/v3.7/">Versión 3.7</a><a href="/pr/72/es/news/v3.6/">Versión 3.6</a><a href="/pr/72/es/news/v3.5/">Versión 3.5</a><a href="/pr/72/es/news/v3.4/">Versión 3.4</a><a href="/pr/72/es/news/v3.3/">Versión 3.3</a><a href="/pr/72/es/news/v3.2/">Versión 3.2</a><a href="/pr/72/es/news/v3.1/">Versión 3.1</a><a href="/pr/72/es/news/v3.0/">Versión 3.0</a></details>
+      <section><details><summary><h2>Comenzar</h2></summary><a href="/pr/72/es/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/72/es/docs/quick-start/">Inicio rápido</a><a href="/pr/72/es/docs/demo/">Demo</a><a href="/pr/72/es/docs/publish-a-webgis-service/">Publicar un servicio WebGIS</a><a href="/pr/72/es/docs/try-layer-tools-in-the-demo/">Pruebe herramientas de capa en la demo</a><a href="/pr/72/es/docs/try-online-editing/">Pruebe la edición en línea</a><a href="/pr/72/es/docs/components-of-g3w-suite/">Componentes de G3W-SUITE</a><a href="/pr/72/es/docs/versions-and-compatibility/">Versiones y compatibilidad</a></details></section><section><details><summary><h2>Instalar y mantener</h2></summary><a href="/pr/72/es/docs/docker-installation/">Instalación de muelles</a><a href="/pr/72/es/docs/manual-installation/">Instalación manual</a><a href="/pr/72/es/docs/docker-environment-variables/">Variables de entorno de Docker</a><a href="/pr/72/es/docs/settings/">Ajustes</a><a href="/pr/72/es/docs/social-login/">Acceso social</a><a href="/pr/72/es/docs/double-factor-authentication-2fa/">Autenticación de doble factor (2FA)</a></details></section><section><details><summary><h2>Preparar y publicar un WebGIS</h2></summary><a href="/pr/72/es/docs/manage-qgis-data/">Gestionaje QGIS datos</a><a href="/pr/72/es/docs/qgis-project-settings/">QGIS: configuración del proyecto</a><a href="/pr/72/es/docs/project-properties/">Propiedades del proyecto</a><a href="/pr/72/es/docs/layer-properties/">Propiedades de capa</a><a href="/pr/72/es/docs/webgis-roles-and-organization/">Funciones y organización de la WebGIS</a><a href="/pr/72/es/docs/access-policy-examples/">Ejemplos de política de acceso</a><a href="/pr/72/es/docs/administration-panel/">Grupo de administración</a><a href="/pr/72/es/docs/users-and-macro-groups/">Usuarios y macrogrupos</a><a href="/pr/72/es/docs/cartographic-groups/">Grupos cartográficos</a><a href="/pr/72/es/docs/manage-cartographic-groups/">Gestionar grupos cartográficos</a><a href="/pr/72/es/docs/publish-and-update-webgis-services/">Publicar y actualizar los servicios WebGIS</a><a href="/pr/72/es/docs/g3w-suite-base-layers/">G3W-SUITE capas de base</a><a href="/pr/72/es/docs/group-base-layers-and-languages/">capas e idiomas de base de grupos</a><a href="/pr/72/es/docs/layer-tools/">Herramientas de capa</a><a href="/pr/72/es/docs/layer-visibility-and-constraints/">Visibilidad y limitaciones de la capa</a><a href="/pr/72/es/docs/search-widgets/">Buscar widgets</a><a href="/pr/72/es/docs/configure-charts/">Gráficos de configuración</a></details></section><section><details open><summary><h2>Utilice y personalizar el WebGIS</h2></summary><a href="/pr/72/es/docs/access-portal/">Portal de acceso</a><a href="/pr/72/es/docs/map-client/">Map client</a><a href="/pr/72/es/docs/map-navigation-and-queries/">Mapa de navegación y consultas</a><a href="/pr/72/es/docs/map-queries-and-results/">Consultas y resultados de mapa</a><a href="/pr/72/es/docs/layers-and-attribute-table/">Capas y tabla de atributos</a><a href="/pr/72/es/docs/map-tools/">Herramientas de mapa</a><a href="/pr/72/es/docs/bottom-panel-and-time-series/">Panel de fondo y series de tiempo</a><a href="/pr/72/es/docs/online-editing/">Edición en línea</a><a href="/pr/72/es/docs/prepare-a-project-for-editing/">Preparar un proyecto para la edición</a><a href="/pr/72/es/docs/editing-permissions/">Edición de permisos</a><a href="/pr/72/es/docs/editing-tools/">Herramientas de edición</a><a href="/pr/72/es/docs/editing-related-records/">Edición de los registros conexos</a><a href="/pr/72/es/docs/editing-constraints/" aria-current="page">Modificación de las limitaciones</a><a href="/pr/72/es/docs/geocoding/">Geocoding</a><a href="/pr/72/es/docs/branding/">Marcas</a></details></section><section><details><summary><h2>Integrar y contribuir</h2></summary><a href="/pr/72/es/docs/editing-via-iframe/">Edición mediante NIIF</a><a href="/pr/72/es/docs/elasticsearch-integration/">Integración de la investigación elástica</a><a href="/pr/72/es/docs/translate-g3w-suite/">Traducido G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">¿Necesitas ayuda?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Foro comunitario</h3>
+          <p>Hacer preguntas, informar sobre problemas y conectarse con otros usuarios y desarrolladores, es gratis.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Vaya al foro →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Apoyo profesional</h3>
+          <p>Instalación, entrenamiento y desarrollo personalizado. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, patrocinador principal del proyecto.</p>
+          <a href="mailto:info@gis3w.it?subject=Apoyo G3W-SUITE" class="btn btn--outline btn--sm mt-2">Escribe info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Proyecto</h5>
+        <nav class="footer-links" aria-label="Enlaces de proyectos">
+          <a href="/pr/72/es/about/#open-source-ecosystem">Características</a>
+          <a href="/pr/72/es/about/#g3w-admin">Componentes</a>
+          <a href="/pr/72/es/news/">Noticias</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Apoyo</h5>
+        <nav class="footer-links" aria-label="Enlaces de apoyo">
+          <a href="/pr/72/es/docs/">Documentación</a>
+          <a href="/pr/72/es/docs/quick-start/">Inicio rápido</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Informe una cuestión</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Enlaces comunitarios">
+          <a href="/pr/72/es/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/72/es/community/">Community</a>
+          <a href="/pr/72/es/sponsors/">Patrocinadores</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosystem</h5>
+        <nav class="footer-links" aria-label="Enlaces ecosistémicos">
+          <a href="/pr/72/es/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Licencia</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/72/es/" aria-label="G3W-SUITE casa">
+          <img src="/pr/72/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS de código abierto para QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Enlaces sociales">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/72/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Aviso de privacidad</h2>
+    <p>Este es contenido externo hospedado en YouTube. Cuando lo reproduces, puede almacenar cookies y procesar tus datos. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidad</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Términos de servicio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Aceptar y jugar</button>
+      <button type="button" data-youtube-consent="remember">Aceptar y no preguntar de nuevo</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/72/app.js"></script>
+
+</body>
+</html>
