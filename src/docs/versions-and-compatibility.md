@@ -7,9 +7,7 @@ description: Compare supported branches and their QGIS, Python and Django requir
 
 ## Branch compatibility
 
-Compare supported branches and their QGIS, Python and Django requirements. Older branches are listed for reference.
-
-[`g3w-suite/g3w-admin`](https://github.com/g3w-suite/g3w-admin#versions-and-branches)
+Compare supported branches and their QGIS, Python and Django requirements.
 
 | {{t 'Branch'}} | {{t 'QGIS'}} | {{t 'QGIS API'}} | {{t 'Python'}} | {{t 'Django'}} | `G3W-CLIENT` | {{t 'Status'}} | {{t 'Documentation'}} | {{t 'Release notes'}} |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
