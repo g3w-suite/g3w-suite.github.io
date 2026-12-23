@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Edición en línea</title>
+<meta name="description" content="El Configuración de edición se definen en parte en QGIS nivel de proyecto (estructura de forma de edición, widgets asociados con atributos individuales, 1:n y, en parte, N:M relaciones) y en parte en el Nivel de administración (usuarios con potencia de edición, escala de activación, alfa y limitaciones geo).">
+  <link rel="alternate" href="/pr/73/it/docs/online-editing/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/online-editing/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/online-editing/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/online-editing/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/online-editing/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/online-editing/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/online-editing/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/online-editing/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/online-editing/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/online-editing/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/online-editing/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/online-editing/" hreflang="uk">
+</head>
+<body class="page-docs-online-editing">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/es/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+      <ul class="nav-list">
+        <li><a href="/pr/73/es/about/">Acerca de</a></li>
+        <li><a href="/pr/73/es/docs/" aria-current="page">Documentación</a></li>
+        <li><a href="/pr/73/es/sponsors/">Patrocinadores</a></li>
+        <li><a href="/pr/73/es/news/">Noticias</a></li>
+        <li><a href="/pr/73/es/community/">Comunidad</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Spanish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Elija un idioma</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es" checked><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Ruta de navegación"><div class="container"><ol><li><a href="/pr/73/es/">Inicio</a></li><li><a href="/pr/73/es/docs/">Documentación</a></li><li aria-current="page">Edición en línea</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/online-editing.md">Editar</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="edición-en-línea"><span id="online-editing"></span>Edición en línea</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="activación-y-configuración"><a class="docs-heading-link" href="#activación-y-configuración"><span id="activation-and-configuration"></span>Activación y configuración</a></h2>
+<h3 id="introducción-y-características-principales"><a class="docs-heading-link" href="#introducción-y-características-principales"><span id="introduction-and-main-features"></span>Introducción y características principales</a></h3>
+<p>El <strong>Configuración de edición</strong> se definen en parte en <strong>QGIS nivel de proyecto (estructura de forma de edición, widgets asociados con atributos individuales, 1:n y, en parte, N:M relaciones)</strong> y en parte en el <strong>Nivel de administración</strong> (usuarios con potencia de edición, escala de activación, alfa y limitaciones geo).</p>
+<p>Gracias a la integración con las API de QGIS es posible gestionar los formatos principales (geográficamente y no) apoyados por QGIS Servidor:</p>
+<ul>
+<li><p><strong>modo lectura y edición</strong></p>
+<ul>
+<li>PostGreSQL/PostGis</li>
+<li>SQLite/SpatiaLite</li>
+<li>Oracle espacial</li>
+<li>GeoPackage</li>
+<li>ShapeFile</li>
+</ul>
+</li>
+<li><p><strong>modo de lectura</strong></p>
+<ul>
+<li>SQL Server</li>
+<li>Capa virtual</li>
+</ul>
+</li>
+</ul>
+<p><strong>¡Presta atención!</strong>
+Una nota importante en relación con los formatos soportados en la edición: recuerde que sólo los datos sobre PostGreSQL/PostGis y Oracle Satial admiten la edición de varios usuarios.</p>
+<p>Edición multiusuario en formatos como Shapefile, pero también GeoPackage y SpatiaLite, pueden conducir a la corrupción de datos.</p>
+<h3 id="1n-y-nm-edición-relacional"><a class="docs-heading-link" href="#1n-y-nm-edición-relacional"><span id="1n-and-nm-relational-editing"></span>1:N y N:M edición relacional</a></h3>
+<p>La función de edición gestiona tanto la edición directa en capas geométricas como alfanuméricas, y la edición en capas en unas relaciones 1:N o N:M (sólo en paert), también geométricas y alfanuméricas.</p>
+<p><strong>Atención:</strong> la gestión de la edición de las relaciones N: M se limita a la gestión de la relación 1:N entre la capa padre y la tabla intermedia.</p>
+<p>Esto significa que actualmente no es posible crear nuevos registros en el cuadro M sino solamente:</p>
+<ul>
+<li>modificar las relaciones actuales</li>
+<li>crear nuevas relaciones entre nuevos elementos de la capa N y registros preexistentes de la capa M</li>
+</ul>
+<h3 id="edición-multiusuario"><a class="docs-heading-link" href="#edición-multiusuario"><span id="multi-user-editing"></span>Edición multiusuario</a></h3>
+<p>G3W-SUITE Administrar <strong>edición multiusuario</strong> a través de <strong>sistema de bloqueo</strong>.</p>
+<p>Se recomienda encarecidamente permitir la edición de varios usuarios sólo en el caso de capas en la base de GeoDatabase y no en archivos físicos.</p>
+<p>Cuando un usuario habilitado activa la función de edición en el nivel del cliente del mapa, el <strong>características visibles en el mapa en ese momento se bloqueará</strong>, en relación con el aspecto de edición, <strong>para todos los demás usuarios habilitados</strong> que todavía será capaz de editar características presentes fuera de esta extensión geográfica. .</p>
+<p>En caso de características de una capa bloqueada por otros usuarios, el usuario recibirá un mensaje de advertencia al iniciar la edición.</p>
+<p>Este bloque se desactivará cuando el usuario salga del modo de edición.</p>
+<h2 id="configuración-ulterior"><a class="docs-heading-link" href="#configuración-ulterior"><span id="further-configuration"></span>Configuración ulterior</a></h2>
+<ul>
+<li><a href="/pr/73/es/docs/prepare-a-project-for-editing/">QGIS configuración de proyecto para la edición</a></li>
+<li><a href="/pr/73/es/docs/editing-permissions/">Ajustes de administración para la edición</a></li>
+</ul>
+<h2 id="herramientas-de-edición-en-línea-sobre-cliente-cartográfico"><a class="docs-heading-link" href="#herramientas-de-edición-en-línea-sobre-cliente-cartográfico"><span id="online-editing-tools-on-cartographic-client"></span>Herramientas de edición en línea sobre cliente cartográfico</a></h2>
+<ul>
+<li><a href="/pr/73/es/docs/editing-tools/">Herramientas de edición en línea en el cliente cartográfico</a></li>
+</ul>
+<h2 id="caso-de-control-de-mapas-de-geocodificación-para-capas-de-proyecto-populadas"><a class="docs-heading-link" href="#caso-de-control-de-mapas-de-geocodificación-para-capas-de-proyecto-populadas"><span id="geocoding-map-control-use-case-for-populating-project-layers"></span>Caso de control de mapas de geocodificación para capas de proyecto populadas</a></h2>
+<ul>
+<li><a href="/pr/73/es/docs/geocoding/">Geocoding and map-based data entry</a></li>
+</ul>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navegación de documentación">
+      <form class="docs-search" role="search" data-index-url="/pr/73/es/docs/search-index.json"
+        data-searching="Buscando..."
+        data-empty="No se han encontrado resultados."
+        data-results="Resultados de la búsqueda"
+        data-error="La búsqueda no está disponible. Por favor, inténtelo de nuevo.">
+        <label for="docs-search-input" class="sr-only">Buscar en la documentación</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Buscar en la documentación" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/es/news/v3.11/">Versión 3.11</a><a href="/pr/73/es/news/v3.10/">Versión 3.10</a><a href="/pr/73/es/news/v3.9/">Versión 3.9</a><a href="/pr/73/es/news/v3.8/">Versión 3.8</a><a href="/pr/73/es/news/v3.7/">Versión 3.7</a><a href="/pr/73/es/news/v3.6/">Versión 3.6</a><a href="/pr/73/es/news/v3.5/">Versión 3.5</a><a href="/pr/73/es/news/v3.4/">Versión 3.4</a><a href="/pr/73/es/news/v3.3/">Versión 3.3</a><a href="/pr/73/es/news/v3.2/">Versión 3.2</a><a href="/pr/73/es/news/v3.1/">Versión 3.1</a><a href="/pr/73/es/news/v3.0/">Versión 3.0</a></details>
+      <section><details><summary><h2>Comenzar</h2></summary><a href="/pr/73/es/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/73/es/docs/quick-start/">Inicio rápido</a><a href="/pr/73/es/docs/demo/">Demo</a><a href="/pr/73/es/docs/publish-a-webgis-service/">Publicar un servicio WebGIS</a><a href="/pr/73/es/docs/try-layer-tools-in-the-demo/">Pruebe herramientas de capa en la demo</a><a href="/pr/73/es/docs/try-online-editing/">Pruebe la edición en línea</a><a href="/pr/73/es/docs/components-of-g3w-suite/">Componentes de G3W-SUITE</a><a href="/pr/73/es/docs/versions-and-compatibility/">Versiones y compatibilidad</a></details></section><section><details><summary><h2>Instalar y mantener</h2></summary><a href="/pr/73/es/docs/docker-installation/">Instalación de muelles</a><a href="/pr/73/es/docs/manual-installation/">Instalación manual</a><a href="/pr/73/es/docs/docker-environment-variables/">Variables de entorno de Docker</a><a href="/pr/73/es/docs/settings/">Ajustes</a><a href="/pr/73/es/docs/social-login/">Acceso social</a><a href="/pr/73/es/docs/double-factor-authentication-2fa/">Autenticación de doble factor (2FA)</a></details></section><section><details><summary><h2>Preparar y publicar un WebGIS</h2></summary><a href="/pr/73/es/docs/manage-qgis-data/">Gestionaje QGIS datos</a><a href="/pr/73/es/docs/qgis-project-settings/">QGIS: configuración del proyecto</a><a href="/pr/73/es/docs/project-properties/">Propiedades del proyecto</a><a href="/pr/73/es/docs/layer-properties/">Propiedades de capa</a><a href="/pr/73/es/docs/webgis-roles-and-organization/">Funciones y organización de la WebGIS</a><a href="/pr/73/es/docs/access-policy-examples/">Ejemplos de política de acceso</a><a href="/pr/73/es/docs/administration-panel/">Grupo de administración</a><a href="/pr/73/es/docs/users-and-macro-groups/">Usuarios y macrogrupos</a><a href="/pr/73/es/docs/cartographic-groups/">Grupos cartográficos</a><a href="/pr/73/es/docs/manage-cartographic-groups/">Gestionar grupos cartográficos</a><a href="/pr/73/es/docs/publish-and-update-webgis-services/">Publicar y actualizar los servicios WebGIS</a><a href="/pr/73/es/docs/g3w-suite-base-layers/">G3W-SUITE capas de base</a><a href="/pr/73/es/docs/group-base-layers-and-languages/">capas e idiomas de base de grupos</a><a href="/pr/73/es/docs/layer-tools/">Herramientas de capa</a><a href="/pr/73/es/docs/layer-visibility-and-constraints/">Visibilidad y limitaciones de la capa</a><a href="/pr/73/es/docs/search-widgets/">Buscar widgets</a><a href="/pr/73/es/docs/configure-charts/">Gráficos de configuración</a></details></section><section><details open><summary><h2>Utilice y personalizar el WebGIS</h2></summary><a href="/pr/73/es/docs/access-portal/">Portal de acceso</a><a href="/pr/73/es/docs/map-client/">Map client</a><a href="/pr/73/es/docs/map-navigation-and-queries/">Mapa de navegación y consultas</a><a href="/pr/73/es/docs/map-queries-and-results/">Consultas y resultados de mapa</a><a href="/pr/73/es/docs/layers-and-attribute-table/">Capas y tabla de atributos</a><a href="/pr/73/es/docs/map-tools/">Herramientas de mapa</a><a href="/pr/73/es/docs/bottom-panel-and-time-series/">Panel de fondo y series de tiempo</a><a href="/pr/73/es/docs/online-editing/" aria-current="page">Edición en línea</a><a href="/pr/73/es/docs/prepare-a-project-for-editing/">Preparar un proyecto para la edición</a><a href="/pr/73/es/docs/editing-permissions/">Edición de permisos</a><a href="/pr/73/es/docs/editing-tools/">Herramientas de edición</a><a href="/pr/73/es/docs/editing-related-records/">Edición de los registros conexos</a><a href="/pr/73/es/docs/editing-constraints/">Modificación de las limitaciones</a><a href="/pr/73/es/docs/geocoding/">Geocoding</a><a href="/pr/73/es/docs/branding/">Marcas</a></details></section><section><details><summary><h2>Integrar y contribuir</h2></summary><a href="/pr/73/es/docs/editing-via-iframe/">Edición mediante NIIF</a><a href="/pr/73/es/docs/elasticsearch-integration/">Integración de la investigación elástica</a><a href="/pr/73/es/docs/translate-g3w-suite/">Traducido G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">¿Necesitas ayuda?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Foro comunitario</h3>
+          <p>Hacer preguntas, informar sobre problemas y conectarse con otros usuarios y desarrolladores, es gratis.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Vaya al foro →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Apoyo profesional</h3>
+          <p>Instalación, entrenamiento y desarrollo personalizado. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, patrocinador principal del proyecto.</p>
+          <a href="mailto:info@gis3w.it?subject=Apoyo G3W-SUITE" class="btn btn--outline btn--sm mt-2">Escribe info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Proyecto</h5>
+        <nav class="footer-links" aria-label="Enlaces de proyectos">
+          <a href="/pr/73/es/about/#open-source-ecosystem">Características</a>
+          <a href="/pr/73/es/about/#g3w-admin">Componentes</a>
+          <a href="/pr/73/es/news/">Noticias</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Apoyo</h5>
+        <nav class="footer-links" aria-label="Enlaces de apoyo">
+          <a href="/pr/73/es/docs/">Documentación</a>
+          <a href="/pr/73/es/docs/quick-start/">Inicio rápido</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Informe una cuestión</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Enlaces comunitarios">
+          <a href="/pr/73/es/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/es/community/">Community</a>
+          <a href="/pr/73/es/sponsors/">Patrocinadores</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosystem</h5>
+        <nav class="footer-links" aria-label="Enlaces ecosistémicos">
+          <a href="/pr/73/es/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Licencia</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/es/" aria-label="G3W-SUITE casa">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS de código abierto para QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Enlaces sociales">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Aviso de privacidad</h2>
+    <p>Este es contenido externo hospedado en YouTube. Cuando lo reproduces, puede almacenar cookies y procesar tus datos. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidad</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Términos de servicio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Aceptar y jugar</button>
+      <button type="button" data-youtube-consent="remember">Aceptar y no preguntar de nuevo</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

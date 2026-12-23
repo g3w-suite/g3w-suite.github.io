@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Editointi IFRAME-järjestelmän kautta</title>
+<meta name="description" content="Käyttö online-editointi kun G3W-SUITE on upotettu &lt;iframe&gt; , jota ulkoinen emohakemus isännöi.">
+  <link rel="alternate" href="/pr/73/it/docs/editing-via-iframe/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/editing-via-iframe/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/editing-via-iframe/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/editing-via-iframe/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/editing-via-iframe/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/editing-via-iframe/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/editing-via-iframe/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/editing-via-iframe/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/editing-via-iframe/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/editing-via-iframe/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/editing-via-iframe/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/editing-via-iframe/" hreflang="uk">
+</head>
+<body class="page-docs-editing-via-iframe">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/fi/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Avaa valikko">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Päänavigointi">
+      <ul class="nav-list">
+        <li><a href="/pr/73/fi/about/">Tietoja</a></li>
+        <li><a href="/pr/73/fi/docs/" aria-current="page">Asiakirjat</a></li>
+        <li><a href="/pr/73/fi/sponsors/">Sponsorit</a></li>
+        <li><a href="/pr/73/fi/news/">Uutiset</a></li>
+        <li><a href="/pr/73/fi/community/">Yhteisö</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Finnish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Valitse kieli</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi" checked><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Murupolku"><div class="container"><ol><li><a href="/pr/73/fi/">Etusivu</a></li><li><a href="/pr/73/fi/docs/">Asiakirjat</a></li><li aria-current="page">Editointi IFRAME-järjestelmän kautta</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/editing-via-iframe.md">Muokkaa</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="editointi-iframe-järjestelmän-kautta"><span id="editing-via-iframe"></span>Editointi IFRAME-järjestelmän kautta</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="yleiskatsaus"><a class="docs-heading-link" href="#yleiskatsaus"><span id="overview"></span>Yleiskatsaus</a></h2>
+<p>Käyttö <strong>online-editointi</strong> kun G3W-SUITE on upotettu <code>&lt;iframe&gt;</code> , jota ulkoinen emohakemus isännöi.</p>
+<p>Tässä integraatioskenaariossa emosovellus ja siihen liitetty G3W-SUITE asiakas kommunikoi selaimen kautta <code>postMessage</code> API, vaihtamalla jäsenneltyjä JSON-viestejä. Tämä kanava mahdollistaa emosovelluksen ohjelmoinnin ohjaamaan standardimuokkaustoimintoja, jotka ovat alttiina G3W-SUITE — <strong>Lisää</strong>, <strong>päivitys</strong>, <strong>Poista</strong>, ja <strong>vedä</strong> Ominaisuudet ... kerroksissa julkaistu QGIS projekti, ja saada takaisin tuloksia (menestys, virheet, tai GeoJSON, vaikutukset ominaisuuksia).</p>
+<p>Seuraavat osiot kattavat viestimuodon, ensimmäisen kädenpuristuksen ja hyötykuormat kunkin tuetun editointitoimen osalta.</p>
+<p>Ennen kuin lähetät muokkauspyyntöjä, odota iframe lähettää <code>app:ready</code> viesti. Se sisältää projekti kerrokset, ja emosovellus voi sitten lähettää muokkauspyyntöjä käyttäen <code>postMessage</code>.</p>
+<h3 id="ensimmäinen-kädenpuristus-postimessage"><a class="docs-heading-link" href="#ensimmäinen-kädenpuristus-postimessage"><span id="initial-handshake-postmessage"></span>Ensimmäinen kädenpuristus (postiMessage)</a></h3>
+<p>Tämä esimerkki odottaa iframen valmis viesti, sitten aloittaa piirustustyökalu. Se ei validoi viestin alkuperä ja käyttää <code>&quot;*&quot;</code> kuten <code>targetOrigin</code>.</p>
+<pre><code class="language-javascript">const iframe = document.querySelector(&#39;iframe&#39;);
+
+window.addEventListener(&#39;message&#39;, (event) =&gt; {
+  if (event.data?.action !== &#39;app:ready&#39;) return;
+
+  const layers = event.data.response?.data?.layers ?? [];
+  console.log(layers);
+
+  iframe.contentWindow.postMessage({
+    id: &#39;draw-request-1&#39;,
+    action: &#39;editing:json&#39;,
+    data: {
+      qgs_layer_id: &#39;QGIS_LAYER_ID&#39;,
+      method: &#39;draw&#39;
+    }
+  }, &#39;*&#39;);
+});
+</code></pre>
+<blockquote>
+<p><strong>Varoitus:</strong> käytetään <code>&quot;*&quot;</code> hyväksyy/lähettää viestejä alkuperästä riippumatta. Käytä niitä vain valvotuissa ympäristöissä. Tuotannossa vahvista lähettäjän alkuperä ja rajoita <code>targetOrigin</code> - Se on selvä.</p>
+</blockquote>
+<hr>
+<h2 id="viestin-muoto"><a class="docs-heading-link" href="#viestin-muoto"><span id="message-format"></span>Viestin muoto</a></h2>
+<h3 id="sovellus--iframe-pyydän"><a class="docs-heading-link" href="#sovellus--iframe-pyydän"><span id="application--iframe-request"></span>Sovellus → Iframe (Pyydän)</a></h3>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;...&quot;,              // unique string identifying the request
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;...&quot;,  // QGIS layer ID
+    &quot;method&quot;: &quot;...&quot;,         // method to execute: &quot;add&quot; | &quot;delete&quot; | &quot;update&quot; | &quot;draw&quot;
+    &quot;geojson&quot;: {}            // GeoJSON object of the target feature
+  }
+}
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Kenttä</th>
+<th>Tavaran kuvaus</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>id</code></td>
+<td>Pyynnön yksilöivä merkkijono</td>
+</tr>
+<tr>
+<td><code>action</code></td>
+<td>Aina <code>&quot;editing:json&quot;</code> — tunnistaa tämän muokkausviestiksi</td>
+</tr>
+<tr>
+<td><code>data.qgs_layer_id</code></td>
+<td>• QGIS kerrostunnus</td>
+</tr>
+<tr>
+<td><code>data.method</code></td>
+<td>Toteutettava menetelmä/toimi (ks. jäljempänä)</td>
+</tr>
+<tr>
+<td><code>data.geojson</code></td>
+<td>GeoJSON kohde ominaisuus toimia; vaaditaan <code>add</code>, <code>update</code> sekä <code>delete</code>, vapaaehtoinen, kun uusi <code>draw</code></td>
+</tr>
+</tbody></table>
+<p><strong>Käytettävissä olevat menetelmät:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Menetelmä</th>
+<th>Tavaran kuvaus</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>add</code></td>
+<td>Lisää uusi ominaisuus</td>
+</tr>
+<tr>
+<td><code>delete</code></td>
+<td>Poista olemassa oleva ominaisuus tietokannasta</td>
+</tr>
+<tr>
+<td><code>update</code></td>
+<td>Päivitä olemassa oleva ominaisuus</td>
+</tr>
+<tr>
+<td><code>draw</code></td>
+<td>Piirrä uusi ominaisuus tai muokkaa olemassa olevan toiminnon geometriaa</td>
+</tr>
+<tr>
+<td><code>save</code></td>
+<td>Lopeta aktiivinen piirtäminen/modification vuorovaikutus ja palauttaa sen nykyinen GeoJSON; se ei toimita ominaisuus</td>
+</tr>
+</tbody></table>
+<hr>
+<h3 id="iframe--sovellus-vastaus"><a class="docs-heading-link" href="#iframe--sovellus-vastaus"><span id="iframe--application-response"></span>Iframe → Sovellus (Vastaus)</a></h3>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;...&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;response&quot;: {
+    &quot;result&quot;: true,      // boolean: true on success, false on failure
+    &quot;data&quot;: {
+      &quot;method&quot;: &quot;...&quot;,   // executed method name
+      &quot;geojson&quot;: {}      // GeoJSON of the affected feature
+    }
+  }
+}
+</code></pre>
+<p>Vastaus <code>id</code> vastaa pyyntöä. Kun piirtää tai muuttaa viimeistelyjä, iframe lähettää myös erillisen <code>editing:json</code> viesti, joka sisältää tuloksena olevan GeoJSONin; kyseiseen tapahtumaan ei sisälly pyyntöä <code>id</code>.</p>
+<hr>
+<p>Katso <a href="#message-examples">Viestiesimerkkejä</a> täydellisten pyyntöjen ja vastausten osalta.</p>
+<h2 id="viestiesimerkkejä"><a class="docs-heading-link" href="#viestiesimerkkejä"><span id="message-examples"></span>Viestiesimerkkejä</a></h2>
+<h3 id="piirrä--muokkaa-ominaisuutta-aktivoi-karttapiirustus"><a class="docs-heading-link" href="#piirrä--muokkaa-ominaisuutta-aktivoi-karttapiirustus"><span id="draw--modify-a-feature-activate-map-drawing"></span>Piirrä / muokkaa ominaisuutta (Aktivoi karttapiirustus)</a></h3>
+<p>Aktivoi piirustustyökalun kartalle geometrisen kerroksen.</p>
+<p><strong>Pyyntö:</strong></p>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;1784642571309&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;buildings_2f43dc1d_6725_42d2_a09b_dd446220104a&quot;,
+    &quot;method&quot;: &quot;draw&quot;
+  }
+}
+</code></pre>
+<p>Kun muokkaat olemassa olevaa ominaisuutta, lisää siihen GeoJSON (ominaistunnuksellaan) pyyntöösi. <code>geojson</code> piirtäessäsi uutta ominaisuutta. Kun piirros on valmis, iframe lähettää emosovelluksen, jonka ominaisuus on GeoJSON ... ilman ominaisuuksia, jotka sovellus voi lisätä ennen soittamista <code>add</code> - Tallentaa sen tietokantaan.</p>
+<p><strong>Vasteen esimerkki (Polygon):</strong></p>
+<pre><code class="language-json">{
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;response&quot;: {
+    &quot;result&quot;: true,
+    &quot;data&quot;: {
+      &quot;method&quot;: &quot;draw&quot;,
+      &quot;geojson&quot;: {
+        &quot;type&quot;: &quot;Feature&quot;,
+        &quot;geometry&quot;: {
+          &quot;type&quot;: &quot;MultiPolygon&quot;,
+          &quot;coordinates&quot;: [
+            [
+              [
+                [1252200.7608101263, 5433648.920573661],
+                [1252036.0663704963, 5433472.356264507],
+                [1252331.329374878,  5433291.340754284],
+                [1252460.4142059393, 5433509.449606767],
+                [1252200.7608101263, 5433648.920573661]
+              ]
+            ]
+          ]
+        },
+        &quot;properties&quot;: null,
+        &quot;id&quot;: &quot;_new_1784646052597&quot;
+      }
+    }
+  }
+}
+</code></pre>
+<blockquote>
+<p><strong>Huomaa:</strong> Kiinnitä huomiota <code>&quot;id&quot;: &quot;_new_1784646052597&quot;</code> arvo ... <code>_new_</code> etuliite, joka vaaditaan luomaan uusi ID kun ominaisuus tunnisteet tallennetaan tietokantaan automaattisesti.</p>
+</blockquote>
+<hr>
+<h3 id="lisää-ominaisuus-kerrokseen"><a class="docs-heading-link" href="#lisää-ominaisuus-kerrokseen"><span id="add-a-feature-to-a-layer"></span>Lisää ominaisuus kerrokseen</a></h3>
+<p><strong>Pyyntö:</strong></p>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;1784642571309&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;buildings_2f43dc1d_6725_42d2_a09b_dd446220104a&quot;,
+    &quot;method&quot;: &quot;add&quot;,
+    &quot;geojson&quot;: {
+      &quot;type&quot;: &quot;Feature&quot;,
+      &quot;geometry&quot;: {
+        &quot;type&quot;: &quot;MultiPolygon&quot;,
+        &quot;coordinates&quot;: [
+          [
+            [
+              [1252200.7608101263, 5433648.920573661],
+              [1252036.0663704963, 5433472.356264507],
+              [1252331.329374878,  5433291.340754284],
+              [1252460.4142059393, 5433509.449606767],
+              [1252200.7608101263, 5433648.920573661]
+            ]
+          ]
+        ]
+      },
+      &quot;properties&quot;: null,
+      &quot;id&quot;: &quot;_new_1784646052598&quot;
+    }
+  }
+}
+</code></pre>
+<p><strong>Onnistumiseen vastaaminen:</strong></p>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;1784647113405&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;response&quot;: {
+    &quot;result&quot;: true,
+    &quot;data&quot;: {
+      &quot;method&quot;: &quot;add&quot;,
+      &quot;fid&quot;: &quot;70&quot;,
+      &quot;geojson&quot;: {}  // GeoJSON of the newly created and saved feature
+    }
+  }
+}
+</code></pre>
+<p><strong>Virheen vaste:</strong></p>
+<pre><code class="language-json">{
+  &quot;id&quot;: &quot;1784647182919&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;response&quot;: {
+    &quot;result&quot;: false,
+    &quot;data&quot;: {
+      &quot;buildings&quot;: {
+        &quot;add&quot;: {
+          &quot;id&quot;: &quot;_new_1784647180034&quot;,
+          &quot;fields&quot;: {
+            &quot;year&quot;: [&quot;Field value must be NOT NULL&quot;],
+            &quot;high&quot;:  [&quot;Field value must be NOT NULL&quot;],
+            &quot;type&quot;:  [&quot;Field value must be NOT NULL&quot;]
+          }
+        }
+      }
+    }
+  }
+}
+</code></pre>
+<hr>
+<h3 id="päivitä-ominaisuus"><a class="docs-heading-link" href="#päivitä-ominaisuus"><span id="update-a-feature"></span>Päivitä ominaisuus</a></h3>
+<p><strong>Pyyntö:</strong></p>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;1784642571309&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;buildings_2f43dc1d_6725_42d2_a09b_dd446220104a&quot;,
+    &quot;method&quot;: &quot;update&quot;,
+    &quot;geojson&quot;: {}  // GeoJSON of the feature to update (attributes and/or geometry)
+  }
+}
+</code></pre>
+<hr>
+<h3 id="poista-ominaisuus"><a class="docs-heading-link" href="#poista-ominaisuus"><span id="delete-a-feature"></span>Poista ominaisuus</a></h3>
+<p><strong>Pyyntö:</strong></p>
+<pre><code class="language-jsonc">{
+  &quot;id&quot;: &quot;1784642571309&quot;,
+  &quot;action&quot;: &quot;editing:json&quot;,
+  &quot;data&quot;: {
+    &quot;qgs_layer_id&quot;: &quot;buildings_2f43dc1d_6725_42d2_a09b_dd446220104a&quot;,
+    &quot;method&quot;: &quot;delete&quot;,
+    &quot;geojson&quot;: {
+      &quot;id&quot;: &quot;...&quot;  // ID of the feature to delete
+    }
+  }
+}
+</code></pre>
+
+    </div>
+    <nav class="docs-nav" aria-label="Dokumentaationavigointi">
+      <form class="docs-search" role="search" data-index-url="/pr/73/fi/docs/search-index.json"
+        data-searching="Etsitään..."
+        data-empty="Tuloksia ei löytynyt."
+        data-results="Hakutulokset"
+        data-error="Etsikää uudestaan.">
+        <label for="docs-search-input" class="sr-only">Hakuasiakirjat</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Hakuasiakirjat" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/fi/news/v3.11/">Versio 3.11</a><a href="/pr/73/fi/news/v3.10/">Versio 3.10</a><a href="/pr/73/fi/news/v3.9/">Versio 3.9</a><a href="/pr/73/fi/news/v3.8/">Versio 3.8</a><a href="/pr/73/fi/news/v3.7/">Versio 3.7</a><a href="/pr/73/fi/news/v3.6/">Versio 3.6</a><a href="/pr/73/fi/news/v3.5/">Versio 3.5</a><a href="/pr/73/fi/news/v3.4/">Versio 3.4</a><a href="/pr/73/fi/news/v3.3/">Versio 3.3</a><a href="/pr/73/fi/news/v3.2/">Versio 3.2</a><a href="/pr/73/fi/news/v3.1/">Versio 3.1</a><a href="/pr/73/fi/news/v3.0/">Versio 3.0</a></details>
+      <section><details><summary><h2>Aloittaminen</h2></summary><a href="/pr/73/fi/docs/">G3W-SUITE 3.11 Käsikirja</a><a href="/pr/73/fi/docs/quick-start/">Pikaopas</a><a href="/pr/73/fi/docs/demo/">Demo</a><a href="/pr/73/fi/docs/publish-a-webgis-service/">Julkaise WebGIS-palvelu</a><a href="/pr/73/fi/docs/try-layer-tools-in-the-demo/">Kokeile demossa olevia kerrostyökaluja</a><a href="/pr/73/fi/docs/try-online-editing/">Kokeile online-muokkausta</a><a href="/pr/73/fi/docs/components-of-g3w-suite/">Osat G3W-SUITE</a><a href="/pr/73/fi/docs/versions-and-compatibility/">Versiot ja yhteensopivuus</a></details></section><section><details><summary><h2>Asenna ja ylläpidä</h2></summary><a href="/pr/73/fi/docs/docker-installation/">Docker-asennus</a><a href="/pr/73/fi/docs/manual-installation/">Manuaalinen asennus</a><a href="/pr/73/fi/docs/docker-environment-variables/">Docker-ympäristömuuttujat</a><a href="/pr/73/fi/docs/settings/">Asetukset</a><a href="/pr/73/fi/docs/social-login/">Sosiaalinen kirjautuminen</a><a href="/pr/73/fi/docs/double-factor-authentication-2fa/">Kaksinkertainen faktan todennus (2FA)</a></details></section><section><details><summary><h2>Valmistellaan ja julkaistaan WebGIS</h2></summary><a href="/pr/73/fi/docs/manage-qgis-data/">Hallitse QGIS tiedot</a><a href="/pr/73/fi/docs/qgis-project-settings/">QGIS: projektin asetukset</a><a href="/pr/73/fi/docs/project-properties/">Projektin ominaisuudet</a><a href="/pr/73/fi/docs/layer-properties/">Tason ominaisuudet</a><a href="/pr/73/fi/docs/webgis-roles-and-organization/">WebGIS-järjestelmän roolit ja organisaatio</a><a href="/pr/73/fi/docs/access-policy-examples/">Käyttömahdollisuuksia koskevat esimerkit</a><a href="/pr/73/fi/docs/administration-panel/">Hallintopaneeli</a><a href="/pr/73/fi/docs/users-and-macro-groups/">Käyttäjät ja makroryhmät</a><a href="/pr/73/fi/docs/cartographic-groups/">Kartografiset ryhmät</a><a href="/pr/73/fi/docs/manage-cartographic-groups/">Hallitse kartografisia ryhmiä</a><a href="/pr/73/fi/docs/publish-and-update-webgis-services/">Julkaise ja päivitä WebGIS-palvelut</a><a href="/pr/73/fi/docs/g3w-suite-base-layers/">G3W-SUITE pohjakerrokset</a><a href="/pr/73/fi/docs/group-base-layers-and-languages/">Ryhmäpohjatasot ja kielet</a><a href="/pr/73/fi/docs/layer-tools/">Tasotyökalut</a><a href="/pr/73/fi/docs/layer-visibility-and-constraints/">Tason näkyvyys ja rajoitukset</a><a href="/pr/73/fi/docs/search-widgets/">Etsi elementtejä</a><a href="/pr/73/fi/docs/configure-charts/">Määrittele kaaviot</a></details></section><section><details><summary><h2>Käytä ja muokkaa WebGIS-järjestelmää</h2></summary><a href="/pr/73/fi/docs/access-portal/">Pääsyportaali</a><a href="/pr/73/fi/docs/map-client/">Karttaohjelma</a><a href="/pr/73/fi/docs/map-navigation-and-queries/">Karttanavigointi ja kyselyt</a><a href="/pr/73/fi/docs/map-queries-and-results/">Karttakyselyt ja tulokset</a><a href="/pr/73/fi/docs/layers-and-attribute-table/">Tasot ja ominaisuustaulukko</a><a href="/pr/73/fi/docs/map-tools/">Karttatyökalut</a><a href="/pr/73/fi/docs/bottom-panel-and-time-series/">Alapaneeli ja aikasarjat</a><a href="/pr/73/fi/docs/online-editing/">Online-muokkaus</a><a href="/pr/73/fi/docs/prepare-a-project-for-editing/">Valmistele projekti muokkaukseen</a><a href="/pr/73/fi/docs/editing-permissions/">Muokkausoikeudet</a><a href="/pr/73/fi/docs/editing-tools/">Muokkaustyökalut</a><a href="/pr/73/fi/docs/editing-related-records/">Muokkaa siihen liittyviä tietueita</a><a href="/pr/73/fi/docs/editing-constraints/">Muokkaamiseen liittyvät rajoitukset</a><a href="/pr/73/fi/docs/geocoding/">Geokoodaus</a><a href="/pr/73/fi/docs/branding/">Merkki</a></details></section><section><details open><summary><h2>Integroi ja edistä</h2></summary><a href="/pr/73/fi/docs/editing-via-iframe/" aria-current="page">Editointi IFRAME-järjestelmän kautta</a><a href="/pr/73/fi/docs/elasticsearch-integration/">Elasticsearch-integrointi</a><a href="/pr/73/fi/docs/translate-g3w-suite/">Käännä G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Tarvitsetko apua?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Yhteisön foorumi</h3>
+          <p>Kysy kysymyksiä, raportoi ongelmia ja yhteyden muiden käyttäjien ja kehittäjien, se on ilmainen.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Mene foorumille →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Ammattimainen tuki</h3>
+          <p>Asennus, koulutus ja räätälöity kehitys. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, hankkeen pääsponsori.</p>
+          <a href="mailto:info@gis3w.it?subject=Tuki G3W-SUITE" class="btn btn--outline btn--sm mt-2">Kirjoita info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Hanke</h5>
+        <nav class="footer-links" aria-label="Projektilinkit">
+          <a href="/pr/73/fi/about/#open-source-ecosystem">Ominaisuudet</a>
+          <a href="/pr/73/fi/about/#g3w-admin">Osat</a>
+          <a href="/pr/73/fi/news/">Uutiset</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Tuki</h5>
+        <nav class="footer-links" aria-label="Tukilinkit">
+          <a href="/pr/73/fi/docs/">Asiakirjat</a>
+          <a href="/pr/73/fi/docs/quick-start/">Pikaopas</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Raportoi asia</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Yhteisön yhteydet">
+          <a href="/pr/73/fi/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/fi/community/">Community</a>
+          <a href="/pr/73/fi/sponsors/">Sponsorit</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosysteemi</h5>
+        <nav class="footer-links" aria-label="Ekosysteemin yhteydet">
+          <a href="/pr/73/fi/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 lisenssi</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/fi/" aria-label="G3W-SUITE koti">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Avoimen lähdekoodin WebGIS-järjestelmä QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Sosiaaliset yhteydet">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Tietosuojailmoitus</h2>
+    <p>Tämä on ulkoista sisältöä, joka on isännöity YouTubessa. Kun soitat sitä, se voi tallentaa evästeitä ja käsitellä tietojasi. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Yksityisyyden suoja</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Työehdot</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Hyväksy ja leiki</button>
+      <button type="button" data-youtube-consent="remember">Hyväksy ja älä kysy uudestaan</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

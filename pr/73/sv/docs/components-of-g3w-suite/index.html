@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Komponenter av G3W-SUITE</title>
+<meta name="description" content="Denna handbok följer G3W-ADMIN 3.11.4, som fartyg med G3W-CLIENT 4.1.5 För Docker-distributioner, använd v3.11.x gren av G3W-SUITE-DOCKER.">
+  <link rel="alternate" href="/pr/73/it/docs/components-of-g3w-suite/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/components-of-g3w-suite/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/components-of-g3w-suite/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/components-of-g3w-suite/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/components-of-g3w-suite/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/components-of-g3w-suite/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/components-of-g3w-suite/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/components-of-g3w-suite/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/components-of-g3w-suite/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/components-of-g3w-suite/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/components-of-g3w-suite/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/components-of-g3w-suite/" hreflang="uk">
+</head>
+<body class="page-docs-components-of-g3w-suite">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/sv/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Öppna menyn">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Huvudnavigering">
+      <ul class="nav-list">
+        <li><a href="/pr/73/sv/about/">Om</a></li>
+        <li><a href="/pr/73/sv/docs/" aria-current="page">Dokumentation</a></li>
+        <li><a href="/pr/73/sv/sponsors/">Sponsorer</a></li>
+        <li><a href="/pr/73/sv/news/">Nyheter</a></li>
+        <li><a href="/pr/73/sv/community/">Gemenskap</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Swedish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Välj ett språk</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv" checked><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Brödsmulenavigering"><div class="container"><ol><li><a href="/pr/73/sv/">Startsida</a></li><li><a href="/pr/73/sv/docs/">Dokumentation</a></li><li aria-current="page">Komponenter av G3W-SUITE</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/components-of-g3w-suite.md">Redigera</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="komponenter-av-g3w-suite"><span id="components-of-g3w-suite"></span>Komponenter av G3W-SUITE</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="versioner-och-kompatibilitet"><a class="docs-heading-link" href="#versioner-och-kompatibilitet"><span id="versions-and-compatibility"></span>Versioner och kompatibilitet</a></h2>
+<p>Denna handbok följer G3W-ADMIN 3.11.4, som fartyg med G3W-CLIENT 4.1.5 För Docker-distributioner, använd <code>v3.11.x</code> gren av G3W-SUITE-DOCKER.</p>
+<p><a href="/pr/73/sv/docs/versions-and-compatibility/">Jämför supporterade versioner och deras krav</a>.</p>
+<p>För teknisk bakgrund, se de genererade DeepWiki-sidorna för <a href="https://deepwiki.com/g3w-suite/g3w-client">G3W-CLIENT</a>, <a href="https://deepwiki.com/g3w-suite/g3w-admin">G3W-ADMIN</a> och <a href="https://deepwiki.com/g3w-suite/g3w-suite-docker">G3W-SUITE-DOCKER</a>De kan beskriva en annan revidering; följ den här handboken för den stabila utgåvan.</p>
+<h2 id="teknisk-infrastruktur"><a class="docs-heading-link" href="#teknisk-infrastruktur"><span id="technological-infrastructure"></span>Teknisk infrastruktur</a></h2>
+<p>Publiceringssystemet bygger på en serie av OS-verktyg och programvara</p>
+<ul>
+<li><strong><code>PostgreSQL/PostGis</code></strong>: för hantering av applikationsdata</li>
+<li><strong><code>PostgreSQL/PostGis</code> eller <code>SpatiaLite</code></strong>: för hantering av geografiska data</li>
+<li><strong><code>QGIS Server LTR</code></strong> OGC-tjänster server</li>
+<li><strong><code>G3W-ADMIN</code> - Administrationskomponenten</strong>Utvecklad i <strong><code>Python</code></strong> Använda <strong><code>Django</code></strong></li>
+<li><strong><code>G3W-CLIENT</code> - Kartklienten</strong>Byggd med <strong>OpenLayers 10</strong> och <strong>Vue 2</strong></li>
+<li>De huvudbibliotek som används för hantering och visualisering av den geografiska delen och interaktionen med användaren är: <strong><code>OpenLayer, Boostrap, jQuery, Lodash</code> och <code>Vue.js</code></strong>.</li>
+<li><strong><code>Gulp.js</code></strong> Som uppgift löpare</li>
+</ul>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="G3W-CLIENT utbyter REST- och OGC-förfrågningar med G3W-ADMIN, som använder PostgreSQL, PostGIS och QGIS Server"><pre class="mermaid" aria-hidden="true">flowchart TB
+  client[&quot;G3W-CLIENT&lt;br/&gt;OpenLayers + Vue.js&quot;]
+  admin[&quot;G3W-ADMIN&lt;br/&gt;Django&quot;]
+  app[(&quot;PostgreSQL&lt;br/&gt;Applicationsdata&quot;)]
+  geo[(&quot;PostgreSQL + PostGIS&lt;br/&gt;Geografiska data&quot;)]
+  server[&quot;QGIS Server&quot;]
+  client &lt;--&gt;|REST API| admin
+  client &lt;--&gt;|OGC-tjänster| admin
+  admin &lt;--&gt; app
+  admin &lt;--&gt; geo
+  admin &lt;--&gt;|OWS proxy| server
+  server &lt;--&gt; geo</pre></figure>
+
+
+
+<p>Nedan följer ett diagram som rör standard arbetsflödet</p>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="En publicerare laddar upp ett QGIS-projekt och ställer in dess behörigheter; webbklienten initieras via G3W-ADMIN, som sedan vidarebefordrar OGC-förfrågningar till QGIS Server"><pre class="mermaid" aria-hidden="true">sequenceDiagram
+  actor Publisher as Förlag
+  participant Client as G3W-CLIENT
+  participant Admin as G3W-ADMIN
+  participant Server as QGIS Server
+  Publisher-&gt;&gt;Admin: Upload QGIS projekt och konfigurera behörigheter och alternativ
+  Note right of Admin: Lagra projekt och lagerinformation i databasen
+  Client-&gt;&gt;Admin: Begär inledande projektkonfiguration
+  Admin-&gt;&gt;Server: GetProjectSettings
+  Server--&gt;&gt;Admin: Ytterligare projektinformation
+  Admin--&gt;&gt;Client: Lagrad och hämtad projektkonfiguration
+  Client-&gt;&gt;Admin: Begär OGC service
+  Admin-&gt;&gt;Server: Framåt OWS begäran
+  Server--&gt;&gt;Admin: OWS svar
+  Admin--&gt;&gt;Client: Framåt OWS svar</pre></figure>
+
+
+
+<h2 id="g3w-admin"><a class="docs-heading-link" href="#g3w-admin">G3W-ADMIN</a></h2>
+<p><img src="/pr/73/img/manual-english-g3wadmin-django-administration.avif" alt="G3W-ADMIN Administration gränssnitt" loading="lazy"></p>
+<p>G3W-ADMIN är Django server applikation i kärnan av G3W-SUITE. Det publicerar webbkartor från QGIS projekt och tillhandahåller administrationsverktyg för att hantera dem.</p>
+<h3 id="publicera-och-administrera"><a class="docs-heading-link" href="#publicera-och-administrera"><span id="publish-and-administer"></span>Publicera och administrera</a></h3>
+<p>Publicera QGIS projekt genom QGIS Server, organisera dem i kartografiska grupper och hantera användare, grupper, behörigheter och projektinställningar.</p>
+<h3 id="förlänga-plattformen"><a class="docs-heading-link" href="#förlänga-plattformen"><span id="extend-the-platform"></span>Förlänga plattformen</a></h3>
+<p>Valfria moduler lägger till kapacitet som QGIS Behandling av integration och autentisering genom offentliga tjänster.</p>
+<p><a href="https://github.com/g3w-suite/g3w-admin">Visa utsikten G3W-ADMIN Källa Repository</a> · <a href="/pr/73/sv/docs/publish-and-update-webgis-services/">Läs administrationsguiden</a></p>
+<h2 id="g3w-client"><a class="docs-heading-link" href="#g3w-client">G3W-CLIENT</a></h2>
+<p><img src="/pr/73/img/manual-english-g3wclient-interface.avif" alt="G3W-CLIENT Web map gränssnitt" loading="lazy"></p>
+<p>G3W-CLIENT är den webbaserade kartan ansökan om att utforska och arbeta med data publicerad av G3W-SUITE.</p>
+<h3 id="utforska-och-arbeta-med-kartor"><a class="docs-heading-link" href="#utforska-och-arbeta-med-kartor"><span id="explore-and-work-with-maps"></span>Utforska och arbeta med kartor</a></h3>
+<p>Använd kartnavigering, sök, identifiera och fråga verktyg, tryckta layouter, diagram och datatabeller. När det är aktiverat för ett projekt kan användare också redigera funktioner och relaterade poster direkt i webbläsaren.</p>
+<h3 id="anpassad-till-varje-projekt"><a class="docs-heading-link" href="#anpassad-till-varje-projekt"><span id="adapted-to-each-project"></span>Anpassad till varje projekt</a></h3>
+<p>Kunden använder QGIS projektkonfiguration för lager, former, stilar och kartinnehåll, och stöder responsiv användning på stationära och mobila enheter.</p>
+<p><a href="https://github.com/g3w-suite/g3w-client">Visa utsikten G3W-CLIENT Källa Repository</a> · <a href="/pr/73/sv/docs/map-client/">Läs kundguiden</a></p>
+<h2 id="g3w-admin-processing"><a class="docs-heading-link" href="#g3w-admin-processing">G3W-ADMIN-PROCESSING</a></h2>
+<p><img src="/pr/73/img/site-g3wsuite-processing.avif" alt="QGIS Bearbetning modellbyggare" loading="lazy"></p>
+<p>G3W-ADMIN-PROCESSING Integrates integrerar QGIS Bearbetningsmodeller med G3W-SUITE, göra valda geoprocessing arbetsflöden tillgängliga via webbklienten.</p>
+<h3 id="kör-bearbetningsmodeller"><a class="docs-heading-link" href="#kör-bearbetningsmodeller"><span id="run-processing-models"></span>Kör bearbetningsmodeller</a></h3>
+<p>Administratörer kan ladda upp QGIS <code>.model3</code> filer och konfigurera dem för utförande. Beroende på modell och utplacering kan jobben löpa synkront eller i partier.</p>
+<p>Modulen är en valfri förlängning och kräver en kompatibel G3W-SUITE installation och QGIS Bearbetningsmiljö.</p>
+<p><a href="https://github.com/g3w-suite/g3w-admin-processing">Visa utsikten G3W-ADMIN-PROCESSING Källa Repository</a> · <a href="/pr/73/sv/docs/">Läs om Processing i handboken</a></p>
+<h2 id="g3w-suite-docker"><a class="docs-heading-link" href="#g3w-suite-docker">G3W-SUITE-DOCKER</a></h2>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="G3W-SUITE Publiceringsflöde: QGIS projekt laddas upp till G3W-ADMIN, som använder QGIS Server för att servera kartor till G3W-CLIENT"><pre class="mermaid" aria-hidden="true">flowchart LR
+  project[&quot;QGIS Projektprojekt&quot;] --&gt;|Ladda upp och konfigurera| admin[&quot;G3W-ADMIN&quot;]
+  admin &lt;--&gt;|GetProjectSettings / OWS| server[&quot;QGIS Server&quot;]
+  admin &lt;--&gt;|REST / OGC| client[&quot;G3W-CLIENT&quot;]</pre></figure>
+
+
+
+<p>G3W-SUITE-DOCKER ger en Docker-baserad distributionsstapel för löpning G3W-SUITE och dess stödtjänster.</p>
+<h3 id="kör-plattformen-med-behållare"><a class="docs-heading-link" href="#kör-plattformen-med-behållare"><span id="run-the-platform-with-containers"></span>Kör plattformen med behållare</a></h3>
+<p>Stacken sammanför programmet, QGIS Server, NGINX och PostgreSQL/PostGIS tjänster. Det är en utgångspunkt för egenvärderade driftsättningar; produktionsmiljöer bör konfigureras och underhållas för sina egna driftskrav.</p>
+<p>Använda <a href="/pr/73/sv/docs/quick-start/">Snabbstart guide</a> att publicera ett första projekt och <a href="/pr/73/sv/docs/docker-installation/">Docker dokumentation</a> för setup detaljer.</p>
+<p><a href="https://github.com/g3w-suite/g3w-suite-docker">Visa utsikten G3W-SUITE-DOCKER Källa Repository</a></p>
+<h2 id="g3w-admin-portal"><a class="docs-heading-link" href="#g3w-admin-portal">G3W-ADMIN-PORTAL</a></h2>
+<p><img src="/pr/73/img/manual-english-g3wsuite-portal-frontend.avif" alt="G3W-SUITE Offentlig portal" loading="lazy"></p>
+<p>G3W-ADMIN-PORTAL är en valfri portal för att presentera publicerade kartografiska grupper genom ett offentligt gränssnitt.</p>
+<h3 id="en-branded-entry-point"><a class="docs-heading-link" href="#en-branded-entry-point"><span id="a-branded-entry-point"></span>En branded entry point</a></h3>
+<p>Gränsen kan ge en separat landningssida för en organisation, vilket hjälper besökare att hitta och öppna WebGIS-projekten som görs tillgängliga för dem.</p>
+<p>Det kompletterar G3W-ADMIN publiceringsverktyg och kan anpassas till identitet och behov av en utplacering.</p>
+<p><a href="https://github.com/g3w-suite/g3w-admin-portal">Visa utsikten G3W-ADMIN-PORTAL Källa Repository</a></p>
+<h2 id="g3w-admin-pdnd"><a class="docs-heading-link" href="#g3w-admin-pdnd">G3W-ADMIN-PDND</a></h2>
+<p><img src="/pr/73/img/manual-english-socialauth-login-screen.avif" alt="G3W-SUITE Inloggningsskärm" loading="lazy"></p>
+<p>G3W-ADMIN-PDND är en valfri integration för anslutning G3W-SUITE till Italiens Public Digital Data Platform (PDND) autentiseringstjänster.</p>
+<h3 id="autentisering-för-offentliga-tjänster"><a class="docs-heading-link" href="#autentisering-för-offentliga-tjänster"><span id="authentication-for-public-services"></span>Autentisering för offentliga tjänster</a></h3>
+<p>Integrationen stöder autentisering genom PDND-kuponger. Den är avsedd för utplaceringar som behöver ansluta sina G3W-SUITE till exempel med offentliga tjänster.</p>
+<p>Denna komponent släpps under MIT-licensen. Kontrollera dess förvar för installationskrav och konfigurationsdetaljer.</p>
+<p><a href="https://github.com/g3w-suite/g3w-admin-pdnd">Visa utsikten G3W-ADMIN-PDND Källa Repository</a></p>
+<h2 id="samarbetsredigering"><a class="docs-heading-link" href="#samarbetsredigering"><span id="collaborative-editing"></span>Samarbetsredigering</a></h2>
+<p><img src="/pr/73/img/manual-english-editing-client-tool.avif" alt="G3W-CLIENT redigeringsverktyg" loading="lazy"></p>
+<p>G3W-SUITE&quot;s redigeringsverktyg låter auktoriserade användare uppdatera geografiska funktioner och relaterade poster från webbklienten, med hjälp av formulär och regler som är konfigurerade i QGIS.</p>
+<h3 id="arbeta-tillsammans-med-geografiska-data"><a class="docs-heading-link" href="#arbeta-tillsammans-med-geografiska-data"><span id="work-together-on-geographic-data"></span>Arbeta tillsammans med geografiska data</a></h3>
+<p>Redigering kan aktiveras för utvalda lager och användargrupper. Geometri, attribut och relationer kan hanteras i webbläsaren, medan funktionslås hjälper till att förhindra motstridiga redigeringar av flera användare.</p>
+<p>Redigeringskapaciteten upprätthålls i G3W-ADMIN och G3W-CLIENT projekt snarare än i ett separat plugin repository.</p>
+<p><a href="/pr/73/sv/docs/editing-tools/">Läs redigeringsguiden</a></p>
+<h2 id="huvudbidragsgivare"><a class="docs-heading-link" href="#huvudbidragsgivare"><span id="main-contributors"></span>Huvudbidragsgivare</a></h2>
+<ul>
+<li>Walter Lorenzetti - Gis3W (<a href="https://github.com/wlorenzetti">@Wlorenzetti</a>)</li>
+<li>Leonardo Lami - Gis3W (<a href="https://github.com/leolami/">@Leolami</a>)</li>
+<li>Francesco Boccacci - Gis3W (<a href="https://github.com/volterra79">@volterra79</a>)</li>
+<li>Matteo Tosi - Gis3W (<a href="https://github.com/raruto">@Raruto</a>)</li>
+<li>Andrea Antonello - Hidrologier<a href="https://github.com/moovida">@moovida</a>)</li>
+<li>Alessandro Pasotti - QCooperative<a href="https://github.com/elpaso">@Elpaso</a>)</li>
+<li>Luigi Pirelli - QCooperative<a href="https://github.com/luipir">@Luipir</a>)</li>
+<li>Mazano - Kartoza<a href="https://github.com/NyakudyaA">@NyakudyaA</a>) (Dockerization refactoring)</li>
+<li>Tudor Barascu - QTIBIA-teknik/QCooperative (<a href="https://github.com/tudorbarascu">@Tudorbarascu</a>)</li>
+<li>Alexander Bruy<a href="https://github.com/alexbruy">@Alexbruy</a>)</li>
+<li>David Mariscal Fernández<a href="mailto:davidxmariscalxfernandez@gmail.com">davidxmariscalxfernandez@gmail.com</a>)</li>
+</ul>
+
+    </div>
+    <nav class="docs-nav" aria-label="Dokumentationsnavigering">
+      <form class="docs-search" role="search" data-index-url="/pr/73/sv/docs/search-index.json"
+        data-searching="Söker..."
+        data-empty="Inga resultat hittades."
+        data-results="Sökresultat"
+        data-error="Sökningen är inte tillgänglig. Försök igen.">
+        <label for="docs-search-input" class="sr-only">Sök i dokumentationen</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Sök i dokumentationen" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/sv/news/v3.11/">Version 3.11</a><a href="/pr/73/sv/news/v3.10/">Version 3.10</a><a href="/pr/73/sv/news/v3.9/">Version 3.9</a><a href="/pr/73/sv/news/v3.8/">Version 3.8</a><a href="/pr/73/sv/news/v3.7/">Version 3.7</a><a href="/pr/73/sv/news/v3.6/">Version 3.6</a><a href="/pr/73/sv/news/v3.5/">Version 3.5</a><a href="/pr/73/sv/news/v3.4/">Version 3.4</a><a href="/pr/73/sv/news/v3.3/">Version 3.3</a><a href="/pr/73/sv/news/v3.2/">Version 3.2</a><a href="/pr/73/sv/news/v3.1/">Version 3.1</a><a href="/pr/73/sv/news/v3.0/">Version 3.0</a></details>
+      <section><details open><summary><h2>Komma igång</h2></summary><a href="/pr/73/sv/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/73/sv/docs/quick-start/">Snabbstart</a><a href="/pr/73/sv/docs/demo/">Demo</a><a href="/pr/73/sv/docs/publish-a-webgis-service/">Publicera en WebGIS-tjänst</a><a href="/pr/73/sv/docs/try-layer-tools-in-the-demo/">Prova lagerverktyg i demo</a><a href="/pr/73/sv/docs/try-online-editing/">Prova online redigering</a><a href="/pr/73/sv/docs/components-of-g3w-suite/" aria-current="page">Komponenter av G3W-SUITE</a><a href="/pr/73/sv/docs/versions-and-compatibility/">Versioner och kompatibilitet</a></details></section><section><details><summary><h2>Installera och underhålla</h2></summary><a href="/pr/73/sv/docs/docker-installation/">Docker installation</a><a href="/pr/73/sv/docs/manual-installation/">Manuell installation</a><a href="/pr/73/sv/docs/docker-environment-variables/">Docker miljö variabler</a><a href="/pr/73/sv/docs/settings/">Inställningar</a><a href="/pr/73/sv/docs/social-login/">Social inloggning</a><a href="/pr/73/sv/docs/double-factor-authentication-2fa/">Dubbelfaktorautentisering (2FA)</a></details></section><section><details><summary><h2>Förbered och publicera en WebGIS</h2></summary><a href="/pr/73/sv/docs/manage-qgis-data/">Hantera QGIS Datadata data</a><a href="/pr/73/sv/docs/qgis-project-settings/">QGIS: projektinställningar</a><a href="/pr/73/sv/docs/project-properties/">Projektegenskaper</a><a href="/pr/73/sv/docs/layer-properties/">Layer egenskaper</a><a href="/pr/73/sv/docs/webgis-roles-and-organization/">WebGIS roller och organisation</a><a href="/pr/73/sv/docs/access-policy-examples/">Access policyexempel</a><a href="/pr/73/sv/docs/administration-panel/">Administration panel</a><a href="/pr/73/sv/docs/users-and-macro-groups/">Användare och makrogrupper</a><a href="/pr/73/sv/docs/cartographic-groups/">Kartografiska grupper</a><a href="/pr/73/sv/docs/manage-cartographic-groups/">Hantera kartografiska grupper</a><a href="/pr/73/sv/docs/publish-and-update-webgis-services/">Publicera och uppdatera WebGIS-tjänster</a><a href="/pr/73/sv/docs/g3w-suite-base-layers/">G3W-SUITE Baslager</a><a href="/pr/73/sv/docs/group-base-layers-and-languages/">Gruppbaslager och språk</a><a href="/pr/73/sv/docs/layer-tools/">Layer verktyg</a><a href="/pr/73/sv/docs/layer-visibility-and-constraints/">Layer synlighet och begränsningar</a><a href="/pr/73/sv/docs/search-widgets/">Sök widgets</a><a href="/pr/73/sv/docs/configure-charts/">Konfigurera diagram</a></details></section><section><details><summary><h2>Använd och anpassa WebGIS</h2></summary><a href="/pr/73/sv/docs/access-portal/">Access Portal</a><a href="/pr/73/sv/docs/map-client/">Karta klient</a><a href="/pr/73/sv/docs/map-navigation-and-queries/">Karta navigering och frågor</a><a href="/pr/73/sv/docs/map-queries-and-results/">Karta frågor och resultat</a><a href="/pr/73/sv/docs/layers-and-attribute-table/">Lager och attributbord</a><a href="/pr/73/sv/docs/map-tools/">Kartverktyg</a><a href="/pr/73/sv/docs/bottom-panel-and-time-series/">Bottom panel och tid serie</a><a href="/pr/73/sv/docs/online-editing/">Online redigering</a><a href="/pr/73/sv/docs/prepare-a-project-for-editing/">Förbered ett projekt för redigering</a><a href="/pr/73/sv/docs/editing-permissions/">Redigera behörigheter</a><a href="/pr/73/sv/docs/editing-tools/">Redigera verktyg</a><a href="/pr/73/sv/docs/editing-related-records/">Redigera relaterade poster</a><a href="/pr/73/sv/docs/editing-constraints/">Redigera begränsningar</a><a href="/pr/73/sv/docs/geocoding/">Geocoding</a><a href="/pr/73/sv/docs/branding/">Branding</a></details></section><section><details><summary><h2>Integrera och bidra</h2></summary><a href="/pr/73/sv/docs/editing-via-iframe/">Redigering via IFRAME</a><a href="/pr/73/sv/docs/elasticsearch-integration/">Elasticsearch integration</a><a href="/pr/73/sv/docs/translate-g3w-suite/">Översättning G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Behöver du hjälp?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Gemenskapsforum</h3>
+          <p>Ställ frågor, rapportera problem och kom i kontakt med andra användare och utvecklare, helt gratis.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Gå till forumet →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Professionellt stöd</h3>
+          <p>Installation, utbildning och anpassad utveckling. Av <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, projektets huvudsponsor.</p>
+          <a href="mailto:info@gis3w.it?subject=Support för G3W-SUITE" class="btn btn--outline btn--sm mt-2">Skriv till info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projekt</h5>
+        <nav class="footer-links" aria-label="Projektlänkar">
+          <a href="/pr/73/sv/about/#open-source-ecosystem">Funktioner</a>
+          <a href="/pr/73/sv/about/#g3w-admin">Komponenter</a>
+          <a href="/pr/73/sv/news/">Nyheter</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <nav class="footer-links" aria-label="Supportlänkar">
+          <a href="/pr/73/sv/docs/">Dokumentation</a>
+          <a href="/pr/73/sv/docs/quick-start/">Snabbstart</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Rapportera ett problem</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Gemenskapslänkar">
+          <a href="/pr/73/sv/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/sv/community/">Community</a>
+          <a href="/pr/73/sv/sponsors/">Sponsorer</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosystem</h5>
+        <nav class="footer-links" aria-label="Ekosystemlänkar">
+          <a href="/pr/73/sv/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Licens</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/sv/" aria-label="G3W-SUITE:s startsida">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS med öppen källkod för QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Sociala länkar">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

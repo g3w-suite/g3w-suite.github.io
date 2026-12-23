@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Publică și actualizează serviciile WebGIS</title>
+<meta name="description" content="Editează nou QGIS proiecte:">
+  <link rel="alternate" href="/pr/73/it/docs/publish-and-update-webgis-services/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/publish-and-update-webgis-services/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/publish-and-update-webgis-services/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/publish-and-update-webgis-services/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/publish-and-update-webgis-services/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/publish-and-update-webgis-services/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/publish-and-update-webgis-services/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/publish-and-update-webgis-services/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/publish-and-update-webgis-services/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/publish-and-update-webgis-services/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/publish-and-update-webgis-services/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/publish-and-update-webgis-services/" hreflang="uk">
+</head>
+<body class="page-docs-publish-and-update-webgis-services">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/ro/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Deschide meniul">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigare principală">
+      <ul class="nav-list">
+        <li><a href="/pr/73/ro/about/">Despre</a></li>
+        <li><a href="/pr/73/ro/docs/" aria-current="page">Documentație</a></li>
+        <li><a href="/pr/73/ro/sponsors/">Sponsori</a></li>
+        <li><a href="/pr/73/ro/news/">Ştiri</a></li>
+        <li><a href="/pr/73/ro/community/">Comunitate</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Romanian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Alege o limbă</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro" checked><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Traseu de navigare"><div class="container"><ol><li><a href="/pr/73/ro/">Acasă</a></li><li><a href="/pr/73/ro/docs/">Documentație</a></li><li aria-current="page">Publică și actualizează serviciile WebGIS</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/publish-and-update-webgis-services.md">Editare</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="publică-și-actualizează-serviciile-webgis"><span id="publish-and-update-webgis-services"></span>Publică și actualizează serviciile WebGIS</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="publicarea-de-noi-servicii-webgis"><a class="docs-heading-link" href="#publicarea-de-noi-servicii-webgis"><span id="publication-of-new-webgis-services"></span>Publicarea de noi servicii WebGis</a></h2>
+<h3 id="să-publici-un-nou-qgis-proiect-cartografic"><a class="docs-heading-link" href="#să-publici-un-nou-qgis-proiect-cartografic"><span id="to-publish-a-new-qgis-cartographic-project"></span>Să publici un nou QGIS Proiect cartografic</a></h3>
+<p>Editează nou QGIS proiecte:</p>
+<ul>
+<li><strong>din lista grupurilor cartografice:</strong> Faceţi clic pe pictogramă<img src="/pr/73/img/manual-english-icon-add.avif" alt=" Pictogramă: Adaugă" loading="lazy"> situat sub cutia grupului cartografic în care doriți să publicați proiectul.</li>
+<li><strong>din lista proiectelor cartografice publicate în cadrul unui grup:</strong> apăsând pe buton<img src="/pr/73/img/manual-english-button-add-qgis-project.avif" alt=" Buton: Adaugă QGIS Proiect" loading="lazy"></li>
+</ul>
+<p>În forma dedicată am putea defini caracteristica proiectului fiind publicat:</p>
+<h4 id="qgis-proiect"><a class="docs-heading-link" href="#qgis-proiect"><span id="qgis-project"></span>QGIS proiect</a></h4>
+<p><strong><code>QGIS file</code></strong>: încărcați <code>.qgz</code> sau <code>.qgs</code> proiectul. Încarcarea proiectului nu este un substitut pentru punerea la dispoziţia surselor sale de date QGIS Server. Dacă un strat bazat pe fișiere lipsește după publicare sau actualizare, verificați căile de server-side împotriva <a href="/pr/73/ro/docs/manage-qgis-data/"> ghidul de gestionare a datelor</a>.</p>
+<h4 id="utilizatori-acl"><a class="docs-heading-link" href="#utilizatori-acl"><span id="acl-users"></span>Utilizatori ACL</a></h4>
+<p><strong>Gestionarea permisiunilor de acces și/sau de modificare</strong></p>
+<p>Opțiunile prezente vor varia în funcție de tipul de utilizator (Admin, Editor1 sau Editor2) care creează / gestionează serviciul WebGis.</p>
+<p><strong>Amintiţi-vă:</strong> prezența utilizatorilor de roluri Editor1 și Editor2 nu este obligatorie și, prin urmare, subsesiile respective (descrise mai jos) sunt opționale.</p>
+<p>Aflaţi mai multe despre acest lucru în <a href="/pr/73/ro/docs/webgis-roles-and-organization/"> sesiune dedicată</a>.</p>
+<p>Să vedem în detaliu diferitele sub-sesiuni ale sesiunii utilizatorilor ACL:</p>
+<ul>
+<li><p><strong><code>Editor1 user</code>:</strong> definește <strong>managerul de utilizator (Editor1) al serviciului WebGis</strong>.</p>
+<p> Intrarea este prezentă doar atunci când serviciul WebGis este creat de admin</p>
+<p> În cazul în care serviciul WebGis este publicat de un utilizator creat de un utilizator asociat cu rolul Editor1 această opțiune nu este vizibilă și, serviciul WebGis este asociat direct cu acel utilizator</p>
+</li>
+<li><p><strong><code>Editor2 User</code>:</strong> definește <strong>utilizator (Editor2) manager al serviciului WebGis</strong>.</p>
+<p>Produsul este prezent doar atunci când un utilizator al rolurilor Admin sau Editor1 publică serviciul WebGis. 
+În cazul în care serviciul WebGis este publicat de un utilizator al rolului Editor2, serviciul WebGis este asociat direct cu acel utilizator</p>
+</li>
+<li><p><strong><code>Viewers users</code>:</strong> defini individul <strong>utilizatori (Viewers) care au acreditările pentru a vizualiza serviciul WebGis</strong>. Prin alegerea utilizatorului anonim (<strong>AnonimUser</strong>) grupul va fi liber accesibil.</p>
+</li>
+<li><p><strong><code>Editor user groups</code>:</strong> defini <strong>grupuri de utilizatori (Editor2) care administrează serviciul</strong>.
+ De asemenea, aceste elemente vor fi prezente doar atunci când utilizatorul de Admin sau Editor1 roluri creează serviciul WebGis</p>
+</li>
+<li><p><strong><code>Viewer user groups</code>:</strong> Defineşti <strong>grupuri de utilizatori (Viewer) care au acreditările de a vizualiza conținutul serviciului</strong>.</p>
+</li>
+</ul>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-project-add-acl.avif" alt="Captură de ecran: G3W-SUITE Proiect de administrare Adaugă ACL" loading="lazy"></p>
+<h4 id="strat-de-bază-implicit"><a class="docs-heading-link" href="#strat-de-bază-implicit"><span id="default-base-layer"></span>Strat de bază implicit</a></h4>
+<p><strong>În această sesiune definiţi care strat de bază trebuie să fie activ la pornire.</strong></p>
+<p>Alegerea se limitează la lista straturilor de bază activate pentru grupul cartografic în care lucrați.</p>
+<p>Puteți începe și fără un strat de bază activ.</p>
+<h4 id="date-de-descriere"><a class="docs-heading-link" href="#date-de-descriere"><span id="description-data"></span>Date de descriere</a></h4>
+<ul>
+<li><strong><code>Public title</code>:</strong> titlul serviciului WebGis, acesta va apărea la nivelul de capăt al fontului și în antetul clientului.</li>
+<li><strong><code>Description</code>:</strong> Descrierea proiectului, va apărea la nivelul portalului public.</li>
+<li><strong><code>Thumbnail (Logo)</code>:</strong> logo-ul pentru asocierea cu proiectul. Această imagine va fi vizualizată în lista proiectelor din cadrul grupului cartografic</li>
+<li><strong><code>URL alias</code>:</strong> un URL lizibil pentru hartă. Utilizați numai litere, numere, hyphens (<code>-</code>) și subliniază (<code>_</code>); spaţiile şi alte caractere nu sunt permise.</li>
+</ul>
+<p>Titlul asociat serviciului WebGis este moștenit de următoarele setări evaluate în ordinea priorității următoare:</p>
+<ul>
+<li>Titlul public: dacă este stabilit</li>
+<li>QGIS titlul proiectului: dacă este stabilit pe <strong>Sesiunea generală</strong> din <strong>QGIS Proprietățile proiectului</strong></li>
+<li>Denumirea QGIS fișier proiect</li>
+</ul>
+<h4 id="opțiuni-și-acțiuni"><a class="docs-heading-link" href="#opțiuni-și-acțiuni"><span id="options-and-actions"></span>Opțiuni și acțiuni</a></h4>
+<ul>
+<li><strong><code>User QGIS project map start extent as WebGis init extent</code></strong>: verifica acest control daca doriti setarea marimii initiale a proiectului QGSI</li>
+</ul>
+<p>În caz contrar, extinderea inițială va corespunde celei maxime definite pe baza extinderii asociate cu WMS capacitatea QGIS proiect (<strong>Proprietăţi ale proiectului -&gt; QGIS Server -&gt; WMS Capacități (dimensiuni Advertised)</strong>)</p>
+<ul>
+<li><p><strong><code>Tab&#39;s TOC active as default</code></strong>: set tab-ul lui TOC (Layers, Straturi de bază, Legendă) deschis implicit la pornirea serviciului WebGis</p>
+</li>
+<li><p><strong><code>Tab’s TOC layer initial status</code></strong>: este posibil să se definească dacă lista stratului de TOC este prăbușită sau extinsă la începerea serviciului WebGis</p>
+</li>
+<li><p><strong><code>Map themes list initial status</code></strong>: este posibil să se definească dacă lista temelor (vizurilor) asociate eventual proiectului este prăbușită sau extinsă la începerea serviciului WebGis</p>
+</li>
+<li><p><strong><code> Legend position rendering</code></strong>: această opțiune permite stabilirea poziției de redare a legendei:</p>
+<ul>
+<li><strong>Într-un OET separat:</strong> valoarea implicită, legenda este transformată într-o filă separată</li>
+<li><strong>În straturile TOC:</strong> legenda este redată în interiorul straturilor toc (ca în QGIS)</li>
+</ul>
+</li>
+<li><p><strong><code>Start left sidebar collassed</code></strong>: determină bara laterală stângă a WebGis să fie închisă la pornire</p>
+</li>
+<li><p><strong><code>Show the Metadata&#39; section on left bar</code></strong>: este posibil să se aleagă dacă arată sau ascunde secțiunea &quot;Metadate&quot; pe bara stângă a clientului</p>
+</li>
+<li><p><strong><code>Automatic zoom to query result features</code></strong>: dacă în rezultatele unei căutări există doar caracteristici ale unui strat, zoom-ul automat WebGis pe extinderea lor</p>
+</li>
+</ul>
+<p>Următoarele opțiuni vă permit să definiți tipul de WMS / WFS interogarea care trebuie efectuată și numărul maxim de rezultate care pot fi obținute în urma unei cereri.</p>
+<ul>
+<li><strong><code>WMS GeMap image format</code></strong>*: definirea formatului de imagine asociat WMS servicii în hartă (PNG 16bit raccomaned pentru cel mai bun manager al transaprtenței)</li>
+<li><strong><code>Max feature to get for query</code></strong>*: numărul maxim de caracteristici returnate în modul de interogare unică sau multiplă (default: 5; valoare recomandată: 50)</li>
+<li><strong><code>Query control mode</code></strong>*: singur sau multiplu</li>
+<li><strong><code>Query by bbox control mode</code></strong>*: singur sau multiplu</li>
+<li><strong><code>Query by polygon control mode</code></strong>*: singur sau multiplu</li>
+</ul>
+<p> În ultima cutie trebuie să definiţi furnizorii care să fie asociaţi cu controlul hărţii geocoding:</p>
+<ul>
+<li><strong><code> Geocoding</code></strong>:<ul>
+<li><strong>Nominatim (OSM):</strong> adrese bazate pe OpenStreetMap</li>
+<li><strong>Bing Streets:</strong> Adrese bazate pe hărțile Bing</li>
+<li><strong>Locurile Bing:</strong> locuri bazate pe hărțile Bing (servicii disponibile doar pentru SUA)</li>
+</ul>
+</li>
+</ul>
+<p>Furnizorii de servicii de facilitare sunt desfășurați la cererea generală <a href="/pr/73/ro/docs/settings/"> nivelul de setări</a>.</p>
+<p><strong>ATENŢIE:</strong> conţinutul marcat cu * sunt obligatorii.</p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-project-add-option.avif" alt="Captură de ecran: G3W-SUITE Opțiune de adăugare a proiectului de administrație" loading="lazy"></p>
+<p>După completarea în diferite forme, faceți clic pe butonul Salvare pentru a confirma opțiunile.</p>
+<p><img src="/pr/73/img/manual-english-buttom-save.avif" alt=" Buton: Salvare" loading="lazy"></p>
+<p><strong>Dacă operaţiunea va avea succes, vom vedea că noul proiect va apărea în lista proiectelor din Grupul Cartografic de lucru.</strong></p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-project-addproject-result.avif" alt="Captură de ecran: G3W-SUITE Administrare Proiect Adaugă rezultatul proiectului" loading="lazy"></p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-portal-groups.avif" alt="Captură de ecran: G3W-SUITE Grupurile de portaluri" loading="lazy"></p>
+<h3 id="proiecte-integrate"><a class="docs-heading-link" href="#proiecte-integrate"><span id="embedded-projects"></span>Proiecte integrate</a></h3>
+<p>Vezi? <a href="/pr/73/ro/docs/project-properties/#embedded-project"> proiecte integrate</a> pentru ordinea de publicare și modul în care actualizările afectează proiectele dependente.</p>
+<h3 id="defineşte-comanda-webgis-de-pe-frontend"><a class="docs-heading-link" href="#defineşte-comanda-webgis-de-pe-frontend"><span id="define-the-webgis-order-on-the-frontend"></span>Defineşte comanda WebGis de pe FrontEnd</a></h3>
+<p>Ordinea serviciilor WebGis enumerate în cadrul Grupului Tematic la nivel FrontEnd reflectă ordinea definită la nivelul sesiunii de administrare corespunzătoare.
+Este posibil să se definească un ordin personalizat prin mutarea proiectelor publicate prin drag&amp;drop.</p>
+<h2 id="actualizează-serviciile-webgis"><a class="docs-heading-link" href="#actualizează-serviciile-webgis"><span id="update-webgis-services"></span>Actualizează serviciile WebGIS</a></h2>
+<p>Vizualizați și interacționați cu proiectele publicate în fiecare grup cartografic.</p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-project-list.avif" alt="Captură de ecran: G3W-SUITE Lista de proiecte de administrare" loading="lazy"></p>
+<p>Utilizați prima pictogramă pentru a marca un proiect și să-l arate pe tabloul de bord de administrare.</p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-dashboard.avif" alt="Captură de ecran: G3W-SUITE Dashboard de administrare" loading="lazy"></p>
+<p>La <strong>actualizare</strong> un serviciu WebGis publicat, accesează lista proiectelor din Cartographic Group.</p>
+<p>Click pe <strong>Editare</strong> <img src="/pr/73/img/manual-english-iconsmall-edit.avif" alt="Screenshot: Editare iconmic" loading="lazy"> Pictogramă plasată în partea de sus a serviciului WebGis și reîncărcați QGIS fișier cu modificările efectuate în forma relevantă.</p>
+<p>Click pe <strong>SALVARE</strong> buton pentru a confirma schimbarea.</p>
+<p>Întotdeauna pornind de la lista de servicii WebGis, este posibil să se gestioneze numeroase aspecte funcționale asociate cu acestea.</p>
+<h3 id="unelte-de-bază"><a class="docs-heading-link" href="#unelte-de-bază"><span id="basic-tools"></span>Unelte de bază</a></h3>
+<p><strong>În această secțiune este, prin urmare, posibilă vizualizarea listei proiectelor cartografice prezente, vizualizarea acestora, gestionarea acestora și crearea unor proiecte noi.</strong></p>
+<p>Prin intermediul pictogramelor unice, plasate la nivelul fiecărui proiect, este posibil:</p>
+<ul>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-viewmap.avif" alt="Screenshot: Iconmic Viewmap" loading="lazy"> <strong>Afișează proiectul cartografic pe interfața WebGis:</strong> pentru a verifica afişajul de către utilizator</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-layerlist.avif" alt="Screenshot: Iconmic Layerlist" loading="lazy"> <strong>Accesează lista straturilor</strong> prezent în cadrul proiectului și să definească aspectele lor funcționale</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-view.avif" alt="Captura de ecran: Iconmic View" loading="lazy"> <strong>Arată detalii</strong>: pentru fiecare serviciu WebGis va fi posibil să accesați un rezumat detaliat care va lista toate setările activate și widget-uri:</p>
+<ul>
+<li>permisiuni de acces și modificare</li>
+<li>lista căutărilor active</li>
+<li>permisiuni de editare pe straturi individuale</li>
+<li>definirea constrângerilor alfanumerice și geografice</li>
+<li>constrângeri de vizibilitate pe straturi</li>
+<li>constrângeri de vizibilitate în domeniile atributelor</li>
+</ul>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-wms.avif" alt="Captura de ecran: Iconmic WMS" loading="lazy"> <strong>Testaţi WMS Capabilități</strong> a proiectului</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-edit.avif" alt="Screenshot: Editare iconmic" loading="lazy"> <strong>Actualizează un proiect:</strong> actualizarea QGIS fișier și alte opțiuni legate de proiect</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-erase.avif" alt="Capturare ecran: Erază mică de iconiță" loading="lazy"> <strong>Elimină un proiect cartografic</strong>
+<strong>Atenţie:</strong> eliminarea unui proiect elimină și toate widget-urile (de exemplu căutările) care vor fi orfane după eliminarea proiectului</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-download.avif" alt="Screenshot: Iconmic Download" loading="lazy"> <strong>Descărcarea QGIS proiect</strong></p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-ogc.avif" alt="Captura de ecran: Iconmic OGC" loading="lazy"> <strong>Lista serviciilor OGC</strong> asociate cu proiectul</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-message.avif" alt="Captura de ecran: Iconmic Message" loading="lazy"> <strong>Mesaje</strong> instrumentul vă permite să definiţi mesajele personalizate (timed) vizibile la începerea serviciului WebGis</p>
+</li>
+</ul>
+<p>În cazul cererii de ștergere a serviciului WebGis, un popup va întreba dacă ștergerea Webgis ar trebui să fie permanentă sau o dezactivare simplă, care poate fi restabilită de la <strong>Gunoi</strong> meniu.</p>
+<p><img src="/pr/73/img/manual-english-projecet-delete.avif" alt="Screenshot: Ștergere proiect" loading="lazy"></p>
+<p> <strong>Mai jos sunt câteva perspective în caracteristici specifice</strong></p>
+<h4 id="arată-detalii"><a class="docs-heading-link" href="#arată-detalii"><span id="show-details"></span>Arată detalii</a></h4>
+<p>Un instrument util pentru a avea un rezumat al tuturor setărilor și funcțiilor conectate la proiect.</p>
+<p><img src="/pr/73/img/manual-english-tools-details.avif" alt="Captura de ecran: Unelte Detalii" loading="lazy"></p>
+<h4 id="mesaje"><a class="docs-heading-link" href="#mesaje"><span id="messages"></span>Mesaje</a></h4>
+<p>Instrumentul vă permite să definiţi mesajele personalizate (timed) vizibile la începerea serviciului WebGis.</p>
+<p>Prin click pe pictogramă, mesajele asociate cu serviciul sunt afișate.</p>
+<p><img src="/pr/73/img/manual-english-messages-list.avif" alt="Screenshot: Lista mesajelor" loading="lazy"></p>
+<p>Folosind tasta + Mesaj este posibil să se creeze un mesaj nou prin definirea:</p>
+<ul>
+<li>titlu</li>
+<li>mesaj (de asemenea, în html)</li>
+<li>tipul mesajului (info, avertizare, eroare, critică)</li>
+<li>perioada de valabilitate (opțional)</li>
+</ul>
+<p> <img src="/pr/73/img/manual-english-messages-new.avif" alt="Captură de ecran: Mesaje noi" loading="lazy"></p>
+<h4 id="gunoiul-proiectului"><a class="docs-heading-link" href="#gunoiul-proiectului"><span id="project-trash"></span>Gunoiul proiectului</a></h4>
+<p>Operaţiunea de ştergere a unui proiect nu este definitivă.
+Proiectul cu tot conţinutul său (widget-uri şi setări) este mutat la sesiunea de gunoi.</p>
+<p>Este posibil să accesăm lista proiectelor distruse și a funcțiilor de restaurare prin tab-ul Trash poziționat chiar deasupra listei de proiecte publicate</p>
+<p><img src="/pr/73/img/manual-english-g3wadmin-trash-project.avif" alt="Captură de ecran: G3W-ADMIN Proiect de gunoi" loading="lazy"></p>
+<p>Restaurarea unui proiect presupune restaurarea tuturor setărilor/funcţiilor accesorii ale proiectului (permisii, căutări, editarea seturilor, descărcări, etc...).</p>
+<p><strong>Eliminarea unui proiect din gunoi este o acţiune ireversibilă.</strong></p>
+<h3 id="crearea-hărții-de-prezentare-a-serviciilor-webgis"><a class="docs-heading-link" href="#crearea-hărții-de-prezentare-a-serviciilor-webgis"><span id="setting-up-the-overview-map-for-webgis-services"></span>Crearea hărții de prezentare a serviciilor WebGis</a></h3>
+<p>În această sesiune este posibilă definirea care dintre proiectele cartografice încărcate în cadrul grupului vor fi utilizate ca o hartă panoramică.</p>
+<p>Pentru a seta harta panoramica, alege proiectele și bifa caseta de bifare în <strong><code>Overview</code></strong> Coloana.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigare documentație">
+      <form class="docs-search" role="search" data-index-url="/pr/73/ro/docs/search-index.json"
+        data-searching="Caut..."
+        data-empty="Nu s-au găsit rezultate."
+        data-results="Rezultate căutare"
+        data-error="Căutarea nu este disponibilă.">
+        <label for="docs-search-input" class="sr-only">Caută în documentație</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Caută în documentație" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/ro/news/v3.11/">Versiune 3.11</a><a href="/pr/73/ro/news/v3.10/">Versiune 3.10</a><a href="/pr/73/ro/news/v3.9/">Versiune 3.9</a><a href="/pr/73/ro/news/v3.8/">Versiune 3.8</a><a href="/pr/73/ro/news/v3.7/">Versiune 3.7</a><a href="/pr/73/ro/news/v3.6/">Versiune 3.6</a><a href="/pr/73/ro/news/v3.5/">Versiune 3.5</a><a href="/pr/73/ro/news/v3.4/">Versiune 3.4</a><a href="/pr/73/ro/news/v3.3/">Versiune 3.3</a><a href="/pr/73/ro/news/v3.2/">Versiune 3.2</a><a href="/pr/73/ro/news/v3.1/">Versiune 3.1</a><a href="/pr/73/ro/news/v3.0/">Versiune 3.0</a></details>
+      <section><details><summary><h2>Începutul</h2></summary><a href="/pr/73/ro/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/73/ro/docs/quick-start/">Pornire rapidă</a><a href="/pr/73/ro/docs/demo/">DemoName</a><a href="/pr/73/ro/docs/publish-a-webgis-service/">Publică un serviciu WebGIS</a><a href="/pr/73/ro/docs/try-layer-tools-in-the-demo/">Încearcă unelte de strat în demo</a><a href="/pr/73/ro/docs/try-online-editing/">Încercați editarea online</a><a href="/pr/73/ro/docs/components-of-g3w-suite/">Componentele G3W-SUITE</a><a href="/pr/73/ro/docs/versions-and-compatibility/">Variante și compatibilitate</a></details></section><section><details><summary><h2>Instalați și mențineți</h2></summary><a href="/pr/73/ro/docs/docker-installation/">Instalare Docker</a><a href="/pr/73/ro/docs/manual-installation/">Instalare manuală</a><a href="/pr/73/ro/docs/docker-environment-variables/">Variabilele mediului Docker</a><a href="/pr/73/ro/docs/settings/">Configurări</a><a href="/pr/73/ro/docs/social-login/">Autentificare socială</a><a href="/pr/73/ro/docs/double-factor-authentication-2fa/">Autentificare dublă a factorului (2FA)</a></details></section><section><details open><summary><h2>Pregătește și publică un WebGIS</h2></summary><a href="/pr/73/ro/docs/manage-qgis-data/">Gestionează QGIS date</a><a href="/pr/73/ro/docs/qgis-project-settings/">QGIS: setările proiectului</a><a href="/pr/73/ro/docs/project-properties/">Proprietățile proiectului</a><a href="/pr/73/ro/docs/layer-properties/">Proprietăți plan</a><a href="/pr/73/ro/docs/webgis-roles-and-organization/">Roluri și organizare WebGIS</a><a href="/pr/73/ro/docs/access-policy-examples/">Exemple de politici de acces</a><a href="/pr/73/ro/docs/administration-panel/">Panou de administrare</a><a href="/pr/73/ro/docs/users-and-macro-groups/">Utilizatori și macrogrupuri</a><a href="/pr/73/ro/docs/cartographic-groups/">Grupuri cartografice</a><a href="/pr/73/ro/docs/manage-cartographic-groups/">Gestionează grupuri cartografice</a><a href="/pr/73/ro/docs/publish-and-update-webgis-services/" aria-current="page">Publică și actualizează serviciile WebGIS</a><a href="/pr/73/ro/docs/g3w-suite-base-layers/">G3W-SUITE straturi de bază</a><a href="/pr/73/ro/docs/group-base-layers-and-languages/">Straturi de bază și limbi de grup</a><a href="/pr/73/ro/docs/layer-tools/">Unelte plan</a><a href="/pr/73/ro/docs/layer-visibility-and-constraints/">Vizibilitatea și constrângerile straturilor</a><a href="/pr/73/ro/docs/search-widgets/">Căutare widget-uri</a><a href="/pr/73/ro/docs/configure-charts/">Configurează diagrame</a></details></section><section><details><summary><h2>Folosirea și personalizarea WebGIS</h2></summary><a href="/pr/73/ro/docs/access-portal/">Portalul de acces</a><a href="/pr/73/ro/docs/map-client/">Client hartă</a><a href="/pr/73/ro/docs/map-navigation-and-queries/">Navigare pe hartă și întrebări</a><a href="/pr/73/ro/docs/map-queries-and-results/">Interogările și rezultatele hărții</a><a href="/pr/73/ro/docs/layers-and-attribute-table/">Straturi și tabel atribut</a><a href="/pr/73/ro/docs/map-tools/">Unelte de hărți</a><a href="/pr/73/ro/docs/bottom-panel-and-time-series/">Panou de jos și serie de timp</a><a href="/pr/73/ro/docs/online-editing/">Editare online</a><a href="/pr/73/ro/docs/prepare-a-project-for-editing/">Pregătește un proiect de editare</a><a href="/pr/73/ro/docs/editing-permissions/">Editare permisiuni</a><a href="/pr/73/ro/docs/editing-tools/">Unelte de editare</a><a href="/pr/73/ro/docs/editing-related-records/">Editare înregistrări aferente</a><a href="/pr/73/ro/docs/editing-constraints/">Editarea constrângerilor</a><a href="/pr/73/ro/docs/geocoding/">Geocodare</a><a href="/pr/73/ro/docs/branding/">Marcare</a></details></section><section><details><summary><h2>Integrarea și contribuția</h2></summary><a href="/pr/73/ro/docs/editing-via-iframe/">Editare prin intermediul IFRAME</a><a href="/pr/73/ro/docs/elasticsearch-integration/">Integrarea cercetării elastică</a><a href="/pr/73/ro/docs/translate-g3w-suite/">Tradu G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Ai nevoie de ajutor?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forumul comunitar</h3>
+          <p>Pune întrebări, raportează probleme și conectează-te cu alți utilizatori și dezvoltatori, este gratuit.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Du-te la forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Sprijin profesional</h3>
+          <p>Instalare, formare și dezvoltare personalizată. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, sponsor principal al proiectului.</p>
+          <a href="mailto:info@gis3w.it?subject=Sprijin G3W-SUITE" class="btn btn--outline btn--sm mt-2">Scrie info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Proiect</h5>
+        <nav class="footer-links" aria-label="Legături de proiect">
+          <a href="/pr/73/ro/about/#open-source-ecosystem">Caracteristici</a>
+          <a href="/pr/73/ro/about/#g3w-admin">Componente</a>
+          <a href="/pr/73/ro/news/">Ştiri</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Sprijin</h5>
+        <nav class="footer-links" aria-label="Legături de sprijin">
+          <a href="/pr/73/ro/docs/">Documentație</a>
+          <a href="/pr/73/ro/docs/quick-start/">Pornire rapidă</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Raportează o problemă</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Legături comunitare">
+          <a href="/pr/73/ro/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/ro/community/">Community</a>
+          <a href="/pr/73/ro/sponsors/">Sponsori</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistem</h5>
+        <nav class="footer-links" aria-label="Legături ecosistemice">
+          <a href="/pr/73/ro/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licență MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/ro/" aria-label="G3W-SUITE acasă">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS cu sursă deschisă pentru QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Legături sociale">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Anunț de confidențialitate</h2>
+    <p>Acesta este conținutul extern găzduit pe YouTube. Când îl joci, poate stoca cookie-uri și procesa datele. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politica de confidențialitate</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termeni de serviciu</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptă şi joacă</button>
+      <button type="button" data-youtube-consent="remember">Acceptă şi nu mai întreba încă o dată.</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

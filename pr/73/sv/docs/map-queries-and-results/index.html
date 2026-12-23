@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Karta frågor och resultat</title>
+<meta name="description" content="Högerklicka på kartan frågor kartan med hjälp av kärnprovtagningsmetoden, visar resultat för alla lager under den klickade punkten.">
+  <link rel="alternate" href="/pr/73/it/docs/map-queries-and-results/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/map-queries-and-results/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/map-queries-and-results/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/map-queries-and-results/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/map-queries-and-results/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/map-queries-and-results/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/map-queries-and-results/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/map-queries-and-results/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/map-queries-and-results/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/map-queries-and-results/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/map-queries-and-results/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/map-queries-and-results/" hreflang="uk">
+</head>
+<body class="page-docs-map-queries-and-results">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/sv/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Öppna menyn">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Huvudnavigering">
+      <ul class="nav-list">
+        <li><a href="/pr/73/sv/about/">Om</a></li>
+        <li><a href="/pr/73/sv/docs/" aria-current="page">Dokumentation</a></li>
+        <li><a href="/pr/73/sv/sponsors/">Sponsorer</a></li>
+        <li><a href="/pr/73/sv/news/">Nyheter</a></li>
+        <li><a href="/pr/73/sv/community/">Gemenskap</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Swedish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Välj ett språk</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv" checked><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Brödsmulenavigering"><div class="container"><ol><li><a href="/pr/73/sv/">Startsida</a></li><li><a href="/pr/73/sv/docs/">Dokumentation</a></li><li aria-current="page">Karta frågor och resultat</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/map-queries-and-results.md">Redigera</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="karta-frågor-och-resultat"><span id="map-queries-and-results"></span>Karta frågor och resultat</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="kartafråga"><a class="docs-heading-link" href="#kartafråga"><span id="map-query"></span>Kartafråga</a></h2>
+<p>Högerklicka på kartan frågor kartan med hjälp av kärnprovtagningsmetoden, visar resultat för alla lager under den klickade punkten.</p>
+<p>Om ett specifikt lager väljs i TOC, är resultaten begränsade till det lagret.</p>
+<p>Högerklicka på kartan för att få åtkomst till funktioner för den valda punkten och andra åtgärder.</p>
+<p><img src="/pr/73/img/manual-english-right-click.avif" alt="Skärmbild: Right Click" loading="lazy"></p>
+<h3 id="query-typ"><a class="docs-heading-link" href="#query-typ"><span id="query-type"></span>Query Typ</a></h3>
+<p><img src="/pr/73/img/manual-english-icon-navigation-querylayer.avif" alt="Ikon: Navigation Querylayer" loading="lazy"> <strong>Point query</strong></p>
+<p>Poängfrågan agerar, som standard, med kodningsmetoden, som ger information om alla lager (inställd som querable i lagret. QGIS projekt) underliggande den punkt där du klickar med musen eller ritar en ruta.</p>
+<p>För att fråga ett enda lager måste det tidigare väljas på TOC-nivå.</p>
+<p><img src="/pr/73/img/manual-english-icon-navigation-query-area-icon.avif" alt="Ikon: Navigation Query Area" loading="lazy"> <strong>Area query</strong></p>
+<p>Använd en områdesfråga för att söka projektskikt med en polygon:</p>
+<ul>
+<li>drag: rektanglar, cirklar eller friformiga polygoner</li>
+<li>härrör från en funktion av ett polygonalt lager som finns i projektet eller läggs till av användaren</li>
+</ul>
+<p>Resultatet av denna typ av fråga kan baseras på den geometriska verksamhets skärningspunkten och inneslutningen.</p>
+<p>Valet som görs via rullgardinsmenyn gör att du kan flytta från ett resultat till ett annat dynamiskt.</p>
+<p><img src="/pr/73/img/manual-english-query-intersect-within.avif" alt="Skärmdump: Värd Intersect Inom" loading="lazy"></p>
+<p>Query-området verktyg fungerar också på lagren som läggs till med hjälp av AddLayer verktyget</p>
+<p><strong>NB:</strong> Det kommer att vara möjligt att zooma på funktionen som är associerad med de enskilda resultaten endast om alternativet <strong><code>Add geometry to object response</code></strong> har aktiverats vid QGIS Projektnivå (<strong><code>Project → Properties, QGIS Server session</code></strong>).</p>
+<h2 id="visa-sökresultat"><a class="docs-heading-link" href="#visa-sökresultat"><span id="viewing-query-results"></span>Visa sökresultat</a></h2>
+<p>Displayen av attributen för de queried geometrierna är som standard strukturerad på en enda kolumn men i QGIS Projekt (projekt)<strong><code>Vector properties → Attributes Form</code></strong>), du kan skapa anpassade attributformer (tabbar, grupper ...)</p>
+<p>När du frågar en geometri kommer formstrukturen att replikeras på kundnivå.</p>
+<p><img src="/pr/73/img/manual-english-g3wclient-attribute-view.avif" alt="Skärmdump: G3wclient Attribute View" loading="lazy"></p>
+<p>Alla länkar till foton kommer att avgöra visning av en klickbar förhandsvisning, alla länkar till länkar eller annat multimediainnehåll kommer att avgöra visning av den öppna knappen som tillåter samråd med länken.</p>
+<p>För ytterligare information på denna punkt, se <a href="/pr/73/sv/docs/layer-properties/#viewing-multimedia-content"><strong>Dedikerad punkt</strong></a>.</p>
+<h3 id="enkelt-resultat"><a class="docs-heading-link" href="#enkelt-resultat"><span id="single-result"></span>Enkelt resultat</a></h3>
+<p>Om frågan ger ett enda resultat visas attributen enligt formuläret som definieras i QGIS projekt eller som kolumnlista</p>
+<p> <img src="/pr/73/img/manual-english-g3wclient-fomr-1-n-plots.avif" alt="Skärmdump: G3wclient Fomr 1 N Plots" loading="lazy"></p>
+<p>Baren ovanför sökresultaten visar följande ikoner:
+<img src="/pr/73/img/manual-english-g3wclient-attribute-icons.avif" alt="Skärmdump: G3wclient Attribute Icons" loading="lazy"></p>
+<ul>
+<li><strong>Zooma till funktion:</strong> om funktionen aktiveras på Egenskaperna QGIS Projektprojekt</li>
+<li><strong>Visa relationer (1: N):</strong> Om det finns på QGIS Projektprojekt</li>
+<li><strong>Visa relationsdiagram:</strong> visning av tomter relaterade till 1: N-relaterade data. Endast om 1: N-relationer är förknippade med det förhörda lagret och tomterna har aktiverats på referenstabellerna.</li>
+<li><strong>Print Atlas:</strong> Skriver rapporterna (atlas) (om det anges) QGIS projekt) relaterat till den sökta funktionen</li>
+<li><strong>Ta bort funktionen från resultat:</strong> ta bort funktionen till den aktuella listan över resultat (användbart att välja manuellt listan över objekt för att välja/nedladdning)</li>
+<li><strong>Lägg till/Ta bort urval:</strong> Lägg till/ta bort funktionerna i det aktuella urvalet</li>
+<li><strong>Kopiera kart URL pekar på geometrin:</strong> för att skapa en parameteriserad URL som pekar på dessa funktioner</li>
+<li><strong>Redigering:</strong> att börja redigera direkt på den här funktionen</li>
+<li><strong>Ladda ner enskilda resultat (Shapefile, GPK, GPX, CSV, XLS):</strong> om det aktiveras under administrationssessionen</li>
+</ul>
+<h3 id="multipelt-resultat"><a class="docs-heading-link" href="#multipelt-resultat"><span id="multiple-results"></span>Multipelt resultat</a></h3>
+<p>Om frågan ger fler resultat kommer dessa att listas som en lista med möjlighet att utöka detaljerad information.</p>
+<p><img src="/pr/73/img/manual-english-g3wclient-attribute-list.avif" alt="Skärmdump: G3wclient Attribute List" loading="lazy"></p>
+<p>En serie ikoner, som rör listan över resulterande funktioner, gör att du kan:
+ <img src="/pr/73/img/manual-english-g3wclient-attribute-list-icons.avif" alt="Skärmdump: G3wclient Attribute List Icons" loading="lazy"></p>
+<ul>
+<li><strong>Zooma till funktioner resulterar i omfattning:</strong> om funktionen aktiveras på Egenskaperna QGIS Projektprojekt</li>
+<li><strong>Print Atlas:</strong> Skriver rapporterna (atlas) (om det anges) QGIS projekt) relaterat till alla resultat</li>
+<li><strong>Ladda ner alla resultat (Shapefile, GPK, GPX, CSV, XLS):</strong> om det aktiveras under administrationssessionen</li>
+<li><strong>Lägg till funktion på resultat:</strong> lägga till funktioner (klicka på kartan) till den aktuella listan över resultat (användbart att välja manuellt listan över objekt för att välja/nedladdning)</li>
+<li><strong>Lägg till/Ta bort urval:</strong> lägga till/ta bort listan över funktioner resulterar i det aktuella urvalet</li>
+</ul>
+<h2 id="visa-11-inlämning-och-1n-relationsdata"><a class="docs-heading-link" href="#visa-11-inlämning-och-1n-relationsdata"><span id="display-11-join-and-1n-relation-data"></span>Visa 1:1 (inlämning) och 1:N relationsdata</a></h2>
+<h3 id="gå-med-data"><a class="docs-heading-link" href="#gå-med-data"><span id="join-data"></span>Gå med data</a></h3>
+<p>Fälten som uppstår genom en förening (skapad i QGIS) med ett tredje lager kommer automatiskt att synas i slutet av föräldraskiktets fält eller, om ett anpassat formulär definieras, i formuläret enligt de definierade specifikationerna.</p>
+<h3 id="1n-relationsdata"><a class="docs-heading-link" href="#1n-relationsdata"><span id="1n-relation-data"></span>1:N relationsdata</a></h3>
+<p>Om det, vid QGIS projektnivå, <strong>en eller flera typ 1:n relationer</strong> har associerats med ett lager, ikonen <strong>Visa relationer</strong> kommer att visas i attributformen.</p>
+<p><img src="/pr/73/img/manual-english-icon-relations.avif" alt="Ikon: Relationer" loading="lazy"></p>
+<p>Genom att klicka på ikonen kommer du att komma åt <strong>Förteckning över 1:N relationer</strong> närvarande och, från dessa, listan över barnregister som är förknippade med de enskilda relationerna. </p>
+<p>Om relationerna införs i en anpassad form avsedd för att visa attribut (QGIS Angeformulär), sedan kommer länken till dem att visas direkt i formuläret för föräldraattribut.</p>
+<p><img src="/pr/73/img/manual-english-g3wclient-relations-records-view.avif" alt="Skärmdump: G3wclient Relations Records View" loading="lazy"></p>
+<p>Efter att ha tillgång till en av de befintliga relationerna kommer barnets poster att visas i tabellformat.</p>
+<p>Ovanför tabellen kommer ett dedikerat avsnitt att rapportera huvudinformationen för föräldrafunktionen (breadcrumps).</p>
+<p><img src="/pr/73/img/manual-english-g3wclient-relations-records-view.avif" alt="Skärmdump: G3wclient Relations Records View" loading="lazy"></p>
+<p>Ett filter, som används generiskt till innehållet i alla fält, gör att du kan filtrera listan över barnposter.</p>
+<p>Ikonen till vänster om varje rekord kan du växla från den klassiska bordsvyn till den baserat på någon form som definieras på den. QGIS Projektprojekt</p>
+<p>I fallet med <strong>länkar till multimediainnehåll</strong>Förhandsvisningar av bilderna och/eller <strong><code>Open</code> knapp knapp knapp</strong> visas för samråd med olika typer av innehåll.</p>
+<p>Vid <strong>aktiva tomter</strong> på den relaterade tabellen visas dessa genom <strong><code>Show charts</code></strong> högst upp till höger.</p>
+<p><img src="/pr/73/img/manual-english-g3wclient-relations-view.avif" alt="Skärmdump: G3wclient Relations View" loading="lazy"></p>
+<h2 id="parameteriserade-url"><a class="docs-heading-link" href="#parameteriserade-url"><span id="parameterized-urls"></span>Parameteriserade URL</a></h2>
+<p>Lägg till parametrar i en projektURL för att öppna en viss utsträckning, funktion eller karttema:</p>
+<ul>
+<li><code>map_extent</code>ange den ursprungliga omfattningen i projektet CRS: <code>&lt;project_url&gt;?map_extent=Xmin,Ymin,Xmax,Ymax</code>.</li>
+<li><code>zoom_to_fid</code>Zooma till en funktion genom lager ID och FID: <code>&lt;project_url&gt;?zoom_to_fid=&lt;layer_id&gt;|&lt;fid&gt;</code>.</li>
+<li><code>ztf</code>zooma till funktioner genom attributvärde, med hjälp av lager-ID eller namn: <code>&lt;project_url&gt;?ztf=&lt;layer_id_or_name&gt;:&lt;field&gt;=&lt;value&gt;</code>.</li>
+<li><code>map_theme</code>: tillämpa ett tema som definieras i QGIS Projekt: <code>&lt;project_url&gt;?map_theme=&lt;theme_name&gt;</code>.</li>
+</ul>
+<p>För <code>ztf</code>kombinera förhållanden med <code>AND</code> eller <code>OR</code>Till exempel: <code>&lt;project_url&gt;?ztf=roads:type=primaryANDstatus=open</code>.</p>
+<p>Koda specialkaraktärer i parametervärden och använd <code>&amp;</code> att separera flera parametrar.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Dokumentationsnavigering">
+      <form class="docs-search" role="search" data-index-url="/pr/73/sv/docs/search-index.json"
+        data-searching="Söker..."
+        data-empty="Inga resultat hittades."
+        data-results="Sökresultat"
+        data-error="Sökningen är inte tillgänglig. Försök igen.">
+        <label for="docs-search-input" class="sr-only">Sök i dokumentationen</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Sök i dokumentationen" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/sv/news/v3.11/">Version 3.11</a><a href="/pr/73/sv/news/v3.10/">Version 3.10</a><a href="/pr/73/sv/news/v3.9/">Version 3.9</a><a href="/pr/73/sv/news/v3.8/">Version 3.8</a><a href="/pr/73/sv/news/v3.7/">Version 3.7</a><a href="/pr/73/sv/news/v3.6/">Version 3.6</a><a href="/pr/73/sv/news/v3.5/">Version 3.5</a><a href="/pr/73/sv/news/v3.4/">Version 3.4</a><a href="/pr/73/sv/news/v3.3/">Version 3.3</a><a href="/pr/73/sv/news/v3.2/">Version 3.2</a><a href="/pr/73/sv/news/v3.1/">Version 3.1</a><a href="/pr/73/sv/news/v3.0/">Version 3.0</a></details>
+      <section><details><summary><h2>Komma igång</h2></summary><a href="/pr/73/sv/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/73/sv/docs/quick-start/">Snabbstart</a><a href="/pr/73/sv/docs/demo/">Demo</a><a href="/pr/73/sv/docs/publish-a-webgis-service/">Publicera en WebGIS-tjänst</a><a href="/pr/73/sv/docs/try-layer-tools-in-the-demo/">Prova lagerverktyg i demo</a><a href="/pr/73/sv/docs/try-online-editing/">Prova online redigering</a><a href="/pr/73/sv/docs/components-of-g3w-suite/">Komponenter av G3W-SUITE</a><a href="/pr/73/sv/docs/versions-and-compatibility/">Versioner och kompatibilitet</a></details></section><section><details><summary><h2>Installera och underhålla</h2></summary><a href="/pr/73/sv/docs/docker-installation/">Docker installation</a><a href="/pr/73/sv/docs/manual-installation/">Manuell installation</a><a href="/pr/73/sv/docs/docker-environment-variables/">Docker miljö variabler</a><a href="/pr/73/sv/docs/settings/">Inställningar</a><a href="/pr/73/sv/docs/social-login/">Social inloggning</a><a href="/pr/73/sv/docs/double-factor-authentication-2fa/">Dubbelfaktorautentisering (2FA)</a></details></section><section><details><summary><h2>Förbered och publicera en WebGIS</h2></summary><a href="/pr/73/sv/docs/manage-qgis-data/">Hantera QGIS Datadata data</a><a href="/pr/73/sv/docs/qgis-project-settings/">QGIS: projektinställningar</a><a href="/pr/73/sv/docs/project-properties/">Projektegenskaper</a><a href="/pr/73/sv/docs/layer-properties/">Layer egenskaper</a><a href="/pr/73/sv/docs/webgis-roles-and-organization/">WebGIS roller och organisation</a><a href="/pr/73/sv/docs/access-policy-examples/">Access policyexempel</a><a href="/pr/73/sv/docs/administration-panel/">Administration panel</a><a href="/pr/73/sv/docs/users-and-macro-groups/">Användare och makrogrupper</a><a href="/pr/73/sv/docs/cartographic-groups/">Kartografiska grupper</a><a href="/pr/73/sv/docs/manage-cartographic-groups/">Hantera kartografiska grupper</a><a href="/pr/73/sv/docs/publish-and-update-webgis-services/">Publicera och uppdatera WebGIS-tjänster</a><a href="/pr/73/sv/docs/g3w-suite-base-layers/">G3W-SUITE Baslager</a><a href="/pr/73/sv/docs/group-base-layers-and-languages/">Gruppbaslager och språk</a><a href="/pr/73/sv/docs/layer-tools/">Layer verktyg</a><a href="/pr/73/sv/docs/layer-visibility-and-constraints/">Layer synlighet och begränsningar</a><a href="/pr/73/sv/docs/search-widgets/">Sök widgets</a><a href="/pr/73/sv/docs/configure-charts/">Konfigurera diagram</a></details></section><section><details open><summary><h2>Använd och anpassa WebGIS</h2></summary><a href="/pr/73/sv/docs/access-portal/">Access Portal</a><a href="/pr/73/sv/docs/map-client/">Karta klient</a><a href="/pr/73/sv/docs/map-navigation-and-queries/">Karta navigering och frågor</a><a href="/pr/73/sv/docs/map-queries-and-results/" aria-current="page">Karta frågor och resultat</a><a href="/pr/73/sv/docs/layers-and-attribute-table/">Lager och attributbord</a><a href="/pr/73/sv/docs/map-tools/">Kartverktyg</a><a href="/pr/73/sv/docs/bottom-panel-and-time-series/">Bottom panel och tid serie</a><a href="/pr/73/sv/docs/online-editing/">Online redigering</a><a href="/pr/73/sv/docs/prepare-a-project-for-editing/">Förbered ett projekt för redigering</a><a href="/pr/73/sv/docs/editing-permissions/">Redigera behörigheter</a><a href="/pr/73/sv/docs/editing-tools/">Redigera verktyg</a><a href="/pr/73/sv/docs/editing-related-records/">Redigera relaterade poster</a><a href="/pr/73/sv/docs/editing-constraints/">Redigera begränsningar</a><a href="/pr/73/sv/docs/geocoding/">Geocoding</a><a href="/pr/73/sv/docs/branding/">Branding</a></details></section><section><details><summary><h2>Integrera och bidra</h2></summary><a href="/pr/73/sv/docs/editing-via-iframe/">Redigering via IFRAME</a><a href="/pr/73/sv/docs/elasticsearch-integration/">Elasticsearch integration</a><a href="/pr/73/sv/docs/translate-g3w-suite/">Översättning G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Behöver du hjälp?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Gemenskapsforum</h3>
+          <p>Ställ frågor, rapportera problem och kom i kontakt med andra användare och utvecklare, helt gratis.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Gå till forumet →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Professionellt stöd</h3>
+          <p>Installation, utbildning och anpassad utveckling. Av <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, projektets huvudsponsor.</p>
+          <a href="mailto:info@gis3w.it?subject=Support för G3W-SUITE" class="btn btn--outline btn--sm mt-2">Skriv till info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projekt</h5>
+        <nav class="footer-links" aria-label="Projektlänkar">
+          <a href="/pr/73/sv/about/#open-source-ecosystem">Funktioner</a>
+          <a href="/pr/73/sv/about/#g3w-admin">Komponenter</a>
+          <a href="/pr/73/sv/news/">Nyheter</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <nav class="footer-links" aria-label="Supportlänkar">
+          <a href="/pr/73/sv/docs/">Dokumentation</a>
+          <a href="/pr/73/sv/docs/quick-start/">Snabbstart</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Rapportera ett problem</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Gemenskapslänkar">
+          <a href="/pr/73/sv/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/sv/community/">Community</a>
+          <a href="/pr/73/sv/sponsors/">Sponsorer</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosystem</h5>
+        <nav class="footer-links" aria-label="Ekosystemlänkar">
+          <a href="/pr/73/sv/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Licens</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/sv/" aria-label="G3W-SUITE:s startsida">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS med öppen källkod för QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Sociala länkar">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

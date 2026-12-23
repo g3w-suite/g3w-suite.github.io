@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Hantera kartografiska grupper</title>
+<meta name="description" content="Från detta objekt kan du komma åt listan över de skapade kartografiska grupperna.">
+  <link rel="alternate" href="/pr/73/it/docs/manage-cartographic-groups/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/manage-cartographic-groups/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/manage-cartographic-groups/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/manage-cartographic-groups/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/manage-cartographic-groups/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/manage-cartographic-groups/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/manage-cartographic-groups/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/manage-cartographic-groups/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/manage-cartographic-groups/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/manage-cartographic-groups/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/manage-cartographic-groups/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/manage-cartographic-groups/" hreflang="uk">
+</head>
+<body class="page-docs-manage-cartographic-groups">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/sv/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Öppna menyn">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Huvudnavigering">
+      <ul class="nav-list">
+        <li><a href="/pr/73/sv/about/">Om</a></li>
+        <li><a href="/pr/73/sv/docs/" aria-current="page">Dokumentation</a></li>
+        <li><a href="/pr/73/sv/sponsors/">Sponsorer</a></li>
+        <li><a href="/pr/73/sv/news/">Nyheter</a></li>
+        <li><a href="/pr/73/sv/community/">Gemenskap</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Swedish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Välj ett språk</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv" checked><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Brödsmulenavigering"><div class="container"><ol><li><a href="/pr/73/sv/">Startsida</a></li><li><a href="/pr/73/sv/docs/">Dokumentation</a></li><li aria-current="page">Hantera kartografiska grupper</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/manage-cartographic-groups.md">Redigera</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="hantera-kartografiska-grupper"><span id="manage-cartographic-groups"></span>Hantera kartografiska grupper</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="grupplista"><a class="docs-heading-link" href="#grupplista"><span id="groups-list"></span>Grupplista</a></h2>
+<p><strong>Från detta objekt kan du komma åt listan över de skapade kartografiska grupperna.</strong></p>
+<h3 id="allmänna-insatser"><a class="docs-heading-link" href="#allmänna-insatser"><span id="general-operations"></span>Allmänna insatser</a></h3>
+<p>För varje grupp, titeln och associerad EPSG visas.</p>
+<p>Det finns också en rad ikoner för att få tillgång till specifika funktioner:</p>
+<ul>
+<li><img src="/pr/73/img/manual-english-icon-add.avif" alt="Icon: Lägg till" loading="lazy"> <strong>Lägg till ett nytt projekt (QGIS)</strong> publiceras som WebGis service</li>
+<li>Antal och länkar till projekt som publicerats inom koncernen</li>
+<li><img src="/pr/73/img/manual-english-icon-view.avif" alt="Ikon: Visa" loading="lazy"> <strong>Visa gruppdetaljer</strong></li>
+<li><img src="/pr/73/img/manual-english-icon-edit.avif" alt="Icon: Edit" loading="lazy"> <strong>Förändring</strong> gruppdefinitioner</li>
+<li><img src="/pr/73/img/manual-english-icon-erase.avif" alt="Ikon: Radera" loading="lazy"> <strong>Delete</strong> gruppgrupp</li>
+</ul>
+<p> Vid begäran om att ta bort kartografiska gruppen kommer en popup att fråga om raderingen av koncernen bör vara permanent eller en enkel deaktivering, som kan återställas från menyn papperskorgen.</p>
+<p> <img src="/pr/73/img/manual-english-group-delete.avif" alt="Skärmdump: Gruppdelete" loading="lazy"></p>
+<p><strong>Förhandling:</strong> Den permanenta borttagningen av kartografiska gruppen kommer att innebära:</p>
+<ul>
+<li>och <strong>borttagning av alla WebGis-tjänster</strong> däri,</li>
+<li>och <strong>borttagning av alla widgets</strong> (t.ex. sökningar) som skulle föräldralösas efter borttagning av WebGis-tjänsterna i gruppen. Se Widget-kapitlet för mer information.</li>
+</ul>
+<p>En stor <strong>+ ikon</strong> finns tillgänglig för att få tillgång till formuläret för att skapa en ny grupp.</p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-group-list.avif" alt="Skärmdump: G3W-SUITE Administration Group List" loading="lazy"></p>
+<p>Filterkartografiska grupper av:</p>
+<ul>
+<li>MacroGroup som de tillhör</li>
+<li>Den associerade EPSG</li>
+<li>De tillhörande Editor1/Editor2-användarna och Editor2/Viewer-användargrupperna</li>
+</ul>
+<p>Alternativen för detta sista filter varierar beroende på typen av inloggad användare.</p>
+<p><img src="/pr/73/img/manual-english-group-filter.avif" alt="Skärmdump: Gruppfilter" loading="lazy"></p>
+<h3 id="kartografiska-gruppen-trash"><a class="docs-heading-link" href="#kartografiska-gruppen-trash"><span id="cartographic-group-trash"></span>Kartografiska gruppen Trash</a></h3>
+<p>Att ta bort en kartografisk grupp är inte slutgiltigt.</p>
+<p>Koncernen med allt dess relaterat innehåll (projekt och widgets) flyttas till Handskötselsessionen.</p>
+<p>Öppna listan över raderade grupper.</p>
+<p>Kartografiska grupper och återställningsfunktionerna genom menyn på vänster sidabar.</p>
+<p><img src="/pr/73/img/manual-english-g3wadmin-trash-group.avif" alt="Skärmdump: G3W-ADMIN Trash Group" loading="lazy"></p>
+<p>Återställande av en kartografisk grupp innebär att återställa alla projekt som den innehåller och alla tillbehörsinställningar/funktioner i både gruppen och projekten (behörigheter, sökningar, redigeringsinställningar, nedladdningar etc.).</p>
+<p><strong>Att ta bort en kartografisk grupp från papperskorgen är en oåterkallelig åtgärd.</strong></p>
+<h3 id="definiera-gruppernas-order-på-frontend"><a class="docs-heading-link" href="#definiera-gruppernas-order-på-frontend"><span id="define-the-groups-order-on-the-frontend"></span>Definiera gruppernas order på FrontEnd</a></h3>
+<p>Dra och släppa grupper för att ändra sin beställning i listan.</p>
+<p>Denna order kommer att återspeglas i de tillhörande MacroGroups.</p>
+<p><strong>NB:</strong> för närvarande i listan över grupper som inte finns i underavdelningen i de tillhörande MacroGroups, men det faktum att en grupp kan associeras med endast en MacroGroup fortfarande låter dig hantera intuitivt vad som kommer att vara den meningsfulla visningsordern.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Dokumentationsnavigering">
+      <form class="docs-search" role="search" data-index-url="/pr/73/sv/docs/search-index.json"
+        data-searching="Söker..."
+        data-empty="Inga resultat hittades."
+        data-results="Sökresultat"
+        data-error="Sökningen är inte tillgänglig. Försök igen.">
+        <label for="docs-search-input" class="sr-only">Sök i dokumentationen</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Sök i dokumentationen" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/sv/news/v3.11/">Version 3.11</a><a href="/pr/73/sv/news/v3.10/">Version 3.10</a><a href="/pr/73/sv/news/v3.9/">Version 3.9</a><a href="/pr/73/sv/news/v3.8/">Version 3.8</a><a href="/pr/73/sv/news/v3.7/">Version 3.7</a><a href="/pr/73/sv/news/v3.6/">Version 3.6</a><a href="/pr/73/sv/news/v3.5/">Version 3.5</a><a href="/pr/73/sv/news/v3.4/">Version 3.4</a><a href="/pr/73/sv/news/v3.3/">Version 3.3</a><a href="/pr/73/sv/news/v3.2/">Version 3.2</a><a href="/pr/73/sv/news/v3.1/">Version 3.1</a><a href="/pr/73/sv/news/v3.0/">Version 3.0</a></details>
+      <section><details><summary><h2>Komma igång</h2></summary><a href="/pr/73/sv/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/73/sv/docs/quick-start/">Snabbstart</a><a href="/pr/73/sv/docs/demo/">Demo</a><a href="/pr/73/sv/docs/publish-a-webgis-service/">Publicera en WebGIS-tjänst</a><a href="/pr/73/sv/docs/try-layer-tools-in-the-demo/">Prova lagerverktyg i demo</a><a href="/pr/73/sv/docs/try-online-editing/">Prova online redigering</a><a href="/pr/73/sv/docs/components-of-g3w-suite/">Komponenter av G3W-SUITE</a><a href="/pr/73/sv/docs/versions-and-compatibility/">Versioner och kompatibilitet</a></details></section><section><details><summary><h2>Installera och underhålla</h2></summary><a href="/pr/73/sv/docs/docker-installation/">Docker installation</a><a href="/pr/73/sv/docs/manual-installation/">Manuell installation</a><a href="/pr/73/sv/docs/docker-environment-variables/">Docker miljö variabler</a><a href="/pr/73/sv/docs/settings/">Inställningar</a><a href="/pr/73/sv/docs/social-login/">Social inloggning</a><a href="/pr/73/sv/docs/double-factor-authentication-2fa/">Dubbelfaktorautentisering (2FA)</a></details></section><section><details open><summary><h2>Förbered och publicera en WebGIS</h2></summary><a href="/pr/73/sv/docs/manage-qgis-data/">Hantera QGIS Datadata data</a><a href="/pr/73/sv/docs/qgis-project-settings/">QGIS: projektinställningar</a><a href="/pr/73/sv/docs/project-properties/">Projektegenskaper</a><a href="/pr/73/sv/docs/layer-properties/">Layer egenskaper</a><a href="/pr/73/sv/docs/webgis-roles-and-organization/">WebGIS roller och organisation</a><a href="/pr/73/sv/docs/access-policy-examples/">Access policyexempel</a><a href="/pr/73/sv/docs/administration-panel/">Administration panel</a><a href="/pr/73/sv/docs/users-and-macro-groups/">Användare och makrogrupper</a><a href="/pr/73/sv/docs/cartographic-groups/">Kartografiska grupper</a><a href="/pr/73/sv/docs/manage-cartographic-groups/" aria-current="page">Hantera kartografiska grupper</a><a href="/pr/73/sv/docs/publish-and-update-webgis-services/">Publicera och uppdatera WebGIS-tjänster</a><a href="/pr/73/sv/docs/g3w-suite-base-layers/">G3W-SUITE Baslager</a><a href="/pr/73/sv/docs/group-base-layers-and-languages/">Gruppbaslager och språk</a><a href="/pr/73/sv/docs/layer-tools/">Layer verktyg</a><a href="/pr/73/sv/docs/layer-visibility-and-constraints/">Layer synlighet och begränsningar</a><a href="/pr/73/sv/docs/search-widgets/">Sök widgets</a><a href="/pr/73/sv/docs/configure-charts/">Konfigurera diagram</a></details></section><section><details><summary><h2>Använd och anpassa WebGIS</h2></summary><a href="/pr/73/sv/docs/access-portal/">Access Portal</a><a href="/pr/73/sv/docs/map-client/">Karta klient</a><a href="/pr/73/sv/docs/map-navigation-and-queries/">Karta navigering och frågor</a><a href="/pr/73/sv/docs/map-queries-and-results/">Karta frågor och resultat</a><a href="/pr/73/sv/docs/layers-and-attribute-table/">Lager och attributbord</a><a href="/pr/73/sv/docs/map-tools/">Kartverktyg</a><a href="/pr/73/sv/docs/bottom-panel-and-time-series/">Bottom panel och tid serie</a><a href="/pr/73/sv/docs/online-editing/">Online redigering</a><a href="/pr/73/sv/docs/prepare-a-project-for-editing/">Förbered ett projekt för redigering</a><a href="/pr/73/sv/docs/editing-permissions/">Redigera behörigheter</a><a href="/pr/73/sv/docs/editing-tools/">Redigera verktyg</a><a href="/pr/73/sv/docs/editing-related-records/">Redigera relaterade poster</a><a href="/pr/73/sv/docs/editing-constraints/">Redigera begränsningar</a><a href="/pr/73/sv/docs/geocoding/">Geocoding</a><a href="/pr/73/sv/docs/branding/">Branding</a></details></section><section><details><summary><h2>Integrera och bidra</h2></summary><a href="/pr/73/sv/docs/editing-via-iframe/">Redigering via IFRAME</a><a href="/pr/73/sv/docs/elasticsearch-integration/">Elasticsearch integration</a><a href="/pr/73/sv/docs/translate-g3w-suite/">Översättning G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Behöver du hjälp?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Gemenskapsforum</h3>
+          <p>Ställ frågor, rapportera problem och kom i kontakt med andra användare och utvecklare, helt gratis.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Gå till forumet →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Professionellt stöd</h3>
+          <p>Installation, utbildning och anpassad utveckling. Av <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, projektets huvudsponsor.</p>
+          <a href="mailto:info@gis3w.it?subject=Support för G3W-SUITE" class="btn btn--outline btn--sm mt-2">Skriv till info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projekt</h5>
+        <nav class="footer-links" aria-label="Projektlänkar">
+          <a href="/pr/73/sv/about/#open-source-ecosystem">Funktioner</a>
+          <a href="/pr/73/sv/about/#g3w-admin">Komponenter</a>
+          <a href="/pr/73/sv/news/">Nyheter</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <nav class="footer-links" aria-label="Supportlänkar">
+          <a href="/pr/73/sv/docs/">Dokumentation</a>
+          <a href="/pr/73/sv/docs/quick-start/">Snabbstart</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Rapportera ett problem</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Gemenskapslänkar">
+          <a href="/pr/73/sv/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/sv/community/">Community</a>
+          <a href="/pr/73/sv/sponsors/">Sponsorer</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosystem</h5>
+        <nav class="footer-links" aria-label="Ekosystemlänkar">
+          <a href="/pr/73/sv/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Licens</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/sv/" aria-label="G3W-SUITE:s startsida">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS med öppen källkod för QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Sociala länkar">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

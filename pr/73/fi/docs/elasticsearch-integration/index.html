@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Elasticsearch-integrointi</title>
+<meta name="description" content="alkaen versiosta 3.10 G3W-SUITE laivat, joilla on qes moduuli (QGIS Elasticsearch), valinnainen osa, joka indeksoi QGIS kerros ominaisuuksia osaksi Elasticsearch tarjota nopea, täysimittainen hakupalvelu julkaistuissa WebGIS-hankkeissa.">
+  <link rel="alternate" href="/pr/73/it/docs/elasticsearch-integration/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/elasticsearch-integration/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/elasticsearch-integration/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/elasticsearch-integration/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/elasticsearch-integration/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/elasticsearch-integration/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/elasticsearch-integration/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/elasticsearch-integration/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/elasticsearch-integration/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/elasticsearch-integration/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/elasticsearch-integration/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/elasticsearch-integration/" hreflang="uk">
+</head>
+<body class="page-docs-elasticsearch-integration">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/fi/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Avaa valikko">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Päänavigointi">
+      <ul class="nav-list">
+        <li><a href="/pr/73/fi/about/">Tietoja</a></li>
+        <li><a href="/pr/73/fi/docs/" aria-current="page">Asiakirjat</a></li>
+        <li><a href="/pr/73/fi/sponsors/">Sponsorit</a></li>
+        <li><a href="/pr/73/fi/news/">Uutiset</a></li>
+        <li><a href="/pr/73/fi/community/">Yhteisö</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Finnish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Valitse kieli</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi" checked><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Murupolku"><div class="container"><ol><li><a href="/pr/73/fi/">Etusivu</a></li><li><a href="/pr/73/fi/docs/">Asiakirjat</a></li><li aria-current="page">Elasticsearch-integrointi</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/elasticsearch-integration.md">Muokkaa</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="elasticsearch-integrointi"><span id="elasticsearch-integration"></span>Elasticsearch-integrointi</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p>alkaen versiosta 3.10 G3W-SUITE laivat, joilla on <strong><code>qes</code></strong> moduuli (QGIS Elasticsearch), valinnainen osa, joka indeksoi QGIS kerros ominaisuuksia osaksi <a href="https://www.elastic.co/elasticsearch">Elasticsearch</a> tarjota nopea, täysimittainen hakupalvelu julkaistuissa WebGIS-hankkeissa.</p>
+<p>Moduuli on osa <a href="https://github.com/g3w-suite/g3w-admin">g3w-admin</a> koodibase (<code>g3w-admin/qes/</code>) ja aktivoidaan lisäämällä <code>qes</code> n <code>G3WADMIN_LOCAL_MORE_APPS</code> luettelo <code>local_settings.py</code>.</p>
+<h2 id="yleiskatsaus"><a class="docs-heading-link" href="#yleiskatsaus"><span id="overview"></span>Yleiskatsaus</a></h2>
+<p>Kun moduuli on käytössä, G3W-SUITE on</p>
+<ul>
+<li>luoda yksi Elasticsearch-indeksi käyttäjää kohti (<code>qgis_features_&lt;user_pk&gt;</code>, tai <code>qgis_features_anonymous</code> ilman virallista pääsyä) sisältävät ominaisuudet, jotka käyttäjällä on oikeus nähdä;</li>
+<li>indeksin ominaisarvot ja johdettu <code>text_content</code> kenttä, jota käytetään koko tekstin etsinnässä;</li>
+<li>pitää indeksit synkronoitu editointitoimintojen kautta Django signaalit (luo / päivitä / poista vektori kerrokset hallinnoivat <code>editing</code> moduuli),</li>
+<li>paljastaa REST-päätetapahtuman, joka palauttaa hakun osumia tietyn kyselyn sisällä projektissa.</li>
+</ul>
+<p>Käyttäjää kohti laskettuja indeksien arvoja käytetään G3W-SUITE Käyttöoikeudet: Jokainen käyttäjä etsii vain niiden ominaisuuksien osajoukkoa, joihin hänellä on pääsy.</p>
+<h2 id="vaatimukset"><a class="docs-heading-link" href="#vaatimukset"><span id="requirements"></span>Vaatimukset</a></h2>
+<ul>
+<li>Elasticsearch- palvelin, joka on tavoitettavissa G3W-ADMIN. Viiteversio käytetään virallisten Docker kuvia on <strong>Elasticsearch 8.18.x</strong>.</li>
+<li>Seuraavat Python-pakkaukset (ilmoitetaan jo g3w-admin-pakkauksessa) <code>requirements.txt</code>):<ul>
+<li><code>django-elasticsearch-dsl==8.0</code></li>
+<li><code>elasticsearch</code> (asennettuna transitiivisena riippuvuutena)</li>
+</ul>
+</li>
+</ul>
+<p>Milloin <code>qes</code> on lueteltu <code>G3WADMIN_LOCAL_MORE_APPS</code>, G3W-SUITE automaattisesti lisää <code>django_elasticsearch_dsl</code> - <code>INSTALLED_APPS</code>.</p>
+<h2 id="ota-yhteys-dockeriin"><a class="docs-heading-link" href="#ota-yhteys-dockeriin"><span id="deploy-with-docker"></span>Ota yhteys Dockeriin</a></h2>
+<p>• <a href="https://github.com/g3w-suite/g3w-suite-docker/blob/v3.11.x/docker-compose.yml"> standardi Compose-tiedosto 3.11: lle</a> sisältää Elasticsearch 8.18.1, mutta palvelu ei ole samassa Compose-verkossa kuin <code>g3w-suite</code>. <code>internal</code> alle <code>services.elasticsearch.networks</code> Käytössäsi olevassa Compose-tiedostossa:</p>
+<pre><code class="language-yaml">services:
+  elasticsearch:
+    networks:
+      - internal
+</code></pre>
+<p>Pidä muut huoltoasetukset ja poista <code>ports</code> merkinnät, jos vain kontit tarvitsevat pääsyn. Erillinen kokoonpano poistaa Elasticsearch-tunnistuksen: älä julkaise näitä portteja julkisessa käyttöliittymässä. Kun verkko on jaettu, G3W-SUITE • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • <code>http://elasticsearch:9200</code>.</p>
+<h2 id="manuaalinen-asennus"><a class="docs-heading-link" href="#manuaalinen-asennus"><span id="manual-installation"></span>Manuaalinen asennus</a></h2>
+<p>Jos et käytä mukana olevaa Docker säveltää pino, asenna ja käynnistä Elasticsearch 8.x instant-esimerkki on isäntä tavoitettava G3W-ADMIN, sitten määrittää yhteyden alla kuvatulla tavalla.</p>
+<p>Asennusohjeet ovat virallisessa dokumentaatiossa: <a href="https://www.elastic.co/guide/en/elasticsearch/reference/current/install-elasticsearch.html">https://www.elastic.co/guide/en/elasticsearch/reference/current/install-elasticsearch.html</a>.</p>
+<h2 id="asetukset"><a class="docs-heading-link" href="#asetukset"><span id="configuration"></span>Asetukset</a></h2>
+<p>Lisää <code>qes</code> paikallissovelluksiin ja määritä Elasticsearch-yhteys <code>local_settings.py</code>:</p>
+<pre><code class="language-python">G3WADMIN_LOCAL_MORE_APPS = [
+    # ...
+    &#39;qes&#39;,
+]
+
+# Elasticsearch connection
+ELASTICSEARCH_DSL = {
+    &#39;default&#39;: {
+        &#39;hosts&#39;: &#39;http://elasticsearch:9200&#39;,
+        # &#39;http_auth&#39;: (&#39;username&#39;, &#39;password&#39;),  # if security is enabled
+    }
+}
+
+# Activate/deactivate indexing of QGIS projects
+QES_INDEXING_PROJECT = True
+</code></pre>
+<h3 id="saatavilla-olevat-asetukset"><a class="docs-heading-link" href="#saatavilla-olevat-asetukset"><span id="available-settings"></span>Saatavilla olevat asetukset</a></h3>
+<p><code>ELASTICSEARCH_DSL</code>
+^^^^^^^^^^^^^^^^^^^^^</p>
+<p>Standardi <a href="https://django-elasticsearch-dsl.readthedocs.io/"><code>django-elasticsearch-dsl</code></a> yhteyssanakirja. <code>default</code> salanimi on QES-indeksin käyttämä. <code>http_auth</code> antaa tunnustiedot, kun X-Pack- suojaus on käytössä.</p>
+<p><code>QES_INDEXING_PROJECT</code>
+^^^^^^^^^^^^^^^^^^^^^^^^</p>
+<p>Oletus: <code>True</code> in G3W-ADMIN. Tämä on maailmanlaajuinen indeksointikytkin, kun valinnainen <code>es_conf</code> moduulia ei ole asennettu. <code>es_conf</code>, indeksointi on sallittu per projekti.</p>
+<p><code>QES_INDEXING_FIELDS</code>
+^^^^^^^^^^^^^^^^^^^^^^^</p>
+<p>Default: <code>{}</code> (index every attribute). Optional dictionary, keyed by QGIS layer id, that restricts the fields that will be indexed. Example:</p>
+<pre><code class="language-python">QES_INDEXING_FIELDS = {
+    &#39;cities10000eu20171228095720113&#39;: [&#39;name&#39;, &#39;country&#39;, &#39;population&#39;],
+}
+</code></pre>
+<p>Tasot, joita ei ole lueteltu <code>QES_INDEXING_FIELDS</code> ovat edelleen täysin indeksoituja; luetteloidut kerrokset on rajattu ilmoitettuihin kenttien nimiin.</p>
+<p><code>QES_SEARCH_QUERY</code>
+^^^^^^^^^^^^^^^^^^^^</p>
+<p>Elasticsearch-kyselymalli, jota käytetään hakupäätteessä. <code>&#39;$query_text&#39;</code> korvataan ajoajalla käyttäjän toimittamalla tekstillä. Oletusmallissa yhdistyvät <code>match_phrase</code>, <code>match</code> (käyttäjän kanssa) <code>and</code>), <code>wildcard</code> ja sumea <code>multi_match</code> yli <code>text_content</code> Kenttä tasapainottaa tarkkuus ja takaisin. Ohita se vain, jos sinun täytyy virittää relevanssia.</p>
+<p><code>QES_SEARCH_SORT</code>
+^^^^^^^^^^^^^^^^^^^</p>
+<p>Oletuslajittele hakusanoja. Oletukset nousevaan <code>layer_id</code>:</p>
+<pre><code class="language-python">QES_SEARCH_SORT = {
+    &quot;layer_id&quot;: {&quot;order&quot;: &quot;asc&quot;}
+}
+</code></pre>
+<p><code>QES_INDEXING_CRON_SCHEDULE</code>
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</p>
+<p>Oletus: <code>None</code>. Kun asetat <a href="https://huey.readthedocs.io/">Huey. <code>crontab</code></a> ilmaisu, säännöllinen tehtävä <code>es_project_cron_indexing</code> on suunniteltu ja toimii täydellinen uudelleen-indeksointia määritelty aikataulu. Esimerkki .</p>
+<pre><code class="language-python">from huey import crontab
+QES_INDEXING_CRON_SCHEDULE = crontab(hour=&#39;*/4&#39;)
+</code></pre>
+<p>Tämä edellyttää, että Huey kuluttaja on käynnissä (ks. <em>kuluttaja</em> Docker säveltää reseptin <a href="/pr/73/fi/docs/docker-installation/">docker-installation.md</a>).</p>
+<p><code>QES_INDEXING_CRON_PRJIDS</code>
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^</p>
+<p>Vapaaehtoinen, käytetään yhdessä <code>QES_INDEXING_CRON_SCHEDULE</code>. Avaruuserotettu luettelo QGIS • projektin tunnisteet, joilla rajoitetaan kron-lähtöinen uudelleenindeksin tekeminen hankkeiden osajoukkoon. Jos hanke jätetään pois, jokainen hanke indeksitään uudelleen.</p>
+<pre><code class="language-python">QES_INDEXING_CRON_PRJIDS = &#39;1 2 3&#39;
+</code></pre>
+<h2 id="indeksihankkeet"><a class="docs-heading-link" href="#indeksihankkeet"><span id="indexing-projects"></span>Indeksihankkeet</a></h2>
+<h3 id="yksi-laukaus-indeksiin-komentoriviltä"><a class="docs-heading-link" href="#yksi-laukaus-indeksiin-komentoriviltä"><span id="one-shot-indexing-from-the-command-line"></span>Yksi laukaus indeksiin komentoriviltä</a></h3>
+<p>• <code>qes_indexer</code> Johdon komennolla on täysi indeksitys yhdestä tai useammasta QGIS hankkeet jokaiselle käyttäjälle, jolla on lupa käyttää niitä:</p>
+<pre><code class="language-bash"># Index every project
+python manage.py qes_indexer
+
+# Index only the given project ids
+python manage.py qes_indexer --prj_ids 1 2 3
+</code></pre>
+<p>Erillinen käyttäjäkohtainen indeksi <code>qgis_features_&lt;user_pk&gt;</code> luodaan jokaiselle käyttäjälle <code>view_project</code> luvan antaminen indeksoituihin hankkeisiin.</p>
+<h3 id="automaattinen-lisäindeksi"><a class="docs-heading-link" href="#automaattinen-lisäindeksi"><span id="automatic-incremental-indexing"></span>Automaattinen lisäindeksi</a></h3>
+<p>Milloin <code>QES_INDEXING_PROJECT = True</code>, G3W-SUITE Kuuntelee projektin tallennuksen / poistamisen ja muokkaamisen, joka tapahtuu vektorikerroksilla ja päivittää vastaavat asiakirjat automaattisesti.</p>
+<h3 id="uudelleen-indeksointi"><a class="docs-heading-link" href="#uudelleen-indeksointi"><span id="scheduled-re-indexing"></span>Uudelleen indeksointi</a></h3>
+<p>Aseta <code>QES_INDEXING_CRON_SCHEDULE</code> (ks. edellä) suorittaakseen säännöllisesti täyden uudelleenindeksin Huey-kuluttajan kautta.</p>
+<h2 id="etsi-api"><a class="docs-heading-link" href="#etsi-api"><span id="search-api"></span>Etsi API</a></h2>
+<p>Moduuli paljastaa projektin hakupäätetapahtuman, jonka tukena on <code>QesSearchAPIView</code>. <code>GET</code> pyyntö projektin hakuun URL-osoitteella <code>q</code> kyselyparametri, esimerkiksi:</p>
+<pre><code>GET /api/qes/search/&lt;project_type&gt;/&lt;project_id&gt;/?q=&lt;text&gt;
+</code></pre>
+<p>Lopputulos vastaa standardia G3W-SUITE Projektiluvat: anonyymit käyttäjät näkevät vain tulokset projekteista, jotka ovat jaettu nimettömän käyttäjän kanssa, aidot käyttäjät näkevät apurahojensa kanssa täsmäävien ominaisuuksien alajoukon.</p>
+<p>Vastaus on JSONin lista osumista.</p>
+<ul>
+<li><code>score</code> ... Elasticsearch relevanssipisteet</li>
+<li><code>project_id</code>, <code>project_name</code></li>
+<li><code>layer_id</code>, <code>layer_name</code></li>
+<li><code>feature_id</code></li>
+<li><code>attributes</code> .. indeksoidut ominaisarvot</li>
+<li><code>highlights</code> ... <code>text_content</code> sekä <code>attributes.*</code></li>
+</ul>
+<h2 id="vianmääritys"><a class="docs-heading-link" href="#vianmääritys"><span id="troubleshooting"></span>Vianmääritys</a></h2>
+<ul>
+<li><strong>Ei tuloksia / tyhjiä hakemistoja</strong> ... todentaa, että <code>QES_INDEXING_PROJECT</code> ilu <code>True</code>, Elasticsearch palvelu on saavutettavissa konfiguroitu isäntä, ja että <code>qes_indexer</code> komento valmistuu virheettä. Moduulilokit <code>elasticsearch</code> Python-lokikirja (<code>[QES-elasticsearch]</code> lokitunniste).</li>
+<li><strong>Tunnistautumisvirheet</strong> ... jos Elasticsearch instanssisi on käytössä, aseta <code>http_auth</code> in <code>ELASTICSEARCH_DSL[&#39;default&#39;]</code>.</li>
+<li><strong>Stable-tiedot muokkauksen jälkeen</strong> . Vastaanotin päivittää vain asiakirjoja projekti / kerros muokattavissa. <code>python manage.py qes_indexer --prj_ids &lt;id&gt;</code>.</li>
+</ul>
+
+    </div>
+    <nav class="docs-nav" aria-label="Dokumentaationavigointi">
+      <form class="docs-search" role="search" data-index-url="/pr/73/fi/docs/search-index.json"
+        data-searching="Etsitään..."
+        data-empty="Tuloksia ei löytynyt."
+        data-results="Hakutulokset"
+        data-error="Etsikää uudestaan.">
+        <label for="docs-search-input" class="sr-only">Hakuasiakirjat</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Hakuasiakirjat" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/fi/news/v3.11/">Versio 3.11</a><a href="/pr/73/fi/news/v3.10/">Versio 3.10</a><a href="/pr/73/fi/news/v3.9/">Versio 3.9</a><a href="/pr/73/fi/news/v3.8/">Versio 3.8</a><a href="/pr/73/fi/news/v3.7/">Versio 3.7</a><a href="/pr/73/fi/news/v3.6/">Versio 3.6</a><a href="/pr/73/fi/news/v3.5/">Versio 3.5</a><a href="/pr/73/fi/news/v3.4/">Versio 3.4</a><a href="/pr/73/fi/news/v3.3/">Versio 3.3</a><a href="/pr/73/fi/news/v3.2/">Versio 3.2</a><a href="/pr/73/fi/news/v3.1/">Versio 3.1</a><a href="/pr/73/fi/news/v3.0/">Versio 3.0</a></details>
+      <section><details><summary><h2>Aloittaminen</h2></summary><a href="/pr/73/fi/docs/">G3W-SUITE 3.11 Käsikirja</a><a href="/pr/73/fi/docs/quick-start/">Pikaopas</a><a href="/pr/73/fi/docs/demo/">Demo</a><a href="/pr/73/fi/docs/publish-a-webgis-service/">Julkaise WebGIS-palvelu</a><a href="/pr/73/fi/docs/try-layer-tools-in-the-demo/">Kokeile demossa olevia kerrostyökaluja</a><a href="/pr/73/fi/docs/try-online-editing/">Kokeile online-muokkausta</a><a href="/pr/73/fi/docs/components-of-g3w-suite/">Osat G3W-SUITE</a><a href="/pr/73/fi/docs/versions-and-compatibility/">Versiot ja yhteensopivuus</a></details></section><section><details><summary><h2>Asenna ja ylläpidä</h2></summary><a href="/pr/73/fi/docs/docker-installation/">Docker-asennus</a><a href="/pr/73/fi/docs/manual-installation/">Manuaalinen asennus</a><a href="/pr/73/fi/docs/docker-environment-variables/">Docker-ympäristömuuttujat</a><a href="/pr/73/fi/docs/settings/">Asetukset</a><a href="/pr/73/fi/docs/social-login/">Sosiaalinen kirjautuminen</a><a href="/pr/73/fi/docs/double-factor-authentication-2fa/">Kaksinkertainen faktan todennus (2FA)</a></details></section><section><details><summary><h2>Valmistellaan ja julkaistaan WebGIS</h2></summary><a href="/pr/73/fi/docs/manage-qgis-data/">Hallitse QGIS tiedot</a><a href="/pr/73/fi/docs/qgis-project-settings/">QGIS: projektin asetukset</a><a href="/pr/73/fi/docs/project-properties/">Projektin ominaisuudet</a><a href="/pr/73/fi/docs/layer-properties/">Tason ominaisuudet</a><a href="/pr/73/fi/docs/webgis-roles-and-organization/">WebGIS-järjestelmän roolit ja organisaatio</a><a href="/pr/73/fi/docs/access-policy-examples/">Käyttömahdollisuuksia koskevat esimerkit</a><a href="/pr/73/fi/docs/administration-panel/">Hallintopaneeli</a><a href="/pr/73/fi/docs/users-and-macro-groups/">Käyttäjät ja makroryhmät</a><a href="/pr/73/fi/docs/cartographic-groups/">Kartografiset ryhmät</a><a href="/pr/73/fi/docs/manage-cartographic-groups/">Hallitse kartografisia ryhmiä</a><a href="/pr/73/fi/docs/publish-and-update-webgis-services/">Julkaise ja päivitä WebGIS-palvelut</a><a href="/pr/73/fi/docs/g3w-suite-base-layers/">G3W-SUITE pohjakerrokset</a><a href="/pr/73/fi/docs/group-base-layers-and-languages/">Ryhmäpohjatasot ja kielet</a><a href="/pr/73/fi/docs/layer-tools/">Tasotyökalut</a><a href="/pr/73/fi/docs/layer-visibility-and-constraints/">Tason näkyvyys ja rajoitukset</a><a href="/pr/73/fi/docs/search-widgets/">Etsi elementtejä</a><a href="/pr/73/fi/docs/configure-charts/">Määrittele kaaviot</a></details></section><section><details><summary><h2>Käytä ja muokkaa WebGIS-järjestelmää</h2></summary><a href="/pr/73/fi/docs/access-portal/">Pääsyportaali</a><a href="/pr/73/fi/docs/map-client/">Karttaohjelma</a><a href="/pr/73/fi/docs/map-navigation-and-queries/">Karttanavigointi ja kyselyt</a><a href="/pr/73/fi/docs/map-queries-and-results/">Karttakyselyt ja tulokset</a><a href="/pr/73/fi/docs/layers-and-attribute-table/">Tasot ja ominaisuustaulukko</a><a href="/pr/73/fi/docs/map-tools/">Karttatyökalut</a><a href="/pr/73/fi/docs/bottom-panel-and-time-series/">Alapaneeli ja aikasarjat</a><a href="/pr/73/fi/docs/online-editing/">Online-muokkaus</a><a href="/pr/73/fi/docs/prepare-a-project-for-editing/">Valmistele projekti muokkaukseen</a><a href="/pr/73/fi/docs/editing-permissions/">Muokkausoikeudet</a><a href="/pr/73/fi/docs/editing-tools/">Muokkaustyökalut</a><a href="/pr/73/fi/docs/editing-related-records/">Muokkaa siihen liittyviä tietueita</a><a href="/pr/73/fi/docs/editing-constraints/">Muokkaamiseen liittyvät rajoitukset</a><a href="/pr/73/fi/docs/geocoding/">Geokoodaus</a><a href="/pr/73/fi/docs/branding/">Merkki</a></details></section><section><details open><summary><h2>Integroi ja edistä</h2></summary><a href="/pr/73/fi/docs/editing-via-iframe/">Editointi IFRAME-järjestelmän kautta</a><a href="/pr/73/fi/docs/elasticsearch-integration/" aria-current="page">Elasticsearch-integrointi</a><a href="/pr/73/fi/docs/translate-g3w-suite/">Käännä G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Tarvitsetko apua?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Yhteisön foorumi</h3>
+          <p>Kysy kysymyksiä, raportoi ongelmia ja yhteyden muiden käyttäjien ja kehittäjien, se on ilmainen.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Mene foorumille →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Ammattimainen tuki</h3>
+          <p>Asennus, koulutus ja räätälöity kehitys. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, hankkeen pääsponsori.</p>
+          <a href="mailto:info@gis3w.it?subject=Tuki G3W-SUITE" class="btn btn--outline btn--sm mt-2">Kirjoita info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Hanke</h5>
+        <nav class="footer-links" aria-label="Projektilinkit">
+          <a href="/pr/73/fi/about/#open-source-ecosystem">Ominaisuudet</a>
+          <a href="/pr/73/fi/about/#g3w-admin">Osat</a>
+          <a href="/pr/73/fi/news/">Uutiset</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Tuki</h5>
+        <nav class="footer-links" aria-label="Tukilinkit">
+          <a href="/pr/73/fi/docs/">Asiakirjat</a>
+          <a href="/pr/73/fi/docs/quick-start/">Pikaopas</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Raportoi asia</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Yhteisön yhteydet">
+          <a href="/pr/73/fi/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/fi/community/">Community</a>
+          <a href="/pr/73/fi/sponsors/">Sponsorit</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosysteemi</h5>
+        <nav class="footer-links" aria-label="Ekosysteemin yhteydet">
+          <a href="/pr/73/fi/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 lisenssi</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/fi/" aria-label="G3W-SUITE koti">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Avoimen lähdekoodin WebGIS-järjestelmä QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Sosiaaliset yhteydet">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Tietosuojailmoitus</h2>
+    <p>Tämä on ulkoista sisältöä, joka on isännöity YouTubessa. Kun soitat sitä, se voi tallentaa evästeitä ja käsitellä tietojasi. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Yksityisyyden suoja</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Työehdot</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Hyväksy ja leiki</button>
+      <button type="button" data-youtube-consent="remember">Hyväksy ja älä kysy uudestaan</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

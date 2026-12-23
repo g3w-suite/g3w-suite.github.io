@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Schichtwerkzeuge</title>
+<meta name="description" content="Sobald ein kartographisches Projekt veröffentlicht wurde, dugth das Icon Es ist möglich, auf die Liste der geografischen Staaten zuzugreifen, aus denen sie besteht, und einige funktionale Aspekte zu definieren, die auf der Ebene des kartografischen Clients aktiviert werden.">
+  <link rel="alternate" href="/pr/73/it/docs/layer-tools/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/layer-tools/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/layer-tools/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/layer-tools/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/layer-tools/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/layer-tools/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/layer-tools/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/layer-tools/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/layer-tools/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/layer-tools/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/layer-tools/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/layer-tools/" hreflang="uk">
+</head>
+<body class="page-docs-layer-tools">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/de/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Offenes Menü">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Hauptverkehrsschifffahrt">
+      <ul class="nav-list">
+        <li><a href="/pr/73/de/about/">Über</a></li>
+        <li><a href="/pr/73/de/docs/" aria-current="page">Dokumentation</a></li>
+        <li><a href="/pr/73/de/sponsors/">Sponsoren</a></li>
+        <li><a href="/pr/73/de/news/">Nachrichten</a></li>
+        <li><a href="/pr/73/de/community/">Gemeinschaft</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">German</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Wählen Sie eine Sprache</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de" checked><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Brotkrumennavigation"><div class="container"><ol><li><a href="/pr/73/de/">Startseite</a></li><li><a href="/pr/73/de/docs/">Dokumentation</a></li><li aria-current="page">Schichtwerkzeuge</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/layer-tools.md">Edit</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="schichtwerkzeuge"><span id="layer-tools"></span>Schichtwerkzeuge</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="widgets-management"><a class="docs-heading-link" href="#widgets-management">Widgets Management</a></h2>
+<p>Sobald ein kartographisches Projekt veröffentlicht wurde, dugth das Icon <img src="/pr/73/img/manual-english-iconsmall-layerlist.avif" alt="Screenshot: Iconsmall Layerlist" loading="lazy"> Es ist möglich, auf die Liste der geografischen Staaten zuzugreifen, aus denen sie besteht, und einige funktionale Aspekte zu definieren, die auf der Ebene des kartografischen Clients aktiviert werden.</p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-project-layer-list.avif" alt="Screenshot: G3W-SUITE Administration Project Layer List" loading="lazy"></p>
+<p>Neben jeder Ebene befinden sich eine Reihe von Icons und Checkboxen:</p>
+<ul>
+<li><p><strong>Etikett:</strong> Schichtalias, aufgebracht am QGIS Projektebene</p>
+<ul>
+<li>Das Augensymbol zeigt die Schicht-ID an, die in parametrisierten URLs verwendet wird.</li>
+</ul>
+</li>
+<li><p><strong>Name:</strong> Name der Schicht (Datei oder DB-Tabelle)</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-icon-layertype.avif" alt="Icon: Schichttyp" loading="lazy"> <strong>Typ:</strong> Veranschaulichen Sie die Art der Daten ()WMS, PostGis, SpatiaLite, GDAL / OGR ...</p>
+</li>
+<li><p><strong>Eingebettet:</strong> Wenn die Ebene aus einem eingebetteten Projekt stammt, zeigt die Zelle den Namen des eingebetteten Projekts an. Wenn Sie auf den Link klicken, gelangen Sie zur Projektmanagementseite.</p>
+</li>
+<li><p><strong>WMS extern:</strong> Um das Laden zu beschleunigen, WMS in einer QGIS Projekt wird direkt von Django und nicht von QGIS-Server.</p>
+<ul>
+<li>Im Falle von nicht externen WMSDer Dienst wird von Django verwaltet und beseitigt domänenübergreifende Probleme, aber der einzige verwaltete GetFeatureInfo-Antworttyp ist GML.</li>
+<li>Die Außenwelt WMS Mit der Option erhalten Sie eine Antwort auf die Abfrage (GetFeatureInfo), auch wenn die Antwort nicht in GML, sondern auch in HTML oder im Text-/Klarformat vorliegt.</li>
+<li>Die Option ist nur verfügbar, wenn die WMS auf die Ladung QGIS Das Projekt ist mit dem gleichen Projektionssystem wie das Projekt verbunden.</li>
+</ul>
+</li>
+<li><p><strong>WFS:</strong> ein Häkchen zeigt an, ob die Schicht als WFS Dienst oder Nichtdienst</p>
+</li>
+<li><p><strong>Maßnahmen:</strong> eine Reihe von Icons, die verschiedenen Funktionen gewidmet sind</p>
+<ul>
+<li><img src="/pr/73/img/manual-english-icon-cache.avif" alt="Icon: Cache" loading="lazy"> <strong>Hälterungsschicht:</strong> Ermöglicht Ihnen die Aktivierung und Verwaltung des Cache der einzelnen Ebene auf Projektebene</li>
+<li><img src="/pr/73/img/manual-english-icon-editing.avif" alt="Icon: Editing" loading="lazy"> <strong>Bearbeitenschicht:</strong> zeigt an, ob die Online-Bearbeitungsfunktion auf der Ebene aktiv ist und ermöglicht es Ihnen, sie zu aktivieren und zu definieren</li>
+<li><img src="/pr/73/img/manual-english-icon-filter-layer.avif" alt="Icon: Filterschicht" loading="lazy"> <strong>Hide Layer nach Benutzer/Gruppen:</strong> Ausblenden bestimmter Schichten aus dem TOC basierend auf bestimmten Benutzern oder Benutzergruppen</li>
+<li><img src="/pr/73/img/manual-english-icon-dataplotly.avif" alt="Icon: Dataplotly" loading="lazy"> <strong>QPlotly Widget:</strong> Hinzufügen oder Verwalten von Plots, die mit DataPlotly QGIS Plugin</li>
+<li><img src="/pr/73/img/manual-english-icon-geoconstraints.avif" alt="Icon: Geoconstraints" loading="lazy"> <strong>Geo-Einschränkungen nach Benutzer/Gruppe:</strong> Erstellen oder Verwalten von Geo-Konstraints für die Bearbeitung und Visualisierung auf Basis poligonaler Schichten</li>
+<li><img src="/pr/73/img/manual-english-icon-alpha-constraints.avif" alt="Icon: Alpha-Einschränkungen" loading="lazy"> <strong>alphanumerisch und QGIS Einschränkungen der Ausdrücke nach Benutzer/Gruppen:</strong> Erstellen oder Verwalten von Bearbeitungs- und Visualisierungsbeschränkungen basierend auf der SLQ-Sprache oder QGIS Ausdrücke</li>
+<li><img src="/pr/73/img/manual-english-icon-hide-columns.avif" alt="Icon: Versteckt Säulen" loading="lazy"> <strong>Spalten nach Benutzer/Gruppen ausblenden:</strong> Erstellen oder Verwalten von Einschränkungen in einem oder mehreren Feldern einer Ebene basierend auf einzelnen oder Gruppenbenutzern</li>
+<li><img src="/pr/73/img/manual-english-icon-widget.avif" alt="Icon: Widget" loading="lazy"> <strong>Widgets-Liste:</strong> zeigt an, wie viele Widgets (z.B. Suchen) mit dieser Schicht verknüpft sind und ermöglicht es Ihnen, neue zu aktivieren</li>
+<li><img src="/pr/73/img/manual-english-icon-styles.avif" alt="Icon: Stile" loading="lazy"> <strong>Verwalten von Layer Styles:</strong> Verwalten von Multi-Style-Layer</li>
+<li><img src="/pr/73/img/manual-english-icon-scale-visibility.avif" alt="Icon: Skalierung der Sichtbarkeit" loading="lazy"> <strong>Skalieren Sie die Sichtbarkeitsschicht nach Benutzern / Gruppen:</strong> Mit dieser Option können Sie eine Sichtbarkeitsskala definieren, die nach Benutzer und/oder Benutzergruppen differenziert ist. QGIS Projektebene</li>
+<li><img src="/pr/73/img/manual-english-icon-fields-number.avif" alt="Icon: Feldnummer" loading="lazy"> <strong>Vorschaufelder (max):</strong> ermöglicht es Ihnen, die Anzahl der Felder zu definieren, die in der Vorschau der Ergebnisse einer Suche und Abfrage angezeigt werden. HTML-Formatierung und Bildvorschau werden in den Vorschaufeldern verwaltet.</li>
+</ul>
+</li>
+<li><p><strong>Download-Funktionen:</strong> ermöglicht den Download der geographischen und nicht geographischen Schichten in verschiedenen Formaten</p>
+<ul>
+<li><strong>Download als shp/geotiff:</strong> für Vektor- und Rasterschichten</li>
+<li><strong>Download als GPKG ()GeoPackage):</strong> für geträgerte Vektorschichten, einschließlich Schichten ohne Geometrie</li>
+<li><strong>Download als xls:</strong> für unterstützte Vektorschichten im .xls-Format</li>
+<li><strong>Download als csv:</strong> für unterstützte Vektorschichten im .csv-Format</li>
+<li><strong>Download als gpx:</strong> für kompatible Vektorschichten im .gpx-Format</li>
+<li><strong>Download als PDF:</strong> für unterstützte Vektorschichten im .pdf-Format (begrenzt auf die Attribute, die mit einzelnen Merkmalen verbunden sind)</li>
+</ul>
+</li>
+<li><p><strong>Sichtbarkeit:</strong> ermöglicht es Ihnen, einige Elemente auf generische Weise zu definieren, d. H. Ohne Unterscheidung zwischen Benutzern.</p>
+<ul>
+<li><strong>Tabelle der Hide-Attribute:</strong> die Attributtabelle unauffindbar machen</li>
+<li><strong>Verstecken Legende:</strong> Zeigen Sie nicht die zugehörige Legende</li>
+<li><strong>Hide Layer TOC:</strong> Verstecken der Schicht im TOC</li>
+</ul>
+</li>
+</ul>
+<p><strong>Die Zahl über jedem Aktionssymbol zeigt an, ob und wie viele verwandte Objekte vorhanden sind.</strong></p>
+<p>Die Funktionen, die in der <strong>Aktionssitzung</strong> im Folgenden beschrieben werden.</p>
+<h3 id="-härtungsschicht"><a class="docs-heading-link" href="#-härtungsschicht"><span id="-caching-layer"></span><img src="/pr/73/img/manual-english-icon-cache.avif" alt="Icon: Cache" loading="lazy"> Härtungsschicht</a></h3>
+<p>Mit diesem Icon ist es möglich, <strong>Aktivieren/Verwalten des Cache der einzelnen Schichten</strong> und <strong>XYZ Tiles Schicht erstellen</strong> die Sie verwenden können als <strong>Basisschicht</strong> In Ihrem WebGis.</p>
+<p>Das Formular ermöglicht es Ihnen:</p>
+<ul>
+<li><strong>Aktiv</strong>: Cache auf dem Layer aktivieren</li>
+<li><strong>Aktion</strong>:<ul>
+<li><strong>Cache zurücksetzen:</strong> Begrenzt auf die spezifische Schicht</li>
+<li><strong>Cache für Projekt zurücksetzen:</strong> Reset-Cache aller Schichten im Projekt</li>
+</ul>
+</li>
+</ul>
+<p>Der Cache für die ausgewählte Schicht kann als Basisschicht gespeichert werden, auch wenn das veröffentlichte Projekt andere Schichten enthält.</p>
+<p>Um dies zu tun, müssen Sie die aktivieren <strong>Option Basisschicht</strong> Vordruck und zweiter Teil des Vordrucks ausfüllen:</p>
+<ul>
+<li>Titel der Basisschicht</li>
+<li>Beschreibung der Basisschicht</li>
+<li>Zuordnung der Basisschicht</li>
+</ul>
+<p>Die neu geschaffene Basisschicht wird zur Verfügung stehen, um mit denen für die verschiedenen kartographischen Gruppen verknüpft zu werden.</p>
+<p>Erfahren Sie mehr darüber, wie Sie eine neue Basisschicht in der <a href="/pr/73/de/docs/group-base-layers-and-languages/">Spezialisierter Abschnitt</a>.</p>
+<h3 id="-bearbeitenschicht"><a class="docs-heading-link" href="#-bearbeitenschicht"><span id="-editing-layer"></span><img src="/pr/73/img/manual-english-icon-editing.avif" alt="Icon: Editing" loading="lazy"> Bearbeitenschicht</a></h3>
+<p>Verwenden Sie dieses Symbol, um die Bearbeitung auf einzelnen Ebenen zu aktivieren und Berechtigungen für Benutzer oder Gruppen festzulegen.</p>
+<p>Siehe den dedizierten Abschnitt auf <a href="/pr/73/de/docs/editing-permissions/">Bearbeiten von Verwaltungseinstellungen</a>.</p>
+<h3 id="-hide-layer-nach-benutzergruppen"><a class="docs-heading-link" href="#-hide-layer-nach-benutzergruppen"><span id="-hide-layer-by-usergroups"></span><img src="/pr/73/img/manual-english-icon-filter-layer.avif" alt="Icon: Filterschicht" loading="lazy"> Hide Layer nach Benutzer/Gruppen</a></h3>
+<p>Mit diesem Symbol wird es möglich sein, die Liste der Benutzer (Einzel- und/oder Gruppen) zu definieren, die diese Ebene auf TOC- und Kartenebene anzeigen können.</p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-hide-layer.avif" alt="Screenshot: G3W-SUITE Administration Hide Layer" loading="lazy"></p>
+<p><a href="/pr/73/de/docs/configure-charts/">Diagramme konfigurieren</a></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Dokumentationsnavigation">
+      <form class="docs-search" role="search" data-index-url="/pr/73/de/docs/search-index.json"
+        data-searching="Durchsuchen..."
+        data-empty="Keine Ergebnisse gefunden."
+        data-results="Suchergebnisse"
+        data-error="Suchen ist nicht verfügbar. Bitte versuchen Sie es noch einmal.">
+        <label for="docs-search-input" class="sr-only">Dokumentation durchsuchen</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Doku durchsuchen" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/de/news/v3.11/">Fassung 3.11</a><a href="/pr/73/de/news/v3.10/">Fassung 3.10</a><a href="/pr/73/de/news/v3.9/">Fassung 3.9</a><a href="/pr/73/de/news/v3.8/">Fassung 3.8</a><a href="/pr/73/de/news/v3.7/">Fassung 3.7</a><a href="/pr/73/de/news/v3.6/">Fassung 3.6</a><a href="/pr/73/de/news/v3.5/">Fassung 3.5</a><a href="/pr/73/de/news/v3.4/">Fassung 3.4</a><a href="/pr/73/de/news/v3.3/">Fassung 3.3</a><a href="/pr/73/de/news/v3.2/">Fassung 3.2</a><a href="/pr/73/de/news/v3.1/">Fassung 3.1</a><a href="/pr/73/de/news/v3.0/">Fassung 3.0</a></details>
+      <section><details><summary><h2>Angefangen haben</h2></summary><a href="/pr/73/de/docs/">G3W-SUITE 3.11 Handbuch</a><a href="/pr/73/de/docs/quick-start/">Schnellstart</a><a href="/pr/73/de/docs/demo/">Demontage</a><a href="/pr/73/de/docs/publish-a-webgis-service/">Veröffentlichen eines WebGIS-Dienstes</a><a href="/pr/73/de/docs/try-layer-tools-in-the-demo/">Testen Sie Layer Tools in der Demo</a><a href="/pr/73/de/docs/try-online-editing/">Versuchen Sie Online-Editing</a><a href="/pr/73/de/docs/components-of-g3w-suite/">Komponenten von G3W-SUITE</a><a href="/pr/73/de/docs/versions-and-compatibility/">Versionen und Kompatibilität</a></details></section><section><details><summary><h2>Installation und Wartung</h2></summary><a href="/pr/73/de/docs/docker-installation/">Dockerinstallation</a><a href="/pr/73/de/docs/manual-installation/">Manuelle Installation</a><a href="/pr/73/de/docs/docker-environment-variables/">Variablen für die Docker-Umgebung</a><a href="/pr/73/de/docs/settings/">Einstellungen</a><a href="/pr/73/de/docs/social-login/">Social Login</a><a href="/pr/73/de/docs/double-factor-authentication-2fa/">Doppelfaktor-Authentifizierung (2FA)</a></details></section><section><details open><summary><h2>Bereiten und veröffentlichen Sie ein WebGIS</h2></summary><a href="/pr/73/de/docs/manage-qgis-data/">Verwalten QGIS Daten</a><a href="/pr/73/de/docs/qgis-project-settings/">QGIS: Projekteinstellungen</a><a href="/pr/73/de/docs/project-properties/">Projekteigenschaften</a><a href="/pr/73/de/docs/layer-properties/">Schichteigenschaften</a><a href="/pr/73/de/docs/webgis-roles-and-organization/">WebGIS Rollen und Organisation</a><a href="/pr/73/de/docs/access-policy-examples/">Beispiele für Zugriffsrichtlinien</a><a href="/pr/73/de/docs/administration-panel/">Verwaltungsgremium</a><a href="/pr/73/de/docs/users-and-macro-groups/">Benutzer und Makrogruppen</a><a href="/pr/73/de/docs/cartographic-groups/">Kartographische Gruppen</a><a href="/pr/73/de/docs/manage-cartographic-groups/">Verwalten von kartografischen Gruppen</a><a href="/pr/73/de/docs/publish-and-update-webgis-services/">Veröffentlichen und Aktualisieren von WebGIS-Diensten</a><a href="/pr/73/de/docs/g3w-suite-base-layers/">G3W-SUITE Basisschichten</a><a href="/pr/73/de/docs/group-base-layers-and-languages/">Gruppenbasisschichten und Sprachen</a><a href="/pr/73/de/docs/layer-tools/" aria-current="page">Schichtwerkzeuge</a><a href="/pr/73/de/docs/layer-visibility-and-constraints/">Sichtbarkeit und Einschränkungen der Schichten</a><a href="/pr/73/de/docs/search-widgets/">Such-Widgets</a><a href="/pr/73/de/docs/configure-charts/">Diagramme konfigurieren</a></details></section><section><details><summary><h2>Verwenden und Anpassen des WebGIS</h2></summary><a href="/pr/73/de/docs/access-portal/">Zugangsportal</a><a href="/pr/73/de/docs/map-client/">Kartenclient</a><a href="/pr/73/de/docs/map-navigation-and-queries/">Kartennavigation und Abfragen</a><a href="/pr/73/de/docs/map-queries-and-results/">Kartenabfragen und -ergebnisse</a><a href="/pr/73/de/docs/layers-and-attribute-table/">Kartenebenen und Attributtabelle</a><a href="/pr/73/de/docs/map-tools/">Kartenwerkzeuge</a><a href="/pr/73/de/docs/bottom-panel-and-time-series/">Unteres Panel und Zeitreihe</a><a href="/pr/73/de/docs/online-editing/">Online-Bearbeitung</a><a href="/pr/73/de/docs/prepare-a-project-for-editing/">Bereiten Sie ein Projekt zum Bearbeiten vor</a><a href="/pr/73/de/docs/editing-permissions/">Bearbeitung von Berechtigungen</a><a href="/pr/73/de/docs/editing-tools/">Bearbeitungswerkzeuge</a><a href="/pr/73/de/docs/editing-related-records/">Bearbeiten von verwandten Aufzeichnungen</a><a href="/pr/73/de/docs/editing-constraints/">Bearbeiten von Einschränkungen</a><a href="/pr/73/de/docs/geocoding/">Geocodierung</a><a href="/pr/73/de/docs/branding/">Branding</a></details></section><section><details><summary><h2>Integrieren und beitragen</h2></summary><a href="/pr/73/de/docs/editing-via-iframe/">Editing über IFRAME</a><a href="/pr/73/de/docs/elasticsearch-integration/">Integration von Elasticsearch</a><a href="/pr/73/de/docs/translate-g3w-suite/">Übersetzen G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Brauchen Sie Hilfe?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Gemeinschaftsforum</h3>
+          <p>Stellen Sie Fragen, melden Sie Probleme und verbinden Sie sich mit anderen Benutzern und Entwicklern, es ist kostenlos.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Geht zum Forum</a>
+        </div>
+        <div class="contact-info">
+          <h3>Professionelle Unterstützung</h3>
+          <p>Installation, Schulung und kundenspezifische Entwicklung. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>Hauptsponsor des Projekts.</p>
+          <a href="mailto:info@gis3w.it?subject=Unterstützung G3W-SUITE" class="btn btn--outline btn--sm mt-2">Schreibe info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projekt</h5>
+        <nav class="footer-links" aria-label="Projektverbindungen">
+          <a href="/pr/73/de/about/#open-source-ecosystem">Merkmale</a>
+          <a href="/pr/73/de/about/#g3w-admin">Komponenten</a>
+          <a href="/pr/73/de/news/">Nachrichten</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Unterstützung</h5>
+        <nav class="footer-links" aria-label="Stützlinks">
+          <a href="/pr/73/de/docs/">Dokumentation</a>
+          <a href="/pr/73/de/docs/quick-start/">Schnellstart</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Melden Sie ein Problem</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Gemeinschaftsverbindungen">
+          <a href="/pr/73/de/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/de/community/">Community</a>
+          <a href="/pr/73/de/sponsors/">Sponsoren</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ökosystem</h5>
+        <nav class="footer-links" aria-label="Verbindungen zwischen Ökosystemen">
+          <a href="/pr/73/de/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Lizenz</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/de/" aria-label="G3W-SUITE Haus">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open Source WebGIS für QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Soziale Links">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Datenschutzerklärung</h2>
+    <p>Dies sind externe Inhalte, die auf YouTube gehostet werden. Wenn Sie sie abspielen, kann sie Cookies speichern und Ihre Daten verarbeiten. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzpolitik</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Bedingungen für die Zustellung</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akzeptieren und spielen</button>
+      <button type="button" data-youtube-consent="remember">Akzeptieren und nicht noch einmal fragen</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

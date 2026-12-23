@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Manuaalinen asennus</title>
+<meta name="description" content="Ohjeet ovat Ubuntu 24.04 LTS (Noble) ja Python 3.12.3. Käytä tätä laitosta kehittämiseen, ei tuotantoon.">
+  <link rel="alternate" href="/pr/73/it/docs/manual-installation/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/manual-installation/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/manual-installation/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/manual-installation/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/manual-installation/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/manual-installation/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/manual-installation/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/manual-installation/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/manual-installation/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/manual-installation/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/manual-installation/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/manual-installation/" hreflang="uk">
+</head>
+<body class="page-docs-manual-installation">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/fi/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Avaa valikko">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Päänavigointi">
+      <ul class="nav-list">
+        <li><a href="/pr/73/fi/about/">Tietoja</a></li>
+        <li><a href="/pr/73/fi/docs/" aria-current="page">Asiakirjat</a></li>
+        <li><a href="/pr/73/fi/sponsors/">Sponsorit</a></li>
+        <li><a href="/pr/73/fi/news/">Uutiset</a></li>
+        <li><a href="/pr/73/fi/community/">Yhteisö</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Finnish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Valitse kieli</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi" checked><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Murupolku"><div class="container"><ol><li><a href="/pr/73/fi/">Etusivu</a></li><li><a href="/pr/73/fi/docs/">Asiakirjat</a></li><li aria-current="page">Manuaalinen asennus</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/manual-installation.md">Muokkaa</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="manuaalinen-asennus"><span id="manual-installation"></span>Manuaalinen asennus</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p>Ohjeet ovat Ubuntu 24.04 LTS (Noble) ja Python 3.12.3.
+Käytä tätä laitosta kehittämiseen, ei tuotantoon.</p>
+<p>Muiden julkaisujen osalta tarkista <a href="/pr/73/fi/docs/versions-and-compatibility/"> versio yhteensopivuustaulukko</a> ennen Pythonin valintaa ja QGIS versioita.
+Valitse alla olevat komennot G3W-ADMIN v3.11.4 QGIS LTR-varasto muuttuu ajan myötä, joten tarkista asennettu QGIS versio tuota pöytää vasten.</p>
+<p>Jos kontteihin on asennettu kontin, on noudatettava <a href="/pr/73/fi/docs/docker-installation/">Docker asennusopas</a> Sen sijaan.</p>
+<p><strong>Tällä sivulla</strong></p>
+<ul>
+<li><a href="#install-required-packages">Asenna vaaditut paketit</a></li>
+<li><a href="#install-qgis-server">Asenna QGIS Palvelin</a></li>
+<li><a href="#installation-of-nodejs-and-yarn">Nide.js- ja langan asennus</a></li>
+<li><a href="#virtualenv-creation">Virtuaaliluonti</a></li>
+<li><a href="#install-g3w-suite">Asenna G3W-SUITE</a></li>
+<li><a href="#deploy-g3w-suite">Käynnistä G3W-SUITE</a></li>
+<li><a href="#manual-installation-steps">Manuaaliset asennusvaiheet</a></li>
+</ul>
+<h2 id="asenna-vaaditut-paketit"><a class="docs-heading-link" href="#asenna-vaaditut-paketit"><span id="install-required-packages"></span>Asenna vaaditut paketit</a></h2>
+<p>Ensimmäinen vaihe on asentaa dev kirjastojen paketteja python moduuli</p>
+<pre><code class="language-bash">sudo apt-get install -y \
+    libxml2-dev \
+    libxslt1-dev \
+    libgdal-dev \
+    python3-dev
+</code></pre>
+<p>Jos käytät ubuntu Server -versiota, on tarpeen asentaa myös Qt-kirjastojen XServer. 
+Onko mahdollista asentaa <code>XVFB</code> virtuaalinen kehyspuskuri X-palvelin X-versiolle 11 ja suorita se.</p>
+<pre><code class="language-bash">sudo apt install -y xvfb
+
+sudo Xvfb :99 -screen 0 640x480x24 -nolisten tcp &amp;
+export DISPLAY=:99
+</code></pre>
+<p>Ehdotan, että luot järjestelmällisen palvelun, jolla se ajetaan saappailla.</p>
+<h2 id="asenna-qgis-palvelin"><a class="docs-heading-link" href="#asenna-qgis-palvelin"><span id="install-qgis-server"></span>Asenna QGIS Palvelin</a></h2>
+<pre><code class="language-sh">sudo install -d /etc/apt/keyrings &amp;&amp; \
+curl -fsSL https://download.qgis.org/downloads/qgis-archive-keyring.gpg | sudo tee /etc/apt/keyrings/qgis-archive-keyring.gpg &gt; /dev/null &amp;&amp; \
+echo &quot;deb [signed-by=/etc/apt/keyrings/qgis-archive-keyring.gpg] https://qgis.org/ubuntu-ltr noble main&quot; | \
+sudo tee /etc/apt/sources.list.d/qgis.list &amp;&amp; \
+sudo apt-get update &amp;&amp; sudo apt-get install -y python3-qgis qgis-server
+</code></pre>
+<h2 id="nidejs--ja-langan-asennus"><a class="docs-heading-link" href="#nidejs--ja-langan-asennus"><span id="installation-of-nodejs-and-yarn"></span>Nide.js- ja langan asennus</a></h2>
+<p>G3W-ADMIN Käytä Javacript-paketinhallintaa <a href="https://yarnpkg.com/"><strong>Lanka</strong></a> sekä <a href="https://nodejs.org/it/"><strong>Node.js</strong></a></p>
+<pre><code class="language-bash">sudo curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add - &amp;&amp; \
+sudo echo &quot;deb https://dl.yarnpkg.com/debian/ stable main&quot; | \
+sudo tee /etc/apt/sources.list.d/yarn.list &amp;&amp; \
+sudo apt-get update &amp;&amp; sudo apt install -y yarn &amp;&amp; sudo apt-get clean
+</code></pre>
+<h2 id="luo-virtuaalinenenv"><a class="docs-heading-link" href="#luo-virtuaalinenenv"><span id="create-virtualenv"></span>Luo virtuaalinenenv</a></h2>
+<p>Asenna seuraava pyton paketti
+<a href="https://virtualenv.pypa.io/en/stable/"><strong>Virtuaalinen</strong></a>
+<a href="https://bitbucket.org/virtualenvwrapper/virtualenvwrapper/src/master/"><em>Virtualenvwrapper</em></a></p>
+<p>Seuraavat ohjeet ovat python 3.12:a varten:</p>
+<p>Asenna pyton pip ja virtuaalinenenvwrapper</p>
+<pre><code class="language-bash">sudo apt-get install python3-pip &amp;&amp; sudo pip3 install virtualenvwrapper --break-system-packages
+</code></pre>
+<p>Luo hakemisto, jossa voit luoda ympäristöjä virtuaalisille envs.</p>
+<pre><code class="language-bash">mkdir &lt;path_to_virtualenvs_directory&gt;
+</code></pre>
+<p>Aktivoi siveysnvwrapper järjestelmän kirjautumisessa, lisää seuraavat rivit &#39;bashrc&#39; config-tiedostoon käyttäjän</p>
+<pre><code class="language-bash">nano ~/.bashrc
+....
+export WORKON_HOME=&lt;path_to_virtualenvs_directory&gt;
+export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python3
+source /usr/local/bin/virtualenvwrapper.sh
+</code></pre>
+<p>Kirjaudu uudelleen käyttäjän kanssa aktivoida <code>Virtualenvwrapper</code></p>
+<pre><code class="language-bash">sudo su &lt;my_ubuntu_username&gt;
+</code></pre>
+<h2 id="virtuaaliluonti"><a class="docs-heading-link" href="#virtuaaliluonti"><span id="virtualenv-creation"></span>Virtuaaliluonti</a></h2>
+<p>Virtuaalisen on tarpeeksi call mkvirtualenv seuraa tunnistenimellä Virtuaalisenv (käyttää QGIS API Virtuaaliseen ratkaisuun on vain antaa Python-järjestelmän sivustopaketteja sille käyttäen <em>-- järjestelmä- sivusto-paketit</em> vaihtoehto)</p>
+<pre><code class="language-bash">mkvirtualenv --system-site-packages g3wsuite
+</code></pre>
+<p>Tämä viimeinen komento vain aktivoida uusi virtuaalinenenv ympäristö, sillä seuraavat ajat on mahdollista käyttää seuraamalla komento aktivoida virtuaalinenenv ympäristö:</p>
+<pre><code class="language-bash">workon g3wsuite
+</code></pre>
+<p>Tarkistaa, että aktiivinen ympäristö voi tuoda QGIS Ubuntussa:</p>
+<pre><code class="language-bash">python -c &quot;import qgis.core; print(qgis.core.__file__)&quot;
+</code></pre>
+<p>Jos tuonti epäonnistuu, tarkista, että <code>python3-qgis</code> on asennettu ja että ympäristö käyttää järjestelmää Python pääsy järjestelmän sivuston paketteja.</p>
+<h3 id="alkuperäisaineen-käyttö-venv-python3"><a class="docs-heading-link" href="#alkuperäisaineen-käyttö-venv-python3"><span id="use-of-native-venv-python3"></span>Alkuperäisaineen käyttö <code>venv</code> Python3</a></h3>
+<p>For G3W-SUITE Käyttöä voidaan selvästi käyttää natiivi Python3 <code>venv</code> moduuli, <code>virtualenvwrapper</code> on kolmas osa moduuli, joka tekee käyttö ja hallinta virtuaaliympäristöjä hyvin yksinkertainen.</p>
+<h2 id="asenna-g3w-suite"><a class="docs-heading-link" href="#asenna-g3w-suite"><span id="install-g3w-suite"></span>Asenna G3W-SUITE</a></h2>
+<h3 id="kloonikoodi-githubista"><a class="docs-heading-link" href="#kloonikoodi-githubista"><span id="clone-code-from-github"></span>Kloonikoodi githubista</a></h3>
+<pre><code class="language-bash">git clone --branch v3.11.4 https://github.com/g3w-suite/g3w-admin.git
+cd g3w-admin
+</code></pre>
+<h3 id="aseta-local_settingspy-tiedosto"><a class="docs-heading-link" href="#aseta-local_settingspy-tiedosto"><span id="set-local_settingspy-file"></span>Aseta local_settings.py tiedosto</a></h3>
+<p>G3W-ADMIN on Django-sovellus. Kopioi esimerkkiasetustiedosto arkiston juurista:</p>
+<pre><code class="language-bash">cp g3w-admin/base/settings/local_settings_example.py g3w-admin/base/settings/local_settings.py
+</code></pre>
+<p>asettaa tietokantayhteyden parametrit (DATABASES), media root (Media_ROOT) ja istuntoevästeiden nimi (SESSION_COOKIE_NAME):</p>
+<pre><code class="language-python">...
+
+DATABASES = {
+    &#39;default&#39;: {
+        &#39;ENGINE&#39;: &#39;django.contrib.gis.db.backends.postgis&#39;,
+        &#39;NAME&#39;: &#39;&lt;db_name&gt;&#39;,
+        &#39;USER&#39;: &#39;&lt;db_user&gt;&#39;,
+        &#39;PASSWORD&#39;: &#39;&lt;db_user_password&gt;&#39;,
+        &#39;HOST&#39;: &#39;&lt;db_host&gt;&#39;,
+        &#39;PORT&#39;: &#39;&lt;db_port&gt;&#39;,
+    }
+}
+
+...
+
+DATASOURCE_PATH = &#39;&lt;static_path_to_gis_data_source&gt;&#39;
+
+...
+
+MEDIA_ROOT = &#39;&lt;path_to_media_root&gt;&#39;
+
+...
+
+SESSION_COOKIE_NAME = &#39;&lt;unique_session_id&gt;&#39;
+</code></pre>
+<p>!!! Varmista, että polut on asetettu DATASOURCE_PATH ja Media_ROOT olemassa.</p>
+<h3 id="käskyt-asfalttikivillä"><a class="docs-heading-link" href="#käskyt-asfalttikivillä"><span id="with-paver-commands"></span>Käskyt asfalttikivillä</a></h3>
+<p>G3W-ADMIN on sarja <a href="http://pythonhosted.org/Paver/"> tasolasi</a> Käskyjä sviitin hallinnoimiseksi.
+Valmistellun ympäristön jälkeen, jos riittävässä määrin käyttää asfalttitankoa <em>asentaa</em> tehtävä
+Suorita seuraavat komennot kloonatun arkiston juurista.</p>
+<h4 id="asenna-asfalttitasku"><a class="docs-heading-link" href="#asenna-asfalttitasku"><span id="install-paver"></span>Asenna asfalttitasku</a></h4>
+<pre><code class="language-bash">pip3 install paver 
+</code></pre>
+<h4 id="asenna-g3w-suite-1"><a class="docs-heading-link" href="#asenna-g3w-suite-1"><span id="install-g3w-suite-1"></span>Asenna G3W-SUITE</a></h4>
+<pre><code class="language-bash">paver install
+</code></pre>
+<p>Asennus kehottaa sinua luomaan ensimmäisen valvojan tilin.</p>
+<h3 id="juokse-g3w-suite"><a class="docs-heading-link" href="#juokse-g3w-suite"><span id="run-g3w-suite"></span>Juokse G3W-SUITE</a></h3>
+<h4 id="djangon"><a class="docs-heading-link" href="#djangon"><span id="by-django"></span>Djangon</a></h4>
+<pre><code class="language-shell">cd g3w-admin
+python3 manage.py runserver 0.0.0.0:8000
+</code></pre>
+<h4 id="levityksen-suorittaminen-päällystimellä-experimental"><a class="docs-heading-link" href="#levityksen-suorittaminen-päällystimellä-experimental"><span id="to-run-the-application-with-paver-experimental"></span>Levityksen suorittaminen päällystimellä (EXPERIMENTAL)</a></h4>
+<p>Varaston juurista:</p>
+<pre><code class="language-bash">paver start
+</code></pre>
+<p>ja pysähdy</p>
+<pre><code class="language-bash">paver stop
+</code></pre>
+<p>G3W-ADMIN on django-sovellus, joten on mahdollista käyttää standardi django-sovellusta manage.py komennot</p>
+<pre><code class="language-bash">./manage.py runserver
+</code></pre>
+<h2 id="käynnistä-g3w-suite"><a class="docs-heading-link" href="#käynnistä-g3w-suite"><span id="deploy-g3w-suite"></span>Käynnistä G3W-SUITE</a></h2>
+<p>Kuten muutkin Django-hakemukset, G3W-SUITE voidaan käyttää sen wsgi-valmiudet.
+Verkko-osoitteessa, jos se on helppo löytää Django-sovelluksen käyttöönotolle.</p>
+<p>Yksinkertaisempi tapa on käyttää <a href="https://httpd.apache.org/">Apache2</a> palvelimena WEB ja sen <a href="https://en.wikipedia.org/wiki/Mod_wsgi">mod_wsgi</a> moduuli.</p>
+<p>Vaihtoehtoisia ratkaisuja ovat:</p>
+<ul>
+<li><a href="https://httpd.apache.org/">Apache2</a> + <a href="https://httpd.apache.org/docs/2.4/mod/mod_proxy.html">mod_välityspalkkio</a> + <a href="https://uwsgi-docs.readthedocs.io/en/latest/">Uwsgi</a></li>
+<li><a href="https://httpd.apache.org/">Apache2</a> + <a href="https://httpd.apache.org/docs/2.4/mod/mod_proxy.html">mod_välityspalkkio</a> + <a href="http://gunicorn.org/">Gunicorn</a></li>
+<li><a href="https://nginx.org/">Nginx</a> + <a href="https://uwsgi-docs.readthedocs.io/en/latest/">Uwsgi</a></li>
+<li><a href="https://nginx.org/">Nginx</a> + <a href="http://gunicorn.org/">Gunicorn</a></li>
+</ul>
+<h2 id="manuaaliset-asennusvaiheet"><a class="docs-heading-link" href="#manuaaliset-asennusvaiheet"><span id="manual-installation-steps"></span>Manuaaliset asennusvaiheet</a></h2>
+<p>Suositeltavinta on käyttää <code>paver</code> skripti kuten edellä mainittiin, mutta jos sinun täytyy muokata asennusprosessi, tässä ovat rakentamisen ja asennusvaiheet:</p>
+<h3 id="koosta-staattinen-js-koodi"><a class="docs-heading-link" href="#koosta-staattinen-js-koodi"><span id="build-static-js-code"></span>Koosta staattinen js-koodi</a></h3>
+<pre><code class="language-bash"># From the repository directory, run:
+yarn --ignore-engines --ignore-scripts --prod
+nodejs -e &quot;try { require(&#39;fs&#39;).symlinkSync(require(&#39;path&#39;).resolve(&#39;node_modules/@bower_components&#39;), &#39;g3w-admin/core/static/bower_components&#39;, &#39;junction&#39;) } catch (e) { }&quot;
+</code></pre>
+<p>Suorita JavaScript- ja vaatimukset-komennot arkiston juurista. Symlinkki antaa komponentit staattiseen kokoelmaan.</p>
+<h3 id="asennusvaatimukset"><a class="docs-heading-link" href="#asennusvaatimukset"><span id="install-requirements"></span>Asennusvaatimukset</a></h3>
+<p>Mahdollisesti virtuaalisen env:n sisällä:</p>
+<pre><code class="language-bash">pip install -r requirements.txt
+pip install -r requirements_huey.txt
+</code></pre>
+<h3 id="djangon-asetukset"><a class="docs-heading-link" href="#djangon-asetukset"><span id="django-setup"></span>Djangon asetukset</a></h3>
+<p>Suorita nämä komennot kansiosta, joka sisältää <code>manage.py</code>:</p>
+<pre><code class="language-bash">cd g3w-admin
+python manage.py collectstatic --noinput
+python manage.py migrate --noinput
+</code></pre>
+<p>Muuton jälkeen luo ylläpitäjätili hakemistosta, joka sisältää <code>manage.py</code>:</p>
+<pre><code class="language-bash">python manage.py createsuperuser
+</code></pre>
+<p>Asenna joitakin kalusteita EPSG ja muut sviittivaihtoehdot:</p>
+<pre><code class="language-bash">for FIXTURE in &#39;BaseLayer.json&#39; &#39;G3WGeneralDataSuite.json&#39; &#39;G3WMapControls.json&#39; &#39;G3WSpatialRefSys.json&#39;; do
+    python manage.py loaddata  core/fixtures/${FIXTURE}
+done
+</code></pre>
+<p>Synkronoi valikkopuun kohteet (ajo uudelleen tässä komennuksessa, jos olet asentanut valinnaisia moduleja, eikä niitä näy admin valikkopuussa):</p>
+<pre><code class="language-bash">python manage.py sitetree_resync_apps
+</code></pre>
+<h2 id="rivinpäätteet-git-uloskirjauksessa"><a class="docs-heading-link" href="#rivinpäätteet-git-uloskirjauksessa"><span id="line-endings-in-a-git-checkout"></span>Rivinpäätteet Git-uloskirjauksessa</a></h2>
+<p>Juokse <code>git ls-files --eol</code> tarkastaa rivien loppuja ja tarkistaa arkiston <code>.gitattributes</code> Git-indeksin normalisointi ei itsessään kirjoita tiedostoja uudelleen työpuuhun.</p>
+<p>Seuraattujen tiedostojen normalisoimiseksi säilytä ensin kaikki muutokset, myös vaiheitetut muutokset. Seuraavat komentovaiheet jokainen seurata tiedostoa, joten älä suorita sitä, jos sinun täytyy pitää tekemättä muutoksia.</p>
+<pre><code class="language-bash">git add --renormalize .
+git diff --cached
+git ls-files --eol
+</code></pre>
+<p>Tarkista vaiheistettu diff ennen sen tekemistä. Päivittääksesi työpuutiedostoja, tee uusi kassan jälkeen normalisoinnin. Git soveltaa arkiston ominaisuuksia ja Git-konfiguraatiota kirjoittaessaan tiedostoja, joten vahvista, että ne määrittelevät työpuun LF:n, jos LF on tarpeen.</p>
+<h2 id="jatkuva-integrointitestaus"><a class="docs-heading-link" href="#jatkuva-integrointitestaus"><span id="continuous-integration-testing"></span>Jatkuva integrointitestaus</a></h2>
+<p>CI testit suoritetaan automaattisesti GitHub-toiminnoilla.</p>
+<p>V3.11.4 - kassa sisältää <a href="https://github.com/g3w-suite/g3w-admin/blob/v3.11.4/docker-compose.ltr.yml">Docker-compose.ltr.yml</a> sekä <a href="https://github.com/g3w-suite/g3w-admin/blob/v3.11.4/ci_scripts/Dockerfile.ltr.deps">Dockerfile.ltr.deps</a>. <code>dev</code> haara on erillinen kehityskokoonpanot.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Dokumentaationavigointi">
+      <form class="docs-search" role="search" data-index-url="/pr/73/fi/docs/search-index.json"
+        data-searching="Etsitään..."
+        data-empty="Tuloksia ei löytynyt."
+        data-results="Hakutulokset"
+        data-error="Etsikää uudestaan.">
+        <label for="docs-search-input" class="sr-only">Hakuasiakirjat</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Hakuasiakirjat" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/fi/news/v3.11/">Versio 3.11</a><a href="/pr/73/fi/news/v3.10/">Versio 3.10</a><a href="/pr/73/fi/news/v3.9/">Versio 3.9</a><a href="/pr/73/fi/news/v3.8/">Versio 3.8</a><a href="/pr/73/fi/news/v3.7/">Versio 3.7</a><a href="/pr/73/fi/news/v3.6/">Versio 3.6</a><a href="/pr/73/fi/news/v3.5/">Versio 3.5</a><a href="/pr/73/fi/news/v3.4/">Versio 3.4</a><a href="/pr/73/fi/news/v3.3/">Versio 3.3</a><a href="/pr/73/fi/news/v3.2/">Versio 3.2</a><a href="/pr/73/fi/news/v3.1/">Versio 3.1</a><a href="/pr/73/fi/news/v3.0/">Versio 3.0</a></details>
+      <section><details><summary><h2>Aloittaminen</h2></summary><a href="/pr/73/fi/docs/">G3W-SUITE 3.11 Käsikirja</a><a href="/pr/73/fi/docs/quick-start/">Pikaopas</a><a href="/pr/73/fi/docs/demo/">Demo</a><a href="/pr/73/fi/docs/publish-a-webgis-service/">Julkaise WebGIS-palvelu</a><a href="/pr/73/fi/docs/try-layer-tools-in-the-demo/">Kokeile demossa olevia kerrostyökaluja</a><a href="/pr/73/fi/docs/try-online-editing/">Kokeile online-muokkausta</a><a href="/pr/73/fi/docs/components-of-g3w-suite/">Osat G3W-SUITE</a><a href="/pr/73/fi/docs/versions-and-compatibility/">Versiot ja yhteensopivuus</a></details></section><section><details open><summary><h2>Asenna ja ylläpidä</h2></summary><a href="/pr/73/fi/docs/docker-installation/">Docker-asennus</a><a href="/pr/73/fi/docs/manual-installation/" aria-current="page">Manuaalinen asennus</a><a href="/pr/73/fi/docs/docker-environment-variables/">Docker-ympäristömuuttujat</a><a href="/pr/73/fi/docs/settings/">Asetukset</a><a href="/pr/73/fi/docs/social-login/">Sosiaalinen kirjautuminen</a><a href="/pr/73/fi/docs/double-factor-authentication-2fa/">Kaksinkertainen faktan todennus (2FA)</a></details></section><section><details><summary><h2>Valmistellaan ja julkaistaan WebGIS</h2></summary><a href="/pr/73/fi/docs/manage-qgis-data/">Hallitse QGIS tiedot</a><a href="/pr/73/fi/docs/qgis-project-settings/">QGIS: projektin asetukset</a><a href="/pr/73/fi/docs/project-properties/">Projektin ominaisuudet</a><a href="/pr/73/fi/docs/layer-properties/">Tason ominaisuudet</a><a href="/pr/73/fi/docs/webgis-roles-and-organization/">WebGIS-järjestelmän roolit ja organisaatio</a><a href="/pr/73/fi/docs/access-policy-examples/">Käyttömahdollisuuksia koskevat esimerkit</a><a href="/pr/73/fi/docs/administration-panel/">Hallintopaneeli</a><a href="/pr/73/fi/docs/users-and-macro-groups/">Käyttäjät ja makroryhmät</a><a href="/pr/73/fi/docs/cartographic-groups/">Kartografiset ryhmät</a><a href="/pr/73/fi/docs/manage-cartographic-groups/">Hallitse kartografisia ryhmiä</a><a href="/pr/73/fi/docs/publish-and-update-webgis-services/">Julkaise ja päivitä WebGIS-palvelut</a><a href="/pr/73/fi/docs/g3w-suite-base-layers/">G3W-SUITE pohjakerrokset</a><a href="/pr/73/fi/docs/group-base-layers-and-languages/">Ryhmäpohjatasot ja kielet</a><a href="/pr/73/fi/docs/layer-tools/">Tasotyökalut</a><a href="/pr/73/fi/docs/layer-visibility-and-constraints/">Tason näkyvyys ja rajoitukset</a><a href="/pr/73/fi/docs/search-widgets/">Etsi elementtejä</a><a href="/pr/73/fi/docs/configure-charts/">Määrittele kaaviot</a></details></section><section><details><summary><h2>Käytä ja muokkaa WebGIS-järjestelmää</h2></summary><a href="/pr/73/fi/docs/access-portal/">Pääsyportaali</a><a href="/pr/73/fi/docs/map-client/">Karttaohjelma</a><a href="/pr/73/fi/docs/map-navigation-and-queries/">Karttanavigointi ja kyselyt</a><a href="/pr/73/fi/docs/map-queries-and-results/">Karttakyselyt ja tulokset</a><a href="/pr/73/fi/docs/layers-and-attribute-table/">Tasot ja ominaisuustaulukko</a><a href="/pr/73/fi/docs/map-tools/">Karttatyökalut</a><a href="/pr/73/fi/docs/bottom-panel-and-time-series/">Alapaneeli ja aikasarjat</a><a href="/pr/73/fi/docs/online-editing/">Online-muokkaus</a><a href="/pr/73/fi/docs/prepare-a-project-for-editing/">Valmistele projekti muokkaukseen</a><a href="/pr/73/fi/docs/editing-permissions/">Muokkausoikeudet</a><a href="/pr/73/fi/docs/editing-tools/">Muokkaustyökalut</a><a href="/pr/73/fi/docs/editing-related-records/">Muokkaa siihen liittyviä tietueita</a><a href="/pr/73/fi/docs/editing-constraints/">Muokkaamiseen liittyvät rajoitukset</a><a href="/pr/73/fi/docs/geocoding/">Geokoodaus</a><a href="/pr/73/fi/docs/branding/">Merkki</a></details></section><section><details><summary><h2>Integroi ja edistä</h2></summary><a href="/pr/73/fi/docs/editing-via-iframe/">Editointi IFRAME-järjestelmän kautta</a><a href="/pr/73/fi/docs/elasticsearch-integration/">Elasticsearch-integrointi</a><a href="/pr/73/fi/docs/translate-g3w-suite/">Käännä G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Tarvitsetko apua?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Yhteisön foorumi</h3>
+          <p>Kysy kysymyksiä, raportoi ongelmia ja yhteyden muiden käyttäjien ja kehittäjien, se on ilmainen.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Mene foorumille →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Ammattimainen tuki</h3>
+          <p>Asennus, koulutus ja räätälöity kehitys. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, hankkeen pääsponsori.</p>
+          <a href="mailto:info@gis3w.it?subject=Tuki G3W-SUITE" class="btn btn--outline btn--sm mt-2">Kirjoita info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Hanke</h5>
+        <nav class="footer-links" aria-label="Projektilinkit">
+          <a href="/pr/73/fi/about/#open-source-ecosystem">Ominaisuudet</a>
+          <a href="/pr/73/fi/about/#g3w-admin">Osat</a>
+          <a href="/pr/73/fi/news/">Uutiset</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Tuki</h5>
+        <nav class="footer-links" aria-label="Tukilinkit">
+          <a href="/pr/73/fi/docs/">Asiakirjat</a>
+          <a href="/pr/73/fi/docs/quick-start/">Pikaopas</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Raportoi asia</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Yhteisön yhteydet">
+          <a href="/pr/73/fi/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/fi/community/">Community</a>
+          <a href="/pr/73/fi/sponsors/">Sponsorit</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosysteemi</h5>
+        <nav class="footer-links" aria-label="Ekosysteemin yhteydet">
+          <a href="/pr/73/fi/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 lisenssi</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/fi/" aria-label="G3W-SUITE koti">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Avoimen lähdekoodin WebGIS-järjestelmä QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Sosiaaliset yhteydet">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Tietosuojailmoitus</h2>
+    <p>Tämä on ulkoista sisältöä, joka on isännöity YouTubessa. Kun soitat sitä, se voi tallentaa evästeitä ja käsitellä tietojasi. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Yksityisyyden suoja</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Työehdot</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Hyväksy ja leiki</button>
+      <button type="button" data-youtube-consent="remember">Hyväksy ja älä kysy uudestaan</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

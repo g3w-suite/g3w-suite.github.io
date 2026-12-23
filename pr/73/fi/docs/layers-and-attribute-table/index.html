@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Tasot ja ominaisuustaulukko</title>
+<meta name="description" content="** Tässä istunnossa esitellään kerroksittain valmisteltu QGIS projektit saman organisaation ryhmien ja alaryhmien.**">
+  <link rel="alternate" href="/pr/73/it/docs/layers-and-attribute-table/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/layers-and-attribute-table/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/layers-and-attribute-table/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/layers-and-attribute-table/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/layers-and-attribute-table/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/layers-and-attribute-table/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/layers-and-attribute-table/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/layers-and-attribute-table/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/layers-and-attribute-table/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/layers-and-attribute-table/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/layers-and-attribute-table/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/layers-and-attribute-table/" hreflang="uk">
+</head>
+<body class="page-docs-layers-and-attribute-table">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/fi/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Avaa valikko">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Päänavigointi">
+      <ul class="nav-list">
+        <li><a href="/pr/73/fi/about/">Tietoja</a></li>
+        <li><a href="/pr/73/fi/docs/" aria-current="page">Asiakirjat</a></li>
+        <li><a href="/pr/73/fi/sponsors/">Sponsorit</a></li>
+        <li><a href="/pr/73/fi/news/">Uutiset</a></li>
+        <li><a href="/pr/73/fi/community/">Yhteisö</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Finnish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Valitse kieli</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi" checked><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Murupolku"><div class="container"><ol><li><a href="/pr/73/fi/">Etusivu</a></li><li><a href="/pr/73/fi/docs/">Asiakirjat</a></li><li aria-current="page">Tasot ja ominaisuustaulukko</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/layers-and-attribute-table.md">Muokkaa</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="tasot-ja-ominaisuustaulukko"><span id="layers-and-attribute-table"></span>Tasot ja ominaisuustaulukko</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="toc-istunto"><a class="docs-heading-link" href="#toc-istunto"><span id="toc-session"></span>TOC-istunto</a></h2>
+<p>Vasemman palkin keskiosa sisältää seuraavat asiat:</p>
+<p><strong>Tässä istunnossa esitellään kerroksittain valmisteltu QGIS projektit saman organisaation ryhmien ja alaryhmien.</strong></p>
+<p>Jos <strong><code>Show features count</code></strong> funktio aktivoituu projektissa, kerros näyttää kokonaispiirteiden määrän ja perustuu osa-alueeseen, joka on yhteydessä symboliikkaan.</p>
+<p>Jos monityylinen liittyy kerros, määrä geometries raportoitu vaihtelee siirrosta tyylistä toiseen.</p>
+<p><img src="/pr/73/img/manual-english-g3wclient-features-count.avif" alt="Kuvakaappaus: G3wclient ominaisuudet Lukumäärä" loading="lazy"></p>
+<p>Tasoluettelossa on näkyvissä seuraavat kohdat:</p>
+<ul>
+<li><strong>Nimi ja geometria</strong> kerroksen</li>
+<li><strong>Metatiedot:</strong> kuvausta, joka on periytynyt siitä, mitä on määritelty, QGIS hanketaso, joka on abstract-muodossaQGIS Palvelin-istunto &quot;Layer-ominaisuudet&quot;</li>
+<li><strong>Muokkaa kerrosta:</strong> valikko käytettävissä aktivoinnin jälkeen ja käyttäjän käyttöoikeuksien perusteella</li>
+<li><strong>Selitys:</strong> nähdäksesi legenda- välilehden</li>
+<li><strong>Suurenna kerrokseksi:</strong> zoomaamaan kerroksen laajennukseen</li>
+<li><strong>Avaa ominaisuustaulukko:</strong> tutustua asiaan liittyvään ominaisuustaulukkoon</li>
+<li><strong>Tyylit:</strong> valita tyyliä sovelletaan kerros, kun kyseessä on monityylinen kerrokset</li>
+<li><strong>Opacity:</strong> avoimuuden tason hallinta/openity</li>
+<li><strong>Suodattimet:</strong> kerroksen suodattimien hallinta käyttäjälle kirjautuneen suodattimen perusteella</li>
+<li><strong>Vienti:</strong> lataaminen kerroksen eri muodoissa, perustuen siihen, mitä on määritelty hallinnon istunnossa</li>
+<li><strong>Tason asetukset:</strong> linkki kerroksen hallinnon osioon (saatavilla vain, jos kirjaudut sisään ylläpitäjän käyttäjänä)</li>
+</ul>
+<p><img src="/pr/73/img/manual-english-g3wclient-layer-function.avif" alt="Kuvakaappaus: G3wclient Layer Function" loading="lazy"></p>
+<p>Kaksinkertainen klikkaaminen kerroksessa tai kerroksessa ryhmä zoomaa kerroksen tai ryhmän sisällön laajuudessa.</p>
+<p>Piilota kerrokset ilman tiedostoja TOC:stä automaattisesti.</p>
+<p>Hyödyllistä käytettäessä suodattimia kerroksiin tai maantieteellisiin näkökantoihin. </p>
+<h3 id="attribuuttitaulukko"><a class="docs-heading-link" href="#attribuuttitaulukko"><span id="attribute-table"></span>Attribuuttitaulukko</a></h3>
+<p>Määritystaulukko (vastaanotettava) on varustettu <strong>hakutoiminto, korostustoiminto ja zoomaus</strong> niihin liittyvät ominaisuudet.</p>
+<p>Kun kyseessä on linkkejä <strong>multimediasisältö</strong>, esikatselut kuvia ja / tai <strong>Avaa</strong> painike näytetään eri sisältötyyppien konsultoimiseksi.</p>
+<p>Kunkin taulukon tietueen vasemmalla puolella on kaksi/kolme työkalua:</p>
+<ul>
+<li>tietueiden/piirteiden valintaruutu</li>
+<li>...Form-näkymä... kuvaketta avata ominaisuusattribuutit-lomakkeen</li>
+<li>kun kyseessä on käyttäjän muokkaama kerros, muokkauskuvake, joka mahdollistaa toiminnon suoran muuttamisen</li>
+<li>Näytä relations ... kuvake, jolla avataan lista 1:N suhteista (jos on) th.</li>
+</ul>
+<p><img src="/pr/73/img/manual-english-g3wclient-table-view.avif" alt="Kuvakaappaus: G3wclient-pöytänäkymä" loading="lazy"></p>
+<p>A <strong>yleinen suodatin</strong>, sijoitettu oikeassa yläkulmassa, sovelletaan yleisesti sisältöön kaikki kentät, ja sen avulla voit suodattaa luettelon näytetyistä tietueista. </p>
+<p><strong>Yksittäisten kenttien sisältöön perustuvat suodattimet</strong> ovat saatavilla kunkin sarakkeen yläreunassa.</p>
+<p>• <strong>Päivitä tulokset, kun kartta liikkuu</strong> - Icon<img src="/pr/73/img/manual-english-g3wclient-mapfilter-table.avif" alt=" Kuvakaappaus: G3wclient Mapfilter Table" loading="lazy">, sijaitsee alavasemmalla nurkassa, voit suodattaa taulukon tiedot mukaan ominaisuuksia näkyvissä kartalla.</p>
+<p>On mahdollista, että <strong>Valitse yksittäisten kerrosten ominaisuudet ja käytä suodattimia</strong> jotka vaikuttavat:</p>
+<ul>
+<li>kartalla</li>
+<li>attribuuttitaulukon sisällöstä</li>
+<li>tonttien sisällöstä</li>
+<li>tulostesisällöstä</li>
+<li>editoitavissa olevista geometryistä</li>
+</ul>
+<p>Ominaisuudet voidaan valita:</p>
+<ul>
+<li>Määritystaulukon tasolla (kukin tietueen vasemmalla puolella olevien valintaruutujen kautta)</li>
+<li>kyselyn tuloksista (lisää / poista nykyisestä valinnasta)</li>
+<li>kyselyn tuloksista (lisää / poista nykyisestä valinnasta)</li>
+</ul>
+<p>Samalla lisää kuvakkeita:</p>
+<ul>
+<li>kerrosattribuuttitaulukossa vasemmassa alakulmassa</li>
+<li>TOC-kerroksen oikealla puolella</li>
+<li>asianomaisten tonttien tasolla</li>
+</ul>
+<p>Kuvakkeet, halvennettu vasemmalle buttom kulma attribuutin, taulukko voit:</p>
+<ul>
+<li><img src="/pr/73/img/manual-english-g3wclient-selection-table-clear.avif" alt=" Kuvakaappaus: G3wclient valinta taulukko tyhjentää" loading="lazy"> Tyhjennä valinta</li>
+<li><img src="/pr/73/img/manual-english-g3wclient-selection-table-invert.avif" alt=" Kuvan kuvaus: G3wclient valinta taulukon käänteistä" loading="lazy"> Käännä valinta</li>
+<li><img src="/pr/73/img/manual-english-g3wclient-selection-table-filter.avif" alt=" Kuvakaappaus: G3wclient Valinta Taulukkosuodin" loading="lazy"> Lisää/Poista suodin</li>
+</ul>
+<p>TOC-kerroksen oikealla puolella olevat kuvakkeet mahdollistavat:</p>
+<ul>
+<li>Tyhjennä valinta</li>
+<li>Ota käyttöön tai poista suodatin</li>
+</ul>
+<p><img src="/pr/73/img/manual-english-g3wclient-selection-icon-toc.avif" alt="Kuvake: G3wclient Selection Toc" loading="lazy"></p>
+<p>Kun yksi tai useampi ominaisuus valitaan, ne näkyvät punaisella kartalla.
+Suodatin aktivoidaan:</p>
+<ul>
+<li>kartalla</li>
+<li>attribuuttitaulukon sisällöstä</li>
+<li>tonteilla näkyvistä tiedoista</li>
+<li>painossisältö</li>
+</ul>
+<p> <img src="/pr/73/img/manual-english-g3wclient-table-select.avif" alt="Kuvakaappaus: G3wclient-pöytä valittu" loading="lazy"></p>
+<h4 id="suodattimen-käyttäjät"><a class="docs-heading-link" href="#suodattimen-käyttäjät"><span id="filter-users-based"></span>Suodattimen käyttäjät</a></h4>
+<p><strong>Asiakkaalla voit valita (highlight) ja suodattaa osajoukko vektorikerroksen geometrioita.</strong></p>
+<p>Suodatin on mahdollista aktivoida kerroksella alkaen</p>
+<ul>
+<li>kyselyn tulokset</li>
+<li>hakutulokset</li>
+<li>Määritystaulukon hallinta</li>
+</ul>
+<p>Suodatettavaksi on valittava ensin suodattimen geometries-kohde.</p>
+<p>Suodattimen aktivoinnin jälkeen käyttäjä (ei AnonymosUser) voi tallentaa tämän suodattimen, joka on muistettava myöhemmissä työistunnoissa.</p>
+<p>Suodatin tallennetaan legendassa ja tulosmuodossa olevan kerrostason kuvakkeen kautta.</p>
+<p><img src="/pr/73/img/manual-english-filter-save.avif" alt="Kuvakaappaus: Suodinta Tallenna" loading="lazy"></p>
+<p>Tallennetut suodattimet voidaan palauttaa oman valikosta, joka voidaan nähdä napsauttamalla hiiren oikealla painikkeella kerroksen nimeä</p>
+<p><img src="/pr/73/img/manual-english-filter-load.avif" alt="Kuvakaappaus: Suodattimen lataus" loading="lazy"></p>
+<p>Aktiivisen suodattimen läsnäoloa kerroksen vieressä oleva punainen kuvake korostaa.</p>
+<p>Jos haluat poistaa aktiivisen suodattimen käytöstä, klikkaa kuvaketta itse.</p>
+<p><img src="/pr/73/img/manual-english-filter-loaded.avif" alt="Kuvakaappaus: Suodatin ladattu" loading="lazy"></p>
+<p>Muistutamme, että suodattimen aktivoiminen vaikuttaa:</p>
+<ul>
+<li>karttaan näkyvät geometriat</li>
+<li>määritetaulukossa näkyvät tietueet</li>
+<li>editoiva geometria</li>
+<li>kaavioiden taustalla olevat ominaisuudet</li>
+<li>tuloste</li>
+</ul>
+
+    </div>
+    <nav class="docs-nav" aria-label="Dokumentaationavigointi">
+      <form class="docs-search" role="search" data-index-url="/pr/73/fi/docs/search-index.json"
+        data-searching="Etsitään..."
+        data-empty="Tuloksia ei löytynyt."
+        data-results="Hakutulokset"
+        data-error="Etsikää uudestaan.">
+        <label for="docs-search-input" class="sr-only">Hakuasiakirjat</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Hakuasiakirjat" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/fi/news/v3.11/">Versio 3.11</a><a href="/pr/73/fi/news/v3.10/">Versio 3.10</a><a href="/pr/73/fi/news/v3.9/">Versio 3.9</a><a href="/pr/73/fi/news/v3.8/">Versio 3.8</a><a href="/pr/73/fi/news/v3.7/">Versio 3.7</a><a href="/pr/73/fi/news/v3.6/">Versio 3.6</a><a href="/pr/73/fi/news/v3.5/">Versio 3.5</a><a href="/pr/73/fi/news/v3.4/">Versio 3.4</a><a href="/pr/73/fi/news/v3.3/">Versio 3.3</a><a href="/pr/73/fi/news/v3.2/">Versio 3.2</a><a href="/pr/73/fi/news/v3.1/">Versio 3.1</a><a href="/pr/73/fi/news/v3.0/">Versio 3.0</a></details>
+      <section><details><summary><h2>Aloittaminen</h2></summary><a href="/pr/73/fi/docs/">G3W-SUITE 3.11 Käsikirja</a><a href="/pr/73/fi/docs/quick-start/">Pikaopas</a><a href="/pr/73/fi/docs/demo/">Demo</a><a href="/pr/73/fi/docs/publish-a-webgis-service/">Julkaise WebGIS-palvelu</a><a href="/pr/73/fi/docs/try-layer-tools-in-the-demo/">Kokeile demossa olevia kerrostyökaluja</a><a href="/pr/73/fi/docs/try-online-editing/">Kokeile online-muokkausta</a><a href="/pr/73/fi/docs/components-of-g3w-suite/">Osat G3W-SUITE</a><a href="/pr/73/fi/docs/versions-and-compatibility/">Versiot ja yhteensopivuus</a></details></section><section><details><summary><h2>Asenna ja ylläpidä</h2></summary><a href="/pr/73/fi/docs/docker-installation/">Docker-asennus</a><a href="/pr/73/fi/docs/manual-installation/">Manuaalinen asennus</a><a href="/pr/73/fi/docs/docker-environment-variables/">Docker-ympäristömuuttujat</a><a href="/pr/73/fi/docs/settings/">Asetukset</a><a href="/pr/73/fi/docs/social-login/">Sosiaalinen kirjautuminen</a><a href="/pr/73/fi/docs/double-factor-authentication-2fa/">Kaksinkertainen faktan todennus (2FA)</a></details></section><section><details><summary><h2>Valmistellaan ja julkaistaan WebGIS</h2></summary><a href="/pr/73/fi/docs/manage-qgis-data/">Hallitse QGIS tiedot</a><a href="/pr/73/fi/docs/qgis-project-settings/">QGIS: projektin asetukset</a><a href="/pr/73/fi/docs/project-properties/">Projektin ominaisuudet</a><a href="/pr/73/fi/docs/layer-properties/">Tason ominaisuudet</a><a href="/pr/73/fi/docs/webgis-roles-and-organization/">WebGIS-järjestelmän roolit ja organisaatio</a><a href="/pr/73/fi/docs/access-policy-examples/">Käyttömahdollisuuksia koskevat esimerkit</a><a href="/pr/73/fi/docs/administration-panel/">Hallintopaneeli</a><a href="/pr/73/fi/docs/users-and-macro-groups/">Käyttäjät ja makroryhmät</a><a href="/pr/73/fi/docs/cartographic-groups/">Kartografiset ryhmät</a><a href="/pr/73/fi/docs/manage-cartographic-groups/">Hallitse kartografisia ryhmiä</a><a href="/pr/73/fi/docs/publish-and-update-webgis-services/">Julkaise ja päivitä WebGIS-palvelut</a><a href="/pr/73/fi/docs/g3w-suite-base-layers/">G3W-SUITE pohjakerrokset</a><a href="/pr/73/fi/docs/group-base-layers-and-languages/">Ryhmäpohjatasot ja kielet</a><a href="/pr/73/fi/docs/layer-tools/">Tasotyökalut</a><a href="/pr/73/fi/docs/layer-visibility-and-constraints/">Tason näkyvyys ja rajoitukset</a><a href="/pr/73/fi/docs/search-widgets/">Etsi elementtejä</a><a href="/pr/73/fi/docs/configure-charts/">Määrittele kaaviot</a></details></section><section><details open><summary><h2>Käytä ja muokkaa WebGIS-järjestelmää</h2></summary><a href="/pr/73/fi/docs/access-portal/">Pääsyportaali</a><a href="/pr/73/fi/docs/map-client/">Karttaohjelma</a><a href="/pr/73/fi/docs/map-navigation-and-queries/">Karttanavigointi ja kyselyt</a><a href="/pr/73/fi/docs/map-queries-and-results/">Karttakyselyt ja tulokset</a><a href="/pr/73/fi/docs/layers-and-attribute-table/" aria-current="page">Tasot ja ominaisuustaulukko</a><a href="/pr/73/fi/docs/map-tools/">Karttatyökalut</a><a href="/pr/73/fi/docs/bottom-panel-and-time-series/">Alapaneeli ja aikasarjat</a><a href="/pr/73/fi/docs/online-editing/">Online-muokkaus</a><a href="/pr/73/fi/docs/prepare-a-project-for-editing/">Valmistele projekti muokkaukseen</a><a href="/pr/73/fi/docs/editing-permissions/">Muokkausoikeudet</a><a href="/pr/73/fi/docs/editing-tools/">Muokkaustyökalut</a><a href="/pr/73/fi/docs/editing-related-records/">Muokkaa siihen liittyviä tietueita</a><a href="/pr/73/fi/docs/editing-constraints/">Muokkaamiseen liittyvät rajoitukset</a><a href="/pr/73/fi/docs/geocoding/">Geokoodaus</a><a href="/pr/73/fi/docs/branding/">Merkki</a></details></section><section><details><summary><h2>Integroi ja edistä</h2></summary><a href="/pr/73/fi/docs/editing-via-iframe/">Editointi IFRAME-järjestelmän kautta</a><a href="/pr/73/fi/docs/elasticsearch-integration/">Elasticsearch-integrointi</a><a href="/pr/73/fi/docs/translate-g3w-suite/">Käännä G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Tarvitsetko apua?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Yhteisön foorumi</h3>
+          <p>Kysy kysymyksiä, raportoi ongelmia ja yhteyden muiden käyttäjien ja kehittäjien, se on ilmainen.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Mene foorumille →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Ammattimainen tuki</h3>
+          <p>Asennus, koulutus ja räätälöity kehitys. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, hankkeen pääsponsori.</p>
+          <a href="mailto:info@gis3w.it?subject=Tuki G3W-SUITE" class="btn btn--outline btn--sm mt-2">Kirjoita info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Hanke</h5>
+        <nav class="footer-links" aria-label="Projektilinkit">
+          <a href="/pr/73/fi/about/#open-source-ecosystem">Ominaisuudet</a>
+          <a href="/pr/73/fi/about/#g3w-admin">Osat</a>
+          <a href="/pr/73/fi/news/">Uutiset</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Tuki</h5>
+        <nav class="footer-links" aria-label="Tukilinkit">
+          <a href="/pr/73/fi/docs/">Asiakirjat</a>
+          <a href="/pr/73/fi/docs/quick-start/">Pikaopas</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Raportoi asia</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Yhteisön yhteydet">
+          <a href="/pr/73/fi/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/fi/community/">Community</a>
+          <a href="/pr/73/fi/sponsors/">Sponsorit</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosysteemi</h5>
+        <nav class="footer-links" aria-label="Ekosysteemin yhteydet">
+          <a href="/pr/73/fi/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 lisenssi</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/fi/" aria-label="G3W-SUITE koti">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Avoimen lähdekoodin WebGIS-järjestelmä QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Sosiaaliset yhteydet">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Tietosuojailmoitus</h2>
+    <p>Tämä on ulkoista sisältöä, joka on isännöity YouTubessa. Kun soitat sitä, se voi tallentaa evästeitä ja käsitellä tietojasi. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Yksityisyyden suoja</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Työehdot</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Hyväksy ja leiki</button>
+      <button type="button" data-youtube-consent="remember">Hyväksy ja älä kysy uudestaan</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Julkaise ja päivitä WebGIS-palvelut</title>
+<meta name="description" content="Julkaise uusi QGIS hankkeet:">
+  <link rel="alternate" href="/pr/73/it/docs/publish-and-update-webgis-services/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/publish-and-update-webgis-services/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/publish-and-update-webgis-services/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/publish-and-update-webgis-services/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/publish-and-update-webgis-services/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/publish-and-update-webgis-services/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/publish-and-update-webgis-services/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/publish-and-update-webgis-services/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/publish-and-update-webgis-services/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/publish-and-update-webgis-services/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/publish-and-update-webgis-services/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/publish-and-update-webgis-services/" hreflang="uk">
+</head>
+<body class="page-docs-publish-and-update-webgis-services">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/fi/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Avaa valikko">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Päänavigointi">
+      <ul class="nav-list">
+        <li><a href="/pr/73/fi/about/">Tietoja</a></li>
+        <li><a href="/pr/73/fi/docs/" aria-current="page">Asiakirjat</a></li>
+        <li><a href="/pr/73/fi/sponsors/">Sponsorit</a></li>
+        <li><a href="/pr/73/fi/news/">Uutiset</a></li>
+        <li><a href="/pr/73/fi/community/">Yhteisö</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Finnish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Valitse kieli</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi" checked><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Murupolku"><div class="container"><ol><li><a href="/pr/73/fi/">Etusivu</a></li><li><a href="/pr/73/fi/docs/">Asiakirjat</a></li><li aria-current="page">Julkaise ja päivitä WebGIS-palvelut</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/publish-and-update-webgis-services.md">Muokkaa</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="julkaise-ja-päivitä-webgis-palvelut"><span id="publish-and-update-webgis-services"></span>Julkaise ja päivitä WebGIS-palvelut</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="uusien-webgis-palvelujen-julkaiseminen"><a class="docs-heading-link" href="#uusien-webgis-palvelujen-julkaiseminen"><span id="publication-of-new-webgis-services"></span>Uusien WebGis-palvelujen julkaiseminen</a></h2>
+<h3 id="uuden-julkaisun-qgis-kartografinen-projekti"><a class="docs-heading-link" href="#uuden-julkaisun-qgis-kartografinen-projekti"><span id="to-publish-a-new-qgis-cartographic-project"></span>Uuden julkaisun QGIS kartografinen projekti</a></h3>
+<p>Julkaise uusi QGIS hankkeet:</p>
+<ul>
+<li><strong>kartografisten ryhmien luettelosta:</strong> Klikkaa kuvaketta<img src="/pr/73/img/manual-english-icon-add.avif" alt=" Kuvake: Lisää" loading="lazy"> sijaitsee sen kartografisen ryhmän laatikon alla, jossa haluat julkaista hankkeen.</li>
+<li><strong>ryhmän sisällä julkaistusta kartografisten hankkeiden luettelosta:</strong> klikkaamalla nappia <img src="/pr/73/img/manual-english-button-add-qgis-project.avif" alt="Nappi: Lisää QGIS Hanke" loading="lazy"></li>
+</ul>
+<p>Omistetussa muodossa voisimme määritellä julkaistavan hankkeen luonteen:</p>
+<h4 id="qgis-hanke"><a class="docs-heading-link" href="#qgis-hanke"><span id="qgis-project"></span>QGIS hanke</a></h4>
+<p><strong><code>QGIS file</code></strong>: lataa <code>.qgz</code> tai <code>.qgs</code> projekti. Lataaminen projekti ei korvaa sen tietolähteiden saataville QGIS Palvelin. Jos tiedostopohjainen kerros puuttuu julkaisun tai päivittämisen jälkeen, tarkista palvelinpuolen polut <a href="/pr/73/fi/docs/manage-qgis-data/"> Tiedonhallintaopas</a>.</p>
+<h4 id="acl-käyttäjät"><a class="docs-heading-link" href="#acl-käyttäjät"><span id="acl-users"></span>ACL-käyttäjät</a></h4>
+<p><strong>Käyttö- ja/tai muutoslupien hallinta</strong></p>
+<p>Tässä olevat vaihtoehdot vaihtelevat käyttäjätyypin (Admin, Editor1 tai Editor2) mukaan, joka luo / hallinnoi WebGis-palvelua.</p>
+<p><strong>Muista:</strong> Editor1- ja Editor2-roolejen käyttäjien läsnäolo ei ole pakollista, ja sen vuoksi (kuvattu jäljempänä) alaistunto on valinnainen.</p>
+<p>Lisätietoja tästä on saatavilla osoitteessa <a href="http://www.europarl.eu.int/comm/">http://www.europarl.eu.int/comm/</a> <a href="/pr/73/fi/docs/webgis-roles-and-organization/">omistettu istunto</a>.</p>
+<p>Katsotaan yksityiskohtaisesti eri alaistuntoja ACL käyttäjien istunto:</p>
+<ul>
+<li><p><strong><code>Editor1 user</code>:</strong> määritellään <strong>käyttäjä (Editor1), webGis-palvelun hallinta</strong>.</p>
+<p> Merkintä on läsnä vain, kun WebGis-palvelu on Adminin luoma</p>
+<p> Jos WebGis-palvelun julkaisee käyttäjä, jonka on luonut Editor1 -rooliin liittyvä käyttäjä, tämä vaihtoehto ei ole näkyvissä ja WebGis-palvelu on yhteydessä suoraan kyseiseen käyttäjään.</p>
+</li>
+<li><p><strong><code>Editor2 User</code>:</strong> määritellään <strong>käyttäjä (Editor2) johtaja WebGis-palvelu</strong>.</p>
+<p>Kohde on läsnä vain, kun Admin- tai Editor1-rooleista vastaava käyttäjä julkaisee WebGis-palvelun. 
+Jos WebGis-palvelun julkaisee Editor2 -roolin käyttäjä, WebGis-palvelu on suoraan yhteydessä kyseiseen käyttäjään.</p>
+</li>
+<li><p><strong><code>Viewers users</code>:</strong> määritellä yksilö <strong>käyttäjät (Viewers), joilla on valtuudet katsella WebGis-palvelua</strong>. Valitsemalla nimettömän käyttäjän (<strong>AnonymusUser</strong>) ryhmä on vapaasti käytettävissä.</p>
+</li>
+<li><p><strong><code>Editor user groups</code>:</strong> määritellä <strong>käyttäjäryhmät (Editor2), jotka hoitavat palvelua</strong>.
+ Myös tämä kohde on läsnä vain kun käyttäjä Admin tai Editor1 roolit luovat WebGis-palvelun</p>
+</li>
+<li><p><strong><code>Viewer user groups</code>:</strong> - Sinä määrittelet... <strong>käyttäjäryhmät (Viewer), joilla on valtuudet tarkastella palvelun sisältöä</strong>.</p>
+</li>
+</ul>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-project-add-acl.avif" alt="Kuva: G3W-SUITE Hallintoprojektin lisäys ACL" loading="lazy"></p>
+<h4 id="oletuspohjakerros"><a class="docs-heading-link" href="#oletuspohjakerros"><span id="default-base-layer"></span>Oletuspohjakerros</a></h4>
+<p><strong>Tässä istunnossa määrität, mikä pohjakerros pitäisi olla aktiivinen käynnistettäessä.</strong></p>
+<p>Valinta rajoittuu listaan pohja kerroksista aktivoitu kartografinen ryhmä, jossa työskentelet.</p>
+<p>Voit myös aloittaa ilman aktiivista pohjakerrosta.</p>
+<h4 id="kuvaustiedot"><a class="docs-heading-link" href="#kuvaustiedot"><span id="description-data"></span>Kuvaustiedot</a></h4>
+<ul>
+<li><strong><code>Public title</code>:</strong> nimi WebGis palvelun, se näkyy fonttien lopussa tasolla ja otsikossa asiakkaan.</li>
+<li><strong><code>Description</code>:</strong> Hankkeen kuvaus, se ilmestyy julkisen portaalin tasolla.</li>
+<li><strong><code>Thumbnail (Logo)</code>:</strong> logo liittää projektiin. Tämä kuva on nähtävissä kartografisen ryhmän projektiluettelossa</li>
+<li><strong><code>URL alias</code>:</strong> kartan ihmisen luettavissa oleva URL. Käytä vain kirjaimia, numeroita, välimerkkejä (<code>-</code>) ja korostaa (<code>_</code>); välilyöntejä ja muita merkkejä ei sallita.</li>
+</ul>
+<p>WebGis-palveluun liittyvä nimi on periytynyt seuraavista asetuksista, jotka arvioidaan seuraavassa tärkeysjärjestyksessä:</p>
+<ul>
+<li>Julkinen nimi: jos asetettu</li>
+<li>QGIS Hankkeen nimi: jos asetettu <strong>Yleisistunto</strong> / <strong>QGIS projektin ominaisuudet</strong></li>
+<li>Nimi QGIS projektitiedosto</li>
+</ul>
+<h4 id="vaihtoehdot-ja-toimet"><a class="docs-heading-link" href="#vaihtoehdot-ja-toimet"><span id="options-and-actions"></span>Vaihtoehdot ja toimet</a></h4>
+<ul>
+<li><strong><code>User QGIS project map start extent as WebGis init extent</code></strong>: Tarkista tämä ohjaus, jos haluat asettaa ensimmäisen laajuuden QGSI-projektin alkuaste</li>
+</ul>
+<p>Muussa tapauksessa alkuperäinen laajennus vastaa enimmäislaajennusta, joka määritellään WMS • QGIS hanke (<strong>Projektin ominaisuudet -&gt; QGIS Palvelin -&gt; WMS valmiudet (lisätty laajuus)</strong>)</p>
+<ul>
+<li><p><strong><code>Tab&#39;s TOC active as default</code></strong>: asettaa välilehden TOC (Layers, Base kerrokset, Legend) auki oletuksena käynnistyksen WebGis-palvelu</p>
+</li>
+<li><p><strong><code>Tab’s TOC layer initial status</code></strong>: on mahdollista määritellä, onko TOC-kerrosluettelo romahtanut tai laajennettu WebGis-palvelun aloittamisen yhteydessä</p>
+</li>
+<li><p><strong><code>Map themes list initial status</code></strong>: on mahdollista määritellä, onko mahdollisesti projektiin liittyvien teemojen luettelo romahtanut tai laajentunut WebGis-palvelun aloittamisen yhteydessä</p>
+</li>
+<li><p><strong><code> Legend position rendering</code></strong>: Tämän vaihtoehdon avulla voidaan asettaa legenda renderöinti sijainti:</p>
+<ul>
+<li><strong>Erillisessä TAB:</strong> oletusarvo, legenda on renderoitu erilliseksi välilehdeksi</li>
+<li><strong>TOC-tasoihin:</strong> legenda renderoidaan sisällä kerrokset toc (kuten QGIS)</li>
+</ul>
+</li>
+<li><p><strong><code>Start left sidebar collassed</code></strong>: aiheuttaa vasemman sivupalkin WebGis suljetaan käynnistettäessä</p>
+</li>
+<li><p><strong><code>Show the Metadata&#39; section on left bar</code></strong>: on mahdollista valita, jos näytät tai piilota &quot;Metadata&quot;-osion asiakkaan vasemmalla bar</p>
+</li>
+<li><p><strong><code>Automatic zoom to query result features</code></strong>: Jos hakutuloksissa on vain kerroksen ominaisuuksia, WebGis automaattinen zoomaus niiden laajennuksen</p>
+</li>
+</ul>
+<p>Seuraavan vaihtoehdot voit määritellä tyypin WMS / WFS suoritettava kysely ja kyselyn perusteella saavutettavien tulosten enimmäismäärä.</p>
+<ul>
+<li><strong><code>WMS GeMap image format</code></strong>*: Kuvamuodon määrittely, joka liittyy WMS palvelu kartalla (PNG 16-bittinen pesula Transaprencyn parhaan managmentin vuoksi)</li>
+<li><strong><code>Max feature to get for query</code></strong>*: yhden tai useamman kyselyn yhteydessä palautettujen ominaisuuksien enimmäismäärä (oletus: 5; suositeltu arvo: 50)</li>
+<li><strong><code>Query control mode</code></strong>*: yksi tai useampi</li>
+<li><strong><code>Query by bbox control mode</code></strong>*: yksi tai useampi</li>
+<li><strong><code>Query by polygon control mode</code></strong>*: yksi tai useampi</li>
+</ul>
+<p> Viimeisessä laatikossa sinun on määriteltävä palveluntarjoajat, jotka liitetään Geokoodaus kartan valvontaan:</p>
+<ul>
+<li><strong><code> Geocoding</code></strong>:<ul>
+<li><strong>Nominatim (OSM):</strong> Osoitteet perustuvat OpenStreetMap</li>
+<li><strong>Bing Streets:</strong> Bing-karttoihin perustuvat osoitteet</li>
+<li><strong>Bing Paikat:</strong> Bing-karttoihin perustuvat paikat (palvelu on saatavilla vain Yhdysvalloille)</li>
+</ul>
+</li>
+</ul>
+<p>Tarjoajien mahdollistaminen tapahtuu yleisessä hakemuksessa <a href="/pr/73/fi/docs/settings/"> asetustaso</a>.</p>
+<p><strong>HUOM:</strong> sisältö, johon on merkitty * ovat pakollisia.</p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-project-add-option.avif" alt="Kuva: G3W-SUITE Hallinnointiprojektin lisävalitsin" loading="lazy"></p>
+<p>Kun olet täyttänyt eri lomakkeen, klikkaa Tallenna-painiketta vahvistaaksesi valintasi.</p>
+<p><img src="/pr/73/img/manual-english-buttom-save.avif" alt="Nappi: Tallenna" loading="lazy"></p>
+<p><strong>Jos toiminta onnistuu, näemme uuden projektin näkyvän työkartografisen ryhmän projektiluettelossa.</strong></p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-project-addproject-result.avif" alt="Kuva: G3W-SUITE Hallinto Projekti Lisää projektin tulos" loading="lazy"></p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-portal-groups.avif" alt="Kuva: G3W-SUITE Portaaliryhmät" loading="lazy"></p>
+<h3 id="sulautetut-hankkeet"><a class="docs-heading-link" href="#sulautetut-hankkeet"><span id="embedded-projects"></span>Sulautetut hankkeet</a></h3>
+<p>Katso <a href="/pr/73/fi/docs/project-properties/#embedded-project"> sulautettuja hankkeita</a> julkaisutilauksen osalta ja sen osalta, miten päivitykset vaikuttavat riippuvaisiin hankkeisiin.</p>
+<h3 id="määrittele-webgis-tilaus-frontend"><a class="docs-heading-link" href="#määrittele-webgis-tilaus-frontend"><span id="define-the-webgis-order-on-the-frontend"></span>Määrittele WebGis-tilaus FrontEnd</a></h3>
+<p>Thematic Groupin sisällä FrontEnd-tasolla lueteltujen WebGis-palvelujen järjestys vastaa vastaavan hallintoistunnon tasolla määriteltyä järjestystä.
+On mahdollista määritellä tilaus siirtämällä julkaistuja hankkeita drag&amp;dropin kautta.</p>
+<h2 id="päivitä-webgis-palvelut"><a class="docs-heading-link" href="#päivitä-webgis-palvelut"><span id="update-webgis-services"></span>Päivitä WebGIS-palvelut</a></h2>
+<p>Katso ja vuorovaikutuksessa julkaistujen hankkeiden kanssa kussakin kartografisessa ryhmässä.</p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-project-list.avif" alt="Kuva: G3W-SUITE Hallinnointiprojektiluettelo" loading="lazy"></p>
+<p>Käytä ensimmäistä kuvaketta kirjanmerkkiin projekti ja näytä se hallinnon kojelauta.</p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-dashboard.avif" alt="Kuva: G3W-SUITE Hallinto-ohjain" loading="lazy"></p>
+<p>Matkaan <strong>päivitys</strong> julkaistu WebGis-palvelu, joka on saatavilla kartografisen ryhmän hankkeiden luettelona.</p>
+<p>Klikkaa <strong>Muokkaa</strong> <img src="/pr/73/img/manual-english-iconsmall-edit.avif" alt=" Kuvankaappaus: kuvaketiedoston pienennys" loading="lazy"> kuvake sijoitettu alkuun WebGis palvelun ja lataa QGIS tiedosto asianomaisessa muodossa tehdyistä muutoksista.</p>
+<p>Klikkaa <strong>SAVE</strong> painike vahvistaa muutoksen.</p>
+<p>Aina alkaen listasta WebGis palvelut, on mahdollista hallita lukuisia toiminnallisia näkökohtia niihin liittyvät.</p>
+<h3 id="perustyökalut"><a class="docs-heading-link" href="#perustyökalut"><span id="basic-tools"></span>Perustyökalut</a></h3>
+<p><strong>Tässä osassa on siis mahdollista tarkastella kartografisten hankkeiden luetteloa, tarkastella niitä, hallita niitä ja luoda uusia.</strong></p>
+<p>Kunkin hankkeen tasolla olevien yksittäisten kuvakkeiden kautta on mahdollista</p>
+<ul>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-viewmap.avif" alt=" Kuvan kuvaus: kuvakenäyttö" loading="lazy"> <strong>Näytä kartografinen projekti WebGis-käyttöliittymässä:</strong> tarkistaa käyttäjän käyttämä näyttö</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-layerlist.avif" alt=" Kuvankaappaus: kuvakekokoinen tasolista" loading="lazy"> <strong>Pääsy kerrosten luetteloon</strong> läsnä hankkeessa ja määritellä niiden toiminnalliset näkökohdat</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-view.avif" alt=" Kuvankaappaus: kuvakekuvake" loading="lazy"> <strong>Näytä yksityiskohdat</strong>: kunkin WebGis-palvelun osalta on mahdollista käyttää yksityiskohtaista yhteenvetoa, joka listaa kaikki aktivoidut asetukset ja widgetit:</p>
+<ul>
+<li>pääsy- ja muutosluvat</li>
+<li>luettelo aktiivisista hauista</li>
+<li>yksittäisten kerrosten muokkausoikeudet</li>
+<li>aakkosnumeeristen ja maantieteellisten rajoitusten määrittely</li>
+<li>näkyvyysrajoitukset kerroksilla</li>
+<li>Ominaisuuskenttien näkyvyyttä koskevat rajoitukset</li>
+</ul>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-wms.avif" alt=" Kuvankaappaus: kuvaketta WMS" loading="lazy"> <strong>Testaa WMS Kyky</strong> hankkeen</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-edit.avif" alt=" Kuvankaappaus: kuvaketiedoston pienennys" loading="lazy"> <strong>Päivitä projekti:</strong> päivityksen QGIS projektiin liittyvät tiedostot ja muut vaihtoehdot</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-erase.avif" alt=" Kuvanpiirustus: kuvakepieni Poista" loading="lazy"> <strong>Poista kartografinen projekti</strong>
+<strong>Varoitus:</strong> Poistaa projektin myös kaikki elementit (esim. haut), jotka jäävät orvoksi projektin poistamisen jälkeen</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-download.avif" alt=" Kuvakaappaus: Kuvan pienoinen lataus" loading="lazy"> <strong>Lataa QGIS hanke</strong></p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-ogc.avif" alt=" Kuvakaappaus: kuvaketta" loading="lazy"> <strong>Luettelo OGC-palveluista</strong> hanke</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-message.avif" alt=" Kuvakaappaus: kuvakeviesti" loading="lazy"> <strong>Viestit</strong> työkalun avulla voit määritellä henkilökohtaiset (ajalliset) viestit näkyvissä WebGis-palvelun käynnistyessä</p>
+</li>
+</ul>
+<p>Jos pyydetään poistamaan WebGis-palvelu, ponnahdusikkuna kysyy, pitäisikö poistaa Webgis pysyvästi tai yksinkertainen deaktivointi, joka voidaan palauttaa <strong>Roskakoriin</strong> - Ruokalista.</p>
+<p><img src="/pr/73/img/manual-english-projecet-delete.avif" alt="Kuvakaappaus: projektin poisto" loading="lazy"></p>
+<p> <strong>Alla on joitakin näkemyksiä erityisominaisuuksista</strong></p>
+<h4 id="näytä-yksityiskohdat"><a class="docs-heading-link" href="#näytä-yksityiskohdat"><span id="show-details"></span>Näytä yksityiskohdat</a></h4>
+<p>Hyödyllinen työkalu, jolla on yhteenveto kaikista projektiin liittyvistä asetuksista ja toiminnoista.</p>
+<p><img src="/pr/73/img/manual-english-tools-details.avif" alt="Kuvakaappaus: Työkalun yksityiskohdat" loading="lazy"></p>
+<h4 id="viestit"><a class="docs-heading-link" href="#viestit"><span id="messages"></span>Viestit</a></h4>
+<p>Työkalulla voit määritellä henkilökohtaiset (ajalliset) viestit näkyvissä WebGis-palvelun alkaessa.</p>
+<p>Klikkaamalla kuvaketta palveluun liittyvät viestit näytetään.</p>
+<p><img src="/pr/73/img/manual-english-messages-list.avif" alt="Kuvakaappaus: Viestiluettelo" loading="lazy"></p>
+<ul>
+<li>Viestinäppäimen avulla voidaan luoda uusi viesti määrittelemällä:<ul>
+<li>otsikko</li>
+<li>viestilaitos (myös html)</li>
+<li>viestin tyyppi (tieto, varoitus, virhe, kriittinen)</li>
+<li>Voimassaoloaika (valinnainen)</li>
+</ul>
+</li>
+</ul>
+<p> <img src="/pr/73/img/manual-english-messages-new.avif" alt="Kuvakaappaus: Viestit" loading="lazy"></p>
+<h4 id="projektiroskat"><a class="docs-heading-link" href="#projektiroskat"><span id="project-trash"></span>Projektiroskat</a></h4>
+<p>Projektin poistaminen ei ole lopullista.
+Projekti, jossa on kaikki siihen liittyvä sisältö (widgetit ja asetukset), siirretään roskakoriin.</p>
+<p>On mahdollista päästä listaan romutetuista hankkeista ja palauttaa toiminnot välilehden Trash-listan yläpuolella julkaistujen hankkeiden listan yläpuolella</p>
+<p><img src="/pr/73/img/manual-english-g3wadmin-trash-project.avif" alt="Kuva: G3W-ADMIN Roskakoriprojekti" loading="lazy"></p>
+<p>Projektin palauttaminen edellyttää kaikkien projektin lisävarusteasetusten/toimintojen palauttamista (luvat, haut, muokkausasetukset, lataukset jne.).</p>
+<p><strong>Projektin poistaminen roskiksesta on peruuttamaton teko.</strong></p>
+<h3 id="webgis-palveluiden-yleiskuvakartan-laatiminen"><a class="docs-heading-link" href="#webgis-palveluiden-yleiskuvakartan-laatiminen"><span id="setting-up-the-overview-map-for-webgis-services"></span>WebGis-palveluiden yleiskuvakartan laatiminen</a></h3>
+<p>Tässä istunnossa on myös mahdollista määritellä, mitä ryhmän sisällä ladatuista kartografisista projekteista käytetään panoraamakarttana.</p>
+<p>Voit asettaa panoraama kartta, valitse projektit ja rastita valintaruutu <strong><code>Overview</code></strong> sarake.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Dokumentaationavigointi">
+      <form class="docs-search" role="search" data-index-url="/pr/73/fi/docs/search-index.json"
+        data-searching="Etsitään..."
+        data-empty="Tuloksia ei löytynyt."
+        data-results="Hakutulokset"
+        data-error="Etsikää uudestaan.">
+        <label for="docs-search-input" class="sr-only">Hakuasiakirjat</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Hakuasiakirjat" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/fi/news/v3.11/">Versio 3.11</a><a href="/pr/73/fi/news/v3.10/">Versio 3.10</a><a href="/pr/73/fi/news/v3.9/">Versio 3.9</a><a href="/pr/73/fi/news/v3.8/">Versio 3.8</a><a href="/pr/73/fi/news/v3.7/">Versio 3.7</a><a href="/pr/73/fi/news/v3.6/">Versio 3.6</a><a href="/pr/73/fi/news/v3.5/">Versio 3.5</a><a href="/pr/73/fi/news/v3.4/">Versio 3.4</a><a href="/pr/73/fi/news/v3.3/">Versio 3.3</a><a href="/pr/73/fi/news/v3.2/">Versio 3.2</a><a href="/pr/73/fi/news/v3.1/">Versio 3.1</a><a href="/pr/73/fi/news/v3.0/">Versio 3.0</a></details>
+      <section><details><summary><h2>Aloittaminen</h2></summary><a href="/pr/73/fi/docs/">G3W-SUITE 3.11 Käsikirja</a><a href="/pr/73/fi/docs/quick-start/">Pikaopas</a><a href="/pr/73/fi/docs/demo/">Demo</a><a href="/pr/73/fi/docs/publish-a-webgis-service/">Julkaise WebGIS-palvelu</a><a href="/pr/73/fi/docs/try-layer-tools-in-the-demo/">Kokeile demossa olevia kerrostyökaluja</a><a href="/pr/73/fi/docs/try-online-editing/">Kokeile online-muokkausta</a><a href="/pr/73/fi/docs/components-of-g3w-suite/">Osat G3W-SUITE</a><a href="/pr/73/fi/docs/versions-and-compatibility/">Versiot ja yhteensopivuus</a></details></section><section><details><summary><h2>Asenna ja ylläpidä</h2></summary><a href="/pr/73/fi/docs/docker-installation/">Docker-asennus</a><a href="/pr/73/fi/docs/manual-installation/">Manuaalinen asennus</a><a href="/pr/73/fi/docs/docker-environment-variables/">Docker-ympäristömuuttujat</a><a href="/pr/73/fi/docs/settings/">Asetukset</a><a href="/pr/73/fi/docs/social-login/">Sosiaalinen kirjautuminen</a><a href="/pr/73/fi/docs/double-factor-authentication-2fa/">Kaksinkertainen faktan todennus (2FA)</a></details></section><section><details open><summary><h2>Valmistellaan ja julkaistaan WebGIS</h2></summary><a href="/pr/73/fi/docs/manage-qgis-data/">Hallitse QGIS tiedot</a><a href="/pr/73/fi/docs/qgis-project-settings/">QGIS: projektin asetukset</a><a href="/pr/73/fi/docs/project-properties/">Projektin ominaisuudet</a><a href="/pr/73/fi/docs/layer-properties/">Tason ominaisuudet</a><a href="/pr/73/fi/docs/webgis-roles-and-organization/">WebGIS-järjestelmän roolit ja organisaatio</a><a href="/pr/73/fi/docs/access-policy-examples/">Käyttömahdollisuuksia koskevat esimerkit</a><a href="/pr/73/fi/docs/administration-panel/">Hallintopaneeli</a><a href="/pr/73/fi/docs/users-and-macro-groups/">Käyttäjät ja makroryhmät</a><a href="/pr/73/fi/docs/cartographic-groups/">Kartografiset ryhmät</a><a href="/pr/73/fi/docs/manage-cartographic-groups/">Hallitse kartografisia ryhmiä</a><a href="/pr/73/fi/docs/publish-and-update-webgis-services/" aria-current="page">Julkaise ja päivitä WebGIS-palvelut</a><a href="/pr/73/fi/docs/g3w-suite-base-layers/">G3W-SUITE pohjakerrokset</a><a href="/pr/73/fi/docs/group-base-layers-and-languages/">Ryhmäpohjatasot ja kielet</a><a href="/pr/73/fi/docs/layer-tools/">Tasotyökalut</a><a href="/pr/73/fi/docs/layer-visibility-and-constraints/">Tason näkyvyys ja rajoitukset</a><a href="/pr/73/fi/docs/search-widgets/">Etsi elementtejä</a><a href="/pr/73/fi/docs/configure-charts/">Määrittele kaaviot</a></details></section><section><details><summary><h2>Käytä ja muokkaa WebGIS-järjestelmää</h2></summary><a href="/pr/73/fi/docs/access-portal/">Pääsyportaali</a><a href="/pr/73/fi/docs/map-client/">Karttaohjelma</a><a href="/pr/73/fi/docs/map-navigation-and-queries/">Karttanavigointi ja kyselyt</a><a href="/pr/73/fi/docs/map-queries-and-results/">Karttakyselyt ja tulokset</a><a href="/pr/73/fi/docs/layers-and-attribute-table/">Tasot ja ominaisuustaulukko</a><a href="/pr/73/fi/docs/map-tools/">Karttatyökalut</a><a href="/pr/73/fi/docs/bottom-panel-and-time-series/">Alapaneeli ja aikasarjat</a><a href="/pr/73/fi/docs/online-editing/">Online-muokkaus</a><a href="/pr/73/fi/docs/prepare-a-project-for-editing/">Valmistele projekti muokkaukseen</a><a href="/pr/73/fi/docs/editing-permissions/">Muokkausoikeudet</a><a href="/pr/73/fi/docs/editing-tools/">Muokkaustyökalut</a><a href="/pr/73/fi/docs/editing-related-records/">Muokkaa siihen liittyviä tietueita</a><a href="/pr/73/fi/docs/editing-constraints/">Muokkaamiseen liittyvät rajoitukset</a><a href="/pr/73/fi/docs/geocoding/">Geokoodaus</a><a href="/pr/73/fi/docs/branding/">Merkki</a></details></section><section><details><summary><h2>Integroi ja edistä</h2></summary><a href="/pr/73/fi/docs/editing-via-iframe/">Editointi IFRAME-järjestelmän kautta</a><a href="/pr/73/fi/docs/elasticsearch-integration/">Elasticsearch-integrointi</a><a href="/pr/73/fi/docs/translate-g3w-suite/">Käännä G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Tarvitsetko apua?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Yhteisön foorumi</h3>
+          <p>Kysy kysymyksiä, raportoi ongelmia ja yhteyden muiden käyttäjien ja kehittäjien, se on ilmainen.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Mene foorumille →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Ammattimainen tuki</h3>
+          <p>Asennus, koulutus ja räätälöity kehitys. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, hankkeen pääsponsori.</p>
+          <a href="mailto:info@gis3w.it?subject=Tuki G3W-SUITE" class="btn btn--outline btn--sm mt-2">Kirjoita info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Hanke</h5>
+        <nav class="footer-links" aria-label="Projektilinkit">
+          <a href="/pr/73/fi/about/#open-source-ecosystem">Ominaisuudet</a>
+          <a href="/pr/73/fi/about/#g3w-admin">Osat</a>
+          <a href="/pr/73/fi/news/">Uutiset</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Tuki</h5>
+        <nav class="footer-links" aria-label="Tukilinkit">
+          <a href="/pr/73/fi/docs/">Asiakirjat</a>
+          <a href="/pr/73/fi/docs/quick-start/">Pikaopas</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Raportoi asia</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Yhteisön yhteydet">
+          <a href="/pr/73/fi/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/fi/community/">Community</a>
+          <a href="/pr/73/fi/sponsors/">Sponsorit</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosysteemi</h5>
+        <nav class="footer-links" aria-label="Ekosysteemin yhteydet">
+          <a href="/pr/73/fi/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 lisenssi</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/fi/" aria-label="G3W-SUITE koti">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Avoimen lähdekoodin WebGIS-järjestelmä QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Sosiaaliset yhteydet">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Tietosuojailmoitus</h2>
+    <p>Tämä on ulkoista sisältöä, joka on isännöity YouTubessa. Kun soitat sitä, se voi tallentaa evästeitä ja käsitellä tietojasi. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Yksityisyyden suoja</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Työehdot</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Hyväksy ja leiki</button>
+      <button type="button" data-youtube-consent="remember">Hyväksy ja älä kysy uudestaan</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

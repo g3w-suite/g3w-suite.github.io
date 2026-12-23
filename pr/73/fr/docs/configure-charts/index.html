@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Configurer les graphiques</title>
+<meta name="description" content="** Affichage des tracés créés en utilisant QGIS DataPlotly (un grand plugin développé par Matteo Ghetta) dans le client cartographique.**">
+  <link rel="alternate" href="/pr/73/it/docs/configure-charts/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/configure-charts/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/configure-charts/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/configure-charts/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/configure-charts/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/configure-charts/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/configure-charts/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/configure-charts/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/configure-charts/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/configure-charts/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/configure-charts/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/configure-charts/" hreflang="uk">
+</head>
+<body class="page-docs-configure-charts">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/fr/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <ul class="nav-list">
+        <li><a href="/pr/73/fr/about/">À propos</a></li>
+        <li><a href="/pr/73/fr/docs/" aria-current="page">Documentation</a></li>
+        <li><a href="/pr/73/fr/sponsors/">Parrains</a></li>
+        <li><a href="/pr/73/fr/news/">Nouvelles</a></li>
+        <li><a href="/pr/73/fr/community/">Communauté</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">French</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Choisir une langue</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr" checked><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Fil d’Ariane"><div class="container"><ol><li><a href="/pr/73/fr/">Accueil</a></li><li><a href="/pr/73/fr/docs/">Documentation</a></li><li aria-current="page">Configurer les graphiques</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/configure-charts.md">Modifier</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="configurer-les-graphiques"><span id="configure-charts"></span>Configurer les graphiques</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="-qplotly-widget"><a class="docs-heading-link" href="#-qplotly-widget"><img src="/pr/73/img/manual-english-icon-dataplotly.avif" alt="Icône: Données" loading="lazy"> QPlotly widget</a></h2>
+<h3 id="activer-les-graphiques-sur-votre-webgis"><a class="docs-heading-link" href="#activer-les-graphiques-sur-votre-webgis"><span id="activate-charts-on-your-webgis"></span>Activer les graphiques sur votre WebGis</a></h3>
+<p><strong>Affichage des tracés créés en utilisant QGIS <a href="https://github.com/ghtmtt/DataPlotly">DataPlotly</a> (un grand plugin développé par <a href="https://github.com/ghtmtt">Matteo Ghetta</a>) dans le client cartographique.</strong></p>
+<p>Le module, basé sur le <a href="https://plotly.com/"> Bibliothèque de la parcelle</a>, , gère les parcelles construites et enregistrées sous la forme de xml dans le DataPlotly QGIS plugin.</p>
+<p>Au niveau du calque pour lequel les graphiques ont été préparés, cliquez sur le <strong>QPlotly widgets</strong> icône <img src="/pr/73/img/manual-english-icon-dataplotly.avif" alt="Icône: Données" loading="lazy"> et charger le xml en cliquant sur le <strong>Nouveau widget Qplotly</strong> bouton.</p>
+<p>Comme pour les recherches, le graphique téléchargé sera maintenant disponible dans tous les projets contenant le même calque. Comme pour les recherches, pour activer le graphique dans d&#39;autres projets, accéder au calque et vérifier le <strong>«Lien»</strong> à cocher.</p>
+<p>Après le chargement du fichier XML, le graphique chargé sera listé, et les icônes et les cases à cocher vous permettront de sélectionner ses modes d&#39;affichage:</p>
+<ul>
+<li><strong>Éditer l&#39;icône &#160;:</strong> pour recharger le fichier XML après avoir édité le graphique dans QGIS</li>
+<li><strong>Supprimer l&#39;icône &#160;:</strong> supprimer le graphique (supprimé pour toutes les couches similaires, même dans d&#39;autres projets)</li>
+<li><strong>icone de téléchargement:</strong> pour télécharger le XML</li>
+<li><strong>Icône des widgets associés :</strong> pour créer plusieurs graphiques (voir la section dédiée ci-dessous)</li>
+<li><strong>Active à la case de démarrage &#160;:</strong> pour déterminer si le graphique doit être actif lors de l&#39;accès au menu Graphiques dans le client Web</li>
+<li><strong>Menu déroulant de la position :</strong> pour déterminer si le graphique doit être affiché dans la barre latérale du client, associé à la fonction de requête (Query), liée aux données d&#39;une relation 1:N, ou dans les deux positions (Sidebar, Query)</li>
+</ul>
+<p>Pour chaque tableau, les informations suivantes sont affichées :</p>
+<ul>
+<li><strong>Titre:</strong> défini dans le plugin DataPltly</li>
+<li><strong>Type:</strong> type de graphique</li>
+<li><strong>Cochez la case liée &#160;:</strong> pour activer/désactiver le graphique sans le supprimer</li>
+</ul>
+<p><img src="/pr/73/img/manual-english-charts-admin.avif" alt="Capture d'écran : Graphiques Admin" loading="lazy"></p>
+<p>Il est également possible:</p>
+<ul>
+<li><strong>télécharger le fichier XML du graphique</strong> pour la réutiliser dans QGIS</li>
+<li><strong>définir l&#39;état d&#39;activation</strong> des parcelles lorsque le service WebGis est commencé</li>
+</ul>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-plots.avif" alt="Capture d'écran &#160;: G3W-SUITE Emplacements d'administration" loading="lazy"></p>
+<p>Le titre du graphique provient de la DataPlotly plugin et est utilisé comme son étiquette dans G3W-SUITE.</p>
+<p>Chez le client, <strong>les graphiques de filtre par des caractéristiques visibles sur la carte ou sélectionnées par l&#39;utilisateur</strong>.</p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-qgis-plots.avif" alt="Capture d'écran &#160;: G3W-SUITE QGIS Emplacements" loading="lazy">
+<img src="/pr/73/img/manual-english-g3wsuite-client-plots.avif" alt="Capture d'écran &#160;: G3W-SUITE Emplacements clients" loading="lazy"></p>
+<h3 id="graphiques-multiples"><a class="docs-heading-link" href="#graphiques-multiples"><span id="multiple-charts"></span>Graphiques multiples</a></h3>
+<p>Les QGIS DataPlotly plugin ne vous permet pas d&#39;exporter le XML de multiples graphiques recoupant.</p>
+<p>Dans G3W-SUITE, vous pouvez associer deux ou plusieurs graphiques pour les afficher comme des graphiques qui se chevauchent sur le client.</p>
+<p>Étapes pour créer un graphique multiple :</p>
+<ul>
+<li>accéder à la liste des graphiques associés à un calque spécifique</li>
+<li>Cliquez sur l&#39;icône des widgets associés pour l&#39;un des graphiques auxquels vous voulez associer d&#39;autres graphiques</li>
+<li>dans la fenêtre, ajoutez les graphiques qui composent le graphique multiple de ceux déjà présents et associés au calque</li>
+<li>Trier les graphiques pour définir leur ordre d&#39;affichage (le titre indiqué sera celui associé au premier graphique de la liste).</li>
+</ul>
+<p><img src="/pr/73/img/manual-english-charts-admin-multicharts.avif" alt="Capture d'écran : Cartes Admin Multicharts" loading="lazy"></p>
+<h3 id="graphiques-basés-sur-la-relation-de-données-1n-couche-enfant"><a class="docs-heading-link" href="#graphiques-basés-sur-la-relation-de-données-1n-couche-enfant"><span id="charts-based-on-1n-data-relation-child-layer"></span>Graphiques basés sur la relation de données 1:N (couche enfant)</a></h3>
+<p>Si le graphique est lié à une couche enfant dans une relation 1:N, il peut également être affiché au niveau d&#39;information des caractéristiques personnelles des parents et dans l&#39;affichage du tableau des enfants liés.</p>
+<p><img src="/pr/73/img/manual-english-g3wclient-fomr-1-n-plots.avif" alt="Capture d'écran: G3wclient Fomr 1 N Plots" loading="lazy"></p>
+<p><img src="/pr/73/img/manual-english-charts-on-childs.avif" alt="Capture d'écran : Graphiques sur les enfants" loading="lazy"></p>
+<h3 id="visibilité-des-graphiques"><a class="docs-heading-link" href="#visibilité-des-graphiques"><span id="chart-visibility"></span>Visibilité des graphiques</a></h3>
+<p>Les graphiques basés sur les couches/tables enfant d&#39;une relation 1:N sont visibles à la fois dans le menu des graphiques principaux et associés aux attributs d&#39;une fonction de la couche parent (pour les enregistrements limités aux relations).</p>
+<p>Côté administratif, via le menu déroulant «Position» il est maintenant possible de définir si ces graphiques doivent être affichés:</p>
+<ul>
+<li><strong>Barre latérale:</strong> seulement sur le panneau principal du graphique</li>
+<li><strong>Demande :</strong> seulement associé aux attributs parent au niveau de l&#39;attribut de la fonctionnalité parent</li>
+<li><strong>Sidebar, requête :</strong> dans les deux positions (par défaut)</li>
+</ul>
+<h3 id="ordre-des-graphiques"><a class="docs-heading-link" href="#ordre-des-graphiques"><span id="chart-order"></span>Ordre des graphiques</a></h3>
+<p>Du côté administratif, il est possible de définir l&#39;ordre d&#39;affichage des graphiques, associés au service WebGis, dans le panneau des graphiques du client cartographique.</p>
+<p>Pour accéder au menu de configuration, cliquez sur le bouton <strong>Projet QPlotly Commande de widgets»</strong> icône <img src="/pr/73/img/manual-english-icon-chart-order.avif" alt="Icône: Ordre des graphiques" loading="lazy"></p>
+<p>Vous pouvez utiliser Drag&amp;Drop pour définir l&#39;ordre sur la liste des widgets</p>
+<p><img src="/pr/73/img/manual-english-chart-order-settings.avif" alt="Capture d'écran : Paramètres de l'ordre des graphiques" loading="lazy"></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigation des documents">
+      <form class="docs-search" role="search" data-index-url="/pr/73/fr/docs/search-index.json"
+        data-searching="Recherche..."
+        data-empty="Aucun résultat trouvé."
+        data-results="Résultats de la recherche"
+        data-error="La recherche n&#39;est pas disponible. Veuillez réessayer.">
+        <label for="docs-search-input" class="sr-only">Rechercher dans la documentation</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Rechercher dans la documentation" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/fr/news/v3.11/">Version 3.11</a><a href="/pr/73/fr/news/v3.10/">Version 3.10</a><a href="/pr/73/fr/news/v3.9/">Version 3.9</a><a href="/pr/73/fr/news/v3.8/">Version 3.8</a><a href="/pr/73/fr/news/v3.7/">Version 3.7</a><a href="/pr/73/fr/news/v3.6/">Version 3.6</a><a href="/pr/73/fr/news/v3.5/">Version 3.5</a><a href="/pr/73/fr/news/v3.4/">Version 3.4</a><a href="/pr/73/fr/news/v3.3/">Version 3.3</a><a href="/pr/73/fr/news/v3.2/">Version 3.2</a><a href="/pr/73/fr/news/v3.1/">Version 3.1</a><a href="/pr/73/fr/news/v3.0/">Version 3.0</a></details>
+      <section><details><summary><h2>Début</h2></summary><a href="/pr/73/fr/docs/">G3W-SUITE 3.11 Manuel</a><a href="/pr/73/fr/docs/quick-start/">Démarrage rapide</a><a href="/pr/73/fr/docs/demo/">Démo</a><a href="/pr/73/fr/docs/publish-a-webgis-service/">Publier un service WebGIS</a><a href="/pr/73/fr/docs/try-layer-tools-in-the-demo/">Essayez les outils de calque dans la démo</a><a href="/pr/73/fr/docs/try-online-editing/">Essayez de modifier en ligne</a><a href="/pr/73/fr/docs/components-of-g3w-suite/">Éléments G3W-SUITE</a><a href="/pr/73/fr/docs/versions-and-compatibility/">Versions et compatibilité</a></details></section><section><details><summary><h2>Installer et entretenir</h2></summary><a href="/pr/73/fr/docs/docker-installation/">Installation Docker</a><a href="/pr/73/fr/docs/manual-installation/">Installation manuelle</a><a href="/pr/73/fr/docs/docker-environment-variables/">Variables d&#39;environnement Docker</a><a href="/pr/73/fr/docs/settings/">Paramètres</a><a href="/pr/73/fr/docs/social-login/">Connexion sociale</a><a href="/pr/73/fr/docs/double-factor-authentication-2fa/">Authentification des facteurs doubles (2FA)</a></details></section><section><details open><summary><h2>Préparer et publier un WebGIS</h2></summary><a href="/pr/73/fr/docs/manage-qgis-data/">Gérer QGIS données</a><a href="/pr/73/fr/docs/qgis-project-settings/">QGIS: paramètres du projet</a><a href="/pr/73/fr/docs/project-properties/">Propriétés du projet</a><a href="/pr/73/fr/docs/layer-properties/">Propriétés des calques</a><a href="/pr/73/fr/docs/webgis-roles-and-organization/">Rôles et organisation du WebGIS</a><a href="/pr/73/fr/docs/access-policy-examples/">Exemples de politiques d&#39;accès</a><a href="/pr/73/fr/docs/administration-panel/">Groupe de l &#39; administration</a><a href="/pr/73/fr/docs/users-and-macro-groups/">Utilisateurs et macrogroupes</a><a href="/pr/73/fr/docs/cartographic-groups/">Groupes cartographiques</a><a href="/pr/73/fr/docs/manage-cartographic-groups/">Gérer les groupes cartographiques</a><a href="/pr/73/fr/docs/publish-and-update-webgis-services/">Publier et mettre à jour les services WebGIS</a><a href="/pr/73/fr/docs/g3w-suite-base-layers/">G3W-SUITE couches de base</a><a href="/pr/73/fr/docs/group-base-layers-and-languages/">Les couches de base et les langues de groupe</a><a href="/pr/73/fr/docs/layer-tools/">Outils de calque</a><a href="/pr/73/fr/docs/layer-visibility-and-constraints/">Visibilité et contraintes de la couche</a><a href="/pr/73/fr/docs/search-widgets/">Recherche de widgets</a><a href="/pr/73/fr/docs/configure-charts/" aria-current="page">Configurer les graphiques</a></details></section><section><details><summary><h2>Utiliser et personnaliser le WebGIS</h2></summary><a href="/pr/73/fr/docs/access-portal/">Portail d&#39;accès</a><a href="/pr/73/fr/docs/map-client/">Client Map</a><a href="/pr/73/fr/docs/map-navigation-and-queries/">Navigation et requêtes de cartes</a><a href="/pr/73/fr/docs/map-queries-and-results/">Demandes de cartes et résultats</a><a href="/pr/73/fr/docs/layers-and-attribute-table/">Calque et tableau d&#39;attributs</a><a href="/pr/73/fr/docs/map-tools/">Outils de cartographie</a><a href="/pr/73/fr/docs/bottom-panel-and-time-series/">Panneau bas et séries chronologiques</a><a href="/pr/73/fr/docs/online-editing/">Édition en ligne</a><a href="/pr/73/fr/docs/prepare-a-project-for-editing/">Préparer un projet de révision</a><a href="/pr/73/fr/docs/editing-permissions/">Modifier les permissions</a><a href="/pr/73/fr/docs/editing-tools/">Édition d&#39;outils</a><a href="/pr/73/fr/docs/editing-related-records/">Édition des dossiers connexes</a><a href="/pr/73/fr/docs/editing-constraints/">Modification des contraintes</a><a href="/pr/73/fr/docs/geocoding/">Codage géographique</a><a href="/pr/73/fr/docs/branding/">Marque</a></details></section><section><details><summary><h2>Intégrer et contribuer</h2></summary><a href="/pr/73/fr/docs/editing-via-iframe/">Édition via IFRAME</a><a href="/pr/73/fr/docs/elasticsearch-integration/">Intégration Elasticsearch</a><a href="/pr/73/fr/docs/translate-g3w-suite/">Traduire G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Besoin d&#39;aide ?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forum communautaire</h3>
+          <p>Posez des questions, rapportez des problèmes et connectez-vous avec d&#39;autres utilisateurs et développeurs, c&#39;est gratuit.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Aller au forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Appui professionnel</h3>
+          <p>Installation, formation et développement personnalisé. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, principal sponsor du projet.</p>
+          <a href="mailto:info@gis3w.it?subject=Appui G3W-SUITE" class="btn btn--outline btn--sm mt-2">Écrivez à info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projet</h5>
+        <nav class="footer-links" aria-label="Liens vers le projet">
+          <a href="/pr/73/fr/about/#open-source-ecosystem">Caractéristiques</a>
+          <a href="/pr/73/fr/about/#g3w-admin">Composantes</a>
+          <a href="/pr/73/fr/news/">Nouvelles</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Appui</h5>
+        <nav class="footer-links" aria-label="Liens de soutien">
+          <a href="/pr/73/fr/docs/">Documentation</a>
+          <a href="/pr/73/fr/docs/quick-start/">Démarrage rapide</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Signaler un problème</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Liens communautaires">
+          <a href="/pr/73/fr/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/fr/community/">Community</a>
+          <a href="/pr/73/fr/sponsors/">Parrains</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Écosystèmes</h5>
+        <nav class="footer-links" aria-label="Liens entre écosystèmes">
+          <a href="/pr/73/fr/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licence MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/fr/" aria-label="G3W-SUITE chez soi">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open source WebGIS pour QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Liens sociaux">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Avis de confidentialité</h2>
+    <p>Il s&#39;agit de contenu externe hébergé sur YouTube. Lorsque vous le jouez, il peut stocker des cookies et traiter vos données. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politique de confidentialité</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Conditions d&#39;utilisation</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accepter et jouer</button>
+      <button type="button" data-youtube-consent="remember">Acceptez et ne demandez plus</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

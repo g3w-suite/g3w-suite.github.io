@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Changelog 3.11 - G3W-Suite</title>
+<meta name="description" content="Version 3.11 brings QGIS 3.44 LTR compatibility, major reductions in file count and compilation time, and new integrations with the QGIS API.">
+  <link rel="alternate" href="/pr/73/it/news/v3.11/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/news/v3.11/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/news/v3.11/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/news/v3.11/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/news/v3.11/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/news/v3.11/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/news/v3.11/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/news/v3.11/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/news/v3.11/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/news/v3.11/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/news/v3.11/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/news/v3.11/" hreflang="uk">
+</head>
+<body class="page-news-v3-11">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/en/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="/pr/73/en/about/">About</a></li>
+        <li><a href="/pr/73/en/docs/">Documentation</a></li>
+        <li><a href="/pr/73/en/sponsors/">Sponsors</a></li>
+        <li><a href="/pr/73/en/news/" aria-current="page">News</a></li>
+        <li><a href="/pr/73/en/community/">Community</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">English</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Choose a language</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en" checked><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main-content"><nav class="site-breadcrumb" aria-label="Breadcrumb"><div class="container"><ol><li><a href="/pr/73/en/">Home</a></li><li><a href="/pr/73/en/news/">News</a></li><li aria-current="page">Changelog G3W-Suite 3.11</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/news/2026-04-08-changelog-v3.11.md">Edit</a></div></nav><div class="page-header"><div class="container"><h1>Changelog G3W-Suite 3.11</h1>
+<p class="section-intro">Release date: <strong>08 April 2026</strong></p>
+</div></div><section class="section"><div class="container content-page"><div class="changelog"><p>By <a href="/pr/73/en/about/francesco-boccacci/">Francesco Boccacci</a> • <a href="/pr/73/en/about/leonardo-lami/">Leonardo Lami</a> • <a href="/pr/73/en/about/matteo-tosi/">Matteo Tosi</a> • <a href="/pr/73/en/about/walter-lorenzetti/">Walter Lorenzetti</a></p>
+<h2>Changelog for G3W-SUITE 3.11</h2>
+<p><strong>Version 3.11 of G3W-SUITE is characterized by a great refactoring job.</strong></p>
+<p>Among the main innovations we also remember:</p>
+<ul>
+<li>QGIS 3.44 LTR compatibility</li>
+<li>&gt;90% reduction in the total number of files</li>
+<li>&gt;90% reduction in compilation time</li>
+<li>ability to test changes “live” directly on a remote server (few substantial differences between evelopment and production environments)</li>
+<li>increasingly “plug-and-play” architecture, meaning extensibility comes first (stable code = if it is easily modifiable via plugins/code snippets, without touching the core)</li>
+<li>new integrations with the QGIS API</li>
+<li>user experience at the heart of everything (the “simpler” the code, the “cleaner” the graphical interface)</li>
+<li>and much more.</li>
+</ul>
+<h3><strong>We hope you enjoy this great work!</strong></h3>
+<h3><strong>Happy mapping with G3W-SUITE!</strong></h3>
+<h2>Sponsor and funder</h2>
+<p>G3W-SUITE is an <strong>open source project</strong> and if you are able to, consider supporting our work through donations or contributions to the code documentation, web site and so on.</p>
+<p>Among the <strong>main funder of this version</strong> we remember:</p>
+<div class="changelog-sponsors">
+  <div class="changelog-sponsor-card">
+    <img src="/pr/73/img/site-lea-logo.avif" alt="LEA" loading="lazy">
+    <div class="sponsor-name"><a href="https://lea-ti.ch/it/" target="_blank" rel="noopener noreferrer">LEA</a></div>
+    <div class="sponsor-country">Swiss</div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/73/img/site-bonifica-renana.avif" alt="Consorzio Bonifica Renana" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.bonificarenana.it/" target="_blank" rel="noopener noreferrer">Consorzio Bonifica Renana</a></div>
+    <div class="sponsor-country">Italy</div>
+  </div>
+  <div class="changelog-sponsor-card">
+    <img src="/pr/73/img/site-arpa-liguria-project.avif" alt="ARPA Liguria" loading="lazy">
+    <div class="sponsor-name"><a href="https://www.arpal.liguria.it/" target="_blank" rel="noopener noreferrer">ARPA Liguria</a></div>
+    <div class="sponsor-country">Italy</div>
+  </div>
+</div>
+
+<h2>General</h2>
+<h3>Feature: QGIS 3.44 LTR compatibility</h3>
+<p><strong>G3W-SUITE 3.11 is compatible with the new 3.44 LTR of QGIS</strong></p>
+<p>Take advantage of all the news related to the preparation of QGIS projects with the new LTR version</p>
+<img src="/pr/73/img/site-qgis-3-44.avif" alt="Screenshot: QGIS 3 44" loading="lazy">
+
+<h2>Administration</h2>
+<h3>Feature: Bookmark Projects</h3>
+<p>You can now create bookmarks for your favorite projects so they always appear on top of your admin session dashboard.</p>
+<img src="/pr/73/img/site-bookmarks-projects.avif" alt="Screenshot: Bookmarks Projects" loading="lazy">
+
+<h3>Feature: Managing filters on fields</h3>
+<p>A simpler system for managing filters on attribute fields based on users or user groups.</p>
+<p>The filter setting is aligned with the modes used for the other widgets.</p>
+<img src="/pr/73/img/site-fields-user-filters.avif" alt="Screenshot: Fields User Filters" loading="lazy">
+
+<h2>Cartographic client and interaction with the map</h2>
+<h3>Feature: Increased user experience</h3>
+<p>Numerous changes to the client interface.</p>
+<p>Improved management of all features without disrupting the end user experience.</p>
+<img src="/pr/73/img/site-new-client.avif" alt="Screenshot: New Client" loading="lazy">
+
+<h3>Feature: 1:N relation parent information</h3>
+<p>References to the parent are visible when accessing the list of records in the child layer of a 1:N relation.</p>
+<p>This function can also be set for cascading 1:N relations.</p>
+<img src="/pr/73/img/site-parent-relation-info.avif" alt="Screenshot: Parent Relation Info" loading="lazy">
+
+<h3>Feature: Breadcrump improvment</h3>
+<p>A reorganization of breadcrumbs allows you to better manage situations with multiple caching relationships</p>
+<img src="/pr/73/img/site-breadcrumbs-navigation.avif" alt="Screenshot: Breadcrumbs Navigation" loading="lazy">
+
+<h3>Feature: Right click option</h3>
+<p>A right click on the mouse allows you to access a series of functions related (but not limited to) to the point where you click</p>
+<img src="/pr/73/img/site-right-click.avif" alt="Screenshot: Right Click" loading="lazy">
+
+<h2>Editing on line</h2>
+<h3>Feature: Rotate features</h3>
+<p>The feature rotation function has been added to the editing tools.</p>
+<p>The rotation of point geometries is linked to the presence of a field called “<strong>rotation</strong>” in the attribute table, on which the direction of the symbology associated with the point is based</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/RcOZiutW308" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Privacy notice</h2>
+    <p>This is external content hosted on YouTube. When you play it, it may store cookies and process your data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy policy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Terms of service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accept and play</button>
+      <button type="button" data-youtube-consent="remember">Accept and don&#39;t ask again</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2>Searches</h2>
+<h3>Feature: Elastic Search</h3>
+<p>A new search tool based on <strong><a href="https://www.elastic.co/elasticsearch">Elasticsearch</a></strong> technology has been added.</p>
+<p>This tool allows you to perform comprehensive searches based on a subset of the project layers, simplifying the use by the user.</p>
+<div class="video-wrap">
+  <div class="youtube-consent"><iframe width="560" height="315" data-youtube-src="https://www.youtube.com/embed/mPzX34VL_vk" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" loading="lazy"></iframe>
+  <div class="youtube-consent__dialog">
+    <h2>Privacy notice</h2>
+    <p>This is external content hosted on YouTube. When you play it, it may store cookies and process your data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy policy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Terms of service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accept and play</button>
+      <button type="button" data-youtube-consent="remember">Accept and don&#39;t ask again</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<h2>Charts</h2>
+<p><strong>G3W-SUITE allows you to associate interactive graphics created on QGIS with the <a href="https://plugins.qgis.org/plugins/DataPlotly/">DataPlotly</a> plugin to various WebGis services.</strong></p>
+<h3>Feature: Multiple charts management</h3>
+<p>With the new version it is possible to merge multiple graphs from the DataPlotly plugin to create multiple overlapping graphs</p>
+<img src="/pr/73/img/site-multi-plot.avif" alt="Screenshot: Multi Plot" loading="lazy">
+
+<h2>Complete list of improvements</h2>
+<h3>Feature: Admin</h3>
+<p><a href="https://github.com/g3w-suite/g3w-admin/milestone/77?closed=1">https://github.com/g3w-suite/g3w-admin/pull/1142</a></p>
+<h3>Feature: Client</h3>
+<p><a href="https://github.com/g3w-suite/g3w-client/pulls?q=is%3Apr+milestone%3Av4.1+is%3Aclosed">https://github.com/g3w-suite/g3w-admin/pull/1100</a></p>
+<div class="cta-box">
+  <p>For complete details, see the <a href="/pr/73/en/docs/">official ReadTheDocs documentation</a>.</p>
+  <div class="btn-group">
+    <a class="btn btn--primary" href="/pr/73/en/docs/demo/#try-the-live-demo">Try the demo</a>
+    <a class="btn btn--outline" href="/pr/73/en/docs/quick-start/">Quick Start</a>
+  </div>
+</div>
+</div></div></section></main>
+<footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Need help?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Community forum</h3>
+          <p>Ask questions, report issues and connect with other users and developers, it&#39;s free.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Go to the forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Professional support</h3>
+          <p>Installation, training and custom development. By <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, main sponsor of the project.</p>
+          <a href="mailto:info@gis3w.it?subject=Support G3W-SUITE" class="btn btn--outline btn--sm mt-2">Write to info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Project</h5>
+        <nav class="footer-links" aria-label="Project links">
+          <a href="/pr/73/en/about/#open-source-ecosystem">Features</a>
+          <a href="/pr/73/en/about/#g3w-admin">Components</a>
+          <a href="/pr/73/en/news/">News</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <nav class="footer-links" aria-label="Support links">
+          <a href="/pr/73/en/docs/">Documentation</a>
+          <a href="/pr/73/en/docs/quick-start/">Quick Start</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Report an issue</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Community links">
+          <a href="/pr/73/en/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/en/community/">Community</a>
+          <a href="/pr/73/en/sponsors/">Sponsors</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosystem</h5>
+        <nav class="footer-links" aria-label="Ecosystem links">
+          <a href="/pr/73/en/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 License</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/en/" aria-label="G3W-SUITE home">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open source WebGIS for QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Social links">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

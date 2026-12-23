@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Instalare Docker</title>
+<meta name="description" content="Acest depozit conține script-uri și rețete pentru implementarea G3W-SUITE Aplicație web-gis cu Docker și Docker compune .">
+  <link rel="alternate" href="/pr/73/it/docs/docker-installation/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/docker-installation/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/docker-installation/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/docker-installation/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/docker-installation/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/docker-installation/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/docker-installation/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/docker-installation/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/docker-installation/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/docker-installation/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/docker-installation/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/docker-installation/" hreflang="uk">
+</head>
+<body class="page-docs-docker-installation">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/ro/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Deschide meniul">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigare principală">
+      <ul class="nav-list">
+        <li><a href="/pr/73/ro/about/">Despre</a></li>
+        <li><a href="/pr/73/ro/docs/" aria-current="page">Documentație</a></li>
+        <li><a href="/pr/73/ro/sponsors/">Sponsori</a></li>
+        <li><a href="/pr/73/ro/news/">Ştiri</a></li>
+        <li><a href="/pr/73/ro/community/">Comunitate</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Romanian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Alege o limbă</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro" checked><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Traseu de navigare"><div class="container"><ol><li><a href="/pr/73/ro/">Acasă</a></li><li><a href="/pr/73/ro/docs/">Documentație</a></li><li aria-current="page">Instalare Docker</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/docker-installation.md">Editare</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="instalare-docker"><span id="docker-installation"></span>Instalare Docker</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p>Acest depozit conține script-uri și rețete pentru implementarea G3W-SUITE Aplicație web-gis cu Docker și Docker compune .</p>
+<h2 id="mărire-server"><a class="docs-heading-link" href="#mărire-server"><span id="server-sizing"></span>&amp; Mărire server</a></h2>
+<p>Nevoile de procesor, memorie și stocare depind de numărul de utilizatori, de complexitatea hărților, de date și de serviciile activate. Acest ghid nu prevede un minim universal: testarea implementării cu proiecte reprezentative și utilizatori concomitenti înainte de alegerea capacității de producție.</p>
+<p>Monitorizează CPU container și utilizarea memoriei cu <code>docker stats</code>. Verificați spațiul liber pe volumul comun cu <code>df -h &lt;shared-volume-path&gt;</code>; permite loc pentru baza de date, date de proiect, upload-uri, cache-uri și backup-uri.</p>
+<p>Pentru o desfăşurare în cloud, alegeţi o gazdă Linux care suportă imaginile Docker necesare şi Docker Compose. Utilizaţi stocare persistentă, planificaţi copii de rezervă şi oferiţi un domeniu şi HTTPS pentru accesul public.</p>
+<h2 id="desfăşurare"><a class="docs-heading-link" href="#desfăşurare"><span id="deploy"></span>Desfăşurare</a></h2>
+<p>Utilizare <code>docker-compose.yml</code> pentru o instalare standard de G3W-SUITE 3.11.</p>
+<p>Clonaţi ramura Docker stabilă şi introduceţi directorul său:</p>
+<pre><code class="language-bash">git clone --branch v3.11.x https://github.com/g3w-suite/g3w-suite-docker.git
+cd g3w-suite-docker
+</code></pre>
+<h3 id="configurare"><a class="docs-heading-link" href="#configurare"><span id="configuration"></span>Configurare</a></h3>
+<p>Creează un fișier <code>.env</code> (sau copie <code>.env.example</code> şi redenumeşte-l <code>.env</code>) și puneți-l în directorul principal, fișierul
+va conţine acreditările bazei de date (schimbare <code>&lt;your password&gt;</code>) și alte setări:</p>
+<pre><code class="language-bash"># External hostname, for docker internal network aliases
+WEBGIS_PUBLIC_HOSTNAME=demo.g3wsuite.it
+
+# This volume is persistent and mounted by all
+# containers as /shared-volume
+WEBGIS_DOCKER_SHARED_VOLUME=./shared-volume
+
+# Super User account
+G3WSUITE_ADMIN_USERNAME=admin
+G3WSUITE_ADMIN_PASSWORD=&lt;your_password&gt;
+
+# DB setup
+G3WSUITE_POSTGRES_USER_LOCAL=g3wsuite
+G3WSUITE_POSTGRES_PASS=&lt;your_password&gt;
+G3WSUITE_POSTGRES_DBNAME=g3wsuite
+G3WSUITE_POSTGRES_HOST=postgis
+G3WSUITE_POSTGRES_PORT=5432
+
+PGSERVICEFILE=/pg_service/pg_service.conf
+</code></pre>
+<p>Descrierea altor elemente <em>variabile de mediu</em> care poate fi utilizat, sunt disponibile pe <a href="/pr/73/ro/docs/docker-environment-variables/"> Variabilele mediului Docker</a></p>
+<h3 id="fugi"><a class="docs-heading-link" href="#fugi"><span id="run"></span>Fugi!</a></h3>
+<p>Înainte de primul început, verificați <code>services.g3w-suite.environment</code> în <code>docker-compose.yml</code>- Dacă e listat... <code>G3WSUITE_ADMIN_PASS</code>, înlocuiți această intrare cu <code>G3WSUITE_ADMIN_PASSWORD</code> astfel încât script-ul de configurare primește parola de la <code>.env</code>.</p>
+<pre><code class="language-bash">docker compose up -d
+</code></pre>
+<p>Deschide <a href="http://localhost:8080">http://localhost:8080</a>. Dacă site-ul nu răspunde, verificați starea serviciului și jurnalele de pornire:</p>
+<pre><code class="language-bash">docker compose ps -a
+docker compose logs --tail=100 g3w-suite postgis
+</code></pre>
+<p><img src="/pr/73/img/installation-english-login-page.avif" alt=" Pagina de autentificare" loading="lazy"></p>
+<h2 id="muncitor-opțional-huey"><a class="docs-heading-link" href="#muncitor-opțional-huey"><span id="optional-huey-worker"></span>Muncitor opțional Huey</a></h2>
+<p>Foloseşte alternativa. <code>docker-compose-consumer.yml</code> Doar dacă ai nevoie de muncitorul Huey pentru slujbe de fundal, defineşte un teanc complet, nu o suprascriere. <code>-f docker-compose-consumer.yml</code> la comenzile ulterioare Compozitie, de asemenea.</p>
+<pre><code class="language-bash">docker compose -f docker-compose-consumer.yml up -d
+</code></pre>
+<h2 id="construiește"><a class="docs-heading-link" href="#construiește"><span id="builds"></span>Construiește</a></h2>
+<p>Docker compune va descărca imagini de pe hub-ul docker (<a href="https://hub.docker.com/u/g3wsuite">https://hub.docker.com/u/g3wsuite</a>), 
+dar este posibil să construim imaginea principală a G3W-SUITE şi alte imagini cu docker-compos. </p>
+<h4 id="g3w-suite"><a class="docs-heading-link" href="#g3w-suite">G3W-SUITE</a></h4>
+<p>Imaginea principală a suitei docker poate fi construită cu:</p>
+<pre><code class="language-bash">docker build --build-arg G3W_SUITE_BRANCH=v.3.11.x -f Dockerfile.g3wsuite.dockerfile -t g3wsuite/g3w-suite:local-v3.11 .
+</code></pre>
+<p>Argumentul de construire selectează ramura de admin stabilă. Fără ea, clonele de configurare script <code>dev</code>, chiar și atunci când se utilizează Docker stabil checkout . Dockerfile folosește <code>g3wsuite/g3w-suite-deps-ltr:v3.11.x</code> Imaginea de bază.</p>
+<p>Pentru a rula o imagine construita local, modifica eticheta de imagine pentru <code>g3w-suite</code> și, dacă utilizați lucrătorul opțional, pentru <code>g3w-suite-consumer</code> Şi eu.</p>
+<h4 id="postgiscity-in-germany"><a class="docs-heading-link" href="#postgiscity-in-germany"><span id="postgis"></span>PostgisCity in Germany</a></h4>
+<p>Folosirea fişierelor de Compoziţie stabilă <code>kartoza/postgis:16-3.4</code>.</p>
+<h2 id="configurare-1"><a class="docs-heading-link" href="#configurare-1"><span id="setups"></span>Configurare</a></h2>
+<h3 id="pg_serviciu"><a class="docs-heading-link" href="#pg_serviciu"><span id="pg_service"></span>PG_SERVICIU</a></h3>
+<p>Pentru a utiliza PostgreSql Service, pune setup-uri de serviciu în <code>./secrets/pg_service.conf</code>,
+fişierul conf va fi montat în recipientul docker la rulare la poziţia de cale PGSERVICEFILE.</p>
+<h3 id="configurare-suplimentară-https"><a class="docs-heading-link" href="#configurare-suplimentară-https"><span id="https-additional-setup"></span>Configurare suplimentară HTTPS</a></h3>
+<p>Pentru HTTPS, configurați numele de gazdă în <code>.env</code> şi <code>config/nginx/nginx.conf</code>, inclusiv e-mailul administratorului din acesta din urmă. Asigurați-vă că domeniul se rezolvă la server și portul HTTP 80 ajunge la portul Nginx 8080 pentru provocarea ACME; fișierul Comose furnizat publică 8080, nu 80.</p>
+<p>Cu configurația HTTP care rulează, obțineți un certificat înainte de a comuta include în <code>config/nginx/nginx.conf</code> din <code>django</code> la <code>django_ssl</code> și repornirea stiva selectată. <code>run_certbot.sh</code> invocă un recipient interactiv și recrează stiva implicită de Compoziții, nu stiva de consum; adaptează și testează eliberarea și reînnoirea certificatului pentru implementarea dumneavoastră, în loc să presupună că funcționează nesupravegheat în cron.</p>
+<h3 id="volume"><a class="docs-heading-link" href="#volume"><span id="volumes"></span>Volume</a></h3>
+<p>Datele, proiectele, uploadurile și baza de date sunt stocate într-un volum montat în comun <code>shared-volume</code>, volumul trebuie să fie pe un dispozitiv de stocare persistentă și o copie de rezervă
+Trebuie aplicată politica.</p>
+<p>La grajduri. <code>.env.example</code> utilizări <code>./shared-volume</code> Gata. <code>WEBGIS_DOCKER_SHARED_VOLUME</code> în <code>.env</code> într-o locație persistentă adecvată pentru producție.</p>
+<h3 id="configurarea-pentru-prima-dată"><a class="docs-heading-link" href="#configurarea-pentru-prima-dată"><span id="first-time-setup"></span>Configurarea pentru prima dată</a></h3>
+<p>Setează o parolă de administrator puternică în <code>.env</code> înainte de a începe o nouă instalare. <code>.env.example</code> fișier conține exemple de acreditări care trebuie schimbate.</p>
+<p>Conectaţi-vă la panoul de administrare cu <code>G3WSUITE_ADMIN_USERNAME</code> şi <code>G3WSUITE_ADMIN_PASSWORD</code>. Setare ruleaza doar o singura data pe volum impartit si seta parolele si utilizatorilor existenti; foloseste o baza de date proaspata si volum pentru o noua instalare. Dupa initializare, modifica parolele in interfata administratiei, nu prin editare <code>.env</code>.</p>
+<h3 id="caching"><a class="docs-heading-link" href="#caching">Caching</a></h3>
+<p>Tile cache pot fi configurate și eliminate per-strat prin webgis admin panou și durează pentru totdeauna până când este dezactivat sau șters.</p>
+<blockquote>
+<p>Sfat: permite cache pe liniile de siruri de caractere și straturi de poligon.</p>
+</blockquote>
+<h3 id="editare"><a class="docs-heading-link" href="#editare"><span id="editing"></span>Editare</a></h3>
+<p>Modul de editare este activ implicit, pentru a evita editarea simultană a caracteristicilor de către doi sau mai mulți utilizatori, modulul de editare funcționează cu un sistem de blocare a caracteristicilor.
+Fără muncitorul Huey, programul de blocare de curățare pe gazdă. Comanda elimină încuietori mai vechi de patru ore în mod implicit. Cu Huey activat, modulul de editare deja programează această curățare periodic.</p>
+<pre><code>0 * * * * cd /path/to/g3w-suite-docker &amp;&amp; docker compose exec -T g3w-suite python3 /code/g3w-admin/manage.py check_features_locked
+</code></pre>
+<h2 id="app-frontal-end"><a class="docs-heading-link" href="#app-frontal-end"><span id="front-end-app"></span>App frontal-end</a></h2>
+<p>Setează variabila mediului</p>
+<pre><code>FRONTEND=True
+</code></pre>
+<p>Aceasta va stabili aplicația de sfârșit față ca aplicație implicită</p>
+<h2 id="personalizare-stil"><a class="docs-heading-link" href="#personalizare-stil"><span id="style-customization"></span>Personalizare stil</a></h2>
+<p>Acum, șabloane pot fi depășite prin plasarea suprascrie în <code>config/g3w-suite/overrides/templates</code>, un serviciu Docker repornire este necesar pentru a face modificările eficiente.</p>
+<p>Sigla este de asemenea suprapusă (prin <code>config/g3w-suite/settings_docker.py</code> care este montat ca volum), modificările la fișierul de setări necesită reluarea serviciului Docker.</p>
+<p>Un CSS personalizat este adăugat la pagini, fișierul este situat în <code>config/g3w-suite/overrides/static/style.css</code> şi pot fi modificate direct, modificările sunt în vigoare imediat.</p>
+<h2 id="optimizarea-performanţelor"><a class="docs-heading-link" href="#optimizarea-performanţelor"><span id="performances-optimization"></span>Optimizarea performanţelor</a></h2>
+<p>Norme generale (fără a aduce atingere unei ordini speciale: toate sunt obligatorii):</p>
+<ol>
+<li>vizibilitate dependentă de scară pentru întregul strat sau pentru unele caracteristici filtrate (exemplu: arată doar drumuri majore până la scara 1:1E+6)</li>
+<li>atunci când se utilizează clasificarea bazată pe reguli/categorisită sau vizibilitatea dependentă de scară creează indici pe coloana (s) implicată în expresia regulii (exemplu: &quot;creează index idx_elec_penwell_ious on elec_penwell_ious (proprietar);&quot;)</li>
+<li>începe proiectul cu doar câteva straturi pornite implicit</li>
+<li>nu porniți în mod implicit straturile de bază XYZ, cum ar fi (Harți de bază Google)</li>
+<li>nu utiliza rulment pe straturi bazate pe reguli/categorisite cu prea multe categorii (exemplu: elec_penwell_public_power), acestea sunt oricum de necitit</li>
+<li>permite simplificarea readaptarii pentru straturile nepuncte, seteaz-o la <code>Distance</code> <code>1.2</code> şi verificaţi <code>Enable provider simplification if available</code></li>
+</ol>
+<h2 id="administrarea-postgresql"><a class="docs-heading-link" href="#administrarea-postgresql"><span id="postgresql-administration"></span>Administrarea PostgreSQL</a></h2>
+<p>PostgreSQL ruleaza intr-un container Docker. Din checkout Docker, conectați-vă ca utilizator de baze de date configurate:</p>
+<pre><code class="language-bash">docker compose exec postgis sh -c &#39;psql -U &quot;$POSTGRES_USER&quot; -d &quot;${POSTGRES_DBNAME%%,*}&quot;&#39;
+</code></pre>
+<h3 id="baze-de-date-de-rezervă"><a class="docs-heading-link" href="#baze-de-date-de-rezervă"><span id="database-backups"></span>Baze de date de rezervă</a></h3>
+<p>Cu stiva standard de funcționare și GNU Make instalate, executați ținta de rezervă stabilă Docker lui checkout de la rădăcina sa:</p>
+<pre><code class="language-bash">make db-backup ENV=prod ID=before-upgrade
+</code></pre>
+<p>Scenariul încearcă să se arunce <code>G3WSUITE_POSTGRES_DBNAME</code>, <code>data_production</code> şi <code>data_testing</code> la <code>backup/&lt;ID&gt;/</code> sub <code>WEBGIS_DOCKER_SHARED_VOLUME</code>. Verificați ieșirea pentru erori și verificați dacă fiecare așteptat <code>.bck</code> fișierul a fost creat înainte de a se baza pe backup.</p>
+<p>Acestea sunt halde de baze de date, nu o instalare completă de rezervă. De asemenea, backup proiecte, date bazate pe fișiere, upload-uri, configurare montat și orice baze de date care nu sunt acoperite de script. Păstrați o copie de pe server. <code>db-restore</code> obiectivul înlocuiește bazele de date: testarea recuperării pe o instalație separată înainte de a o utiliza pe date live.</p>
+<h2 id="utilizarea-de-către-navigatori"><a class="docs-heading-link" href="#utilizarea-de-către-navigatori"><span id="portainer-usage"></span>Utilizarea de către navigatori</a></h2>
+<p>Porcain (<a href="https://www.portainer.io">https://www.portainer.io</a>) este o aplicație web bazată pe docker, folosită pentru editarea și gestionarea aplicațiilor Docker într-un mod simplu și intuitiv.</p>
+<p>Vezi? <a href="https://docs.portainer.io/user/docker/stacks/add">Adaugă un nou stiva</a> pentru modul de a implementa fișierul standard Compoziție cu Porcainer.</p>
+<h3 id="contribuitori"><a class="docs-heading-link" href="#contribuitori"><span id="contributors"></span>Contribuitori</a></h3>
+<ul>
+<li>Walter Lorenzetti - Gis3W (<a href="https://github.com/wlorenzetti">@wlorenzetti</a>)</li>
+<li>Alessandro Pasotti - ItOpen (<a href="https://github.com/elpaso">@elpaso</a>)</li>
+<li>Mazano - Kartoza (<a href="https://github.com/NyakudyaA">@NyakudyaA</a>)</li>
+<li>Matteo Tosi... Gis3w (<a href="https://github.com/Raruto">@Raruto</a>)</li>
+</ul>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigare documentație">
+      <form class="docs-search" role="search" data-index-url="/pr/73/ro/docs/search-index.json"
+        data-searching="Caut..."
+        data-empty="Nu s-au găsit rezultate."
+        data-results="Rezultate căutare"
+        data-error="Căutarea nu este disponibilă.">
+        <label for="docs-search-input" class="sr-only">Caută în documentație</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Caută în documentație" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/ro/news/v3.11/">Versiune 3.11</a><a href="/pr/73/ro/news/v3.10/">Versiune 3.10</a><a href="/pr/73/ro/news/v3.9/">Versiune 3.9</a><a href="/pr/73/ro/news/v3.8/">Versiune 3.8</a><a href="/pr/73/ro/news/v3.7/">Versiune 3.7</a><a href="/pr/73/ro/news/v3.6/">Versiune 3.6</a><a href="/pr/73/ro/news/v3.5/">Versiune 3.5</a><a href="/pr/73/ro/news/v3.4/">Versiune 3.4</a><a href="/pr/73/ro/news/v3.3/">Versiune 3.3</a><a href="/pr/73/ro/news/v3.2/">Versiune 3.2</a><a href="/pr/73/ro/news/v3.1/">Versiune 3.1</a><a href="/pr/73/ro/news/v3.0/">Versiune 3.0</a></details>
+      <section><details><summary><h2>Începutul</h2></summary><a href="/pr/73/ro/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/73/ro/docs/quick-start/">Pornire rapidă</a><a href="/pr/73/ro/docs/demo/">DemoName</a><a href="/pr/73/ro/docs/publish-a-webgis-service/">Publică un serviciu WebGIS</a><a href="/pr/73/ro/docs/try-layer-tools-in-the-demo/">Încearcă unelte de strat în demo</a><a href="/pr/73/ro/docs/try-online-editing/">Încercați editarea online</a><a href="/pr/73/ro/docs/components-of-g3w-suite/">Componentele G3W-SUITE</a><a href="/pr/73/ro/docs/versions-and-compatibility/">Variante și compatibilitate</a></details></section><section><details open><summary><h2>Instalați și mențineți</h2></summary><a href="/pr/73/ro/docs/docker-installation/" aria-current="page">Instalare Docker</a><a href="/pr/73/ro/docs/manual-installation/">Instalare manuală</a><a href="/pr/73/ro/docs/docker-environment-variables/">Variabilele mediului Docker</a><a href="/pr/73/ro/docs/settings/">Configurări</a><a href="/pr/73/ro/docs/social-login/">Autentificare socială</a><a href="/pr/73/ro/docs/double-factor-authentication-2fa/">Autentificare dublă a factorului (2FA)</a></details></section><section><details><summary><h2>Pregătește și publică un WebGIS</h2></summary><a href="/pr/73/ro/docs/manage-qgis-data/">Gestionează QGIS date</a><a href="/pr/73/ro/docs/qgis-project-settings/">QGIS: setările proiectului</a><a href="/pr/73/ro/docs/project-properties/">Proprietățile proiectului</a><a href="/pr/73/ro/docs/layer-properties/">Proprietăți plan</a><a href="/pr/73/ro/docs/webgis-roles-and-organization/">Roluri și organizare WebGIS</a><a href="/pr/73/ro/docs/access-policy-examples/">Exemple de politici de acces</a><a href="/pr/73/ro/docs/administration-panel/">Panou de administrare</a><a href="/pr/73/ro/docs/users-and-macro-groups/">Utilizatori și macrogrupuri</a><a href="/pr/73/ro/docs/cartographic-groups/">Grupuri cartografice</a><a href="/pr/73/ro/docs/manage-cartographic-groups/">Gestionează grupuri cartografice</a><a href="/pr/73/ro/docs/publish-and-update-webgis-services/">Publică și actualizează serviciile WebGIS</a><a href="/pr/73/ro/docs/g3w-suite-base-layers/">G3W-SUITE straturi de bază</a><a href="/pr/73/ro/docs/group-base-layers-and-languages/">Straturi de bază și limbi de grup</a><a href="/pr/73/ro/docs/layer-tools/">Unelte plan</a><a href="/pr/73/ro/docs/layer-visibility-and-constraints/">Vizibilitatea și constrângerile straturilor</a><a href="/pr/73/ro/docs/search-widgets/">Căutare widget-uri</a><a href="/pr/73/ro/docs/configure-charts/">Configurează diagrame</a></details></section><section><details><summary><h2>Folosirea și personalizarea WebGIS</h2></summary><a href="/pr/73/ro/docs/access-portal/">Portalul de acces</a><a href="/pr/73/ro/docs/map-client/">Client hartă</a><a href="/pr/73/ro/docs/map-navigation-and-queries/">Navigare pe hartă și întrebări</a><a href="/pr/73/ro/docs/map-queries-and-results/">Interogările și rezultatele hărții</a><a href="/pr/73/ro/docs/layers-and-attribute-table/">Straturi și tabel atribut</a><a href="/pr/73/ro/docs/map-tools/">Unelte de hărți</a><a href="/pr/73/ro/docs/bottom-panel-and-time-series/">Panou de jos și serie de timp</a><a href="/pr/73/ro/docs/online-editing/">Editare online</a><a href="/pr/73/ro/docs/prepare-a-project-for-editing/">Pregătește un proiect de editare</a><a href="/pr/73/ro/docs/editing-permissions/">Editare permisiuni</a><a href="/pr/73/ro/docs/editing-tools/">Unelte de editare</a><a href="/pr/73/ro/docs/editing-related-records/">Editare înregistrări aferente</a><a href="/pr/73/ro/docs/editing-constraints/">Editarea constrângerilor</a><a href="/pr/73/ro/docs/geocoding/">Geocodare</a><a href="/pr/73/ro/docs/branding/">Marcare</a></details></section><section><details><summary><h2>Integrarea și contribuția</h2></summary><a href="/pr/73/ro/docs/editing-via-iframe/">Editare prin intermediul IFRAME</a><a href="/pr/73/ro/docs/elasticsearch-integration/">Integrarea cercetării elastică</a><a href="/pr/73/ro/docs/translate-g3w-suite/">Tradu G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Ai nevoie de ajutor?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forumul comunitar</h3>
+          <p>Pune întrebări, raportează probleme și conectează-te cu alți utilizatori și dezvoltatori, este gratuit.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Du-te la forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Sprijin profesional</h3>
+          <p>Instalare, formare și dezvoltare personalizată. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, sponsor principal al proiectului.</p>
+          <a href="mailto:info@gis3w.it?subject=Sprijin G3W-SUITE" class="btn btn--outline btn--sm mt-2">Scrie info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Proiect</h5>
+        <nav class="footer-links" aria-label="Legături de proiect">
+          <a href="/pr/73/ro/about/#open-source-ecosystem">Caracteristici</a>
+          <a href="/pr/73/ro/about/#g3w-admin">Componente</a>
+          <a href="/pr/73/ro/news/">Ştiri</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Sprijin</h5>
+        <nav class="footer-links" aria-label="Legături de sprijin">
+          <a href="/pr/73/ro/docs/">Documentație</a>
+          <a href="/pr/73/ro/docs/quick-start/">Pornire rapidă</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Raportează o problemă</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Legături comunitare">
+          <a href="/pr/73/ro/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/ro/community/">Community</a>
+          <a href="/pr/73/ro/sponsors/">Sponsori</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistem</h5>
+        <nav class="footer-links" aria-label="Legături ecosistemice">
+          <a href="/pr/73/ro/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licență MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/ro/" aria-label="G3W-SUITE acasă">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS cu sursă deschisă pentru QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Legături sociale">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Anunț de confidențialitate</h2>
+    <p>Acesta este conținutul extern găzduit pe YouTube. Când îl joci, poate stoca cookie-uri și procesa datele. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politica de confidențialitate</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termeni de serviciu</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptă şi joacă</button>
+      <button type="button" data-youtube-consent="remember">Acceptă şi nu mai întreba încă o dată.</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

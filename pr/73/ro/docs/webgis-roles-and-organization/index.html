@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Roluri și organizare WebGIS</title>
+<meta name="description" content="G3W-SUITE organizează servicii WebGIS pe două niveluri tematice sau funcționale:">
+  <link rel="alternate" href="/pr/73/it/docs/webgis-roles-and-organization/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/webgis-roles-and-organization/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/webgis-roles-and-organization/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/webgis-roles-and-organization/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/webgis-roles-and-organization/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/webgis-roles-and-organization/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/webgis-roles-and-organization/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/webgis-roles-and-organization/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/webgis-roles-and-organization/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/webgis-roles-and-organization/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/webgis-roles-and-organization/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/webgis-roles-and-organization/" hreflang="uk">
+</head>
+<body class="page-docs-webgis-roles-and-organization">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/ro/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Deschide meniul">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigare principală">
+      <ul class="nav-list">
+        <li><a href="/pr/73/ro/about/">Despre</a></li>
+        <li><a href="/pr/73/ro/docs/" aria-current="page">Documentație</a></li>
+        <li><a href="/pr/73/ro/sponsors/">Sponsori</a></li>
+        <li><a href="/pr/73/ro/news/">Ştiri</a></li>
+        <li><a href="/pr/73/ro/community/">Comunitate</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Romanian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Alege o limbă</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro" checked><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Traseu de navigare"><div class="container"><ol><li><a href="/pr/73/ro/">Acasă</a></li><li><a href="/pr/73/ro/docs/">Documentație</a></li><li aria-current="page">Roluri și organizare WebGIS</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/webgis-roles-and-organization.md">Editare</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="roluri-și-organizare-webgis"><span id="webgis-roles-and-organization"></span>Roluri și organizare WebGIS</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p>G3W-SUITE organizează servicii WebGIS pe două niveluri tematice sau funcționale:</p>
+<ul>
+<li><strong><code>Cartographic MacroGroups</code></strong></li>
+<li><strong><code>Cartographic groups</code></strong></li>
+</ul>
+<p><strong>Aceste niveluri organizatorice pot fi asociate cu diferite tipuri de utilizatori (Editor 1, Editor2 și Viewer) pentru a gestiona într-un mod granular competențele de acces/gestionare a elementelor individuale.</strong></p>
+<p>Diagrama următoare prezintă un exemplu de utilizare funcțională a acestor niveluri organizaționale în cadrul unei Uniuni a Municipalităților.</p>
+<p>Politicile de acces și modulele funcționale individuale pot fi asociate cu fiecare serviciu WebGis.</p>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="Două administrații municipale au macrogrupuri separate; fiecare conține grupuri cartografice care pot conține servicii WebGIS"><pre class="mermaid" aria-hidden="true">flowchart TB
+  a[&quot;Macrogrup: Administrare A&quot;] --&gt; a1[&quot;Serviciu A&quot;] &amp; a2[&quot;Serviciu B&quot;] &amp; a3[&quot;Serviciu C&quot;]
+  b[&quot;Macrogrup: Administrare B&quot;] --&gt; b1[&quot;Serviciu A&quot;] &amp; b2[&quot;Serviciu B&quot;] &amp; b3[&quot;Serviciu C&quot;]
+  a2 --&gt; a2w1[&quot;WebGIS 1&quot;] &amp; a2w2[&quot;WebGIS 2&quot;] &amp; a2w3[&quot;WebGIS 3&quot;]
+  a3 --&gt; a3w1[&quot;WebGIS 1&quot;] &amp; a3w2[&quot;WebGIS 2&quot;]
+  b2 --&gt; b2w1[&quot;WebGIS 1&quot;] &amp; b2w2[&quot;WebGIS 2&quot;] &amp; b2w3[&quot;WebGIS 3&quot;]</pre></figure>
+
+
+
+<h2 id="tipuri-de-utilizatori-roles"><a class="docs-heading-link" href="#tipuri-de-utilizatori-roles"><span id="types-of-users-roles"></span>Tipuri de utilizatori (Roles)</a></h2>
+<p>În G3W-SUITE puteți crea <strong>Utilizatori</strong> şi <strong>Grupuri de utilizatori</strong> și să le asocieze cu roluri specifice:</p>
+<ul>
+<li><strong><code>Admin</code>:</strong> Dacă opțiunea &quot;statutul personalului&quot; este activă și pentru acest utilizator, administratorul poate accesa, de asemenea, sesiunea de administrare a Django (configurația de bază a suitei)</li>
+<li><strong><code>Editor1*</code>:</strong> <strong>administrator al uneia sau mai multor macrogrupuri cartografice</strong> pentru care va fi posibil:<ul>
+<li>crearea de grupuri de utilizatori și/sau utilizatori</li>
+<li>crea grupuri cartografice și, dacă este necesar, atribuiți-le unui utilizator Editor 2</li>
+<li>publică servicii WebGis și definește politica lor de acces</li>
+<li>activează și configurează unele module funcționale</li>
+</ul>
+</li>
+<li><strong><code>Editor2</code>:</strong> <strong>administrator al uneia sau mai multor grupuri cartografice</strong> pentru care va fi posibil:<ul>
+<li>publică/actualizează serviciile WebGis și definește politica lor de acces</li>
+<li>activează și configurează unele module funcționale</li>
+</ul>
+</li>
+<li><strong><code>Viewer</code>:</strong> utilizator cu permisiune de acces in <strong>consultare privind serviciul WebGis</strong>s caracterizat prin autentificare. Acest utilizator poate utiliza, de asemenea, module funcționale individuale în cazul în care permisiunile relative au fost atribuite pentru el</li>
+<li><strong>Utilizator anonim:</strong> un vizitator care nu a semnat inch Accesul public este acordat prin atribuirea permisiuni pentru utilizatorul anonim.</li>
+</ul>
+<p><strong>Fiţi atenţi:</strong> Utilizarea <strong>Editor 1</strong> utilizator și <strong>Macrogrupuri</strong> este recomandat numai în cazuri specifice sau atunci când doriți să gestionați medii de lucru autonome (de exemplu, administrații publice unice) într-un context multimediu (de exemplu, Uniunea Administrațielor Publice).</p>
+<h2 id="organizarea-ierarhică-a-conținutului"><a class="docs-heading-link" href="#organizarea-ierarhică-a-conținutului"><span id="hierarchical-organization-of-contents"></span>Organizarea ierarhică a conținutului</a></h2>
+<p><em><strong>Următorul paragraf este dedicat unei mai bune înțelegeri a relațiilor dintre diferitele tipuri de utilizatori și diferitele elemente ale suitei (MacroGroups, Map Groups, WebGis services ...).</strong></em></p>
+<p>În G3W-SUITE este posibil să se administreze servicii Webgis într-un mod mai mult sau mai puțin structurat</p>
+<ul>
+<li><strong>un nivel organizaţional</strong> (Grupe cartografice):</li>
+<li><strong>două niveluri organizatorice</strong> (MacroGroups and Cartographic Groups)</li>
+</ul>
+<p>Aceste niveluri ierarhice pot fi folosite pentru <strong>scopuri organizatorice</strong> (containere tematice) și/sau <strong>funcţional</strong> (containere gestionate de diferiți utilizatori/roluri).</p>
+<p>De fapt, este posibil să se asocieze cele două tipuri de containere (MacroGroups and Cartographic Groups) utilizatorilor cu diferite roluri/puteri (Editor1 and Editor2) care vor deveni astfel administratori ai întregului conținut al acestora.</p>
+<p>În special <strong>Utilizatorii Editor1 vor putea de asemenea să creeze/gestioneze utilizatori care pot fi asociați cu grupurile cartografice și serviciile WebGis prezente în MacroGroup de referință</strong>.</p>
+<p>Cazurile legate de unul sau două nivele organizaționale vor fi mai bine descrise mai jos.</p>
+<h3 id="un-nivel-de-organizare-absența-macrogrupurilor"><a class="docs-heading-link" href="#un-nivel-de-organizare-absența-macrogrupurilor"><span id="one-organization-level-absence-of-macrogroups"></span>Un nivel de organizare (absența macrogrupurilor)</a></h3>
+<p>Fără macrogrupuri, administratorii gestionează suita direct și pot:</p>
+<ul>
+<li>crearea de utilizatori (persoane fizice și/sau grupuri) de diferite tipuri</li>
+<li>crea <strong>Grupuri cartografice</strong></li>
+<li>publică <strong>Servicii WebGis</strong> în cadrul persoanei <strong>Grupuri cartografice</strong></li>
+<li>activeaza unele module specifice pe servicii webGis individuale</li>
+</ul>
+<p>Atunci când creează un grup cartografic, utilizatorul admin poate defini:</p>
+<ul>
+<li>utilizatorul final (individual/grup) <strong>Editor 2</strong> asocierea grupului cu</li>
+<li><strong>Vizualizatoare</strong> utilizatori (persoane fizice/grupuri) care vor avea acces la acest container</li>
+</ul>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="Fără macrogrupuri, admin administrează toate grupurile cartografice și poate delega conducerea grupului către Editor2; Viewers poate accesa serviciile WebGIS autorizate"><pre class="mermaid" aria-hidden="true">flowchart TB
+  admin[&quot;Admin&quot;] --&gt; groups[&quot;Grupuri cartografice&lt;br/&gt;Editor2&quot;]
+  groups --&gt; a1[&quot;Serviciu A&quot;] &amp; a2[&quot;Serviciu B&quot;] &amp; a3[&quot;Serviciu C&quot;] &amp; b1[&quot;Serviciu A&quot;] &amp; b2[&quot;Serviciu B&quot;] &amp; b3[&quot;Serviciu C&quot;]
+  a2 --&gt; a2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; a2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]
+  a3 --&gt; a3w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a3w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;]
+  b2 --&gt; b2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; b2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; b2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]</pre></figure>
+
+
+
+<p>În cazul în care grupul Cartografic este desemnat <strong>Editor 2</strong> (utilizatori unici sau de grup), aceștia vor putea publica/actualiza în mod autonom serviciile WebGis în interiorul acestui container. </p>
+<p><strong>Editor 2</strong> utilizatorii vor putea defini, de asemenea, politicile de acces la serviciile WebGis publicate, limitate la utilizatorii de vizualizatori asociați cu Cartographic Group de către utilizatorul admin.</p>
+<p>Chiar şi <strong>Admin</strong> utilizatorul poate publica <strong>Servicii WebGis</strong> în cadrul unui grup cartografic și, dacă este necesar, să le asocieze cu un utilizator (singur și/sau grup) de <strong>Editor 2</strong> tip.</p>
+<h3 id="două-niveluri-de-organizare-prezenţa-macrogrupurilor"><a class="docs-heading-link" href="#două-niveluri-de-organizare-prezenţa-macrogrupurilor"><span id="two-organization-levels-presence-of-macrogroups"></span>Două niveluri de organizare (prezenţa macrogrupurilor)</a></h3>
+<p><strong>Macrogrupuri</strong> poate fi creat doar de <strong>Admin</strong> utilizatori.</p>
+<p>Un macrogrup poate avea zero, unul sau mai multe <strong>Editor 1</strong> utilizatori. <strong>Editor 1</strong> utilizatorul poate fi repartizat mai multor macrogrupuri. Atribuțiile deleagă gestionarea conținutului; nu creează dosare sau instalații separate pentru utilizatori. Admins păstrează accesul la toate grupurile.</p>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="Admin supraveghează ambele macrogrupuri; fiecare are propriul său Editor1, cu Editor2 la nivel de grup și acces la Viewer la nivel de servicii WebGIS"><pre class="mermaid" aria-hidden="true">flowchart TB
+  admin[&quot;Admin&quot;] --&gt; a[&quot;Macrogrup: Administrare A&lt;br/&gt;Editor1&quot;] &amp; b[&quot;Macrogrup: Administrare B&lt;br/&gt;Editor1&quot;]
+  a --&gt; a1[&quot;Serviciu A&lt;br/&gt;Editor2&quot;] &amp; a2[&quot;Serviciu B&lt;br/&gt;Editor2&quot;] &amp; a3[&quot;Serviciu C&lt;br/&gt;Editor2&quot;]
+  b --&gt; b1[&quot;Serviciu A&lt;br/&gt;Editor2&quot;] &amp; b2[&quot;Serviciu B&lt;br/&gt;Editor2&quot;] &amp; b3[&quot;Serviciu C&lt;br/&gt;Editor2&quot;]
+  a2 --&gt; a2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; a2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]
+  a3 --&gt; a3w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; a3w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;]
+  b2 --&gt; b2w1[&quot;WebGIS 1&lt;br/&gt;Viewer&quot;] &amp; b2w2[&quot;WebGIS 2&lt;br/&gt;Viewer&quot;] &amp; b2w3[&quot;WebGIS 3&lt;br/&gt;Viewer&quot;]</pre></figure>
+
+
+
+<p>Aşa cum s-a specificat anterior, <strong>Editor 1</strong> utilizatorul va putea:</p>
+<ul>
+<li>crea <strong>utilizatori</strong> (universal și/sau grupuri) de tip Editor2 și Vizualizator</li>
+<li>crea <strong>Grupuri cartografice</strong> în cadrul <strong>Macrogrup</strong></li>
+<li>publică <strong>Servicii WebGis</strong> în interiorul său <strong>Grupuri cartografice</strong></li>
+<li>activează <strong>module specifice</strong> privind persoana <strong>Servicii WebGis</strong></li>
+</ul>
+<p>Când utilizatorul Editor 1 creează un Grup Cartografic, el poate defini:</p>
+<ul>
+<li>eventualul <strong>Editor 2</strong> utilizator (individual/grup) să se asocieze cu acest grup</li>
+<li><strong>Vizualizatoare</strong> utilizatori (persoane fizice/grupuri) care vor avea acces la acest container</li>
+</ul>
+<h2 id="accesat-instrumentul-de-administrare-fișiere"><a class="docs-heading-link" href="#accesat-instrumentul-de-administrare-fișiere"><span id="accessed-the-file-manager-tool"></span>Accesat instrumentul de administrare fișiere</a></h2>
+<p>Așa cum se descrie în capitolul anterior, utilizatorii care pot accesa FileManager sunt următoarele:</p>
+<ul>
+<li><strong>Utilizatori de roluri admin</strong></li>
+<li><strong>Utilizatori de roluri Editor1</strong></li>
+</ul>
+<p><strong>Utilizatori de roluri admin</strong> va putea accesa/edit/încărca toate conținutul FileManager.</p>
+<p>Când este activat administratorul de fișiere, <strong>Editor 1</strong> utilizatorii lucrează într-un subfiler numit după numele de utilizator, nu după macro-grup. Salvarea unui utilizator Editor1 în panoul de administrare creează acel dosar sub <code>DATASOURCE_PATH</code> (de obicei <code>project_data</code> în Docker). <code>FILEMANAGER_ROOT_PATH</code> puncte în altă parte, cu condiția subfilierul cu numele de utilizator corespunzător acolo.</p>
+<p><a href="/pr/73/ro/docs/access-policy-examples/">Politici de acces și exemple de organizare</a></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigare documentație">
+      <form class="docs-search" role="search" data-index-url="/pr/73/ro/docs/search-index.json"
+        data-searching="Caut..."
+        data-empty="Nu s-au găsit rezultate."
+        data-results="Rezultate căutare"
+        data-error="Căutarea nu este disponibilă.">
+        <label for="docs-search-input" class="sr-only">Caută în documentație</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Caută în documentație" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/ro/news/v3.11/">Versiune 3.11</a><a href="/pr/73/ro/news/v3.10/">Versiune 3.10</a><a href="/pr/73/ro/news/v3.9/">Versiune 3.9</a><a href="/pr/73/ro/news/v3.8/">Versiune 3.8</a><a href="/pr/73/ro/news/v3.7/">Versiune 3.7</a><a href="/pr/73/ro/news/v3.6/">Versiune 3.6</a><a href="/pr/73/ro/news/v3.5/">Versiune 3.5</a><a href="/pr/73/ro/news/v3.4/">Versiune 3.4</a><a href="/pr/73/ro/news/v3.3/">Versiune 3.3</a><a href="/pr/73/ro/news/v3.2/">Versiune 3.2</a><a href="/pr/73/ro/news/v3.1/">Versiune 3.1</a><a href="/pr/73/ro/news/v3.0/">Versiune 3.0</a></details>
+      <section><details><summary><h2>Începutul</h2></summary><a href="/pr/73/ro/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/73/ro/docs/quick-start/">Pornire rapidă</a><a href="/pr/73/ro/docs/demo/">DemoName</a><a href="/pr/73/ro/docs/publish-a-webgis-service/">Publică un serviciu WebGIS</a><a href="/pr/73/ro/docs/try-layer-tools-in-the-demo/">Încearcă unelte de strat în demo</a><a href="/pr/73/ro/docs/try-online-editing/">Încercați editarea online</a><a href="/pr/73/ro/docs/components-of-g3w-suite/">Componentele G3W-SUITE</a><a href="/pr/73/ro/docs/versions-and-compatibility/">Variante și compatibilitate</a></details></section><section><details><summary><h2>Instalați și mențineți</h2></summary><a href="/pr/73/ro/docs/docker-installation/">Instalare Docker</a><a href="/pr/73/ro/docs/manual-installation/">Instalare manuală</a><a href="/pr/73/ro/docs/docker-environment-variables/">Variabilele mediului Docker</a><a href="/pr/73/ro/docs/settings/">Configurări</a><a href="/pr/73/ro/docs/social-login/">Autentificare socială</a><a href="/pr/73/ro/docs/double-factor-authentication-2fa/">Autentificare dublă a factorului (2FA)</a></details></section><section><details open><summary><h2>Pregătește și publică un WebGIS</h2></summary><a href="/pr/73/ro/docs/manage-qgis-data/">Gestionează QGIS date</a><a href="/pr/73/ro/docs/qgis-project-settings/">QGIS: setările proiectului</a><a href="/pr/73/ro/docs/project-properties/">Proprietățile proiectului</a><a href="/pr/73/ro/docs/layer-properties/">Proprietăți plan</a><a href="/pr/73/ro/docs/webgis-roles-and-organization/" aria-current="page">Roluri și organizare WebGIS</a><a href="/pr/73/ro/docs/access-policy-examples/">Exemple de politici de acces</a><a href="/pr/73/ro/docs/administration-panel/">Panou de administrare</a><a href="/pr/73/ro/docs/users-and-macro-groups/">Utilizatori și macrogrupuri</a><a href="/pr/73/ro/docs/cartographic-groups/">Grupuri cartografice</a><a href="/pr/73/ro/docs/manage-cartographic-groups/">Gestionează grupuri cartografice</a><a href="/pr/73/ro/docs/publish-and-update-webgis-services/">Publică și actualizează serviciile WebGIS</a><a href="/pr/73/ro/docs/g3w-suite-base-layers/">G3W-SUITE straturi de bază</a><a href="/pr/73/ro/docs/group-base-layers-and-languages/">Straturi de bază și limbi de grup</a><a href="/pr/73/ro/docs/layer-tools/">Unelte plan</a><a href="/pr/73/ro/docs/layer-visibility-and-constraints/">Vizibilitatea și constrângerile straturilor</a><a href="/pr/73/ro/docs/search-widgets/">Căutare widget-uri</a><a href="/pr/73/ro/docs/configure-charts/">Configurează diagrame</a></details></section><section><details><summary><h2>Folosirea și personalizarea WebGIS</h2></summary><a href="/pr/73/ro/docs/access-portal/">Portalul de acces</a><a href="/pr/73/ro/docs/map-client/">Client hartă</a><a href="/pr/73/ro/docs/map-navigation-and-queries/">Navigare pe hartă și întrebări</a><a href="/pr/73/ro/docs/map-queries-and-results/">Interogările și rezultatele hărții</a><a href="/pr/73/ro/docs/layers-and-attribute-table/">Straturi și tabel atribut</a><a href="/pr/73/ro/docs/map-tools/">Unelte de hărți</a><a href="/pr/73/ro/docs/bottom-panel-and-time-series/">Panou de jos și serie de timp</a><a href="/pr/73/ro/docs/online-editing/">Editare online</a><a href="/pr/73/ro/docs/prepare-a-project-for-editing/">Pregătește un proiect de editare</a><a href="/pr/73/ro/docs/editing-permissions/">Editare permisiuni</a><a href="/pr/73/ro/docs/editing-tools/">Unelte de editare</a><a href="/pr/73/ro/docs/editing-related-records/">Editare înregistrări aferente</a><a href="/pr/73/ro/docs/editing-constraints/">Editarea constrângerilor</a><a href="/pr/73/ro/docs/geocoding/">Geocodare</a><a href="/pr/73/ro/docs/branding/">Marcare</a></details></section><section><details><summary><h2>Integrarea și contribuția</h2></summary><a href="/pr/73/ro/docs/editing-via-iframe/">Editare prin intermediul IFRAME</a><a href="/pr/73/ro/docs/elasticsearch-integration/">Integrarea cercetării elastică</a><a href="/pr/73/ro/docs/translate-g3w-suite/">Tradu G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Ai nevoie de ajutor?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forumul comunitar</h3>
+          <p>Pune întrebări, raportează probleme și conectează-te cu alți utilizatori și dezvoltatori, este gratuit.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Du-te la forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Sprijin profesional</h3>
+          <p>Instalare, formare și dezvoltare personalizată. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, sponsor principal al proiectului.</p>
+          <a href="mailto:info@gis3w.it?subject=Sprijin G3W-SUITE" class="btn btn--outline btn--sm mt-2">Scrie info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Proiect</h5>
+        <nav class="footer-links" aria-label="Legături de proiect">
+          <a href="/pr/73/ro/about/#open-source-ecosystem">Caracteristici</a>
+          <a href="/pr/73/ro/about/#g3w-admin">Componente</a>
+          <a href="/pr/73/ro/news/">Ştiri</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Sprijin</h5>
+        <nav class="footer-links" aria-label="Legături de sprijin">
+          <a href="/pr/73/ro/docs/">Documentație</a>
+          <a href="/pr/73/ro/docs/quick-start/">Pornire rapidă</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Raportează o problemă</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Legături comunitare">
+          <a href="/pr/73/ro/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/ro/community/">Community</a>
+          <a href="/pr/73/ro/sponsors/">Sponsori</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistem</h5>
+        <nav class="footer-links" aria-label="Legături ecosistemice">
+          <a href="/pr/73/ro/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licență MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/ro/" aria-label="G3W-SUITE acasă">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS cu sursă deschisă pentru QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Legături sociale">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Anunț de confidențialitate</h2>
+    <p>Acesta este conținutul extern găzduit pe YouTube. Când îl joci, poate stoca cookie-uri și procesa datele. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politica de confidențialitate</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termeni de serviciu</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptă şi joacă</button>
+      <button type="button" data-youtube-consent="remember">Acceptă şi nu mai întreba încă o dată.</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Les couches de base et les langues de groupe</title>
+<meta name="description" content="Ajoutez des couches de base personnalisées et les rendre disponibles pour les différents services WebGIS.">
+  <link rel="alternate" href="/pr/73/it/docs/group-base-layers-and-languages/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/group-base-layers-and-languages/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/group-base-layers-and-languages/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/group-base-layers-and-languages/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/group-base-layers-and-languages/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/group-base-layers-and-languages/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/group-base-layers-and-languages/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/group-base-layers-and-languages/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/group-base-layers-and-languages/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/group-base-layers-and-languages/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/group-base-layers-and-languages/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/group-base-layers-and-languages/" hreflang="uk">
+</head>
+<body class="page-docs-group-base-layers-and-languages">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/fr/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <ul class="nav-list">
+        <li><a href="/pr/73/fr/about/">À propos</a></li>
+        <li><a href="/pr/73/fr/docs/" aria-current="page">Documentation</a></li>
+        <li><a href="/pr/73/fr/sponsors/">Parrains</a></li>
+        <li><a href="/pr/73/fr/news/">Nouvelles</a></li>
+        <li><a href="/pr/73/fr/community/">Communauté</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">French</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Choisir une langue</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr" checked><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Fil d’Ariane"><div class="container"><ol><li><a href="/pr/73/fr/">Accueil</a></li><li><a href="/pr/73/fr/docs/">Documentation</a></li><li aria-current="page">Les couches de base et les langues de groupe</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/group-base-layers-and-languages.md">Modifier</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="les-couches-de-base-et-les-langues-de-groupe"><span id="group-base-layers-and-languages"></span>Les couches de base et les langues de groupe</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="ajouter-des-calques-de-base-personnalisés"><a class="docs-heading-link" href="#ajouter-des-calques-de-base-personnalisés"><span id="add-custom-base-layers"></span>Ajouter des calques de base personnalisés</a></h2>
+<p>Ajoutez des couches de base personnalisées et les rendre disponibles pour les différents services WebGIS.</p>
+<p><img src="/pr/73/img/manual-english-g3wadmin-django-administration.avif" alt="Capture d'écran &#160;: G3W-ADMIN Administration de Django" loading="lazy"></p>
+<h3 id="créer-de-nouveaux-calques-de-base-à-partir-de-services-externes"><a class="docs-heading-link" href="#créer-de-nouveaux-calques-de-base-à-partir-de-services-externes"><span id="create-new-base-layers-starting-from-external-services"></span>Créer de nouveaux calques de base à partir de services externes</a></h3>
+<p>Dans le <strong>Administration de Django</strong> session, accéder au <strong>Couches de base</strong> sous-session et cliquez sur le <strong>Ajouter un calque de base</strong> bouton.</p>
+<p><img src="/pr/73/img/manual-english-django-base-layers.avif" alt="Capture d'écran : Calques de base Django" loading="lazy"></p>
+<p>Pour ajouter le service de tuiles TMS suivant <a href="http://qgstiles.webmapp.it/">http://qgstiles.webmapp.it</a> et remplir le formulaire comme suit:</p>
+<ul>
+<li><strong>Nom:</strong> un identifiant interne du nouveau calque de base; le client est livré avec G3W-ADMIN 3.11.4 (v4.1.5) affiche cette valeur dans la liste des couches de base</li>
+<li><strong>Titre:</strong> le nom descriptif du nouveau calque de base; les clients de v4.1.6 affichent cette valeur dans la liste des calques de base</li>
+<li><strong>Icône :</strong> une vue descriptive, côté client, de la nouvelle couche de base</li>
+<li><strong>Exposé succinct:</strong> une description interne du nouveau calque de base</li>
+<li><strong>Biens :</strong> les spécifications du nouveau calque de base; par exemple, pour notre cas:</li>
+</ul>
+<pre><code class="language-python">{
+ &quot;crs&quot;: {
+      &quot;epsg&quot;:3857,
+      &quot;proj4&quot;:&quot;+proj=merc +a=6378137 +b=6378137 +lat_ts=0.0 +lon_0=0.0 +x_0=0.0 +y_0=0 +k=1.0 +units=m +nadgrids=@null +wktext +no_defs&quot;,
+      &quot;geographic&quot;:False,
+      &quot;axisinverted&quot;:False
+   },
+ &quot;url&quot;: &quot;http://qgstiles.webmapp.it/tiles/{z}/{x}/{y}.png&quot;,
+ &quot;servertype&quot;: &quot;TMS&quot;
+}
+</code></pre>
+<p>Voir <a href="/pr/73/fr/docs/g3w-suite-base-layers/">configuration de la couche de base</a> pour les champs du CRS et d&#39;autres exemples.</p>
+<p><img src="/pr/73/img/manual-english-g3wadmin-django-administration-add.avif" alt="Capture d'écran &#160;: G3W-ADMIN Administration Django Ajouter" loading="lazy"></p>
+<p>La nouvelle couche de base sera alors disponible et pourra être activée au niveau des groupes cartographiques individuels.</p>
+<h3 id="créer-de-nouveaux-calques-de-base-à-partir-de-vos-propres-calques"><a class="docs-heading-link" href="#créer-de-nouveaux-calques-de-base-à-partir-de-vos-propres-calques"><span id="create-new-base-layers-starting-from-your-own-layers"></span>Créer de nouveaux calques de base à partir de vos propres calques</a></h3>
+<p>D&#39;abord, publier un service WebGIS basé sur un QGIS projet qui contient le calque à convertir en calque de base. L&#39;action cache s&#39;applique à ce calque, même lorsque le projet contient d&#39;autres calques.</p>
+<p>Par exemple, n&#39;oubliez pas que vous pouvez publier un ensemble d&#39;orthophotos en tant que fichier VRT produit dans QGIS.</p>
+<p>Après la publication, vous devrez activer le cache sur ce calque spécifique et activer le <strong>Enregistrer sous la couche de base</strong> option dans l&#39;option formulaire.</p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-base-layer-cache.avif" alt="Capture d'écran &#160;: G3W-SUITE Cache de base pour l'administration" loading="lazy"></p>
+<p>Automatiquement un nouveau <strong>Couche de base</strong> seront insérés dans ceux présents dans la sous-session de la couche de base de la <strong>Administration de Django</strong> La session sera disponible et peut être activée au niveau des groupes cartographiques individuels.</p>
+<p>N&#39;oubliez pas d&#39;associer une vignette au calque Base, comme décrit dans le paragraphe précédent, pour la rendre disponible au niveau du client de la carte.</p>
+<h2 id="interface-multilingue"><a class="docs-heading-link" href="#interface-multilingue"><span id="multilingual-interface"></span>Interface multilingue</a></h2>
+<p>La suite est disponible dans ces langues:</p>
+<ul>
+<li>Bulgare</li>
+<li>Belgique</li>
+<li>changements climatiques</li>
+<li>Espagnol</li>
+<li>Finnois</li>
+<li>Français</li>
+<li>Italien</li>
+<li>Polonais</li>
+<li>Portugais</li>
+<li>Roumain</li>
+<li>Suédois</li>
+</ul>
+<p>D&#39;autres langues peuvent être ajoutées.</p>
+<h3 id="client-map"><a class="docs-heading-link" href="#client-map"><span id="map-client"></span>Client Map</a></h3>
+<p>Dans la barre supérieure, vous pouvez choisir, à travers un menu déroulant, la langue de l&#39;interface client entière.</p>
+<p><img src="/pr/73/img/manual-english-language-client.avif" alt="Capture d'écran : Client Langue" loading="lazy"></p>
+<h3 id="administration"><a class="docs-heading-link" href="#administration">Administration</a></h3>
+<p>Utilisez la même liste déroulante pour définir le langage du panneau d&#39;administration.</p>
+<p><img src="/pr/73/img/manual-english-language-admin.avif" alt="Capture d'écran: Language Admin" loading="lazy"></p>
+<h3 id="avant"><a class="docs-heading-link" href="#avant"><span id="front-end"></span>Avant</a></h3>
+<p>Le contenu de première ligne est déjà disponible dans les quatre langues de base.</p>
+<p>Les contenus variables, c&#39;est-à-dire les contenus définis par l&#39;utilisateur, sont traduits :</p>
+<ul>
+<li><p>Séances <strong><code>Home</code></strong>, <strong><code>About</code></strong>, <strong><code>Maps</code></strong> et <strong><code>Login</code></strong>: contenu qui peut être défini et traduit dans le <a href="/pr/73/fr/docs/administration-panel/"><strong>Modifier les données générales</strong></a> session de l&#39;Administration du Groupe de contrôle</p>
+</li>
+<li><p>Séances <strong><code>Cartographic MacroGroups</code></strong>, <strong><code>Cartographic Groups</code></strong> et <strong><code>WebGis Services</code></strong>: contenu défini et translatable sous la forme définissant ces éléments, limité aux éléments :</p>
+<ul>
+<li><strong>Titre public</strong></li>
+<li><strong>Désignation des marchandises</strong></li>
+</ul>
+</li>
+</ul>
+<p>Pour effectuer la traduction de ces contenus, procéder comme suit:</p>
+<ul>
+<li>accès au formulaire pour créer l&#39;élément (<strong>MacroGroup, Groupe ou Service WebGis</strong>)</li>
+<li>définir une des langues disponibles à partir du menu déroulant en haut à droite</li>
+<li>remplir le formulaire dans la langue choisie</li>
+<li>Enregistrer les paramètres</li>
+</ul>
+<p><img src="/pr/73/img/manual-english-language-form.avif" alt="Capture d'écran : Formulaire de langue" loading="lazy"></p>
+<p>Alors :</p>
+<ul>
+<li>accéder à nouveau au formulaire en modification</li>
+<li>changer la langue</li>
+<li>remplir le contenu translatable dans la nouvelle langue</li>
+<li>Enregistrer les nouveaux paramètres</li>
+</ul>
+<p> <strong>Les titres et descriptions des différents éléments dans les langues définies seront disponibles sur le front.</strong></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigation des documents">
+      <form class="docs-search" role="search" data-index-url="/pr/73/fr/docs/search-index.json"
+        data-searching="Recherche..."
+        data-empty="Aucun résultat trouvé."
+        data-results="Résultats de la recherche"
+        data-error="La recherche n&#39;est pas disponible. Veuillez réessayer.">
+        <label for="docs-search-input" class="sr-only">Rechercher dans la documentation</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Rechercher dans la documentation" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/fr/news/v3.11/">Version 3.11</a><a href="/pr/73/fr/news/v3.10/">Version 3.10</a><a href="/pr/73/fr/news/v3.9/">Version 3.9</a><a href="/pr/73/fr/news/v3.8/">Version 3.8</a><a href="/pr/73/fr/news/v3.7/">Version 3.7</a><a href="/pr/73/fr/news/v3.6/">Version 3.6</a><a href="/pr/73/fr/news/v3.5/">Version 3.5</a><a href="/pr/73/fr/news/v3.4/">Version 3.4</a><a href="/pr/73/fr/news/v3.3/">Version 3.3</a><a href="/pr/73/fr/news/v3.2/">Version 3.2</a><a href="/pr/73/fr/news/v3.1/">Version 3.1</a><a href="/pr/73/fr/news/v3.0/">Version 3.0</a></details>
+      <section><details><summary><h2>Début</h2></summary><a href="/pr/73/fr/docs/">G3W-SUITE 3.11 Manuel</a><a href="/pr/73/fr/docs/quick-start/">Démarrage rapide</a><a href="/pr/73/fr/docs/demo/">Démo</a><a href="/pr/73/fr/docs/publish-a-webgis-service/">Publier un service WebGIS</a><a href="/pr/73/fr/docs/try-layer-tools-in-the-demo/">Essayez les outils de calque dans la démo</a><a href="/pr/73/fr/docs/try-online-editing/">Essayez de modifier en ligne</a><a href="/pr/73/fr/docs/components-of-g3w-suite/">Éléments G3W-SUITE</a><a href="/pr/73/fr/docs/versions-and-compatibility/">Versions et compatibilité</a></details></section><section><details><summary><h2>Installer et entretenir</h2></summary><a href="/pr/73/fr/docs/docker-installation/">Installation Docker</a><a href="/pr/73/fr/docs/manual-installation/">Installation manuelle</a><a href="/pr/73/fr/docs/docker-environment-variables/">Variables d&#39;environnement Docker</a><a href="/pr/73/fr/docs/settings/">Paramètres</a><a href="/pr/73/fr/docs/social-login/">Connexion sociale</a><a href="/pr/73/fr/docs/double-factor-authentication-2fa/">Authentification des facteurs doubles (2FA)</a></details></section><section><details open><summary><h2>Préparer et publier un WebGIS</h2></summary><a href="/pr/73/fr/docs/manage-qgis-data/">Gérer QGIS données</a><a href="/pr/73/fr/docs/qgis-project-settings/">QGIS: paramètres du projet</a><a href="/pr/73/fr/docs/project-properties/">Propriétés du projet</a><a href="/pr/73/fr/docs/layer-properties/">Propriétés des calques</a><a href="/pr/73/fr/docs/webgis-roles-and-organization/">Rôles et organisation du WebGIS</a><a href="/pr/73/fr/docs/access-policy-examples/">Exemples de politiques d&#39;accès</a><a href="/pr/73/fr/docs/administration-panel/">Groupe de l &#39; administration</a><a href="/pr/73/fr/docs/users-and-macro-groups/">Utilisateurs et macrogroupes</a><a href="/pr/73/fr/docs/cartographic-groups/">Groupes cartographiques</a><a href="/pr/73/fr/docs/manage-cartographic-groups/">Gérer les groupes cartographiques</a><a href="/pr/73/fr/docs/publish-and-update-webgis-services/">Publier et mettre à jour les services WebGIS</a><a href="/pr/73/fr/docs/g3w-suite-base-layers/">G3W-SUITE couches de base</a><a href="/pr/73/fr/docs/group-base-layers-and-languages/" aria-current="page">Les couches de base et les langues de groupe</a><a href="/pr/73/fr/docs/layer-tools/">Outils de calque</a><a href="/pr/73/fr/docs/layer-visibility-and-constraints/">Visibilité et contraintes de la couche</a><a href="/pr/73/fr/docs/search-widgets/">Recherche de widgets</a><a href="/pr/73/fr/docs/configure-charts/">Configurer les graphiques</a></details></section><section><details><summary><h2>Utiliser et personnaliser le WebGIS</h2></summary><a href="/pr/73/fr/docs/access-portal/">Portail d&#39;accès</a><a href="/pr/73/fr/docs/map-client/">Client Map</a><a href="/pr/73/fr/docs/map-navigation-and-queries/">Navigation et requêtes de cartes</a><a href="/pr/73/fr/docs/map-queries-and-results/">Demandes de cartes et résultats</a><a href="/pr/73/fr/docs/layers-and-attribute-table/">Calque et tableau d&#39;attributs</a><a href="/pr/73/fr/docs/map-tools/">Outils de cartographie</a><a href="/pr/73/fr/docs/bottom-panel-and-time-series/">Panneau bas et séries chronologiques</a><a href="/pr/73/fr/docs/online-editing/">Édition en ligne</a><a href="/pr/73/fr/docs/prepare-a-project-for-editing/">Préparer un projet de révision</a><a href="/pr/73/fr/docs/editing-permissions/">Modifier les permissions</a><a href="/pr/73/fr/docs/editing-tools/">Édition d&#39;outils</a><a href="/pr/73/fr/docs/editing-related-records/">Édition des dossiers connexes</a><a href="/pr/73/fr/docs/editing-constraints/">Modification des contraintes</a><a href="/pr/73/fr/docs/geocoding/">Codage géographique</a><a href="/pr/73/fr/docs/branding/">Marque</a></details></section><section><details><summary><h2>Intégrer et contribuer</h2></summary><a href="/pr/73/fr/docs/editing-via-iframe/">Édition via IFRAME</a><a href="/pr/73/fr/docs/elasticsearch-integration/">Intégration Elasticsearch</a><a href="/pr/73/fr/docs/translate-g3w-suite/">Traduire G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Besoin d&#39;aide ?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forum communautaire</h3>
+          <p>Posez des questions, rapportez des problèmes et connectez-vous avec d&#39;autres utilisateurs et développeurs, c&#39;est gratuit.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Aller au forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Appui professionnel</h3>
+          <p>Installation, formation et développement personnalisé. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, principal sponsor du projet.</p>
+          <a href="mailto:info@gis3w.it?subject=Appui G3W-SUITE" class="btn btn--outline btn--sm mt-2">Écrivez à info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projet</h5>
+        <nav class="footer-links" aria-label="Liens vers le projet">
+          <a href="/pr/73/fr/about/#open-source-ecosystem">Caractéristiques</a>
+          <a href="/pr/73/fr/about/#g3w-admin">Composantes</a>
+          <a href="/pr/73/fr/news/">Nouvelles</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Appui</h5>
+        <nav class="footer-links" aria-label="Liens de soutien">
+          <a href="/pr/73/fr/docs/">Documentation</a>
+          <a href="/pr/73/fr/docs/quick-start/">Démarrage rapide</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Signaler un problème</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Liens communautaires">
+          <a href="/pr/73/fr/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/fr/community/">Community</a>
+          <a href="/pr/73/fr/sponsors/">Parrains</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Écosystèmes</h5>
+        <nav class="footer-links" aria-label="Liens entre écosystèmes">
+          <a href="/pr/73/fr/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licence MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/fr/" aria-label="G3W-SUITE chez soi">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open source WebGIS pour QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Liens sociaux">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Avis de confidentialité</h2>
+    <p>Il s&#39;agit de contenu externe hébergé sur YouTube. Lorsque vous le jouez, il peut stocker des cookies et traiter vos données. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politique de confidentialité</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Conditions d&#39;utilisation</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accepter et jouer</button>
+      <button type="button" data-youtube-consent="remember">Acceptez et ne demandez plus</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

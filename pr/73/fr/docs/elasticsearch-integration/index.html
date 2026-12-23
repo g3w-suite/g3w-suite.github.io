@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Intégration Elasticsearch</title>
+<meta name="description" content="À partir de la version 3.10, G3W-SUITE navires avec le qes module (QGIS Elasticsearch), un composant optionnel qui indexe QGIS caractéristiques de couche dans Recherche élastique fournir une recherche rapide et en texte intégral dans les projets WebGIS publiés.">
+  <link rel="alternate" href="/pr/73/it/docs/elasticsearch-integration/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/elasticsearch-integration/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/elasticsearch-integration/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/elasticsearch-integration/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/elasticsearch-integration/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/elasticsearch-integration/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/elasticsearch-integration/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/elasticsearch-integration/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/elasticsearch-integration/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/elasticsearch-integration/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/elasticsearch-integration/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/elasticsearch-integration/" hreflang="uk">
+</head>
+<body class="page-docs-elasticsearch-integration">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/fr/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <ul class="nav-list">
+        <li><a href="/pr/73/fr/about/">À propos</a></li>
+        <li><a href="/pr/73/fr/docs/" aria-current="page">Documentation</a></li>
+        <li><a href="/pr/73/fr/sponsors/">Parrains</a></li>
+        <li><a href="/pr/73/fr/news/">Nouvelles</a></li>
+        <li><a href="/pr/73/fr/community/">Communauté</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">French</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Choisir une langue</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr" checked><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Fil d’Ariane"><div class="container"><ol><li><a href="/pr/73/fr/">Accueil</a></li><li><a href="/pr/73/fr/docs/">Documentation</a></li><li aria-current="page">Intégration Elasticsearch</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/elasticsearch-integration.md">Modifier</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="intégration-elasticsearch"><span id="elasticsearch-integration"></span>Intégration Elasticsearch</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p>À partir de la version 3.10, G3W-SUITE navires avec le <strong><code>qes</code></strong> module (QGIS Elasticsearch), un composant optionnel qui indexe QGIS caractéristiques de couche dans <a href="https://www.elastic.co/elasticsearch">Recherche élastique</a> fournir une recherche rapide et en texte intégral dans les projets WebGIS publiés.</p>
+<p>Le module fait partie du module <a href="https://github.com/g3w-suite/g3w-admin">g3w-admin</a> base de données (<code>g3w-admin/qes/</code>) et est activé par l&#39;ajout <code>qes</code> à la <code>G3WADMIN_LOCAL_MORE_APPS</code> liste dans <code>local_settings.py</code>.</p>
+<h2 id="aperçu-général"><a class="docs-heading-link" href="#aperçu-général"><span id="overview"></span>Aperçu général</a></h2>
+<p>Lorsque le module est activé, G3W-SUITE sera :</p>
+<ul>
+<li>créer un indice de recherche élastique par utilisateur (<code>qgis_features_&lt;user_pk&gt;</code>ou <code>qgis_features_anonymous</code> pour un accès non authentifié) contenant les fonctionnalités que l&#39;utilisateur est autorisé à voir;</li>
+<li>valeurs des attributs d&#39;indice et un dérivé <code>text_content</code> champ utilisé pour la recherche en texte intégral;</li>
+<li>garder les index synchronisés avec les opérations d&#39;édition à travers les signaux Django (créer / mettre à jour / supprimer sur les calques vectoriels gérés par le <code>editing</code> module);</li>
+<li>exposer un paramètre REST qui renvoie des résultats de recherche pour une requête donnée dans un projet.</li>
+</ul>
+<p>Les indices par utilisateur sont utilisés pour respecter G3W-SUITE permissions : chaque utilisateur recherche uniquement le sous-ensemble de fonctionnalités auxquelles il a accès.</p>
+<h2 id="exigences"><a class="docs-heading-link" href="#exigences"><span id="requirements"></span>Exigences</a></h2>
+<ul>
+<li>Un serveur Elasticsearch accessible depuis G3W-ADMIN. La version de référence utilisée par les images officielles Docker est <strong>Recherche élastique 8.18.x</strong>.</li>
+<li>Les paquets Python suivants (déjà déclarés dans le g3w-admin <code>requirements.txt</code>):<ul>
+<li><code>django-elasticsearch-dsl==8.0</code></li>
+<li><code>elasticsearch</code> (installé comme dépendance transitoire)</li>
+</ul>
+</li>
+</ul>
+<p>Quand <code>qes</code> est listé dans <code>G3WADMIN_LOCAL_MORE_APPS</code>, G3W-SUITE ajoute automatiquement <code>django_elasticsearch_dsl</code> à <code>INSTALLED_APPS</code>.</p>
+<h2 id="déployer-avec-docker"><a class="docs-heading-link" href="#déployer-avec-docker"><span id="deploy-with-docker"></span>Déployer avec Docker</a></h2>
+<p>Les <a href="https://github.com/g3w-suite/g3w-suite-docker/blob/v3.11.x/docker-compose.yml"> fichier standard Composez pour 3.11</a> comprend Elasticsearch 8.18.1, mais le service n&#39;est pas sur le même réseau de Compose que <code>g3w-suite</code> Ajouter <code>internal</code> sous <code>services.elasticsearch.networks</code> dans le fichier Composer que vous déployez:</p>
+<pre><code class="language-yaml">services:
+  elasticsearch:
+    networks:
+      - internal
+</code></pre>
+<p>Gardez les autres paramètres de service et supprimez le <code>ports</code> les entrées si seuls les conteneurs ont besoin d&#39;accès. La configuration groupée désactive l&#39;authentification Elasticsearch : ne publiez pas ces ports sur une interface publique. Une fois le réseau partagé, G3W-SUITE atteint Elasticsearch à <code>http://elasticsearch:9200</code>.</p>
+<h2 id="installation-manuelle"><a class="docs-heading-link" href="#installation-manuelle"><span id="manual-installation"></span>Installation manuelle</a></h2>
+<p>Si vous n&#39;utilisez pas la pile Docker fournie, installez et démarrez une instance Elasticsearch 8.x sur un hôte accessible par G3W-ADMIN, puis configurer la connexion comme décrit ci-dessous.</p>
+<p>Pour les instructions d&#39;installation, se reporter à la documentation officielle: <a href="https://www.elastic.co/guide/en/elasticsearch/reference/current/install-elasticsearch.html">https://www.elastic.co/guide/en/elasticsearch/reference/current/install-elasticsearch.html</a>.</p>
+<h2 id="configuration"><a class="docs-heading-link" href="#configuration">Configuration</a></h2>
+<p>Ajouter <code>qes</code> à l&#39;application locale et configurer la connexion Elasticsearch dans <code>local_settings.py</code>:</p>
+<pre><code class="language-python">G3WADMIN_LOCAL_MORE_APPS = [
+    # ...
+    &#39;qes&#39;,
+]
+
+# Elasticsearch connection
+ELASTICSEARCH_DSL = {
+    &#39;default&#39;: {
+        &#39;hosts&#39;: &#39;http://elasticsearch:9200&#39;,
+        # &#39;http_auth&#39;: (&#39;username&#39;, &#39;password&#39;),  # if security is enabled
+    }
+}
+
+# Activate/deactivate indexing of QGIS projects
+QES_INDEXING_PROJECT = True
+</code></pre>
+<h3 id="paramètres-disponibles"><a class="docs-heading-link" href="#paramètres-disponibles"><span id="available-settings"></span>Paramètres disponibles</a></h3>
+<p><code>ELASTICSEARCH_DSL</code>
+^^^^^^^^^^^^^^^^^^^^^</p>
+<p>Norme <a href="https://django-elasticsearch-dsl.readthedocs.io/"><code>django-elasticsearch-dsl</code></a> dictionnaire de connexion. <code>default</code> alias est celui utilisé par l&#39;indexeur QES. <code>http_auth</code> fournir des identifiants lorsque la sécurité X-Pack est activée.</p>
+<p><code>QES_INDEXING_PROJECT</code>
+^^^^^^^^^^^^^^^^^^^^^^^^</p>
+<p>Par défaut &#160;: <code>True</code> dans G3W-ADMIN. C&#39;est le commutateur d&#39;indexation global lorsque le <code>es_conf</code> module n&#39;est pas installé. <code>es_conf</code>, l&#39;indexation est activée par projet.</p>
+<p><code>QES_INDEXING_FIELDS</code>
+^^^^^^^^^^^^^^^^^^^^^^^</p>
+<p>Default: <code>{}</code> (index every attribute). Optional dictionary, keyed by QGIS layer id, that restricts the fields that will be indexed. Example:</p>
+<pre><code class="language-python">QES_INDEXING_FIELDS = {
+    &#39;cities10000eu20171228095720113&#39;: [&#39;name&#39;, &#39;country&#39;, &#39;population&#39;],
+}
+</code></pre>
+<p>Calque qui ne sont pas listés dans <code>QES_INDEXING_FIELDS</code> sont encore entièrement indexés; les calques qui sont listés sont limités aux noms de champs déclarés.</p>
+<p><code>QES_SEARCH_QUERY</code>
+^^^^^^^^^^^^^^^^^^^^</p>
+<p>Modèle de requête Elasticsearch utilisé par le point de recherche. Le détenteur du lieu <code>&#39;$query_text&#39;</code> est remplacé à l&#39;exécution par le texte soumis par l&#39;utilisateur. Le modèle par défaut combine <code>match_phrase</code>, <code>match</code> (avec opérateur <code>and</code>), <code>wildcard</code> et un flou <code>multi_match</code> sur le <code>text_content</code> Pour équilibrer précision et rappel, surpasser seulement si vous devez régler la pertinence.</p>
+<p><code>QES_SEARCH_SORT</code>
+^^^^^^^^^^^^^^^^^^^</p>
+<p>Tri par défaut appliqué aux résultats de recherche. <code>layer_id</code>:</p>
+<pre><code class="language-python">QES_SEARCH_SORT = {
+    &quot;layer_id&quot;: {&quot;order&quot;: &quot;asc&quot;}
+}
+</code></pre>
+<p><code>QES_INDEXING_CRON_SCHEDULE</code>
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</p>
+<p>Par défaut &#160;: <code>None</code>. Lorsque défini à une <a href="https://huey.readthedocs.io/">Huey <code>crontab</code></a> expression, la tâche périodique <code>es_project_cron_indexing</code> est programmé et effectue une réindexation complète sur le calendrier défini. Exemple — réindexer toutes les quatre heures:</p>
+<pre><code class="language-python">from huey import crontab
+QES_INDEXING_CRON_SCHEDULE = crontab(hour=&#39;*/4&#39;)
+</code></pre>
+<p>Pour cela, le consommateur Huey doit être en marche (voir <em>consommateur</em> Docker compose la recette en <a href="/pr/73/fr/docs/docker-installation/">docker-installation.md</a>).</p>
+<p><code>QES_INDEXING_CRON_PRJIDS</code>
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^</p>
+<p>Facultatif, utilisé avec <code>QES_INDEXING_CRON_SCHEDULE</code>. Liste des QGIS les id de projet pour limiter la réindexation cron-died à un sous-ensemble de projets. Si omis, chaque projet est réindexé.</p>
+<pre><code class="language-python">QES_INDEXING_CRON_PRJIDS = &#39;1 2 3&#39;
+</code></pre>
+<h2 id="projets-dindexation"><a class="docs-heading-link" href="#projets-dindexation"><span id="indexing-projects"></span>Projets d&#39;indexation</a></h2>
+<h3 id="indexation-dune-capture-depuis-la-ligne-de-commande"><a class="docs-heading-link" href="#indexation-dune-capture-depuis-la-ligne-de-commande"><span id="one-shot-indexing-from-the-command-line"></span>Indexation d&#39;une capture depuis la ligne de commande</a></h3>
+<p>Les <code>qes_indexer</code> commande de gestion effectue une indexation complète d&#39;un ou plusieurs QGIS projets pour chaque utilisateur qui a la permission d&#39;y accéder:</p>
+<pre><code class="language-bash"># Index every project
+python manage.py qes_indexer
+
+# Index only the given project ids
+python manage.py qes_indexer --prj_ids 1 2 3
+</code></pre>
+<p>Un index séparé par utilisateur nommé <code>qgis_features_&lt;user_pk&gt;</code> est créé pour chaque utilisateur avec <code>view_project</code> autorisation sur les projets indexés.</p>
+<h3 id="indexation-progressive-automatique"><a class="docs-heading-link" href="#indexation-progressive-automatique"><span id="automatic-incremental-indexing"></span>Indexation progressive automatique</a></h3>
+<p>Quand <code>QES_INDEXING_PROJECT = True</code>, G3W-SUITE écoute le projet enregistrer / supprimer et éditer les commits sur les calques vectoriels et met à jour automatiquement les documents correspondants. Aucune action manuelle n&#39;est requise après l&#39;indexation initiale.</p>
+<h3 id="réindexation-prévue"><a class="docs-heading-link" href="#réindexation-prévue"><span id="scheduled-re-indexing"></span>Réindexation prévue</a></h3>
+<p>Jeu <code>QES_INDEXING_CRON_SCHEDULE</code> (voir ci-dessus) pour effectuer une réindexation complète et régulière par l&#39;intermédiaire du consommateur Huey.</p>
+<h2 id="recherche-api"><a class="docs-heading-link" href="#recherche-api"><span id="search-api"></span>Recherche API</a></h2>
+<p>Le module expose un point de recherche par projet soutenu par <code>QesSearchAPIView</code>- Émission d &#39; un <code>GET</code> demander à l&#39;URL de recherche du projet avec un <code>q</code> paramètre de requête, par exemple:</p>
+<pre><code>GET /api/qes/search/&lt;project_type&gt;/&lt;project_id&gt;/?q=&lt;text&gt;
+</code></pre>
+<p>Le critère d&#39;évaluation respecte la norme G3W-SUITE permissions de projet: les utilisateurs anonymes ne voient que les résultats de projets partagés avec l&#39;utilisateur anonyme, les utilisateurs authentifiés voient le sous-ensemble de fonctionnalités qui correspondent à leurs subventions.</p>
+<p>La réponse est une liste de succès JSON. Chaque succès contient:</p>
+<ul>
+<li><code>score</code> — Note de pertinence de la recherche élastique</li>
+<li><code>project_id</code>, <code>project_name</code></li>
+<li><code>layer_id</code>, <code>layer_name</code></li>
+<li><code>feature_id</code></li>
+<li><code>attributes</code> — les valeurs des attributs indexés</li>
+<li><code>highlights</code> — Recherche élastique mettant en évidence <code>text_content</code> et <code>attributes.*</code></li>
+</ul>
+<h2 id="dépannage"><a class="docs-heading-link" href="#dépannage"><span id="troubleshooting"></span>Dépannage</a></h2>
+<ul>
+<li><strong>Aucun résultat / index vide</strong> — vérifier que <code>QES_INDEXING_PROJECT</code> est <code>True</code>, que le service Elasticsearch est accessible à l&#39;hôte configuré, et que le <code>qes_indexer</code> la commande complète sans erreurs. Le module se connecte à la <code>elasticsearch</code> Enregistreur Python (<code>[QES-elasticsearch]</code> tag journal).</li>
+<li><strong>Erreurs d&#39;authentification</strong> — si votre instance Elasticsearch a activé la sécurité, définissez <code>http_auth</code> dans <code>ELASTICSEARCH_DSL[&#39;default&#39;]</code>.</li>
+<li><strong>Données de stale après édition</strong> — les récepteurs mettent à jour uniquement les documents pour le projet / couche en cours de modification. <code>python manage.py qes_indexer --prj_ids &lt;id&gt;</code>.</li>
+</ul>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigation des documents">
+      <form class="docs-search" role="search" data-index-url="/pr/73/fr/docs/search-index.json"
+        data-searching="Recherche..."
+        data-empty="Aucun résultat trouvé."
+        data-results="Résultats de la recherche"
+        data-error="La recherche n&#39;est pas disponible. Veuillez réessayer.">
+        <label for="docs-search-input" class="sr-only">Rechercher dans la documentation</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Rechercher dans la documentation" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/fr/news/v3.11/">Version 3.11</a><a href="/pr/73/fr/news/v3.10/">Version 3.10</a><a href="/pr/73/fr/news/v3.9/">Version 3.9</a><a href="/pr/73/fr/news/v3.8/">Version 3.8</a><a href="/pr/73/fr/news/v3.7/">Version 3.7</a><a href="/pr/73/fr/news/v3.6/">Version 3.6</a><a href="/pr/73/fr/news/v3.5/">Version 3.5</a><a href="/pr/73/fr/news/v3.4/">Version 3.4</a><a href="/pr/73/fr/news/v3.3/">Version 3.3</a><a href="/pr/73/fr/news/v3.2/">Version 3.2</a><a href="/pr/73/fr/news/v3.1/">Version 3.1</a><a href="/pr/73/fr/news/v3.0/">Version 3.0</a></details>
+      <section><details><summary><h2>Début</h2></summary><a href="/pr/73/fr/docs/">G3W-SUITE 3.11 Manuel</a><a href="/pr/73/fr/docs/quick-start/">Démarrage rapide</a><a href="/pr/73/fr/docs/demo/">Démo</a><a href="/pr/73/fr/docs/publish-a-webgis-service/">Publier un service WebGIS</a><a href="/pr/73/fr/docs/try-layer-tools-in-the-demo/">Essayez les outils de calque dans la démo</a><a href="/pr/73/fr/docs/try-online-editing/">Essayez de modifier en ligne</a><a href="/pr/73/fr/docs/components-of-g3w-suite/">Éléments G3W-SUITE</a><a href="/pr/73/fr/docs/versions-and-compatibility/">Versions et compatibilité</a></details></section><section><details><summary><h2>Installer et entretenir</h2></summary><a href="/pr/73/fr/docs/docker-installation/">Installation Docker</a><a href="/pr/73/fr/docs/manual-installation/">Installation manuelle</a><a href="/pr/73/fr/docs/docker-environment-variables/">Variables d&#39;environnement Docker</a><a href="/pr/73/fr/docs/settings/">Paramètres</a><a href="/pr/73/fr/docs/social-login/">Connexion sociale</a><a href="/pr/73/fr/docs/double-factor-authentication-2fa/">Authentification des facteurs doubles (2FA)</a></details></section><section><details><summary><h2>Préparer et publier un WebGIS</h2></summary><a href="/pr/73/fr/docs/manage-qgis-data/">Gérer QGIS données</a><a href="/pr/73/fr/docs/qgis-project-settings/">QGIS: paramètres du projet</a><a href="/pr/73/fr/docs/project-properties/">Propriétés du projet</a><a href="/pr/73/fr/docs/layer-properties/">Propriétés des calques</a><a href="/pr/73/fr/docs/webgis-roles-and-organization/">Rôles et organisation du WebGIS</a><a href="/pr/73/fr/docs/access-policy-examples/">Exemples de politiques d&#39;accès</a><a href="/pr/73/fr/docs/administration-panel/">Groupe de l &#39; administration</a><a href="/pr/73/fr/docs/users-and-macro-groups/">Utilisateurs et macrogroupes</a><a href="/pr/73/fr/docs/cartographic-groups/">Groupes cartographiques</a><a href="/pr/73/fr/docs/manage-cartographic-groups/">Gérer les groupes cartographiques</a><a href="/pr/73/fr/docs/publish-and-update-webgis-services/">Publier et mettre à jour les services WebGIS</a><a href="/pr/73/fr/docs/g3w-suite-base-layers/">G3W-SUITE couches de base</a><a href="/pr/73/fr/docs/group-base-layers-and-languages/">Les couches de base et les langues de groupe</a><a href="/pr/73/fr/docs/layer-tools/">Outils de calque</a><a href="/pr/73/fr/docs/layer-visibility-and-constraints/">Visibilité et contraintes de la couche</a><a href="/pr/73/fr/docs/search-widgets/">Recherche de widgets</a><a href="/pr/73/fr/docs/configure-charts/">Configurer les graphiques</a></details></section><section><details><summary><h2>Utiliser et personnaliser le WebGIS</h2></summary><a href="/pr/73/fr/docs/access-portal/">Portail d&#39;accès</a><a href="/pr/73/fr/docs/map-client/">Client Map</a><a href="/pr/73/fr/docs/map-navigation-and-queries/">Navigation et requêtes de cartes</a><a href="/pr/73/fr/docs/map-queries-and-results/">Demandes de cartes et résultats</a><a href="/pr/73/fr/docs/layers-and-attribute-table/">Calque et tableau d&#39;attributs</a><a href="/pr/73/fr/docs/map-tools/">Outils de cartographie</a><a href="/pr/73/fr/docs/bottom-panel-and-time-series/">Panneau bas et séries chronologiques</a><a href="/pr/73/fr/docs/online-editing/">Édition en ligne</a><a href="/pr/73/fr/docs/prepare-a-project-for-editing/">Préparer un projet de révision</a><a href="/pr/73/fr/docs/editing-permissions/">Modifier les permissions</a><a href="/pr/73/fr/docs/editing-tools/">Édition d&#39;outils</a><a href="/pr/73/fr/docs/editing-related-records/">Édition des dossiers connexes</a><a href="/pr/73/fr/docs/editing-constraints/">Modification des contraintes</a><a href="/pr/73/fr/docs/geocoding/">Codage géographique</a><a href="/pr/73/fr/docs/branding/">Marque</a></details></section><section><details open><summary><h2>Intégrer et contribuer</h2></summary><a href="/pr/73/fr/docs/editing-via-iframe/">Édition via IFRAME</a><a href="/pr/73/fr/docs/elasticsearch-integration/" aria-current="page">Intégration Elasticsearch</a><a href="/pr/73/fr/docs/translate-g3w-suite/">Traduire G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Besoin d&#39;aide ?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forum communautaire</h3>
+          <p>Posez des questions, rapportez des problèmes et connectez-vous avec d&#39;autres utilisateurs et développeurs, c&#39;est gratuit.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Aller au forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Appui professionnel</h3>
+          <p>Installation, formation et développement personnalisé. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, principal sponsor du projet.</p>
+          <a href="mailto:info@gis3w.it?subject=Appui G3W-SUITE" class="btn btn--outline btn--sm mt-2">Écrivez à info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projet</h5>
+        <nav class="footer-links" aria-label="Liens vers le projet">
+          <a href="/pr/73/fr/about/#open-source-ecosystem">Caractéristiques</a>
+          <a href="/pr/73/fr/about/#g3w-admin">Composantes</a>
+          <a href="/pr/73/fr/news/">Nouvelles</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Appui</h5>
+        <nav class="footer-links" aria-label="Liens de soutien">
+          <a href="/pr/73/fr/docs/">Documentation</a>
+          <a href="/pr/73/fr/docs/quick-start/">Démarrage rapide</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Signaler un problème</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Liens communautaires">
+          <a href="/pr/73/fr/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/fr/community/">Community</a>
+          <a href="/pr/73/fr/sponsors/">Parrains</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Écosystèmes</h5>
+        <nav class="footer-links" aria-label="Liens entre écosystèmes">
+          <a href="/pr/73/fr/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licence MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/fr/" aria-label="G3W-SUITE chez soi">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open source WebGIS pour QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Liens sociaux">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Avis de confidentialité</h2>
+    <p>Il s&#39;agit de contenu externe hébergé sur YouTube. Lorsque vous le jouez, il peut stocker des cookies et traiter vos données. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Politique de confidentialité</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Conditions d&#39;utilisation</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accepter et jouer</button>
+      <button type="button" data-youtube-consent="remember">Acceptez et ne demandez plus</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

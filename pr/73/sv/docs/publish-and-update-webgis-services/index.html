@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Publicera och uppdatera WebGIS-tjänster</title>
+<meta name="description" content="Publicera nytt QGIS Projekt:">
+  <link rel="alternate" href="/pr/73/it/docs/publish-and-update-webgis-services/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/publish-and-update-webgis-services/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/publish-and-update-webgis-services/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/publish-and-update-webgis-services/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/publish-and-update-webgis-services/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/publish-and-update-webgis-services/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/publish-and-update-webgis-services/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/publish-and-update-webgis-services/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/publish-and-update-webgis-services/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/publish-and-update-webgis-services/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/publish-and-update-webgis-services/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/publish-and-update-webgis-services/" hreflang="uk">
+</head>
+<body class="page-docs-publish-and-update-webgis-services">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/sv/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Öppna menyn">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Huvudnavigering">
+      <ul class="nav-list">
+        <li><a href="/pr/73/sv/about/">Om</a></li>
+        <li><a href="/pr/73/sv/docs/" aria-current="page">Dokumentation</a></li>
+        <li><a href="/pr/73/sv/sponsors/">Sponsorer</a></li>
+        <li><a href="/pr/73/sv/news/">Nyheter</a></li>
+        <li><a href="/pr/73/sv/community/">Gemenskap</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Swedish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Välj ett språk</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv" checked><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Brödsmulenavigering"><div class="container"><ol><li><a href="/pr/73/sv/">Startsida</a></li><li><a href="/pr/73/sv/docs/">Dokumentation</a></li><li aria-current="page">Publicera och uppdatera WebGIS-tjänster</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/publish-and-update-webgis-services.md">Redigera</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="publicera-och-uppdatera-webgis-tjänster"><span id="publish-and-update-webgis-services"></span>Publicera och uppdatera WebGIS-tjänster</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="offentliggörande-av-nya-webgis-tjänster"><a class="docs-heading-link" href="#offentliggörande-av-nya-webgis-tjänster"><span id="publication-of-new-webgis-services"></span>Offentliggörande av nya WebGis-tjänster</a></h2>
+<h3 id="att-publicera-en-ny-qgis-kartografiska-projekt"><a class="docs-heading-link" href="#att-publicera-en-ny-qgis-kartografiska-projekt"><span id="to-publish-a-new-qgis-cartographic-project"></span>Att publicera en ny QGIS Kartografiska projekt</a></h3>
+<p>Publicera nytt QGIS Projekt:</p>
+<ul>
+<li><strong>från listan över kartografiska grupper:</strong> Klicka på ikonen<img src="/pr/73/img/manual-english-icon-add.avif" alt="Icon: Lägg till" loading="lazy"> ligger under kartografiska gruppens ruta där du vill publicera projektet.</li>
+<li><strong>från listan över kartografiska projekt som publicerats inom en grupp:</strong> genom att klicka på knappen<img src="/pr/73/img/manual-english-button-add-qgis-project.avif" alt="Knapp: Lägg till QGIS Projektprojekt" loading="lazy"></li>
+</ul>
+<p>I den dedikerade formen kunde vi definiera karakteristiken för det projekt som publiceras:</p>
+<h4 id="qgis-projektprojekt"><a class="docs-heading-link" href="#qgis-projektprojekt"><span id="qgis-project"></span>QGIS Projektprojekt</a></h4>
+<p><strong><code>QGIS file</code></strong>: ladda upp <code>.qgz</code> eller <code>.qgs</code> projektet. Uppladdning av projektet är inte ett substitut för att göra sina datakällor tillgängliga för QGIS Om ett filbaserat lager saknas efter publicering eller uppdatering, verifiera serversidan vägar mot <a href="/pr/73/sv/docs/manage-qgis-data/">Data management guide</a>.</p>
+<h4 id="acl-användare"><a class="docs-heading-link" href="#acl-användare"><span id="acl-users"></span>ACL-användare</a></h4>
+<p><strong>Tillgångs- och/eller modifieringsbehörigheter</strong></p>
+<p>Alternativen som finns varierar beroende på vilken typ av användare (Admin, Editor1 eller Editor2) som skapar/hanterar WebGis-tjänsten.</p>
+<p><strong>Kom ihåg:</strong> Närvaron av användare av Editor1 och Editor2-roller är inte obligatorisk och därför är respektive prenumerationer (beskrivna nedan) valfria.</p>
+<p>Läs mer om detta i <a href="/pr/73/sv/docs/webgis-roles-and-organization/">Dedikerad session</a>.</p>
+<p>Låt oss i detalj se de olika undersessionerna av ACL-användarnas session:</p>
+<ul>
+<li><p><strong><code>Editor1 user</code>:</strong> definierar <strong>Användare (Editor1) chef för WebGis-tjänsten</strong>.</p>
+<p> Inträdet är endast närvarande när WebGis-tjänsten skapas av Admin</p>
+<p> Om WebGis-tjänsten publiceras av en användare som skapats av en användare som är associerad med Editor1-rollen är det inte synligt och WebGis-tjänsten är direkt associerad med den användaren.</p>
+</li>
+<li><p><strong><code>Editor2 User</code>:</strong> definierar <strong>Användare (Editor2) Manager för WebGis-tjänsten</strong>.</p>
+<p>Objektet är endast närvarande när en användare av Admin eller Editor1-rollerna publicerar WebGis-tjänsten. 
+Om WebGis-tjänsten publiceras av en användare av Editor2-rollen är WebGis-tjänsten direkt kopplad till den användaren.</p>
+</li>
+<li><p><strong><code>Viewers users</code>:</strong> definiera individen <strong>användare (Viewers) som har referenser för att visa WebGis-tjänsten</strong>Genom att välja den anonyma användaren (<strong>AnonymusUser</strong>) gruppen kommer att vara fritt tillgänglig.</p>
+</li>
+<li><p><strong><code>Editor user groups</code>:</strong> definiera <strong>användargrupper (Editor2) som hanterar tjänsten</strong>.
+ Även dessa objekt kommer att vara närvarande endast när användaren av Admin eller Editor1 roller skapar WebGis service</p>
+</li>
+<li><p><strong><code>Viewer user groups</code>:</strong> Du definierar <strong>användargrupper (Viewer) som har referenser för att visa innehållet i tjänsten</strong>.</p>
+</li>
+</ul>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-project-add-acl.avif" alt="Skärmdump: G3W-SUITE Administrationsprojekt Lägg till ACL" loading="lazy"></p>
+<h4 id="standard-baslayer"><a class="docs-heading-link" href="#standard-baslayer"><span id="default-base-layer"></span>Standard Baslayer</a></h4>
+<p><strong>I den här sessionen definierar du vilket basskikt som ska vara aktivt vid start.</strong></p>
+<p>Valet är begränsat till listan över basskikt som aktiveras för den kartografiska grupp där du arbetar.</p>
+<p>Du kan också börja utan ett aktivt basskikt.</p>
+<h4 id="beskrivningsdata"><a class="docs-heading-link" href="#beskrivningsdata"><span id="description-data"></span>Beskrivningsdata</a></h4>
+<ul>
+<li><strong><code>Public title</code>:</strong> titeln på WebGis-tjänsten, kommer den att visas på teckensnittets slutnivå och i klientens rubrik.</li>
+<li><strong><code>Description</code>:</strong> Beskrivning av projektet kommer det att visas på den offentliga portalen.</li>
+<li><strong><code>Thumbnail (Logo)</code>:</strong> logotyp för att associera med projektet. Denna bild kommer att synas i listan över projekt inom kartografiska gruppen.</li>
+<li><strong><code>URL alias</code>:</strong> en mänsklig läsbar URL för kartan. Använd endast bokstäver, siffror, hyphens (Haphens)<code>-</code>och understryker (<code>_</code>); utrymmen och andra karaktärer är inte tillåtna. Alias måste vara unik.</li>
+</ul>
+<p>Titeln som är kopplad till WebGis-tjänsten ärvs av följande inställningar som utvärderats i följande prioriteringsordning:</p>
+<ul>
+<li>Offentlig titel: om den är inställd</li>
+<li>QGIS Projekt titel: om den är inställd på <strong>Allmän session</strong> av <strong>QGIS Projektegenskaper</strong></li>
+<li>Namnet på QGIS Projektfil</li>
+</ul>
+<h4 id="alternativ-och-åtgärder"><a class="docs-heading-link" href="#alternativ-och-åtgärder"><span id="options-and-actions"></span>Alternativ och åtgärder</a></h4>
+<ul>
+<li><strong><code>User QGIS project map start extent as WebGis init extent</code></strong>: markera detta alternativ om du vill använda QGIS-projektets ursprungliga kartutbredning som WebGIS-klientens startvy</li>
+</ul>
+<p>Annars kommer den ursprungliga förlängningen att motsvara den högsta som definieras på grundval av förlängningen i samband med den WMS Förmågor av QGIS Projekt (projekt)<strong>Projektegenskaper -&gt; QGIS Server -&gt; WMS Förmågor (reviderad omfattning)</strong>)</p>
+<ul>
+<li><p><strong><code>Tab&#39;s TOC active as default</code></strong>: ställa in flikens TOC (Layers, Base lager, Legend) öppna som standard vid start av WebGis service</p>
+</li>
+<li><p><strong><code>Tab’s TOC layer initial status</code></strong>: anger om lagerlistan i innehållsförteckningen (TOC) ska vara hopfälld eller utfälld när WebGIS-tjänsten startas</p>
+</li>
+<li><p><strong><code>Map themes list initial status</code></strong>: anger om listan över teman (vyer) som är kopplade till projektet ska vara hopfälld eller utfälld när WebGIS-tjänsten startas</p>
+</li>
+<li><p><strong><code> Legend position rendering</code></strong>: med detta alternativ anger du var teckenförklaringen ska visas:</p>
+<ul>
+<li><strong>I en separat TAB:</strong> Standardvärdet, legenden återges till en separat flik</li>
+<li><strong>Into TOC lager:</strong> legenden är återges inuti lager toc (som i QGIS)</li>
+</ul>
+</li>
+<li><p><strong><code>Start left sidebar collassed</code></strong>: gör att WebGIS-klientens vänstra sidopanel är stängd vid start</p>
+</li>
+<li><p><strong><code>Show the Metadata&#39; section on left bar</code></strong>: anger om avsnittet Metadata ska visas eller döljas i klientens vänstra sidopanel</p>
+</li>
+<li><p><strong><code>Automatic zoom to query result features</code></strong>: om sökresultaten endast innehåller objekt från ett lager zoomar WebGIS automatiskt till objektens utbredning</p>
+</li>
+</ul>
+<p>Nästa alternativ gör att du kan definiera typen av WMS / WFS Frågan ska utföras och det maximala antalet resultat som erhålls efter en fråga.</p>
+<ul>
+<li><strong><code>WMS GeMap image format</code></strong>*: anger bildformatet för WMS-tjänsten i kartan (PNG 16bit rekommenderas för bästa hantering av transparens)</li>
+<li><strong><code>Max feature to get for query</code></strong>*: maximalt antal objekt som returneras i enkelt eller multipelt frågeläge (standard: 5; rekommenderat värde: 50)</li>
+<li><strong><code>Query control mode</code></strong>*: enkelt eller multipelt frågeläge</li>
+<li><strong><code>Query by bbox control mode</code></strong>*: enkelt eller multipelt frågeläge</li>
+<li><strong><code>Query by polygon control mode</code></strong>*: enkelt eller multipelt frågeläge</li>
+</ul>
+<p> I den sista rutan måste du definiera leverantörerna som ska associeras med kontrollen över Geocoding:</p>
+<ul>
+<li><strong><code> Geocoding</code></strong>:<ul>
+<li><strong>Nominatim (OSM):</strong> Adresser baserade på OpenStreetMap</li>
+<li><strong>Bing Streets:</strong> Adresser baserade på Bing kartor</li>
+<li><strong>Bing Places:</strong> platser baserade på Bing maps (endast tillgänglig för USA)</li>
+</ul>
+</li>
+</ul>
+<p>Att möjliggöra för leverantörer utförs vid den allmänna ansökan <a href="/pr/73/sv/docs/settings/">Inställningar nivå</a>.</p>
+<p><strong>Förhandling:</strong> innehåll som är märkt med * är obligatoriskt.</p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-project-add-option.avif" alt="Skärmdump: G3W-SUITE Administration Project Lägg till alternativ" loading="lazy"></p>
+<p>Efter att ha fyllt i olika formulär klickar du på Spara-knappen för att bekräfta dina val.</p>
+<p><img src="/pr/73/img/manual-english-buttom-save.avif" alt="Knapp: Spara" loading="lazy"></p>
+<p><strong>Om verksamheten lyckas kommer vi att se att det nya projektet visas i listan över projekt inom den arbetande kartografiska gruppen.</strong></p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-project-addproject-result.avif" alt="Skärmdump: G3W-SUITE Administration Project Addproject resultat" loading="lazy"></p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-portal-groups.avif" alt="Skärmdump: G3W-SUITE Portalgrupper" loading="lazy"></p>
+<h3 id="inbäddade-projekt"><a class="docs-heading-link" href="#inbäddade-projekt"><span id="embedded-projects"></span>Inbäddade projekt</a></h3>
+<p>Se här <a href="/pr/73/sv/docs/project-properties/#embedded-project">Inbäddade projekt</a> för publiceringsordern och hur uppdateringar påverkar beroende projekt.</p>
+<h3 id="definiera-webgis-ordern-på-frontend"><a class="docs-heading-link" href="#definiera-webgis-ordern-på-frontend"><span id="define-the-webgis-order-on-the-frontend"></span>Definiera WebGis-ordern på FrontEnd</a></h3>
+<p>Ordern för WebGis-tjänsterna som anges i Temakoncernen på FrontEnd-nivån återspeglar den order som definieras på motsvarande administreringsnivå.
+Det är möjligt att definiera en anpassad order genom att flytta de publicerade projekten via dra&amp;drop.</p>
+<h2 id="uppdatera-webgis-tjänster"><a class="docs-heading-link" href="#uppdatera-webgis-tjänster"><span id="update-webgis-services"></span>Uppdatera WebGIS-tjänster</a></h2>
+<p>Visa och interagera med publicerade projekt i varje kartografisk grupp.</p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-project-list.avif" alt="Skärmdump: G3W-SUITE Administration Projektlista" loading="lazy"></p>
+<p>Använd den första ikonen för att bokmärka ett projekt och visa det på administrationen instrumentpanelen.</p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-dashboard.avif" alt="Skärmdump: G3W-SUITE Administration Dashboard" loading="lazy"></p>
+<p>Att föra <strong>Uppdatering</strong> en publicerad WebGis-tjänst, tillgång till listan över projekt i kartografiska gruppen.</p>
+<p>Klicka på <strong>Edit</strong> <img src="/pr/73/img/manual-english-iconsmall-edit.avif" alt="Skärmdump: Iconsmall Edit" loading="lazy"> ikon placerad högst upp på WebGis-tjänsten och ladda om QGIS fil med ändringarna i relevant form.</p>
+<p>Klicka på <strong>Spara</strong> knappen för att bekräfta förändringen.</p>
+<p>Alltid från listan över WebGis-tjänster är det möjligt att hantera många funktionella aspekter som är förknippade med dem.</p>
+<h3 id="grundläggande-verktyg"><a class="docs-heading-link" href="#grundläggande-verktyg"><span id="basic-tools"></span>Grundläggande verktyg</a></h3>
+<p><strong>I detta avsnitt är det därför möjligt att se listan över kartografiska projekt som finns, visa dem, hantera dem och skapa nya.</strong></p>
+<p>Genom de enskilda ikonerna, placerade på nivån av varje projekt, är det möjligt att:</p>
+<ul>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-viewmap.avif" alt="Skärmdump: Iconsmall Viewmap" loading="lazy"> <strong>Visa kartografiska projektet på WebGis-gränssnittet:</strong> för att kontrollera displayen av användaren</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-layerlist.avif" alt="Skärmdump: Iconsmall Layerlist" loading="lazy"> <strong>Tillgång till listan över lager</strong> närvarande inom projektet och definiera deras funktionella aspekter</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-view.avif" alt="Skärmdump: Iconsmall View" loading="lazy"> <strong>Visa detaljer</strong>För varje WebGis-tjänst kommer det att vara möjligt att få tillgång till en detaljerad sammanfattning som kommer att lista alla aktiverade inställningar och widgets:</p>
+<ul>
+<li>Tillgång och modifieringsbehörigheter</li>
+<li>listan över aktiva sökningar</li>
+<li>redigera behörigheter på enskilda lager</li>
+<li>definition av alfanumeriska och geografiska begränsningar</li>
+<li>Synlighetsbegränsningar på lager</li>
+<li>Synlighetsbegränsningar på attributfält</li>
+</ul>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-wms.avif" alt="Skärmdump: Iconsmall WMS" loading="lazy"> <strong>Testa testet WMS Förmågor</strong> av projektet</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-edit.avif" alt="Skärmdump: Iconsmall Edit" loading="lazy"> <strong>Uppdatera ett projekt:</strong> Uppdatering av QGIS fil och andra alternativ relaterade till projektet</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-erase.avif" alt="Skärmdump: Ikonsmall Radera" loading="lazy"> <strong>Ta bort ett kartografiskt projekt</strong>
+<strong>Varning:</strong> att ta bort ett projekt tar också bort alla widgets (t.ex. sökningar) som skulle föräldralösas efter att projektet har tagits bort.</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-download.avif" alt="Skärmdump: Iconsmall Download" loading="lazy"> <strong>Ladda ner QGIS Projektprojekt</strong></p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-ogc.avif" alt="Skärmdump: Iconsmall OGC" loading="lazy"> <strong>Lista över OGC-tjänster</strong> associerad med projektet</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-message.avif" alt="Skärmdump: Ikonsmall Message" loading="lazy"> <strong>Meddelanden</strong> verktyget låter dig definiera personliga (timed) meddelanden synliga när WebGis-tjänsten startar</p>
+</li>
+</ul>
+<p>Vid begäran om att ta bort WebGis-tjänsten kommer en popup att fråga om raderingen av Webgis ska vara permanent eller en enkel deaktivering, som kan återställas från webben. <strong>Trash</strong> Meny.</p>
+<p><img src="/pr/73/img/manual-english-projecet-delete.avif" alt="Skärmdump: Projektdelete" loading="lazy"></p>
+<p> <strong>Nedan finns några insikter i specifika funktioner</strong></p>
+<h4 id="visa-detaljer"><a class="docs-heading-link" href="#visa-detaljer"><span id="show-details"></span>Visa detaljer</a></h4>
+<p>Ett användbart verktyg för att ha en sammanfattning av alla inställningar och funktioner som är kopplade till projektet.</p>
+<p><img src="/pr/73/img/manual-english-tools-details.avif" alt="Skärmdump: Verktyg detaljer" loading="lazy"></p>
+<h4 id="meddelanden"><a class="docs-heading-link" href="#meddelanden"><span id="messages"></span>Meddelanden</a></h4>
+<p>Verktyget låter dig definiera personliga (timed) meddelanden som syns när WebGis-tjänsten startar.</p>
+<p>Genom att klicka på ikonen visas meddelandena som är kopplade till tjänsten.</p>
+<p><img src="/pr/73/img/manual-english-messages-list.avif" alt="Skärmdump: Meddelanden Lista" loading="lazy"></p>
+<p>Med hjälp av knappen + Meddelande är det möjligt att skapa ett nytt meddelande genom att definiera:</p>
+<ul>
+<li>Titeln titel</li>
+<li>Budskapskropp (även i html)</li>
+<li>meddelandetyp (info, varning, fel, kritisk)</li>
+<li>giltighetstid (valfritt)</li>
+</ul>
+<p> <img src="/pr/73/img/manual-english-messages-new.avif" alt="Skärmdump: Meddelanden nya" loading="lazy"></p>
+<h4 id="projekt-trash"><a class="docs-heading-link" href="#projekt-trash"><span id="project-trash"></span>Projekt Trash</a></h4>
+<p>Att ta bort ett projekt är inte definitivt.
+Projektet med allt dess relaterat innehåll (widgets and inställningar) flyttas till papperskorgen.</p>
+<p>Det är möjligt att komma åt listan över skräpade projekt och återställningsfunktionerna genom fliken Trash placerad strax ovanför listan över publicerade projekt.</p>
+<p><img src="/pr/73/img/manual-english-g3wadmin-trash-project.avif" alt="Skärmdump: G3W-ADMIN Trash Project" loading="lazy"></p>
+<p>Återställande av ett projekt innebär att återställa alla tillbehörsinställningar / funktioner i projektet (behörigheter, sökningar, redigeringsinställningar, nedladdningar etc.).</p>
+<p><strong>Att ta bort ett projekt från papperskorgen är en irreversibel åtgärd.</strong></p>
+<h3 id="ställ-in-översiktskartan-för-webgis-tjänster"><a class="docs-heading-link" href="#ställ-in-översiktskartan-för-webgis-tjänster"><span id="setting-up-the-overview-map-for-webgis-services"></span>Ställ in översiktskartan för WebGis-tjänster</a></h3>
+<p>I denna session är det också möjligt att definiera vilka av de kartografiska projekt som laddas inom gruppen som en panoramakarta.</p>
+<p>För att ställa in panoramakartan, välj projekten och kryssa checkrutan i <strong><code>Overview</code></strong> Kolumn.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Dokumentationsnavigering">
+      <form class="docs-search" role="search" data-index-url="/pr/73/sv/docs/search-index.json"
+        data-searching="Söker..."
+        data-empty="Inga resultat hittades."
+        data-results="Sökresultat"
+        data-error="Sökningen är inte tillgänglig. Försök igen.">
+        <label for="docs-search-input" class="sr-only">Sök i dokumentationen</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Sök i dokumentationen" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/sv/news/v3.11/">Version 3.11</a><a href="/pr/73/sv/news/v3.10/">Version 3.10</a><a href="/pr/73/sv/news/v3.9/">Version 3.9</a><a href="/pr/73/sv/news/v3.8/">Version 3.8</a><a href="/pr/73/sv/news/v3.7/">Version 3.7</a><a href="/pr/73/sv/news/v3.6/">Version 3.6</a><a href="/pr/73/sv/news/v3.5/">Version 3.5</a><a href="/pr/73/sv/news/v3.4/">Version 3.4</a><a href="/pr/73/sv/news/v3.3/">Version 3.3</a><a href="/pr/73/sv/news/v3.2/">Version 3.2</a><a href="/pr/73/sv/news/v3.1/">Version 3.1</a><a href="/pr/73/sv/news/v3.0/">Version 3.0</a></details>
+      <section><details><summary><h2>Komma igång</h2></summary><a href="/pr/73/sv/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/73/sv/docs/quick-start/">Snabbstart</a><a href="/pr/73/sv/docs/demo/">Demo</a><a href="/pr/73/sv/docs/publish-a-webgis-service/">Publicera en WebGIS-tjänst</a><a href="/pr/73/sv/docs/try-layer-tools-in-the-demo/">Prova lagerverktyg i demo</a><a href="/pr/73/sv/docs/try-online-editing/">Prova online redigering</a><a href="/pr/73/sv/docs/components-of-g3w-suite/">Komponenter av G3W-SUITE</a><a href="/pr/73/sv/docs/versions-and-compatibility/">Versioner och kompatibilitet</a></details></section><section><details><summary><h2>Installera och underhålla</h2></summary><a href="/pr/73/sv/docs/docker-installation/">Docker installation</a><a href="/pr/73/sv/docs/manual-installation/">Manuell installation</a><a href="/pr/73/sv/docs/docker-environment-variables/">Docker miljö variabler</a><a href="/pr/73/sv/docs/settings/">Inställningar</a><a href="/pr/73/sv/docs/social-login/">Social inloggning</a><a href="/pr/73/sv/docs/double-factor-authentication-2fa/">Dubbelfaktorautentisering (2FA)</a></details></section><section><details open><summary><h2>Förbered och publicera en WebGIS</h2></summary><a href="/pr/73/sv/docs/manage-qgis-data/">Hantera QGIS Datadata data</a><a href="/pr/73/sv/docs/qgis-project-settings/">QGIS: projektinställningar</a><a href="/pr/73/sv/docs/project-properties/">Projektegenskaper</a><a href="/pr/73/sv/docs/layer-properties/">Layer egenskaper</a><a href="/pr/73/sv/docs/webgis-roles-and-organization/">WebGIS roller och organisation</a><a href="/pr/73/sv/docs/access-policy-examples/">Access policyexempel</a><a href="/pr/73/sv/docs/administration-panel/">Administration panel</a><a href="/pr/73/sv/docs/users-and-macro-groups/">Användare och makrogrupper</a><a href="/pr/73/sv/docs/cartographic-groups/">Kartografiska grupper</a><a href="/pr/73/sv/docs/manage-cartographic-groups/">Hantera kartografiska grupper</a><a href="/pr/73/sv/docs/publish-and-update-webgis-services/" aria-current="page">Publicera och uppdatera WebGIS-tjänster</a><a href="/pr/73/sv/docs/g3w-suite-base-layers/">G3W-SUITE Baslager</a><a href="/pr/73/sv/docs/group-base-layers-and-languages/">Gruppbaslager och språk</a><a href="/pr/73/sv/docs/layer-tools/">Layer verktyg</a><a href="/pr/73/sv/docs/layer-visibility-and-constraints/">Layer synlighet och begränsningar</a><a href="/pr/73/sv/docs/search-widgets/">Sök widgets</a><a href="/pr/73/sv/docs/configure-charts/">Konfigurera diagram</a></details></section><section><details><summary><h2>Använd och anpassa WebGIS</h2></summary><a href="/pr/73/sv/docs/access-portal/">Access Portal</a><a href="/pr/73/sv/docs/map-client/">Karta klient</a><a href="/pr/73/sv/docs/map-navigation-and-queries/">Karta navigering och frågor</a><a href="/pr/73/sv/docs/map-queries-and-results/">Karta frågor och resultat</a><a href="/pr/73/sv/docs/layers-and-attribute-table/">Lager och attributbord</a><a href="/pr/73/sv/docs/map-tools/">Kartverktyg</a><a href="/pr/73/sv/docs/bottom-panel-and-time-series/">Bottom panel och tid serie</a><a href="/pr/73/sv/docs/online-editing/">Online redigering</a><a href="/pr/73/sv/docs/prepare-a-project-for-editing/">Förbered ett projekt för redigering</a><a href="/pr/73/sv/docs/editing-permissions/">Redigera behörigheter</a><a href="/pr/73/sv/docs/editing-tools/">Redigera verktyg</a><a href="/pr/73/sv/docs/editing-related-records/">Redigera relaterade poster</a><a href="/pr/73/sv/docs/editing-constraints/">Redigera begränsningar</a><a href="/pr/73/sv/docs/geocoding/">Geocoding</a><a href="/pr/73/sv/docs/branding/">Branding</a></details></section><section><details><summary><h2>Integrera och bidra</h2></summary><a href="/pr/73/sv/docs/editing-via-iframe/">Redigering via IFRAME</a><a href="/pr/73/sv/docs/elasticsearch-integration/">Elasticsearch integration</a><a href="/pr/73/sv/docs/translate-g3w-suite/">Översättning G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Behöver du hjälp?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Gemenskapsforum</h3>
+          <p>Ställ frågor, rapportera problem och kom i kontakt med andra användare och utvecklare, helt gratis.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Gå till forumet →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Professionellt stöd</h3>
+          <p>Installation, utbildning och anpassad utveckling. Av <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, projektets huvudsponsor.</p>
+          <a href="mailto:info@gis3w.it?subject=Support för G3W-SUITE" class="btn btn--outline btn--sm mt-2">Skriv till info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projekt</h5>
+        <nav class="footer-links" aria-label="Projektlänkar">
+          <a href="/pr/73/sv/about/#open-source-ecosystem">Funktioner</a>
+          <a href="/pr/73/sv/about/#g3w-admin">Komponenter</a>
+          <a href="/pr/73/sv/news/">Nyheter</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <nav class="footer-links" aria-label="Supportlänkar">
+          <a href="/pr/73/sv/docs/">Dokumentation</a>
+          <a href="/pr/73/sv/docs/quick-start/">Snabbstart</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Rapportera ett problem</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Gemenskapslänkar">
+          <a href="/pr/73/sv/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/sv/community/">Community</a>
+          <a href="/pr/73/sv/sponsors/">Sponsorer</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosystem</h5>
+        <nav class="footer-links" aria-label="Ekosystemlänkar">
+          <a href="/pr/73/sv/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Licens</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/sv/" aria-label="G3W-SUITE:s startsida">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS med öppen källkod för QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Sociala länkar">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

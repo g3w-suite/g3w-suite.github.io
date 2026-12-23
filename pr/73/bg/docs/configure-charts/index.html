@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Настройване на диаграми</title>
+<meta name="description" content="** Преглед на сюжети, създадени чрез използване QGIS DataPlotly (голям плъгин разработен от Матео Гета) в картографския клиент.**">
+  <link rel="alternate" href="/pr/73/it/docs/configure-charts/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/configure-charts/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/configure-charts/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/configure-charts/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/configure-charts/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/configure-charts/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/configure-charts/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/configure-charts/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/configure-charts/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/configure-charts/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/configure-charts/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/configure-charts/" hreflang="uk">
+</head>
+<body class="page-docs-configure-charts">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/bg/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Отваряне на менюто">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Основна навигация">
+      <ul class="nav-list">
+        <li><a href="/pr/73/bg/about/">Относно</a></li>
+        <li><a href="/pr/73/bg/docs/" aria-current="page">Документация</a></li>
+        <li><a href="/pr/73/bg/sponsors/">Спонсори</a></li>
+        <li><a href="/pr/73/bg/news/">Новини</a></li>
+        <li><a href="/pr/73/bg/community/">Общност</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Bulgarian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Избор на език</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg" checked><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Навигационна пътека"><div class="container"><ol><li><a href="/pr/73/bg/">Начало</a></li><li><a href="/pr/73/bg/docs/">Документация</a></li><li aria-current="page">Настройване на диаграми</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/configure-charts.md">Редактиране</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="настройване-на-диаграми"><span id="configure-charts"></span>Настройване на диаграми</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="-qplotly-джаджа"><a class="docs-heading-link" href="#-qplotly-джаджа"><span id="-qplotly-widget"></span><img src="/pr/73/img/manual-english-icon-dataplotly.avif" alt=" Икона: Dataplotly" loading="lazy"> QPlotly джаджа</a></h2>
+<h3 id="активирайте-картите-на-вашия-webgis"><a class="docs-heading-link" href="#активирайте-картите-на-вашия-webgis"><span id="activate-charts-on-your-webgis"></span>Активирайте картите на вашия WebGis</a></h3>
+<p><strong>Преглед на сюжети, създадени чрез използване QGIS <a href="https://github.com/ghtmtt/DataPlotly">DataPlotly</a> (голям плъгин разработен от <a href="https://github.com/ghtmtt"> Матео Гета</a>) в картографския клиент.</strong></p>
+<p>Модулът, базиран на <a href="https://plotly.com/"> Библиотека с много приложения</a>, , управлява сюжети построени и записани като xml в DataPlotly QGIS плъгин.</p>
+<p>На нивото на слоя, за който са подготвени графиките, кликнете върху <strong>QPlotly джаджи</strong> Икона<img src="/pr/73/img/manual-english-icon-dataplotly.avif" alt=" Икона: Dataplotly" loading="lazy"> и зареждане на xml чрез щракване върху <strong>&#39;Нов Qplotly джаджа&#39;</strong> Бутон.</p>
+<p>Както при търсенето, качената графика ще бъде достъпна във всички проекти, които съдържат един и същ слой. Както и при търсенето, за да активира графиката в други проекти, достъп до слой и проверка на <strong>&quot;Връзка&quot;</strong> Кутия за шах.</p>
+<p>След зареждане на XML файла, заредената таблица ще бъде включена в списъка, а иконите и чековите кутии ще ви позволят да изберете режимите на дисплея:</p>
+<ul>
+<li><strong>Редактиране на икона:</strong> за презареждане на XML файла след редактиране на графиката в QGIS</li>
+<li><strong>Изтриване на икона:</strong> да изтриете диаграмата (заличена за всички подобни слоеве, дори и в други проекти)</li>
+<li><strong>Изтегляне на икона:</strong> за изтегляне на XML</li>
+<li><strong>Икона за свързани джаджи:</strong> за създаване на множество диаграми (вж. специалното сечение по-долу)</li>
+<li><strong>Активиране на стартовата кутия:</strong> да определи дали таблицата трябва да бъде активна при достъп до менюто Charts в уеб клиента</li>
+<li><strong>Меню за пускане на позиция:</strong> да се определи дали таблицата трябва да бъде показана в страничния панел на клиента, свързан с queried функция (Query), свързана с данни от връзка 1:N, или и в двете позиции (Sidebar, Query)</li>
+</ul>
+<p>За всяка диаграма се показва следната информация:</p>
+<ul>
+<li><strong>Заглавие:</strong> дефиниран в приставката DataPltly</li>
+<li><strong>Тип:</strong> Вид карта</li>
+<li><strong>Връзка с чековата кутия:</strong> да активирате/ деактивирате диаграмата без да я премахвате</li>
+</ul>
+<p><img src="/pr/73/img/manual-english-charts-admin.avif" alt="Снимки: Графики Admin" loading="lazy"></p>
+<p>Възможно е също така:</p>
+<ul>
+<li><strong>изтегляне на файла XML</strong> да го използвате отново QGIS</li>
+<li><strong>определяне на състоянието на активиране</strong> на сюжетите, когато е стартирана услугата WebGis</li>
+</ul>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-plots.avif" alt=" Снимки на екрана: G3W-SUITE Администрация" loading="lazy"></p>
+<p>Заглавието на графиката идва от DataPlotly плъгин и се използва като свой етикет в G3W-SUITE.</p>
+<p>В клиента, <strong>филтърни карти по видими на картата функции или избрани от потребителя</strong>.</p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-qgis-plots.avif" alt=" Снимки на екрана: G3W-SUITE QGIS Статии" loading="lazy">
+<img src="/pr/73/img/manual-english-g3wsuite-client-plots.avif" alt=" Снимки на екрана: G3W-SUITE Клиентски статове" loading="lazy"></p>
+<h3 id="многоспектърни-карти"><a class="docs-heading-link" href="#многоспектърни-карти"><span id="multiple-charts"></span>Многоспектърни карти</a></h3>
+<p>На QGIS DataPlotly плъгин не ви позволява да експортирате XML на множество припокриващи се графики.</p>
+<p>В G3W-SUITE, Можете да асоциирате две или повече графики, за да ги покаже като припокриващи се графики на клиента.</p>
+<p>Стъпки за създаване на многостъпална графика:</p>
+<ul>
+<li>достъп до списъка с графики, свързани с определен слой</li>
+<li>Кликнете върху иконата на свързаните джаджи за една от графиките, към които искате да свържете други графики</li>
+<li>в прозореца, добавете графиките, които ще съставят множество графики от тези, които вече присъстват и свързани със слой</li>
+<li>подреждане на графиките, за да се определи реда им на показване (титлата, показани ще бъде тази, свързана с първата графика в списъка).</li>
+</ul>
+<p><img src="/pr/73/img/manual-english-charts-admin-multicharts.avif" alt="Снимки: Графики Admin Multicharts" loading="lazy"></p>
+<h3 id="графики-базирани-на-1n-връзка-данни-детски-слой"><a class="docs-heading-link" href="#графики-базирани-на-1n-връзка-данни-детски-слой"><span id="charts-based-on-1n-data-relation-child-layer"></span>Графики, базирани на 1:N връзка данни (детски слой)</a></h3>
+<p>Ако картата е свързана с детски слой в съотношение 1:N, тя може да бъде показана и на информационното ниво на индивидуалните родителски функции и в дисплея на таблицата на свързаните деца.</p>
+<p><img src="/pr/73/img/manual-english-g3wclient-fomr-1-n-plots.avif" alt="Снимки на екрана: G3wclient Fomr 1 N Plots" loading="lazy"></p>
+<p><img src="/pr/73/img/manual-english-charts-on-childs.avif" alt="Снимки: Графики за децата" loading="lazy"></p>
+<h3 id="видимост-на-картата"><a class="docs-heading-link" href="#видимост-на-картата"><span id="chart-visibility"></span>Видимост на картата</a></h3>
+<p>Графиките, базирани на детски слоеве/таблици на 1:N взаимоотношенията, са видими както в менюто с основните графики, така и свързани с атрибутите на характеристиката на родителския слой (за ограничените от връзките записи).</p>
+<p>Admin страна, чрез го Позиция го капка-надолу мъже , сега е възможно да се определи дали тези графики трябва да бъдат показани:</p>
+<ul>
+<li><strong>Страничен панел:</strong> само на основния панел на картата</li>
+<li><strong>Въпрос:</strong> само свързани с атрибути на родителите само на ниво атрибут на родителя</li>
+<li><strong>Страничен панел, запитване:</strong> в двете позиции (по подразбиране)</li>
+</ul>
+<h3 id="ред-на-таблицата"><a class="docs-heading-link" href="#ред-на-таблицата"><span id="chart-order"></span>Ред на таблицата</a></h3>
+<p>От страна на Администратора е възможно да се определи реда на показване на графиките, свързани с услугата WebGis, в рамките на панела Charts на картографския клиент.</p>
+<p>За да получите достъп до менюто за конфигурация, кликнете върху <strong>&#39;Проект QPlotly поръчка на джаджите&quot;</strong> Икона<img src="/pr/73/img/manual-english-icon-chart-order.avif" alt=" Икона: Поръчка на карти" loading="lazy"></p>
+<p>Можете да използвате Drag &amp; Drop, за да определите реда в списъка с джаджа</p>
+<p><img src="/pr/73/img/manual-english-chart-order-settings.avif" alt="Снимки: Настройки на подредбата на карти" loading="lazy"></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Навигация на документацията">
+      <form class="docs-search" role="search" data-index-url="/pr/73/bg/docs/search-index.json"
+        data-searching="Търсене..."
+        data-empty="Не са открити резултати."
+        data-results="Резултати от търсенето"
+        data-error="Не може да се търси.">
+        <label for="docs-search-input" class="sr-only">Документи за търсене</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Търсене на документи" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/bg/news/v3.11/">Версия 3.11</a><a href="/pr/73/bg/news/v3.10/">Версия 3.10</a><a href="/pr/73/bg/news/v3.9/">Версия 3.9</a><a href="/pr/73/bg/news/v3.8/">Версия 3.8</a><a href="/pr/73/bg/news/v3.7/">Версия 3.7</a><a href="/pr/73/bg/news/v3.6/">Версия 3.6</a><a href="/pr/73/bg/news/v3.5/">Версия 3.5</a><a href="/pr/73/bg/news/v3.4/">Версия 3.4</a><a href="/pr/73/bg/news/v3.3/">Версия 3.3</a><a href="/pr/73/bg/news/v3.2/">Версия 3.2</a><a href="/pr/73/bg/news/v3.1/">Версия 3.1</a><a href="/pr/73/bg/news/v3.0/">Версия 3.0</a></details>
+      <section><details><summary><h2>Започване</h2></summary><a href="/pr/73/bg/docs/">G3W-SUITE 3.11 Ръчно</a><a href="/pr/73/bg/docs/quick-start/">Бърз старт</a><a href="/pr/73/bg/docs/demo/">Демо</a><a href="/pr/73/bg/docs/publish-a-webgis-service/">Публикуване на услуга WebGIS</a><a href="/pr/73/bg/docs/try-layer-tools-in-the-demo/">Опитайте пласт инструменти в демото</a><a href="/pr/73/bg/docs/try-online-editing/">Онлайн редактиране</a><a href="/pr/73/bg/docs/components-of-g3w-suite/">Компоненти на G3W-SUITE</a><a href="/pr/73/bg/docs/versions-and-compatibility/">Версии и съвместимост</a></details></section><section><details><summary><h2>Инсталиране и поддръжка</h2></summary><a href="/pr/73/bg/docs/docker-installation/">Монтаж на докер</a><a href="/pr/73/bg/docs/manual-installation/">Ръчна инсталация</a><a href="/pr/73/bg/docs/docker-environment-variables/">Променливи за средата на докера</a><a href="/pr/73/bg/docs/settings/">Настройки</a><a href="/pr/73/bg/docs/social-login/">Социален вход</a><a href="/pr/73/bg/docs/double-factor-authentication-2fa/">Двойна идентификация на фактора (2FA)</a></details></section><section><details open><summary><h2>Подгответе и публикувайте WebGIS</h2></summary><a href="/pr/73/bg/docs/manage-qgis-data/">Управление QGIS данни</a><a href="/pr/73/bg/docs/qgis-project-settings/">QGIS: настройки на проекта</a><a href="/pr/73/bg/docs/project-properties/">Свойства на проекта</a><a href="/pr/73/bg/docs/layer-properties/">Характеристики на слой</a><a href="/pr/73/bg/docs/webgis-roles-and-organization/">WebGIS роли и организация</a><a href="/pr/73/bg/docs/access-policy-examples/">Примери за политиката за достъп</a><a href="/pr/73/bg/docs/administration-panel/">Административен панел</a><a href="/pr/73/bg/docs/users-and-macro-groups/">Потребители и макрогрупи</a><a href="/pr/73/bg/docs/cartographic-groups/">Картографски групи</a><a href="/pr/73/bg/docs/manage-cartographic-groups/">Управление на картографски групи</a><a href="/pr/73/bg/docs/publish-and-update-webgis-services/">Публикуване и актуализиране на услугите на WebGIS</a><a href="/pr/73/bg/docs/g3w-suite-base-layers/">G3W-SUITE Основни слоеве</a><a href="/pr/73/bg/docs/group-base-layers-and-languages/">Основни слоеве на групата и езици</a><a href="/pr/73/bg/docs/layer-tools/">Инструменти за нанасяне на слой</a><a href="/pr/73/bg/docs/layer-visibility-and-constraints/">Видимост и ограничения на слоевете</a><a href="/pr/73/bg/docs/search-widgets/">Търсене на джаджи</a><a href="/pr/73/bg/docs/configure-charts/" aria-current="page">Настройване на диаграми</a></details></section><section><details><summary><h2>Използване и персонализиране на уеб GIS</h2></summary><a href="/pr/73/bg/docs/access-portal/">Портал за достъп</a><a href="/pr/73/bg/docs/map-client/">Клиент карта</a><a href="/pr/73/bg/docs/map-navigation-and-queries/">Навигация и запитвания на картата</a><a href="/pr/73/bg/docs/map-queries-and-results/">Запитвания и резултати от картата</a><a href="/pr/73/bg/docs/layers-and-attribute-table/">Слоеве и таблица с атрибути</a><a href="/pr/73/bg/docs/map-tools/">Инструменти за карти</a><a href="/pr/73/bg/docs/bottom-panel-and-time-series/">Долно табло и времеви серии</a><a href="/pr/73/bg/docs/online-editing/">Онлайн редактиране</a><a href="/pr/73/bg/docs/prepare-a-project-for-editing/">Подготовка на проект за редактиране</a><a href="/pr/73/bg/docs/editing-permissions/">Редактиране на разрешения</a><a href="/pr/73/bg/docs/editing-tools/">Инструменти за редактиране</a><a href="/pr/73/bg/docs/editing-related-records/">Редактиране на свързани записи</a><a href="/pr/73/bg/docs/editing-constraints/">Редактиращи ограничения</a><a href="/pr/73/bg/docs/geocoding/">Геокодиране</a><a href="/pr/73/bg/docs/branding/">Маркиране</a></details></section><section><details><summary><h2>Интеграция и принос</h2></summary><a href="/pr/73/bg/docs/editing-via-iframe/">Редактиране чрез IFRAME</a><a href="/pr/73/bg/docs/elasticsearch-integration/">Интеграция на Еластико търсене</a><a href="/pr/73/bg/docs/translate-g3w-suite/">Превод G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Трябва ли ти помощ?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Общностен форум</h3>
+          <p>Задавайте въпроси, докладвайте въпроси и се свържете с други потребители и разработчици, безплатно е.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Отидете на форума →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Професионална подкрепа</h3>
+          <p>Монтаж, обучение и персонализиране. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, главен спонсор на проекта.</p>
+          <a href="mailto:info@gis3w.it?subject=Подкрепа G3W-SUITE" class="btn btn--outline btn--sm mt-2">Запис на info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Проект</h5>
+        <nav class="footer-links" aria-label="Връзки с проекти">
+          <a href="/pr/73/bg/about/#open-source-ecosystem">Характеристики</a>
+          <a href="/pr/73/bg/about/#g3w-admin">Компоненти</a>
+          <a href="/pr/73/bg/news/">Новини</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Подкрепа</h5>
+        <nav class="footer-links" aria-label="Поддръжка на връзки">
+          <a href="/pr/73/bg/docs/">Документация</a>
+          <a href="/pr/73/bg/docs/quick-start/">Бърз старт</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Докладвайте за проблем</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Връзки с обществеността">
+          <a href="/pr/73/bg/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/bg/community/">Community</a>
+          <a href="/pr/73/bg/sponsors/">Спонсори</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Екосистем</h5>
+        <nav class="footer-links" aria-label="Връзки към екосистемни системи">
+          <a href="/pr/73/bg/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Лиценз</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/bg/" aria-label="G3W-SUITE У дома.">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS за отворен код QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Социални връзки">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Обявление за поверителност</h2>
+    <p>Това е външно съдържание, което се намира в YouTube. Когато го пускате, може да съхранява бисквитки и да обработва Вашите данни. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Политика за поверителност</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Условия за ползване</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Приеми и игра</button>
+      <button type="button" data-youtube-consent="remember">Приеми и не питай отново.</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

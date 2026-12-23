@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Монтаж керма</title>
+<meta name="description" content="Цей репозиторій містить сценарії та рецепти для розгортання G3W-SUITE додаток для веб-гім з Docker і Docker композуванням.">
+  <link rel="alternate" href="/pr/73/it/docs/docker-installation/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/docker-installation/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/docker-installation/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/docker-installation/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/docker-installation/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/docker-installation/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/docker-installation/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/docker-installation/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/docker-installation/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/docker-installation/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/docker-installation/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/docker-installation/" hreflang="uk">
+</head>
+<body class="page-docs-docker-installation">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/uk/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Відкрити меню">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Головна">
+      <ul class="nav-list">
+        <li><a href="/pr/73/uk/about/">Про нас</a></li>
+        <li><a href="/pr/73/uk/docs/" aria-current="page">Документація</a></li>
+        <li><a href="/pr/73/uk/sponsors/">Спонсори</a></li>
+        <li><a href="/pr/73/uk/news/">Новини</a></li>
+        <li><a href="/pr/73/uk/community/">Спільнота</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Ukrainian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Виберіть мову</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk" checked><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Навігаційний шлях"><div class="container"><ol><li><a href="/pr/73/uk/">Головна</a></li><li><a href="/pr/73/uk/docs/">Документація</a></li><li aria-current="page">Монтаж керма</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/docker-installation.md">Редагування</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="монтаж-керма"><span id="docker-installation"></span>Монтаж керма</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p>Цей репозиторій містить сценарії та рецепти для розгортання G3W-SUITE додаток для веб-гім з Docker і Docker композуванням.</p>
+<h2 id="серверизація"><a class="docs-heading-link" href="#серверизація"><span id="server-sizing"></span>Серверизація</a></h2>
+<p>Процесор, пам&#39;ять та зберігання даних залежать від кількості користувачів, складності карт, даних та ввімкнених сервісів. Цей посібник не призначати універсальний мінімум: перевірити розгортання з представницькими проектами та одночасними користувачами перед вибором виробничої потужності.</p>
+<p>Контроль контейнерів процесора та використання пам&#39;яті з <code>docker stats</code>. Перевірити вільний простір на загальний обсяг з <code>df -h &lt;shared-volume-path&gt;</code>; дозволити кімнату для бази даних, даних про проект, завантаження, кеш плитки та резервні копії.</p>
+<p>Для хмарного розгортання виберіть ведучий Linux, який підтримує необхідні Docker зображення і Docker Compose. Використовуйте стійкий накопичувач, планувати резервні копії і забезпечити домен і HTTPS для доступу до публічного доступу.</p>
+<h2 id="розгортання"><a class="docs-heading-link" href="#розгортання"><span id="deploy"></span>Розгортання</a></h2>
+<p>Контакти <code>docker-compose.yml</code> для стандартної установки G3W-SUITE 3.11.</p>
+<p>Зареєструвати стабільну докерську галузь і ввести його каталог:</p>
+<pre><code class="language-bash">git clone --branch v3.11.x https://github.com/g3w-suite/g3w-suite-docker.git
+cd g3w-suite-docker
+</code></pre>
+<h3 id="конфігурація"><a class="docs-heading-link" href="#конфігурація"><span id="configuration"></span>Конфігурація</a></h3>
+<p>Створення файлу <code>.env</code> (або копія) <code>.env.example</code> і перейменувати його в <code>.env</code>) і розмістити його в головному каталозі, файл
+міститиме бази даних (зміна) <code>&lt;your password&gt;</code>) та інші налаштування:</p>
+<pre><code class="language-bash"># External hostname, for docker internal network aliases
+WEBGIS_PUBLIC_HOSTNAME=demo.g3wsuite.it
+
+# This volume is persistent and mounted by all
+# containers as /shared-volume
+WEBGIS_DOCKER_SHARED_VOLUME=./shared-volume
+
+# Super User account
+G3WSUITE_ADMIN_USERNAME=admin
+G3WSUITE_ADMIN_PASSWORD=&lt;your_password&gt;
+
+# DB setup
+G3WSUITE_POSTGRES_USER_LOCAL=g3wsuite
+G3WSUITE_POSTGRES_PASS=&lt;your_password&gt;
+G3WSUITE_POSTGRES_DBNAME=g3wsuite
+G3WSUITE_POSTGRES_HOST=postgis
+G3WSUITE_POSTGRES_PORT=5432
+
+PGSERVICEFILE=/pg_service/pg_service.conf
+</code></pre>
+<p>Опис іншої <em>змінні середовища</em> які можна використовувати, доступні на <a href="/pr/73/uk/docs/docker-environment-variables/">Змінні середовища Docker</a></p>
+<h3 id="пробіг"><a class="docs-heading-link" href="#пробіг"><span id="run"></span>Пробіг</a></h3>
+<p>Перед першим стартом перевірте <code>services.g3w-suite.environment</code> в <code>docker-compose.yml</code>. Якщо він списує <code>G3WSUITE_ADMIN_PASS</code>, замініть цей запис з <code>G3WSUITE_ADMIN_PASSWORD</code> так, як скрипт налаштування отримує пароль від <code>.env</code>.</p>
+<pre><code class="language-bash">docker compose up -d
+</code></pre>
+<p>Відкрити <a href="http://localhost:8080">http://localhost:8080</a>. Якщо сайт не відповідає, перевірте статус сервісу та журнали запуску:</p>
+<pre><code class="language-bash">docker compose ps -a
+docker compose logs --tail=100 g3w-suite postgis
+</code></pre>
+<p><img src="/pr/73/img/installation-english-login-page.avif" alt="Вхід" loading="lazy"></p>
+<h2 id="додатковий-гуйовий-працівник"><a class="docs-heading-link" href="#додатковий-гуйовий-працівник"><span id="optional-huey-worker"></span>Додатковий гуйовий працівник</a></h2>
+<p>Використовуйте альтернативну <code>docker-compose-consumer.yml</code> тільки якщо вам потрібна робота Huey для фонових завдань. Вона визначає повну стеку, не перенаречену. Якщо ви її обрали, пропустіть <code>-f docker-compose-consumer.yml</code> до наступних команд Compose, а також.</p>
+<pre><code class="language-bash">docker compose -f docker-compose-consumer.yml up -d
+</code></pre>
+<h2 id="складання"><a class="docs-heading-link" href="#складання"><span id="builds"></span>Складання</a></h2>
+<p>Docker compose буде завантажувати зображення з docker hub (<a href="https://hub.docker.com/u/g3wsuite">https://hub.docker.com/u/g3wsuite</a>), 
+але можливо, є можливість побудувати основне зображення G3W-SUITE і інші docker-compose зображення. </p>
+<h4 id="g3w-suite"><a class="docs-heading-link" href="#g3w-suite">G3W-SUITE</a></h4>
+<p>Головний люкс docker зображення може бути побудований з:</p>
+<pre><code class="language-bash">docker build --build-arg G3W_SUITE_BRANCH=v.3.11.x -f Dockerfile.g3wsuite.dockerfile -t g3wsuite/g3w-suite:local-v3.11 .
+</code></pre>
+<p>Сектор побудови вибирає стабільну галузь адміністратора. Без нього скрипт налаштування клонів <code>dev</code>, навіть при використанні стабільного Docker-перевірки. Dockerfile використовує файл <code>g3wsuite/g3w-suite-deps-ltr:v3.11.x</code> базовий образ.</p>
+<p>Для запуску локально вбудованого зображення змініть тег зображення для <code>g3w-suite</code> і, якщо ви використовуєте додаткового працівника, для <code>g3w-suite-consumer</code> і</p>
+<h4 id="пости"><a class="docs-heading-link" href="#пости"><span id="postgis"></span>Пости</a></h4>
+<p>стійке використання файлів Compose <code>kartoza/postgis:16-3.4</code>.</p>
+<h2 id="комплекти"><a class="docs-heading-link" href="#комплекти"><span id="setups"></span>Комплекти</a></h2>
+<h3 id="пг_послуги"><a class="docs-heading-link" href="#пг_послуги"><span id="pg_service"></span>ПГ_Послуги</a></h3>
+<p>Щоб скористатися послугою PostgreSql, встановіть налаштування сервісу в <code>./secrets/pg_service.conf</code>,
+Конфісований файл буде встановлений в контейнері для докерівника в режимі runtime до позиції шляху PGSERVICEFILE.</p>
+<h3 id="додаткова-настройка-https"><a class="docs-heading-link" href="#додаткова-настройка-https"><span id="https-additional-setup"></span>Додаткова настройка HTTPS</a></h3>
+<p>Для HTTPS налаштуйте ім&#39;я ведуча <code>.env</code> і <code>config/nginx/nginx.conf</code>, включаючи електронну пошту адміністратора в останньому. Забезпечити домен вирішить на сервер і порт HTTP 80 досягає порту Nginx 8080 для виклику ACME; надана Порівняльна файл публікує 8080, не 80.</p>
+<p>З використанням HTTP-конфігурацій, отримання сертифікату перед перемиканням включень <code>config/nginx/nginx.conf</code> від <code>django</code> до <code>django_ssl</code> і перезавантажити обраний стека. Репозиторій <code>run_certbot.sh</code> викликає інтерактивну тару і відтворює стек порівняння за замовчуванням, не стек споживача; адаптує та тестує довідку та оновлення для розгортання, а не припустимо, що він працює ненав&#39;язаним в броні.</p>
+<h3 id="обєми"><a class="docs-heading-link" href="#обєми"><span id="volumes"></span>Об&#39;єми</a></h3>
+<p>Дані, проекти, завантаження та бази даних зберігаються у спільному встановленому об’ємі <code>shared-volume</code>, обсяг повинен бути на стійких носіях і резервній копії
+політика повинна бути виконана.</p>
+<p>Стійкий <code>.env.example</code> Зручності <code>./shared-volume</code>. Комплект <code>WEBGIS_DOCKER_SHARED_VOLUME</code> в <code>.env</code> до стійких розташування, придатних для виробництва.</p>
+<h3 id="налаштування-першого-часу"><a class="docs-heading-link" href="#налаштування-першого-часу"><span id="first-time-setup"></span>Налаштування першого часу</a></h3>
+<p>Встановити сильний пароль адміністратора в <code>.env</code> перед початком нової установки. <code>.env.example</code> файл містить прикладні дані, які необхідно змінити.</p>
+<p>Вхід до адмін панелі з <code>G3WSUITE_ADMIN_USERNAME</code> і <code>G3WSUITE_ADMIN_PASSWORD</code>. Налаштування працює тільки один раз на загальний обсяг і встановлює паролі на існуючих користувачів, а також використовувати свіжу базу даних і обсяг для нової установки. Після ініціалізації зміни паролів в інтерфейсі адміністрування, а не шляхом редагування <code>.env</code>.</p>
+<h3 id="панчохи"><a class="docs-heading-link" href="#панчохи"><span id="caching"></span>Панчохи</a></h3>
+<p>За допомогою панелі адміністратора вебгіса можна налаштувати кеш-пам&#39;яті і вичистити його, поки він вимкнений або очищений.</p>
+<blockquote>
+<p>Порада: ввімкніть кеш на вкладці і полігонні шари.</p>
+</blockquote>
+<h3 id="редагування"><a class="docs-heading-link" href="#редагування"><span id="editing"></span>Редагування</a></h3>
+<p>Модуль редагування працює за замовчуванням, щоб уникнути одночасного редагування функцій за допомогою двох або більше користувачів, модуль редагування працює з системою блокування функції.
+Без роботи Huey, графік замка для замка на господар. Команда видаляє замки старше чотирьох годин за замовчуванням. За допомогою Huey ввімкнено модуль редагування вже періодично розкладає цю очищу.</p>
+<pre><code>0 * * * * cd /path/to/g3w-suite-docker &amp;&amp; docker compose exec -T g3w-suite python3 /code/g3w-admin/manage.py check_features_locked
+</code></pre>
+<h2 id="передній-додаток"><a class="docs-heading-link" href="#передній-додаток"><span id="front-end-app"></span>Передній додаток</a></h2>
+<p>Встановити змінну середовища</p>
+<pre><code>FRONTEND=True
+</code></pre>
+<p>Цей додаток для завершення переднього кінця як додаток за замовчуванням</p>
+<h2 id="налаштування-стилів"><a class="docs-heading-link" href="#налаштування-стилів"><span id="style-customization"></span>Налаштування стилів</a></h2>
+<p>Шаблони можуть бути перевизнані, розміщуючи перенади в <code>config/g3w-suite/overrides/templates</code>Для ефективного використання змін необхідно перезаряджати Докер.</p>
+<p>Логотип також перейменований (про що продається) <code>config/g3w-suite/settings_docker.py</code> який монтується в якості об&#39;єму, зміни в файл налаштувань, потрібно перезавантажити послугу Docker.</p>
+<p>На сторінці додано користувацький CSS, файл знаходиться в <code>config/g3w-suite/overrides/static/style.css</code> і може бути змінено безпосередньо, зміни є ефективними.</p>
+<h2 id="оптимізація-продуктивності"><a class="docs-heading-link" href="#оптимізація-продуктивності"><span id="performances-optimization"></span>Оптимізація продуктивності</a></h2>
+<p>Загальні правила (у разі, якщо вони є обов&#39;язковими):</p>
+<ol>
+<li>встановити вагову видимість для всього шару або для деяких фільтрованих функцій (попередня: показати тільки основні дороги до ваги 1:1E+6)</li>
+<li>при використанні правило-на основі / каліброваної класифікації або масштабно-залежної видимості створять індекси на стовпці (и), що беруть участь у експресії правила (вибір: &quot;create index idx_elec_penwell_ious on elec_penwell_ious (власник);&quot; )</li>
+<li>початок проекту лише кількома шарами, що перетворюються за замовчуванням</li>
+<li>не включайте на за замовчуванням базові шари XYZ, такі як (карти бази Google)</li>
+<li>не використовуйте правило, на основі / калібрування, що дає на шарах з занадто багато категорій (вибір: elec_penwell_public_power), вони непрочитані в будь-якому випадку</li>
+<li>Можливість перемішування пальників для неточних шарів, встановити його <code>Distance</code> <code>1.2</code> і перевірте <code>Enable provider simplification if available</code></li>
+</ol>
+<h2 id="постгрескл"><a class="docs-heading-link" href="#постгрескл"><span id="postgresql-administration"></span>ПостГреСКЛ</a></h2>
+<p>PostgreSQL працює в контейнері Docker. Від Docker Checkout, підключіть як налаштований користувач бази даних:</p>
+<pre><code class="language-bash">docker compose exec postgis sh -c &#39;psql -U &quot;$POSTGRES_USER&quot; -d &quot;${POSTGRES_DBNAME%%,*}&quot;&#39;
+</code></pre>
+<h3 id="резервуари-бази-даних"><a class="docs-heading-link" href="#резервуари-бази-даних"><span id="database-backups"></span>Резервуари бази даних</a></h3>
+<p>З встановленим стандартом стека і GNU зробіть, запустіть стабільну цільову бекап-редагу Docker з його кореня:</p>
+<pre><code class="language-bash">make db-backup ENV=prod ID=before-upgrade
+</code></pre>
+<p>Скрипт намагається відхилити <code>G3WSUITE_POSTGRES_DBNAME</code>, <code>data_production</code> і <code>data_testing</code> до <code>backup/&lt;ID&gt;/</code> під час <code>WEBGIS_DOCKER_SHARED_VOLUME</code>. Перевірте вихід для помилок і перевірте, що кожен очікуваний <code>.bck</code> файл був створений перед перекриттям на резервній копії.</p>
+<p>Ці доменні знаки, не повний резервний копіювання. Також задняються проекти, дані на основі файлів, завантаження, конфігурація та будь-які бази даних, не покриті скриптом. Збережіть копію сервера. <code>db-restore</code> Ціль замінює бази даних: відновлення тесту на окрему установку перед використанням його на живих даних.</p>
+<h2 id="використання-портайнера"><a class="docs-heading-link" href="#використання-портайнера"><span id="portainer-usage"></span>Використання портайнера</a></h2>
+<p>Портаїнер (Berta)<a href="https://www.portainer.io">https://www.portainer.io</a>) є веб-додатком на основі docker, який використовується для редагування та керування додатками Docker у простий та зрозумілий спосіб.</p>
+<p>Почати <a href="https://docs.portainer.io/user/docker/stacks/add">Додати новий стек</a> для того, як розгортати стандартний файл Compose з Portainer.</p>
+<h3 id="сприяння"><a class="docs-heading-link" href="#сприяння"><span id="contributors"></span>Сприяння</a></h3>
+<ul>
+<li>Валтер Лорензетті - Gis3W (<a href="https://github.com/wlorenzetti">@свінгери</a>)</li>
+<li>Alessandro Pasotti - ВінВідкрити (<a href="https://github.com/elpaso">@ельпасо</a>)</li>
+<li>Мазано - Картоза<a href="https://github.com/NyakudyaA">@Надія</a>)</li>
+<li>Матео Тосі - Gis3w (<a href="https://github.com/Raruto">@Рауто</a>)</li>
+</ul>
+
+    </div>
+    <nav class="docs-nav" aria-label="Інформаційна підтримка">
+      <form class="docs-search" role="search" data-index-url="/pr/73/uk/docs/search-index.json"
+        data-searching="Пошук"
+        data-empty="Немає результатів, які були знайдені."
+        data-results="Результати пошуку"
+        data-error="Шукаємо ще раз.">
+        <label for="docs-search-input" class="sr-only">Пошук документації</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Пошук док" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/uk/news/v3.11/">верстка 3.11</a><a href="/pr/73/uk/news/v3.10/">верстка 3.10</a><a href="/pr/73/uk/news/v3.9/">верстка 3.9</a><a href="/pr/73/uk/news/v3.8/">верстка 3.8</a><a href="/pr/73/uk/news/v3.7/">верстка 3.7</a><a href="/pr/73/uk/news/v3.6/">верстка 3.6</a><a href="/pr/73/uk/news/v3.5/">верстка 3.5</a><a href="/pr/73/uk/news/v3.4/">верстка 3.4</a><a href="/pr/73/uk/news/v3.3/">верстка 3.3</a><a href="/pr/73/uk/news/v3.2/">верстка 3.2</a><a href="/pr/73/uk/news/v3.1/">верстка 3.1</a><a href="/pr/73/uk/news/v3.0/">верстка 3.0</a></details>
+      <section><details><summary><h2>Початок</h2></summary><a href="/pr/73/uk/docs/">G3W-SUITE 3.11 Керівництво</a><a href="/pr/73/uk/docs/quick-start/">Швидкий старт</a><a href="/pr/73/uk/docs/demo/">Демонстрація</a><a href="/pr/73/uk/docs/publish-a-webgis-service/">Подання послуг WebGIS</a><a href="/pr/73/uk/docs/try-layer-tools-in-the-demo/">Спробуйте інструменти шару в демо</a><a href="/pr/73/uk/docs/try-online-editing/">Спробуйте онлайн-редагування</a><a href="/pr/73/uk/docs/components-of-g3w-suite/">Комплектуючі G3W-SUITE</a><a href="/pr/73/uk/docs/versions-and-compatibility/">Версія та сумісність</a></details></section><section><details open><summary><h2>Встановлення та підтримка</h2></summary><a href="/pr/73/uk/docs/docker-installation/" aria-current="page">Монтаж керма</a><a href="/pr/73/uk/docs/manual-installation/">Ручна установка</a><a href="/pr/73/uk/docs/docker-environment-variables/">Змінні середовища Docker</a><a href="/pr/73/uk/docs/settings/">Налаштування</a><a href="/pr/73/uk/docs/social-login/">Соціальний логін</a><a href="/pr/73/uk/docs/double-factor-authentication-2fa/">Двохфазна атентитація (2FA)</a></details></section><section><details><summary><h2>Підготуйтеся до та опублікувати веб-сайт</h2></summary><a href="/pr/73/uk/docs/manage-qgis-data/">Менеджмент QGIS Інформаційна інформація</a><a href="/pr/73/uk/docs/qgis-project-settings/">QGIS: налаштування проекту</a><a href="/pr/73/uk/docs/project-properties/">Проектні властивості</a><a href="/pr/73/uk/docs/layer-properties/">Шарні властивості</a><a href="/pr/73/uk/docs/webgis-roles-and-organization/">ВебГінтські ролі та організація</a><a href="/pr/73/uk/docs/access-policy-examples/">Приклади політики доступу</a><a href="/pr/73/uk/docs/administration-panel/">Панель управління</a><a href="/pr/73/uk/docs/users-and-macro-groups/">Користувачі та макрогрупи</a><a href="/pr/73/uk/docs/cartographic-groups/">Картографічні групи</a><a href="/pr/73/uk/docs/manage-cartographic-groups/">Керування картографічними групами</a><a href="/pr/73/uk/docs/publish-and-update-webgis-services/">Публікація та оновлення сервісів WebGIS</a><a href="/pr/73/uk/docs/g3w-suite-base-layers/">G3W-SUITE шари</a><a href="/pr/73/uk/docs/group-base-layers-and-languages/">Група базових шарів та мов</a><a href="/pr/73/uk/docs/layer-tools/">Шарові інструменти</a><a href="/pr/73/uk/docs/layer-visibility-and-constraints/">Шар видимості та обмеження</a><a href="/pr/73/uk/docs/search-widgets/">Пошук віджетів</a><a href="/pr/73/uk/docs/configure-charts/">Налаштування графіків</a></details></section><section><details><summary><h2>Використовуйте та налаштуйте вебGIS</h2></summary><a href="/pr/73/uk/docs/access-portal/">Портал доступу</a><a href="/pr/73/uk/docs/map-client/">Карта клієнта</a><a href="/pr/73/uk/docs/map-navigation-and-queries/">Карта навігації і запитів</a><a href="/pr/73/uk/docs/map-queries-and-results/">Запити та результати</a><a href="/pr/73/uk/docs/layers-and-attribute-table/">Шари та атрибути таблиці</a><a href="/pr/73/uk/docs/map-tools/">Мапа сайту</a><a href="/pr/73/uk/docs/bottom-panel-and-time-series/">Підсумок та часовий ряд</a><a href="/pr/73/uk/docs/online-editing/">Онлайн-редагування</a><a href="/pr/73/uk/docs/prepare-a-project-for-editing/">Підготовка проекту для редагування</a><a href="/pr/73/uk/docs/editing-permissions/">Редагування дозволів</a><a href="/pr/73/uk/docs/editing-tools/">Редагування інструментів</a><a href="/pr/73/uk/docs/editing-related-records/">Редагування пов&#39;язаних записів</a><a href="/pr/73/uk/docs/editing-constraints/">Редагування обмежень</a><a href="/pr/73/uk/docs/geocoding/">Геокопка</a><a href="/pr/73/uk/docs/branding/">Брендування</a></details></section><section><details><summary><h2>Інтеграція та сприяння</h2></summary><a href="/pr/73/uk/docs/editing-via-iframe/">Редагування через IFRAME</a><a href="/pr/73/uk/docs/elasticsearch-integration/">Еластична інтеграція</a><a href="/pr/73/uk/docs/translate-g3w-suite/">Контакты G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Потрібні поради?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Форум спільноти</h3>
+          <p>Запитайте питання, звітуйте про проблеми та підключення інших користувачів та розробників, це безкоштовно.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Перейти на форум →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Професійний супровід</h3>
+          <p>Встановлення, навчання та індивідуальний розвиток. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, головний спонсор проекту.</p>
+          <a href="mailto:info@gis3w.it?subject=Підтримка G3W-SUITE" class="btn btn--outline btn--sm mt-2">Написати info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Про проект</h5>
+        <nav class="footer-links" aria-label="Проектні посилання">
+          <a href="/pr/73/uk/about/#open-source-ecosystem">Можливості</a>
+          <a href="/pr/73/uk/about/#g3w-admin">Комплекти</a>
+          <a href="/pr/73/uk/news/">Новини</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Підтримка</h5>
+        <nav class="footer-links" aria-label="Підтримувані посилання">
+          <a href="/pr/73/uk/docs/">Документація</a>
+          <a href="/pr/73/uk/docs/quick-start/">Швидкий старт</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Звіт про проблему</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Контакти">
+          <a href="/pr/73/uk/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/uk/community/">Community</a>
+          <a href="/pr/73/uk/sponsors/">Спонсори</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Екосистема</h5>
+        <nav class="footer-links" aria-label="Екосистемні посилання">
+          <a href="/pr/73/uk/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 ліцензія</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/uk/" aria-label="G3W-SUITE Головна">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS із відкритим вихідним кодом для QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Соціальні посилання">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Повідомлення про виникнення конфіденційності</h2>
+    <p>Цей зовнішній контент розміщений на YouTube. Коли ви граєте, він може зберігати файли cookie та обробляти ваші дані. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Політика конфіденційності</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Умови надання послуг</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Прийняття та гра</button>
+      <button type="button" data-youtube-consent="remember">Прийняття і не запитати</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Konfigurera diagram</title>
+<meta name="description" content="Visa tomter skapad med QGIS DataPlotly (en stor plugin utvecklad av Matteo Ghetta) i den kartografiska klienten.">
+  <link rel="alternate" href="/pr/73/it/docs/configure-charts/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/configure-charts/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/configure-charts/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/configure-charts/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/configure-charts/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/configure-charts/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/configure-charts/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/configure-charts/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/configure-charts/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/configure-charts/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/configure-charts/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/configure-charts/" hreflang="uk">
+</head>
+<body class="page-docs-configure-charts">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/sv/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Öppna menyn">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Huvudnavigering">
+      <ul class="nav-list">
+        <li><a href="/pr/73/sv/about/">Om</a></li>
+        <li><a href="/pr/73/sv/docs/" aria-current="page">Dokumentation</a></li>
+        <li><a href="/pr/73/sv/sponsors/">Sponsorer</a></li>
+        <li><a href="/pr/73/sv/news/">Nyheter</a></li>
+        <li><a href="/pr/73/sv/community/">Gemenskap</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Swedish</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Välj ett språk</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv" checked><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Brödsmulenavigering"><div class="container"><ol><li><a href="/pr/73/sv/">Startsida</a></li><li><a href="/pr/73/sv/docs/">Dokumentation</a></li><li aria-current="page">Konfigurera diagram</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/configure-charts.md">Redigera</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="konfigurera-diagram"><span id="configure-charts"></span>Konfigurera diagram</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="-qplotly-widget"><a class="docs-heading-link" href="#-qplotly-widget"><img src="/pr/73/img/manual-english-icon-dataplotly.avif" alt="Icon: Dataplotly" loading="lazy"> QPlotly widget</a></h2>
+<h3 id="aktivera-diagram-på-din-webgis"><a class="docs-heading-link" href="#aktivera-diagram-på-din-webgis"><span id="activate-charts-on-your-webgis"></span>Aktivera diagram på din WebGis</a></h3>
+<p><strong>Visa tomter skapad med QGIS <a href="https://github.com/ghtmtt/DataPlotly">DataPlotly</a> (en stor plugin utvecklad av <a href="https://github.com/ghtmtt">Matteo Ghetta</a>) i den kartografiska klienten.</strong></p>
+<p>Modulen, baserad på <a href="https://plotly.com/">Plotly Bibliotek</a>, hanterar tomter byggda och sparade som xml i DataPlotly QGIS plugin.</p>
+<p>På nivån av det lager för vilket diagrammen har förberetts, klicka på <strong>QPlotly widgets</strong> Ikon<img src="/pr/73/img/manual-english-icon-dataplotly.avif" alt="Icon: Dataplotly" loading="lazy"> och ladda xml genom att klicka på <strong>&quot;New Qplotly widget&quot;</strong> knappen.</p>
+<p>Som med sökningar kommer den uppladdade grafen nu att finnas tillgänglig i alla projekt som innehåller samma lager. Som med sökningar, för att aktivera grafen i andra projekt, komma åt lagret och kontrollera lagret och kontrollera grafen. <strong>&quot;Linked&quot;</strong> checkbox.</p>
+<p>Efter att du laddat XML-filen kommer det laddade diagrammet att listas, och ikoner och kryssrutor gör att du kan välja sina displaylägen:</p>
+<ul>
+<li><strong>Edit ikon:</strong> för att ladda om XML-filen efter att ha redigerat diagrammet i QGIS</li>
+<li><strong>Delete ikon:</strong> ta bort diagrammet (tas bort för alla liknande lager, även i andra projekt)</li>
+<li><strong>Ladda ner ikon:</strong> För att ladda ner XML</li>
+<li><strong>Relaterad widgets ikon:</strong> skapa flera diagram (se den dedikerade sektionen nedan)</li>
+<li><strong>Aktiv vid startkryssrutan:</strong> för att definiera om diagrammet ska vara aktivt när du får tillgång till menyn diagram i webbklienten</li>
+<li><strong>Position drop-down meny:</strong> för att definiera om diagrammet ska visas i klientens sidofält, i samband med den sökta funktionen (Query), relaterad till data från en 1:N-relation, eller i båda positionerna (Sidebar, Query)</li>
+</ul>
+<p>För varje diagram visas följande information:</p>
+<ul>
+<li><strong>Titel:</strong> definierad i DataPltly plugin</li>
+<li><strong>Typ:</strong> Diagramtyp</li>
+<li><strong>Länkad checkbox:</strong> aktivera/inaktivera diagrammet utan att ta bort det</li>
+</ul>
+<p><img src="/pr/73/img/manual-english-charts-admin.avif" alt="Skärmdump: Diagram Admin" loading="lazy"></p>
+<p>Det är också möjligt:</p>
+<ul>
+<li><strong>Ladda ner plot XML-filen</strong> Återanvända den QGIS</li>
+<li><strong>definiera statusen för aktivering</strong> av tomten när WebGis-tjänsten startas</li>
+</ul>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-plots.avif" alt="Skärmdump: G3W-SUITE Administrationspropositioner" loading="lazy"></p>
+<p>Diagramtiteln kommer från DataPlotly plugin och används som etikett i G3W-SUITE.</p>
+<p>I klienten, <strong>filterdiagram genom funktioner som är synliga på kartan eller valda av användaren</strong>.</p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-qgis-plots.avif" alt="Skärmdump: G3W-SUITE QGIS Plots" loading="lazy">
+<img src="/pr/73/img/manual-english-g3wsuite-client-plots.avif" alt="Skärmdump: G3W-SUITE Kundklausuler" loading="lazy"></p>
+<h3 id="multiple-charts"><a class="docs-heading-link" href="#multiple-charts">Multiple charts</a></h3>
+<p>Den som QGIS DataPlotly plugin tillåter dig inte att exportera XML av flera överlappande grafer.</p>
+<p>I G3W-SUITE kan du koppla samman två eller flera diagram för att visa dem överlagrade i klienten.</p>
+<p>Steg för att skapa en multipel graf:</p>
+<ul>
+<li>tillgång till listan över grafer som är associerade med ett specifikt lager</li>
+<li>Klicka på ikonen Relaterade widgets för en av de diagram som du vill associera andra diagram</li>
+<li>i fönstret, lägg till graferna som kommer att utgöra multipelgrafen från de som redan finns och associeras med lagret</li>
+<li>sortera graferna för att definiera sin visningsorder (titeln som visas kommer att vara den som är associerad med den första grafen i listan).</li>
+</ul>
+<p><img src="/pr/73/img/manual-english-charts-admin-multicharts.avif" alt="Skärmdump: Diagram Admin Multicharts" loading="lazy"></p>
+<h3 id="diagram-baserade-på-1n-datarelation-barnskikt"><a class="docs-heading-link" href="#diagram-baserade-på-1n-datarelation-barnskikt"><span id="charts-based-on-1n-data-relation-child-layer"></span>Diagram baserade på 1:N datarelation (barnskikt)</a></h3>
+<p>Om diagrammet är kopplat till ett barnskikt i ett 1:N-förhållande kan det också visas på informationsnivån för de enskilda föräldrafunktionerna och i visning av tabellen över relaterade barn.</p>
+<p><img src="/pr/73/img/manual-english-g3wclient-fomr-1-n-plots.avif" alt="Skärmdump: G3wclient Fomr 1 N Plots" loading="lazy"></p>
+<p><img src="/pr/73/img/manual-english-charts-on-childs.avif" alt="Skärmdump: Diagram på barn" loading="lazy"></p>
+<h3 id="diagramsynlighet"><a class="docs-heading-link" href="#diagramsynlighet"><span id="chart-visibility"></span>Diagramsynlighet</a></h3>
+<p>Grafer baserade på barnskikt / tabeller av en 1:N-relationer är synliga både i huvudgraferna menyn och associeras med attributen för en egenskap hos moderskiktet (för relationsbegränsade poster).</p>
+<p>Admin sida, via &quot;Position&quot; nedgången menu, är det nu möjligt att definiera om dessa grafer ska visas:</p>
+<ul>
+<li><strong>Sidebar:</strong> endast på huvudkartpanelen</li>
+<li><strong>Query:</strong> endast associerad med föräldraskap endast på förälders attributnivå</li>
+<li><strong>Sidebar, Query:</strong> i båda positionerna (standard)</li>
+</ul>
+<h3 id="chart-order"><a class="docs-heading-link" href="#chart-order">Chart order</a></h3>
+<p>På Admin sida är det möjligt att definiera visningsordern för graferna, i samband med WebGis-tjänsten, inom kartpanelen av kartografiska klienten.</p>
+<p>För att komma åt konfigurationsmenyn klickar du på <strong>&quot;Projekt QPlotly widgets order&quot;</strong> Ikon<img src="/pr/73/img/manual-english-icon-chart-order.avif" alt="Icon: Chart Order" loading="lazy"></p>
+<p>Du kan använda Drag &amp; Drop för att definiera beställningen på widgetlistan</p>
+<p><img src="/pr/73/img/manual-english-chart-order-settings.avif" alt="Skärmdump: Diagramorderinställningar" loading="lazy"></p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Dokumentationsnavigering">
+      <form class="docs-search" role="search" data-index-url="/pr/73/sv/docs/search-index.json"
+        data-searching="Söker..."
+        data-empty="Inga resultat hittades."
+        data-results="Sökresultat"
+        data-error="Sökningen är inte tillgänglig. Försök igen.">
+        <label for="docs-search-input" class="sr-only">Sök i dokumentationen</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Sök i dokumentationen" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/sv/news/v3.11/">Version 3.11</a><a href="/pr/73/sv/news/v3.10/">Version 3.10</a><a href="/pr/73/sv/news/v3.9/">Version 3.9</a><a href="/pr/73/sv/news/v3.8/">Version 3.8</a><a href="/pr/73/sv/news/v3.7/">Version 3.7</a><a href="/pr/73/sv/news/v3.6/">Version 3.6</a><a href="/pr/73/sv/news/v3.5/">Version 3.5</a><a href="/pr/73/sv/news/v3.4/">Version 3.4</a><a href="/pr/73/sv/news/v3.3/">Version 3.3</a><a href="/pr/73/sv/news/v3.2/">Version 3.2</a><a href="/pr/73/sv/news/v3.1/">Version 3.1</a><a href="/pr/73/sv/news/v3.0/">Version 3.0</a></details>
+      <section><details><summary><h2>Komma igång</h2></summary><a href="/pr/73/sv/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/73/sv/docs/quick-start/">Snabbstart</a><a href="/pr/73/sv/docs/demo/">Demo</a><a href="/pr/73/sv/docs/publish-a-webgis-service/">Publicera en WebGIS-tjänst</a><a href="/pr/73/sv/docs/try-layer-tools-in-the-demo/">Prova lagerverktyg i demo</a><a href="/pr/73/sv/docs/try-online-editing/">Prova online redigering</a><a href="/pr/73/sv/docs/components-of-g3w-suite/">Komponenter av G3W-SUITE</a><a href="/pr/73/sv/docs/versions-and-compatibility/">Versioner och kompatibilitet</a></details></section><section><details><summary><h2>Installera och underhålla</h2></summary><a href="/pr/73/sv/docs/docker-installation/">Docker installation</a><a href="/pr/73/sv/docs/manual-installation/">Manuell installation</a><a href="/pr/73/sv/docs/docker-environment-variables/">Docker miljö variabler</a><a href="/pr/73/sv/docs/settings/">Inställningar</a><a href="/pr/73/sv/docs/social-login/">Social inloggning</a><a href="/pr/73/sv/docs/double-factor-authentication-2fa/">Dubbelfaktorautentisering (2FA)</a></details></section><section><details open><summary><h2>Förbered och publicera en WebGIS</h2></summary><a href="/pr/73/sv/docs/manage-qgis-data/">Hantera QGIS Datadata data</a><a href="/pr/73/sv/docs/qgis-project-settings/">QGIS: projektinställningar</a><a href="/pr/73/sv/docs/project-properties/">Projektegenskaper</a><a href="/pr/73/sv/docs/layer-properties/">Layer egenskaper</a><a href="/pr/73/sv/docs/webgis-roles-and-organization/">WebGIS roller och organisation</a><a href="/pr/73/sv/docs/access-policy-examples/">Access policyexempel</a><a href="/pr/73/sv/docs/administration-panel/">Administration panel</a><a href="/pr/73/sv/docs/users-and-macro-groups/">Användare och makrogrupper</a><a href="/pr/73/sv/docs/cartographic-groups/">Kartografiska grupper</a><a href="/pr/73/sv/docs/manage-cartographic-groups/">Hantera kartografiska grupper</a><a href="/pr/73/sv/docs/publish-and-update-webgis-services/">Publicera och uppdatera WebGIS-tjänster</a><a href="/pr/73/sv/docs/g3w-suite-base-layers/">G3W-SUITE Baslager</a><a href="/pr/73/sv/docs/group-base-layers-and-languages/">Gruppbaslager och språk</a><a href="/pr/73/sv/docs/layer-tools/">Layer verktyg</a><a href="/pr/73/sv/docs/layer-visibility-and-constraints/">Layer synlighet och begränsningar</a><a href="/pr/73/sv/docs/search-widgets/">Sök widgets</a><a href="/pr/73/sv/docs/configure-charts/" aria-current="page">Konfigurera diagram</a></details></section><section><details><summary><h2>Använd och anpassa WebGIS</h2></summary><a href="/pr/73/sv/docs/access-portal/">Access Portal</a><a href="/pr/73/sv/docs/map-client/">Karta klient</a><a href="/pr/73/sv/docs/map-navigation-and-queries/">Karta navigering och frågor</a><a href="/pr/73/sv/docs/map-queries-and-results/">Karta frågor och resultat</a><a href="/pr/73/sv/docs/layers-and-attribute-table/">Lager och attributbord</a><a href="/pr/73/sv/docs/map-tools/">Kartverktyg</a><a href="/pr/73/sv/docs/bottom-panel-and-time-series/">Bottom panel och tid serie</a><a href="/pr/73/sv/docs/online-editing/">Online redigering</a><a href="/pr/73/sv/docs/prepare-a-project-for-editing/">Förbered ett projekt för redigering</a><a href="/pr/73/sv/docs/editing-permissions/">Redigera behörigheter</a><a href="/pr/73/sv/docs/editing-tools/">Redigera verktyg</a><a href="/pr/73/sv/docs/editing-related-records/">Redigera relaterade poster</a><a href="/pr/73/sv/docs/editing-constraints/">Redigera begränsningar</a><a href="/pr/73/sv/docs/geocoding/">Geocoding</a><a href="/pr/73/sv/docs/branding/">Branding</a></details></section><section><details><summary><h2>Integrera och bidra</h2></summary><a href="/pr/73/sv/docs/editing-via-iframe/">Redigering via IFRAME</a><a href="/pr/73/sv/docs/elasticsearch-integration/">Elasticsearch integration</a><a href="/pr/73/sv/docs/translate-g3w-suite/">Översättning G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Behöver du hjälp?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Gemenskapsforum</h3>
+          <p>Ställ frågor, rapportera problem och kom i kontakt med andra användare och utvecklare, helt gratis.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Gå till forumet →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Professionellt stöd</h3>
+          <p>Installation, utbildning och anpassad utveckling. Av <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, projektets huvudsponsor.</p>
+          <a href="mailto:info@gis3w.it?subject=Support för G3W-SUITE" class="btn btn--outline btn--sm mt-2">Skriv till info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projekt</h5>
+        <nav class="footer-links" aria-label="Projektlänkar">
+          <a href="/pr/73/sv/about/#open-source-ecosystem">Funktioner</a>
+          <a href="/pr/73/sv/about/#g3w-admin">Komponenter</a>
+          <a href="/pr/73/sv/news/">Nyheter</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Support</h5>
+        <nav class="footer-links" aria-label="Supportlänkar">
+          <a href="/pr/73/sv/docs/">Dokumentation</a>
+          <a href="/pr/73/sv/docs/quick-start/">Snabbstart</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Rapportera ett problem</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Gemenskapslänkar">
+          <a href="/pr/73/sv/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/sv/community/">Community</a>
+          <a href="/pr/73/sv/sponsors/">Sponsorer</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ekosystem</h5>
+        <nav class="footer-links" aria-label="Ekosystemlänkar">
+          <a href="/pr/73/sv/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Licens</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/sv/" aria-label="G3W-SUITE:s startsida">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS med öppen källkod för QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Sociala länkar">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Sekretessmeddelande</h2>
+    <p>Detta är externt innehåll som finns på YouTube. När du spelar det kan det lagra cookies och bearbeta dina data. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Sekretesspolicy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Villkor för service</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Acceptera och spela</button>
+      <button type="button" data-youtube-consent="remember">Acceptera och fråga inte igen</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

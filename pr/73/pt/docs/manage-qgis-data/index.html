@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Gerenciar QGIS dados</title>
+<meta name="description" content="** Esta seção descreve como organizar QGIS dados e projetos localmente e como sincronizá-los no ambiente do servidor para fins de publicação**">
+  <link rel="alternate" href="/pr/73/it/docs/manage-qgis-data/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/manage-qgis-data/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/manage-qgis-data/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/manage-qgis-data/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/manage-qgis-data/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/manage-qgis-data/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/manage-qgis-data/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/manage-qgis-data/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/manage-qgis-data/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/manage-qgis-data/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/manage-qgis-data/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/manage-qgis-data/" hreflang="uk">
+</head>
+<body class="page-docs-manage-qgis-data">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/pt/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir o menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+      <ul class="nav-list">
+        <li><a href="/pr/73/pt/about/">Sobre</a></li>
+        <li><a href="/pr/73/pt/docs/" aria-current="page">Documentação</a></li>
+        <li><a href="/pr/73/pt/sponsors/">Patrocinadores</a></li>
+        <li><a href="/pr/73/pt/news/">Notícias</a></li>
+        <li><a href="/pr/73/pt/community/">Comunidade</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Portuguese</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Escolha um idioma</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt" checked><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Percurso de navegação"><div class="container"><ol><li><a href="/pr/73/pt/">Início</a></li><li><a href="/pr/73/pt/docs/">Documentação</a></li><li aria-current="page">Gerenciar QGIS dados</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/manage-qgis-data.md">Editar</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="gerenciar-qgis-dados"><span id="manage-qgis-data"></span>Gerenciar QGIS dados</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<p><em><strong>Esta seção descreve como organizar QGIS dados e projetos localmente e como sincronizá-los no ambiente do servidor para fins de publicação</strong></em></p>
+<p>Graças à integração com as APIs de QGIS agora é possível gerenciar os formatos principais (geográficos ou não) suportados por QGIS Servidor:</p>
+<ul>
+<li><p><strong>modo de leitura e edição</strong></p>
+<ul>
+<li>PostGreSQL/PostGIS</li>
+<li>Espaço do Oracle (compilando QGIS Servidor)</li>
+<li>SQLite/SpatiaLite</li>
+<li>GeoPackage</li>
+<li>Arquivo de Forma</li>
+</ul>
+</li>
+<li><p><strong>modo de leitura</strong></p>
+<ul>
+<li>Servidor SQL</li>
+<li>Camada virtual</li>
+</ul>
+</li>
+</ul>
+<p>A suite também suporta visualização e edição:</p>
+<ul>
+<li><strong>simples juntar dados sem limites de nidificação</strong></li>
+<li><strong>1:N dados de relação</strong></li>
+<li><strong>N:M dados de relação</strong> com limitações</li>
+</ul>
+<h2 id="dados-no-servidor-db"><a class="docs-heading-link" href="#dados-no-servidor-db"><span id="data-on-db-server"></span>Dados no servidor DB</a></h2>
+<p>Se os seus dados geográficos forem armazenados em <code>Server DB</code>, será suficiente permitir o acesso ao DB a partir do endereço IP no qual o aplicativo está instalado.</p>
+<h2 id="dados-sobre-a-spatialitegeopackage-ou-formato-ogr"><a class="docs-heading-link" href="#dados-sobre-a-spatialitegeopackage-ou-formato-ogr"><span id="data-on-spatialitegeopackage-or-ogr-format"></span>Dados sobre a SpatiaLite/GeoPackage ou formato OGR</a></h2>
+<p>Se os seus dados geográficos forem armazenados em <code>SpatiaLite</code>, <code>GeoPackage</code> ou outros ficheiros físicos (<code>.shp</code>, <code>.kml</code>, <code>.tif</code>...) localizado no seu PC local, você vai precisar:</p>
+<ul>
+<li><strong>organizar dados e projetos</strong> em diretórios e subdiretórios locais predefinidos</li>
+<li><strong>carregar/sincronizar dados geográficos para a pasta correspondente localizada no servidor</strong> onde o aplicativo está instalado</li>
+</ul>
+<p><strong>Claro, soluções mistas com dados geográficos sobre PostGreSQL/PostGIS, Spatialite e outros formatos também serão possíveis.</strong></p>
+<h3 id="organização-dos-dados-e-projectos"><a class="docs-heading-link" href="#organização-dos-dados-e-projectos"><span id="organization-of-data-and-projects"></span>Organização dos dados e projectos</a></h3>
+<p>Dados sobre arquivos físicos e / ou sobre GeoDB SpatiaLite e QGIS Os projectos cartográficos devem ser organizados em conformidade com as seguintes indicações:</p>
+<ul>
+<li>a <strong>diretório principal</strong> nomeado e posicionado de acordo com o usuário da necessidade<ul>
+<li>a <strong><code>project_data</code> subdiretório</strong> que deve conter o <strong>dados geográficos</strong> utilizados para os diversos projetos cartográficos, tais dados também podem ser organizados em subdiretórios sem limites de nidificação.</li>
+<li>a <strong><code>projects</code> subdiretório</strong> que deve conter o <strong>QGIS Projectos cartográficos</strong> (.qgz ou.qgs)</li>
+</ul>
+</li>
+</ul>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="O diretório principal contém dados_project_ data para dados geográficos e projetos para QGIS arquivos de projeto"><pre class="mermaid" aria-hidden="true">flowchart TB
+  root[&quot;Pasta principal&quot;] --&gt; data[&quot;project_data&quot;]
+  root --&gt; projects[&quot;projects&quot;]</pre></figure>
+
+
+
+<p><strong>NB:</strong> O nome da pasta local dedicada aos dados geográficos deve corresponder ao nome definido para o <strong><code>DATASOURCE_PATH</code></strong> conjunto variável durante a instalação.
+<a href="/pr/73/pt/docs/settings/#base-settings">Ver parágrafo dedicado.</a></p>
+<p>Esse diretório também é usado para conter <strong>imagens usadas nas disposições de impressão</strong> associada à QGIS Projectos cartográficos.</p>
+<h3 id="sincronização-geográfica-dos-dados-no-servidor"><a class="docs-heading-link" href="#sincronização-geográfica-dos-dados-no-servidor"><span id="geographical-data-synchronization-on-the-server"></span>Sincronização geográfica dos dados no servidor</a></h3>
+<p>Os dados armazenados no local <strong><code>project_data</code></strong> diretório deve ser sincronizado no servidor onde o G3W-SUITE A aplicação está instalada.</p>
+<p>Os dados geográficos armazenados no local <strong><code>project_data</code></strong> pasta deve ser carregada, refletindo qualquer estrutura subdiretória.</p>
+<p>Para sincronizar o acesso de dados ao painel de Administração G3W-ADMIN e clique sobre o <strong><code>Configurations</code> ícone</strong> <img src="/pr/73/img/manual-english-iconconfiguration.avif" alt=" Ícone: Configuração" loading="lazy"> localizado no canto superior direito.</p>
+<p>Escolha o <strong><code>File Manager</code></strong> item no menu ligado.</p>
+<p><img src="/pr/73/img/manual-english-g3wclient-icon-config.avif" alt="Ícone: Configuração do G3wclient" loading="lazy"></p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-configuration-menu.avif" alt="Imagem: G3W-SUITE O Menu Configuração da Administração" loading="lazy"></p>
+<p>Use esta ferramenta para gerenciar dados geográficos armazenados no servidor.</p>
+<p><strong>A pasta raiz do Gestor de Ficheiros corresponde ao local <strong><code>project_data</code></strong> pasta</strong></p>
+<p>Por conseguinte, no caso de utilizar ficheiros geográficos no sistema de ficheiros, será necessário sincronizar o conteúdo do sistema local de ficheiros. <strong><code>project_data</code></strong> diretório (e quaisquer subdiretórios) antes de prosseguir com a publicação de QGIS Projectos.</p>
+<p>Dois diretórios específicos também podem ser criados dentro do diretório raiz do Gerenciador de arquivos:</p>
+<ul>
+<li><strong><code>media_user</code></strong>: um diretório exposto na web, para armazenar seu <strong>arquivos multimídia</strong></li>
+<li><strong><code>svg</code></strong>: um diretório para armazenar <strong>ícones SVG extras</strong> utilizado na sua QGIS projetos</li>
+</ul>
+<p>Todos os diretórios podem ser organizados em subdiretórios sem limites de nidificação.</p>
+<p>Na configuração padrão do Docker, QGIS procura por símbolos personalizados em <code>/shared-volume/project_data/svg/</code>. Envie os arquivos SVG para o <code>svg</code> diretório com Gerenciador de arquivos e usar os mesmos símbolos no QGIS projeto. Os caminhos de pesquisa estão definidos em <a href="https://github.com/g3w-suite/g3w-suite-docker/blob/v3.11.x/config/qgis/QGIS3.ini"><code>config/qgis/QGIS3.ini</code></a>. Configurar o diretório de símbolos em QGIS Desktop também, use nomes distintos para símbolos diferentes e verifique o mapa publicado.</p>
+<p><strong>NB:</strong> Os nomes destes diretórios são definidos pelas configurações básicas definidas durante a instalação do pacote.
+<a href="/pr/73/pt/docs/settings/#base-settings">Ver parágrafo dedicado.</a></p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-file-manager.avif" alt="Imagem: G3W-SUITE Gestor de Ficheiros de Administração" loading="lazy"></p>
+<p>O exemplo mostra o caso em que no local <strong>projeto_dados</strong> diretório existem dois diretórios (<strong>geopackage</strong> e <strong>espacialita</strong>) para além das duas pastas do sistema (<strong>svg</strong> e <strong>usuário_media</strong>).</p>
+<h3 id="acedeu-à-ferramenta-gerenciador-de-arquivos"><a class="docs-heading-link" href="#acedeu-à-ferramenta-gerenciador-de-arquivos"><span id="accessed-the-file-manager-tool"></span>Acedeu à ferramenta Gerenciador de arquivos</a></h3>
+<p>Quais usuários podem acessar e gerenciar dados no FileManager?</p>
+<ul>
+<li><strong>Utilizadores de funções administrativas</strong></li>
+<li><strong>Usuários de função do editor1</strong></li>
+</ul>
+<p>No capítulo seguinte, serão descritos em pormenor os poderes e limites das duas funções.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navegação de documentação">
+      <form class="docs-search" role="search" data-index-url="/pr/73/pt/docs/search-index.json"
+        data-searching="A procurar..."
+        data-empty="Não foram encontrados resultados."
+        data-results="Resultados da pesquisa"
+        data-error="A pesquisa está indisponível. Por favor tente novamente.">
+        <label for="docs-search-input" class="sr-only">Pesquisar na documentação</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Pesquisar na documentação" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/pt/news/v3.11/">Versão 3.11</a><a href="/pr/73/pt/news/v3.10/">Versão 3.10</a><a href="/pr/73/pt/news/v3.9/">Versão 3.9</a><a href="/pr/73/pt/news/v3.8/">Versão 3.8</a><a href="/pr/73/pt/news/v3.7/">Versão 3.7</a><a href="/pr/73/pt/news/v3.6/">Versão 3.6</a><a href="/pr/73/pt/news/v3.5/">Versão 3.5</a><a href="/pr/73/pt/news/v3.4/">Versão 3.4</a><a href="/pr/73/pt/news/v3.3/">Versão 3.3</a><a href="/pr/73/pt/news/v3.2/">Versão 3.2</a><a href="/pr/73/pt/news/v3.1/">Versão 3.1</a><a href="/pr/73/pt/news/v3.0/">Versão 3.0</a></details>
+      <section><details><summary><h2>Começar</h2></summary><a href="/pr/73/pt/docs/">G3W-SUITE 3.11 Manual</a><a href="/pr/73/pt/docs/quick-start/">Início rápido</a><a href="/pr/73/pt/docs/demo/">Demonstração</a><a href="/pr/73/pt/docs/publish-a-webgis-service/">Publicar um serviço WebGIS</a><a href="/pr/73/pt/docs/try-layer-tools-in-the-demo/">Tente ferramentas de camada na demonstração</a><a href="/pr/73/pt/docs/try-online-editing/">Tentar edição online</a><a href="/pr/73/pt/docs/components-of-g3w-suite/">Componentes de G3W-SUITE</a><a href="/pr/73/pt/docs/versions-and-compatibility/">Versões e compatibilidade</a></details></section><section><details><summary><h2>Instalar e manter</h2></summary><a href="/pr/73/pt/docs/docker-installation/">Instalação do &#39;Acoplamento&#39;</a><a href="/pr/73/pt/docs/manual-installation/">Instalação manual</a><a href="/pr/73/pt/docs/docker-environment-variables/">Variáveis do ambiente de acoplagem</a><a href="/pr/73/pt/docs/settings/">Configurações</a><a href="/pr/73/pt/docs/social-login/">Inclusão social</a><a href="/pr/73/pt/docs/double-factor-authentication-2fa/">Autenticação de Fator Duplo (2FA)</a></details></section><section><details open><summary><h2>Prepare e publique um WebGIS</h2></summary><a href="/pr/73/pt/docs/manage-qgis-data/" aria-current="page">Gerenciar QGIS dados</a><a href="/pr/73/pt/docs/qgis-project-settings/">QGIS: configurações do projeto</a><a href="/pr/73/pt/docs/project-properties/">Propriedades do projeto</a><a href="/pr/73/pt/docs/layer-properties/">Propriedades da camada</a><a href="/pr/73/pt/docs/webgis-roles-and-organization/">Funções e organização WebGIS</a><a href="/pr/73/pt/docs/access-policy-examples/">Exemplos de políticas de acesso</a><a href="/pr/73/pt/docs/administration-panel/">Painel de administração</a><a href="/pr/73/pt/docs/users-and-macro-groups/">Utilizadores e macrogrupos</a><a href="/pr/73/pt/docs/cartographic-groups/">Grupos cartográficos</a><a href="/pr/73/pt/docs/manage-cartographic-groups/">Gerenciar grupos cartográficos</a><a href="/pr/73/pt/docs/publish-and-update-webgis-services/">Publicar e atualizar serviços WebGIS</a><a href="/pr/73/pt/docs/g3w-suite-base-layers/">G3W-SUITE camadas de base</a><a href="/pr/73/pt/docs/group-base-layers-and-languages/">Grupo de camadas de base e línguas</a><a href="/pr/73/pt/docs/layer-tools/">Ferramentas de camadas</a><a href="/pr/73/pt/docs/layer-visibility-and-constraints/">Visibilidade e restrições da camada</a><a href="/pr/73/pt/docs/search-widgets/">Procurar widgets</a><a href="/pr/73/pt/docs/configure-charts/">Configurar gráficos</a></details></section><section><details><summary><h2>Usar e personalizar o WebGIS</h2></summary><a href="/pr/73/pt/docs/access-portal/">Portal de acesso</a><a href="/pr/73/pt/docs/map-client/">Cliente de mapas</a><a href="/pr/73/pt/docs/map-navigation-and-queries/">Navegação e consultas do mapa</a><a href="/pr/73/pt/docs/map-queries-and-results/">Mapa de consultas e resultados</a><a href="/pr/73/pt/docs/layers-and-attribute-table/">Camadas e tabela de atributos</a><a href="/pr/73/pt/docs/map-tools/">Ferramentas de mapas</a><a href="/pr/73/pt/docs/bottom-panel-and-time-series/">Painel inferior e séries temporais</a><a href="/pr/73/pt/docs/online-editing/">Edição online</a><a href="/pr/73/pt/docs/prepare-a-project-for-editing/">Preparar um projeto para edição</a><a href="/pr/73/pt/docs/editing-permissions/">Editar permissões</a><a href="/pr/73/pt/docs/editing-tools/">Ferramentas de edição</a><a href="/pr/73/pt/docs/editing-related-records/">Edição de registos relacionados</a><a href="/pr/73/pt/docs/editing-constraints/">Editando restrições</a><a href="/pr/73/pt/docs/geocoding/">Geocodificação</a><a href="/pr/73/pt/docs/branding/">Marcação</a></details></section><section><details><summary><h2>Integrar e contribuir</h2></summary><a href="/pr/73/pt/docs/editing-via-iframe/">Edição via IFRAME</a><a href="/pr/73/pt/docs/elasticsearch-integration/">Integração da pesquisa elástica</a><a href="/pr/73/pt/docs/translate-g3w-suite/">Traduzir G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Precisas de ajuda?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Fórum comunitário</h3>
+          <p>Faça perguntas, relate problemas e se conecte com outros usuários e desenvolvedores, é gratuito.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Ir para o fórum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Apoio profissional</h3>
+          <p>Instalação, treinamento e desenvolvimento personalizado. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, principal patrocinador do projeto.</p>
+          <a href="mailto:info@gis3w.it?subject=Suporte G3W-SUITE" class="btn btn--outline btn--sm mt-2">Escrever para info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projeto</h5>
+        <nav class="footer-links" aria-label="Links do projeto">
+          <a href="/pr/73/pt/about/#open-source-ecosystem">Características</a>
+          <a href="/pr/73/pt/about/#g3w-admin">Componentes</a>
+          <a href="/pr/73/pt/news/">Notícias</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Suporte</h5>
+        <nav class="footer-links" aria-label="Ligações de suporte">
+          <a href="/pr/73/pt/docs/">Documentação</a>
+          <a href="/pr/73/pt/docs/quick-start/">Início rápido</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Relatar uma questão</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Relações comunitárias">
+          <a href="/pr/73/pt/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/pt/community/">Community</a>
+          <a href="/pr/73/pt/sponsors/">Patrocinadores</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistema</h5>
+        <nav class="footer-links" aria-label="Ligações com os ecossistemas">
+          <a href="/pr/73/pt/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licença MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/pt/" aria-label="G3W-SUITE casa">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>WebGIS de código aberto para QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Ligações sociais">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Aviso de privacidade</h2>
+    <p>Este é um conteúdo externo hospedado no YouTube. Quando você o reproduz, ele pode armazenar cookies e processar seus dados. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de privacidade</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Condições de serviço</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Aceitar e jogar</button>
+      <button type="button" data-youtube-consent="remember">Aceita e não perguntes outra vez.</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

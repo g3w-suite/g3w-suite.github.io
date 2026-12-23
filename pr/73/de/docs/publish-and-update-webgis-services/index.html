@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Veröffentlichen und Aktualisieren von WebGIS-Diensten</title>
+<meta name="description" content="Veröffentlichen Sie neu QGIS Projekte:">
+  <link rel="alternate" href="/pr/73/it/docs/publish-and-update-webgis-services/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/publish-and-update-webgis-services/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/publish-and-update-webgis-services/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/publish-and-update-webgis-services/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/publish-and-update-webgis-services/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/publish-and-update-webgis-services/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/publish-and-update-webgis-services/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/publish-and-update-webgis-services/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/publish-and-update-webgis-services/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/publish-and-update-webgis-services/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/publish-and-update-webgis-services/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/publish-and-update-webgis-services/" hreflang="uk">
+</head>
+<body class="page-docs-publish-and-update-webgis-services">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/de/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Offenes Menü">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Hauptverkehrsschifffahrt">
+      <ul class="nav-list">
+        <li><a href="/pr/73/de/about/">Über</a></li>
+        <li><a href="/pr/73/de/docs/" aria-current="page">Dokumentation</a></li>
+        <li><a href="/pr/73/de/sponsors/">Sponsoren</a></li>
+        <li><a href="/pr/73/de/news/">Nachrichten</a></li>
+        <li><a href="/pr/73/de/community/">Gemeinschaft</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">German</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Wählen Sie eine Sprache</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de" checked><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it"><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Brotkrumennavigation"><div class="container"><ol><li><a href="/pr/73/de/">Startseite</a></li><li><a href="/pr/73/de/docs/">Dokumentation</a></li><li aria-current="page">Veröffentlichen und Aktualisieren von WebGIS-Diensten</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/publish-and-update-webgis-services.md">Edit</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="veröffentlichen-und-aktualisieren-von-webgis-diensten"><span id="publish-and-update-webgis-services"></span>Veröffentlichen und Aktualisieren von WebGIS-Diensten</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="veröffentlichung-neuer-webgis-dienste"><a class="docs-heading-link" href="#veröffentlichung-neuer-webgis-dienste"><span id="publication-of-new-webgis-services"></span>Veröffentlichung neuer WebGis-Dienste</a></h2>
+<h3 id="um-eine-neue-zu-veröffentlichen-qgis-kartographisches-projekt"><a class="docs-heading-link" href="#um-eine-neue-zu-veröffentlichen-qgis-kartographisches-projekt"><span id="to-publish-a-new-qgis-cartographic-project"></span>Um eine neue zu veröffentlichen QGIS kartographisches Projekt</a></h3>
+<p>Veröffentlichen Sie neu QGIS Projekte:</p>
+<ul>
+<li><strong>aus der Liste der kartografischen Gruppen:</strong> Klicken Sie auf das Icon<img src="/pr/73/img/manual-english-icon-add.avif" alt="Icon: Add" loading="lazy"> befindet sich unter dem Kasten der kartografischen Gruppe, in der Sie das Projekt veröffentlichen möchten.</li>
+<li><strong>aus der Liste der kartografischen Projekte, die innerhalb einer Gruppe veröffentlicht wurden:</strong> durch Klicken auf den Button <img src="/pr/73/img/manual-english-button-add-qgis-project.avif" alt="Button: Add QGIS Projekt" loading="lazy"></li>
+</ul>
+<p>In der speziellen Form konnten wir die Charakteristik des Projekts definieren, das veröffentlicht wird:</p>
+<h4 id="qgis-projekt"><a class="docs-heading-link" href="#qgis-projekt"><span id="qgis-project"></span>QGIS Projekt</a></h4>
+<p><strong><code>QGIS file</code></strong>: Upload der <code>.qgz</code> oder <code>.qgs</code> Projekt hochladen ist kein Ersatz dafür, dass seine Datenquellen zur Verfügung gestellt werden, um QGIS Server: Wenn nach der Veröffentlichung oder Aktualisierung eine dateibasierte Schicht fehlt, überprüfen Sie die serverseitigen Pfade mit dem <a href="/pr/73/de/docs/manage-qgis-data/">Leitfaden für die Datenverwaltung</a>.</p>
+<h4 id="acl-nutzer"><a class="docs-heading-link" href="#acl-nutzer"><span id="acl-users"></span>ACL-Nutzer</a></h4>
+<p><strong>Verwaltung von Zugriffs- und/oder Änderungsberechtigungen</strong></p>
+<p>Die vorhandenen Optionen variieren je nach Art des Benutzers (Admin, Editor1 oder Editor2), der den WebGis-Dienst erstellt / verwaltet.</p>
+<p><strong>Denken Sie daran:</strong> Die Anwesenheit von Benutzern der Rollen Editor1 und Editor2 ist nicht obligatorisch und daher sind die jeweiligen Untersitzungen (unten beschrieben) optional.</p>
+<p>Erfahren Sie mehr darüber in der <a href="/pr/73/de/docs/webgis-roles-and-organization/">Dedicated Session</a>.</p>
+<p>Sehen wir uns die verschiedenen Untersitzungen der ACL User Session im Detail an:</p>
+<ul>
+<li><p><strong><code>Editor1 user</code>:</strong> definiert die <strong>Benutzer (Editor1) Manager des WebGis-Dienstes</strong>.</p>
+<p> Der Eintrag ist nur vorhanden, wenn der WebGis-Dienst von Admin erstellt wurde</p>
+<p> Wenn der WebGis-Dienst von einem Benutzer veröffentlicht wird, der von einem Benutzer erstellt wurde, der mit der Rolle Editor1 assoziiert ist, ist diese Option nicht sichtbar und der WebGis-Dienst ist direkt mit diesem Benutzer verknüpft.</p>
+</li>
+<li><p><strong><code>Editor2 User</code>:</strong> definiert die <strong>Benutzer (Editor2) Manager des WebGis-Dienstes</strong>.</p>
+<p>Das Element ist nur vorhanden, wenn ein Benutzer der Admin- oder Editor1-Rollen den WebGis-Dienst veröffentlicht. 
+Wenn der WebGis-Dienst von einem Benutzer der Rolle Editor2 veröffentlicht wird, ist der WebGis-Dienst direkt mit diesem Benutzer verknüpft.</p>
+</li>
+<li><p><strong><code>Viewers users</code>:</strong> Definieren Sie das Individuum <strong>Benutzer (Viewer), die über die Anmeldeinformationen verfügen, um den WebGis-Dienst anzuzeigen</strong>Durch Auswahl des anonymen Benutzers ()<strong>AnonymusBenutzer</strong>Die Gruppe wird frei zugänglich sein.</p>
+</li>
+<li><p><strong><code>Editor user groups</code>:</strong> definieren die <strong>Benutzergruppen (Editor2), die den Dienst verwalten</strong>.
+ Auch diese Elemente werden vorhanden sein, ist nur vorhanden, wenn der Benutzer von Admin oder Editor1 Rollen erstellen den WebGis-Service</p>
+</li>
+<li><p><strong><code>Viewer user groups</code>:</strong> Sie definieren die <strong>Benutzergruppen (Viewer), die über die Anmeldeinformationen verfügen, um den Inhalt des Dienstes anzuzeigen</strong>.</p>
+</li>
+</ul>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-project-add-acl.avif" alt="Screenshot: G3W-SUITE Administration Project Add ACL" loading="lazy"></p>
+<h4 id="standard-basisschicht"><a class="docs-heading-link" href="#standard-basisschicht"><span id="default-base-layer"></span>Standard-Basisschicht</a></h4>
+<p><strong>In dieser Session definieren Sie, welche Basisschicht beim Start aktiv sein soll.</strong></p>
+<p>Die Auswahl beschränkt sich auf die Liste der Basisschichten, die für die kartographische Gruppe aktiviert sind, in der Sie arbeiten.</p>
+<p>Sie können auch ohne aktive Basisschicht starten.</p>
+<h4 id="beschreibungsdaten"><a class="docs-heading-link" href="#beschreibungsdaten"><span id="description-data"></span>Beschreibungsdaten</a></h4>
+<ul>
+<li><strong><code>Public title</code>:</strong> Titel des WebGis-Dienstes, wird es auf der Schriftendebene und in der Kopfzeile des Clients erscheinen.</li>
+<li><strong><code>Description</code>:</strong> Beschreibung des Projekts, es wird auf der Ebene des öffentlichen Portals erscheinen.</li>
+<li><strong><code>Thumbnail (Logo)</code>:</strong> Dieses Bild wird in der Liste der Projekte innerhalb der kartographischen Gruppe sichtbar sein.</li>
+<li><strong><code>URL alias</code>:</strong> eine vom Menschen lesbare URL für die Karte, nur Buchstaben, Zahlen, Bindestriche verwenden ()<code>-</code>und Unterstriche ()<code>_</code>); Leerzeichen und andere Zeichen sind nicht zulässig; der Aliasname muss eindeutig sein.</li>
+</ul>
+<p>Der Titel, der mit dem WebGis-Dienst verbunden ist, wird durch die folgenden Einstellungen vererbt, die in der folgenden Reihenfolge der Priorität bewertet werden:</p>
+<ul>
+<li>Öffentlicher Titel: falls gesetzt</li>
+<li>QGIS Projekttitel: falls auf der <strong>Generalversammlung</strong> von <strong>QGIS Projekteigenschaften</strong></li>
+<li>Name des QGIS Projektdatei</li>
+</ul>
+<h4 id="optionen-und-maßnahmen"><a class="docs-heading-link" href="#optionen-und-maßnahmen"><span id="options-and-actions"></span>Optionen und Maßnahmen</a></h4>
+<ul>
+<li><strong><code>User QGIS project map start extent as WebGis init extent</code></strong>: Überprüfen Sie diese Steuerung, wenn Sie die anfängliche Ausdehnung von der QGSI-Projekt-Erstausdehnung festlegen möchten</li>
+</ul>
+<p>Andernfalls entspricht die anfängliche Erweiterung dem Maximum, das auf der Grundlage der Erweiterung definiert ist, die mit der WMS Fähigkeiten der QGIS Projekt ()<strong>Projekteigenschaften -&gt; QGIS Server -&gt; WMS Fähigkeiten (Anzeigeumfang)</strong>)</p>
+<ul>
+<li><p><strong><code>Tab&#39;s TOC active as default</code></strong>: Set-Tab-TOC (Layers, Base Layers, Legend) standardmäßig beim Start des WebGis-Dienstes geöffnet</p>
+</li>
+<li><p><strong><code>Tab’s TOC layer initial status</code></strong>: Es ist möglich zu definieren, ob die TOC-Layerliste beim Starten des WebGis-Dienstes zusammengebrochen oder erweitert wird</p>
+</li>
+<li><p><strong><code>Map themes list initial status</code></strong>: Es ist möglich zu definieren, ob die Liste der Themen (Ansichten), die möglicherweise mit dem Projekt verbunden sind, beim Start des WebGis-Dienstes zusammengebrochen oder erweitert wird</p>
+</li>
+<li><p><strong><code> Legend position rendering</code></strong>: Diese Option ermöglicht es, die Position des Legendenrenderings festzulegen:</p>
+<ul>
+<li><strong>In einer gesonderten TAB:</strong> Standardwert, die Legende wird in einen separaten Tab gerendert</li>
+<li><strong>In TOC-Schichten:</strong> Die Legende wird in den Schichten toc (wie in) QGIS)</li>
+</ul>
+</li>
+<li><p><strong><code>Start left sidebar collassed</code></strong>: bewirkt, dass die linke Seitenleiste des WebGis beim Start geschlossen wird</p>
+</li>
+<li><p><strong><code>Show the Metadata&#39; section on left bar</code></strong>: Es ist möglich zu wählen, ob Sie den Abschnitt &quot;Metadaten&quot; in der linken Bar des Clients anzeigen oder ausblenden</p>
+</li>
+<li><p><strong><code>Automatic zoom to query result features</code></strong>: Wenn in den Ergebnissen einer Suche nur Merkmale einer Ebene vorhanden sind, wird der WebGis automatisch auf ihre Erweiterung zoomt</p>
+</li>
+</ul>
+<p>Die nächsten Optionen ermöglichen es Ihnen, die Art der WMS / WFS die durchzuführende Abfrage und die maximale Anzahl der Ergebnisse, die nach einer Abfrage erzielt werden können.</p>
+<ul>
+<li><strong><code>WMS GeMap image format</code></strong>*: Definition des Bildformats, das mit WMS Service in der Karte (PNG 16bit raccomaned für das beste Management der Transaprenz)</li>
+<li><strong><code>Max feature to get for query</code></strong>*: maximale Anzahl von Features, die im Single- oder Multiple-Query-Modus zurückgegeben werden (Standard: 5; empfohlener Wert: 50)</li>
+<li><strong><code>Query control mode</code></strong>*: einfach oder mehrfach</li>
+<li><strong><code>Query by bbox control mode</code></strong>*: einfach oder mehrfach</li>
+<li><strong><code>Query by polygon control mode</code></strong>*: einfach oder mehrfach</li>
+</ul>
+<p> Im letzten Feld müssen Sie die Anbieter definieren, die mit dem Geocoding-Kartensteuerelement verknüpft werden sollen:</p>
+<ul>
+<li><strong><code> Geocoding</code></strong>:<ul>
+<li><strong>Nominatim (OSM):</strong> Adressen basierend auf OpenStreetMap</li>
+<li><strong>Bing Streets:</strong> Adressen basierend auf Bing Maps</li>
+<li><strong>Bing-Orte:</strong> Orte basierend auf Bing-Karten (Service nur für die USA verfügbar)</li>
+</ul>
+</li>
+</ul>
+<p>Die Aktivierung von Anbietern erfolgt in der allgemeinen Anwendung <a href="/pr/73/de/docs/settings/">Einstellungshöhe</a>.</p>
+<p><strong>ACHTUNG:</strong> Inhalt gekennzeichnet mit * sind obligatorisch.</p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-project-add-option.avif" alt="Screenshot: G3W-SUITE Option für das Verwaltungsprojekt hinzufügen" loading="lazy"></p>
+<p>Nach dem Ausfüllen der verschiedenen Formulare klicken Sie auf die Schaltfläche Speichern, um Ihre Auswahl zu bestätigen.</p>
+<p><img src="/pr/73/img/manual-english-buttom-save.avif" alt="Button: Save" loading="lazy"></p>
+<p><strong>Wenn die Operation erfolgreich ist, werden wir das neue Projekt in der Liste der Projekte in der arbeitenden Cartographic Group sehen.</strong></p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-project-addproject-result.avif" alt="Screenshot: G3W-SUITE Administration Projekt AddProjekt Ergebnis" loading="lazy"></p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-portal-groups.avif" alt="Screenshot: G3W-SUITE Portalgruppen" loading="lazy"></p>
+<h3 id="eingebettete-projekte"><a class="docs-heading-link" href="#eingebettete-projekte"><span id="embedded-projects"></span>Eingebettete Projekte</a></h3>
+<p>Siehe <a href="/pr/73/de/docs/project-properties/#embedded-project">Embedded Projekte</a> für den Publikationsauftrag und wie sich Updates auf abhängige Projekte auswirken.</p>
+<h3 id="definieren-sie-die-webgis-order-im-frontend"><a class="docs-heading-link" href="#definieren-sie-die-webgis-order-im-frontend"><span id="define-the-webgis-order-on-the-frontend"></span>Definieren Sie die WebGis-Order im FrontEnd</a></h3>
+<p>Die Reihenfolge der in der Themengruppe auf FrontEnd-Ebene aufgeführten WebGis-Dienste spiegelt die Reihenfolge wider, die auf der Ebene der entsprechenden Verwaltungssitzung festgelegt wurde.
+Es ist möglich, eine benutzerdefinierte Bestellung zu definieren, indem die veröffentlichten Projekte über Drag &amp; Drop verschoben werden.</p>
+<h2 id="aktualisierung-von-webgis-diensten"><a class="docs-heading-link" href="#aktualisierung-von-webgis-diensten"><span id="update-webgis-services"></span>Aktualisierung von WebGIS-Diensten</a></h2>
+<p>Anzeigen und Interaktion mit veröffentlichten Projekten in jeder Kartographischen Gruppe.</p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-project-list.avif" alt="Screenshot: G3W-SUITE Administration Projektliste" loading="lazy"></p>
+<p>Verwenden Sie das erste Symbol, um ein Projekt mit einem Lesezeichen zu versehen und es im Verwaltungs-Dashboard anzuzeigen.</p>
+<p><img src="/pr/73/img/manual-english-g3wsuite-administration-dashboard.avif" alt="Screenshot: G3W-SUITE Verwaltungs-Dashboard" loading="lazy"></p>
+<p>bis <strong>Aktualisierung</strong> einen veröffentlichten WebGis-Dienst, greifen Sie auf die Liste der Projekte in der Cartographic Group zu.</p>
+<p>Klicken Sie auf die <strong>Edit</strong> <img src="/pr/73/img/manual-english-iconsmall-edit.avif" alt="Screenshot: Iconsmall Edit" loading="lazy"> Icon an der Spitze des WebGis-Dienstes platziert und das QGIS Datei mit den Änderungen in dem entsprechenden Formular.</p>
+<p>Klicken Sie auf die <strong>SAVE</strong> Button, um die Änderung zu bestätigen.</p>
+<p>Immer ausgehend von der Liste der WebGis-Dienste ist es möglich, zahlreiche funktionale Aspekte zu verwalten, die mit ihnen verbunden sind.</p>
+<h3 id="grundlegende-werkzeuge"><a class="docs-heading-link" href="#grundlegende-werkzeuge"><span id="basic-tools"></span>Grundlegende Werkzeuge</a></h3>
+<p><strong>In diesem Abschnitt ist es daher möglich, die Liste der vorhandenen kartografischen Projekte anzuzeigen, sie anzusehen, zu verwalten und neue zu erstellen.</strong></p>
+<p>Durch die einzelnen Icons, die auf der Ebene jedes Projekts platziert sind, ist es möglich:</p>
+<ul>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-viewmap.avif" alt="Screenshot: Iconsmall Viewmap" loading="lazy"> <strong>Zeigen Sie das kartographische Projekt auf der WebGis-Schnittstelle an:</strong> um die Anzeige durch den Benutzer zu überprüfen</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-layerlist.avif" alt="Screenshot: Iconsmall Layerlist" loading="lazy"> <strong>Zugriff auf die Liste der Layer</strong> innerhalb des Projekts präsent sind und ihre funktionalen Aspekte definieren</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-view.avif" alt="Screenshot: Iconsmall View" loading="lazy"> <strong>Einzelheiten</strong>: Für jeden WebGis-Dienst ist es möglich, auf eine detaillierte Zusammenfassung zuzugreifen, in der alle aktivierten Einstellungen und Widgets aufgeführt sind:</p>
+<ul>
+<li>Zugriffs- und Änderungsberechtigungen</li>
+<li>die Liste der aktiven Suchanfragen</li>
+<li>Bearbeitungsberechtigungen auf einzelnen Ebenen</li>
+<li>Definition alphanumerischer und geografischer Beschränkungen</li>
+<li>Einschränkungen der Sichtbarkeit von Schichten</li>
+<li>Sichtbarkeitsbeschränkungen in Attributfeldern</li>
+</ul>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-wms.avif" alt="Screenshot: Iconsmall WMS" loading="lazy"> <strong>Prüfung WMS Kapazitäten</strong> des Projekts</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-edit.avif" alt="Screenshot: Iconsmall Edit" loading="lazy"> <strong>Aktualisieren Sie ein Projekt:</strong> Aktualisierung der QGIS Datei und andere Optionen im Zusammenhang mit dem Projekt</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-erase.avif" alt="Screenshot: Iconsmall Erase" loading="lazy"> <strong>Entfernen eines kartographischen Projekts</strong>
+<strong>Warnung:</strong> Das Entfernen eines Projekts entfernt auch alle Widgets (z. B. Suchen), die nach dem Entfernen des Projekts verwaist wären.</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-download.avif" alt="Screenshot: Iconsmall Download" loading="lazy"> <strong>Download des QGIS Projekt</strong></p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-ogc.avif" alt="Screenshot: Iconsmall OGC" loading="lazy"> <strong>Liste der OGC-Dienste</strong> Verbunden mit dem Projekt</p>
+</li>
+<li><p><img src="/pr/73/img/manual-english-iconsmall-message.avif" alt="Screenshot: Iconsmall Message" loading="lazy"> <strong>Nachrichten</strong> Das Tool ermöglicht es Ihnen, personalisierte (zeitgesteuerte) Nachrichten zu definieren, die beim Start des WebGis-Dienstes sichtbar sind.</p>
+</li>
+</ul>
+<p>Im Falle einer Anfrage zum Löschen des WebGis-Dienstes wird ein Popup fragen, ob die Löschung der Webgis dauerhaft oder eine einfache Deaktivierung sein soll, die aus dem <strong>Papierkorb</strong> Menü.</p>
+<p><img src="/pr/73/img/manual-english-projecet-delete.avif" alt="Screenshot: Projekt löschen" loading="lazy"></p>
+<p> <strong>Nachfolgend einige Einblicke in spezifische Features</strong></p>
+<h4 id="einzelheiten"><a class="docs-heading-link" href="#einzelheiten"><span id="show-details"></span>Einzelheiten</a></h4>
+<p>Ein nützliches Tool, um eine Zusammenfassung aller Einstellungen und Funktionen zu erhalten, die mit dem Projekt verbunden sind.</p>
+<p><img src="/pr/73/img/manual-english-tools-details.avif" alt="Screenshot: Tools Details" loading="lazy"></p>
+<h4 id="nachrichten"><a class="docs-heading-link" href="#nachrichten"><span id="messages"></span>Nachrichten</a></h4>
+<p>Mit dem Tool können Sie personalisierte (zeitgesteuerte) Nachrichten definieren, die beim Start des WebGis-Dienstes sichtbar sind.</p>
+<p>Durch Klicken auf das Icon werden die mit dem Dienst verknüpften Nachrichten angezeigt.</p>
+<p><img src="/pr/73/img/manual-english-messages-list.avif" alt="Screenshot: Nachrichtenliste" loading="lazy"></p>
+<p>Mit dem + Message-Schlüssel ist es möglich, eine neue Nachricht zu erstellen, indem Sie Folgendes definieren:</p>
+<ul>
+<li>Titel</li>
+<li>Message Body (auch in HTML)</li>
+<li>Art der Meldung (Information, Warnung, Fehler, kritisch)</li>
+<li>Gültigkeitszeitraum (fakultativ)</li>
+</ul>
+<p> <img src="/pr/73/img/manual-english-messages-new.avif" alt="Screenshot: Nachrichten neu" loading="lazy"></p>
+<h4 id="projektabfall"><a class="docs-heading-link" href="#projektabfall"><span id="project-trash"></span>Projektabfall</a></h4>
+<p>Der Vorgang des Löschens eines Projekts ist nicht endgültig.
+Das Projekt mit all seinen zugehörigen Inhalten (Widgets und Einstellungen) wird in die Trash-Sitzung verschoben.</p>
+<p>Es ist möglich, auf die Liste der verwüsteten Projekte und die Wiederherstellungsfunktionen über den Tab Papierkorb zuzugreifen, der direkt über der Liste der veröffentlichten Projekte positioniert ist.</p>
+<p><img src="/pr/73/img/manual-english-g3wadmin-trash-project.avif" alt="Screenshot: G3W-ADMIN Projekt „Abfall" loading="lazy"></p>
+<p>Das Wiederherstellen eines Projekts beinhaltet die Wiederherstellung aller Zubehöreinstellungen/-funktionen des Projekts (Berechtigungen, Suchen, Bearbeitungseinstellungen, Downloads usw.).</p>
+<p><strong>Das Löschen eines Projekts aus dem Papierkorb ist eine irreversible Aktion.</strong></p>
+<h3 id="erstellung-der-übersichtskarte-für-webgis-dienste"><a class="docs-heading-link" href="#erstellung-der-übersichtskarte-für-webgis-dienste"><span id="setting-up-the-overview-map-for-webgis-services"></span>Erstellung der Übersichtskarte für WebGis-Dienste</a></h3>
+<p>In dieser Session ist es auch möglich zu definieren, welches der innerhalb der Gruppe geladenen kartographischen Projekte als Panoramakarte verwendet wird.</p>
+<p>Um die Panoramakarte festzulegen, wählen Sie die Projekte und kreuzen Sie das Kontrollkästchen im <strong><code>Overview</code></strong> Spalte.</p>
+
+    </div>
+    <nav class="docs-nav" aria-label="Dokumentationsnavigation">
+      <form class="docs-search" role="search" data-index-url="/pr/73/de/docs/search-index.json"
+        data-searching="Durchsuchen..."
+        data-empty="Keine Ergebnisse gefunden."
+        data-results="Suchergebnisse"
+        data-error="Suchen ist nicht verfügbar. Bitte versuchen Sie es noch einmal.">
+        <label for="docs-search-input" class="sr-only">Dokumentation durchsuchen</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Doku durchsuchen" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/de/news/v3.11/">Fassung 3.11</a><a href="/pr/73/de/news/v3.10/">Fassung 3.10</a><a href="/pr/73/de/news/v3.9/">Fassung 3.9</a><a href="/pr/73/de/news/v3.8/">Fassung 3.8</a><a href="/pr/73/de/news/v3.7/">Fassung 3.7</a><a href="/pr/73/de/news/v3.6/">Fassung 3.6</a><a href="/pr/73/de/news/v3.5/">Fassung 3.5</a><a href="/pr/73/de/news/v3.4/">Fassung 3.4</a><a href="/pr/73/de/news/v3.3/">Fassung 3.3</a><a href="/pr/73/de/news/v3.2/">Fassung 3.2</a><a href="/pr/73/de/news/v3.1/">Fassung 3.1</a><a href="/pr/73/de/news/v3.0/">Fassung 3.0</a></details>
+      <section><details><summary><h2>Angefangen haben</h2></summary><a href="/pr/73/de/docs/">G3W-SUITE 3.11 Handbuch</a><a href="/pr/73/de/docs/quick-start/">Schnellstart</a><a href="/pr/73/de/docs/demo/">Demontage</a><a href="/pr/73/de/docs/publish-a-webgis-service/">Veröffentlichen eines WebGIS-Dienstes</a><a href="/pr/73/de/docs/try-layer-tools-in-the-demo/">Testen Sie Layer Tools in der Demo</a><a href="/pr/73/de/docs/try-online-editing/">Versuchen Sie Online-Editing</a><a href="/pr/73/de/docs/components-of-g3w-suite/">Komponenten von G3W-SUITE</a><a href="/pr/73/de/docs/versions-and-compatibility/">Versionen und Kompatibilität</a></details></section><section><details><summary><h2>Installation und Wartung</h2></summary><a href="/pr/73/de/docs/docker-installation/">Dockerinstallation</a><a href="/pr/73/de/docs/manual-installation/">Manuelle Installation</a><a href="/pr/73/de/docs/docker-environment-variables/">Variablen für die Docker-Umgebung</a><a href="/pr/73/de/docs/settings/">Einstellungen</a><a href="/pr/73/de/docs/social-login/">Social Login</a><a href="/pr/73/de/docs/double-factor-authentication-2fa/">Doppelfaktor-Authentifizierung (2FA)</a></details></section><section><details open><summary><h2>Bereiten und veröffentlichen Sie ein WebGIS</h2></summary><a href="/pr/73/de/docs/manage-qgis-data/">Verwalten QGIS Daten</a><a href="/pr/73/de/docs/qgis-project-settings/">QGIS: Projekteinstellungen</a><a href="/pr/73/de/docs/project-properties/">Projekteigenschaften</a><a href="/pr/73/de/docs/layer-properties/">Schichteigenschaften</a><a href="/pr/73/de/docs/webgis-roles-and-organization/">WebGIS Rollen und Organisation</a><a href="/pr/73/de/docs/access-policy-examples/">Beispiele für Zugriffsrichtlinien</a><a href="/pr/73/de/docs/administration-panel/">Verwaltungsgremium</a><a href="/pr/73/de/docs/users-and-macro-groups/">Benutzer und Makrogruppen</a><a href="/pr/73/de/docs/cartographic-groups/">Kartographische Gruppen</a><a href="/pr/73/de/docs/manage-cartographic-groups/">Verwalten von kartografischen Gruppen</a><a href="/pr/73/de/docs/publish-and-update-webgis-services/" aria-current="page">Veröffentlichen und Aktualisieren von WebGIS-Diensten</a><a href="/pr/73/de/docs/g3w-suite-base-layers/">G3W-SUITE Basisschichten</a><a href="/pr/73/de/docs/group-base-layers-and-languages/">Gruppenbasisschichten und Sprachen</a><a href="/pr/73/de/docs/layer-tools/">Schichtwerkzeuge</a><a href="/pr/73/de/docs/layer-visibility-and-constraints/">Sichtbarkeit und Einschränkungen der Schichten</a><a href="/pr/73/de/docs/search-widgets/">Such-Widgets</a><a href="/pr/73/de/docs/configure-charts/">Diagramme konfigurieren</a></details></section><section><details><summary><h2>Verwenden und Anpassen des WebGIS</h2></summary><a href="/pr/73/de/docs/access-portal/">Zugangsportal</a><a href="/pr/73/de/docs/map-client/">Kartenclient</a><a href="/pr/73/de/docs/map-navigation-and-queries/">Kartennavigation und Abfragen</a><a href="/pr/73/de/docs/map-queries-and-results/">Kartenabfragen und -ergebnisse</a><a href="/pr/73/de/docs/layers-and-attribute-table/">Kartenebenen und Attributtabelle</a><a href="/pr/73/de/docs/map-tools/">Kartenwerkzeuge</a><a href="/pr/73/de/docs/bottom-panel-and-time-series/">Unteres Panel und Zeitreihe</a><a href="/pr/73/de/docs/online-editing/">Online-Bearbeitung</a><a href="/pr/73/de/docs/prepare-a-project-for-editing/">Bereiten Sie ein Projekt zum Bearbeiten vor</a><a href="/pr/73/de/docs/editing-permissions/">Bearbeitung von Berechtigungen</a><a href="/pr/73/de/docs/editing-tools/">Bearbeitungswerkzeuge</a><a href="/pr/73/de/docs/editing-related-records/">Bearbeiten von verwandten Aufzeichnungen</a><a href="/pr/73/de/docs/editing-constraints/">Bearbeiten von Einschränkungen</a><a href="/pr/73/de/docs/geocoding/">Geocodierung</a><a href="/pr/73/de/docs/branding/">Branding</a></details></section><section><details><summary><h2>Integrieren und beitragen</h2></summary><a href="/pr/73/de/docs/editing-via-iframe/">Editing über IFRAME</a><a href="/pr/73/de/docs/elasticsearch-integration/">Integration von Elasticsearch</a><a href="/pr/73/de/docs/translate-g3w-suite/">Übersetzen G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Brauchen Sie Hilfe?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Gemeinschaftsforum</h3>
+          <p>Stellen Sie Fragen, melden Sie Probleme und verbinden Sie sich mit anderen Benutzern und Entwicklern, es ist kostenlos.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Geht zum Forum</a>
+        </div>
+        <div class="contact-info">
+          <h3>Professionelle Unterstützung</h3>
+          <p>Installation, Schulung und kundenspezifische Entwicklung. <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>Hauptsponsor des Projekts.</p>
+          <a href="mailto:info@gis3w.it?subject=Unterstützung G3W-SUITE" class="btn btn--outline btn--sm mt-2">Schreibe info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Projekt</h5>
+        <nav class="footer-links" aria-label="Projektverbindungen">
+          <a href="/pr/73/de/about/#open-source-ecosystem">Merkmale</a>
+          <a href="/pr/73/de/about/#g3w-admin">Komponenten</a>
+          <a href="/pr/73/de/news/">Nachrichten</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Unterstützung</h5>
+        <nav class="footer-links" aria-label="Stützlinks">
+          <a href="/pr/73/de/docs/">Dokumentation</a>
+          <a href="/pr/73/de/docs/quick-start/">Schnellstart</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Melden Sie ein Problem</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Gemeinschaftsverbindungen">
+          <a href="/pr/73/de/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/de/community/">Community</a>
+          <a href="/pr/73/de/sponsors/">Sponsoren</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ökosystem</h5>
+        <nav class="footer-links" aria-label="Verbindungen zwischen Ökosystemen">
+          <a href="/pr/73/de/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0 Lizenz</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/de/" aria-label="G3W-SUITE Haus">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open Source WebGIS für QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Soziale Links">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Datenschutzerklärung</h2>
+    <p>Dies sind externe Inhalte, die auf YouTube gehostet werden. Wenn Sie sie abspielen, kann sie Cookies speichern und Ihre Daten verarbeiten. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzpolitik</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Bedingungen für die Zustellung</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Akzeptieren und spielen</button>
+      <button type="button" data-youtube-consent="remember">Akzeptieren und nicht noch einmal fragen</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/pr/73/app.css">
+  <title>Componenti di G3W-SUITE</title>
+<meta name="description" content="Questo manuale fa riferimento a G3W-ADMIN 3.11.4, che include G3W-CLIENT 4.1.5. Per le installazioni Docker, usa il ramo v3.11.x di G3W-SUITE-DOCKER.">
+  <link rel="alternate" href="/pr/73/it/docs/components-of-g3w-suite/" hreflang="it">
+<link rel="alternate" href="/pr/73/en/docs/components-of-g3w-suite/" hreflang="en">
+<link rel="alternate" href="/pr/73/bg/docs/components-of-g3w-suite/" hreflang="bg">
+<link rel="alternate" href="/pr/73/de/docs/components-of-g3w-suite/" hreflang="de">
+<link rel="alternate" href="/pr/73/es/docs/components-of-g3w-suite/" hreflang="es">
+<link rel="alternate" href="/pr/73/fi/docs/components-of-g3w-suite/" hreflang="fi">
+<link rel="alternate" href="/pr/73/fr/docs/components-of-g3w-suite/" hreflang="fr">
+<link rel="alternate" href="/pr/73/pl/docs/components-of-g3w-suite/" hreflang="pl">
+<link rel="alternate" href="/pr/73/pt/docs/components-of-g3w-suite/" hreflang="pt">
+<link rel="alternate" href="/pr/73/ro/docs/components-of-g3w-suite/" hreflang="ro">
+<link rel="alternate" href="/pr/73/sv/docs/components-of-g3w-suite/" hreflang="sv">
+<link rel="alternate" href="/pr/73/uk/docs/components-of-g3w-suite/" hreflang="uk">
+</head>
+<body class="page-docs-components-of-g3w-suite">
+<header class="site-header">
+  <div class="container">
+    <a href="/pr/73/it/" class="site-logo">
+      <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-Suite" height="44" loading="lazy">
+    </a>
+    <button class="menu-toggle-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Apri menu">
+      <span class="hamburger"></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigazione principale">
+      <ul class="nav-list">
+        <li><a href="/pr/73/it/about/">Il progetto</a></li>
+        <li><a href="/pr/73/it/docs/" aria-current="page">Documentazione</a></li>
+        <li><a href="/pr/73/it/sponsors/">Sponsor</a></li>
+        <li><a href="/pr/73/it/news/">Novità</a></li>
+        <li><a href="/pr/73/it/community/">Community</a></li>
+      </ul>
+      <div class="lang-switcher">
+        <button type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="language-dialog" aria-labelledby="language-title current-language">
+          <img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy">
+          <span id="current-language" lang="en">Italian</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+        <dialog id="language-dialog" aria-labelledby="language-title">
+          <h2 id="language-title" class="sr-only">Scegli una lingua</h2>
+          <form class="language-options" method="dialog"><label><input type="radio" name="language" value="bg"><img src="/pr/73/img/language-bg.avif" width="24" height="16" alt="Bulgarian" aria-hidden="true" loading="lazy"><span lang="en">Bulgarian</span></label><label><input type="radio" name="language" value="de"><img src="/pr/73/img/language-de.avif" width="24" height="16" alt="German" aria-hidden="true" loading="lazy"><span lang="en">German</span></label><label><input type="radio" name="language" value="en"><img src="/pr/73/img/language-en.avif" width="24" height="16" alt="English" aria-hidden="true" loading="lazy"><span lang="en">English</span></label><label><input type="radio" name="language" value="es"><img src="/pr/73/img/language-es.avif" width="24" height="16" alt="Spanish" aria-hidden="true" loading="lazy"><span lang="en">Spanish</span></label><label><input type="radio" name="language" value="fi"><img src="/pr/73/img/language-fi.avif" width="24" height="16" alt="Finnish" aria-hidden="true" loading="lazy"><span lang="en">Finnish</span></label><label><input type="radio" name="language" value="fr"><img src="/pr/73/img/language-fr.avif" width="24" height="16" alt="French" aria-hidden="true" loading="lazy"><span lang="en">French</span></label><label><input type="radio" name="language" value="it" checked><img src="/pr/73/img/language-it.avif" width="24" height="16" alt="Italian" aria-hidden="true" loading="lazy"><span lang="en">Italian</span></label><label><input type="radio" name="language" value="pl"><img src="/pr/73/img/language-pl.avif" width="24" height="16" alt="Polish" aria-hidden="true" loading="lazy"><span lang="en">Polish</span></label><label><input type="radio" name="language" value="pt"><img src="/pr/73/img/language-pt.avif" width="24" height="16" alt="Portuguese" aria-hidden="true" loading="lazy"><span lang="en">Portuguese</span></label><label><input type="radio" name="language" value="ro"><img src="/pr/73/img/language-ro.avif" width="24" height="16" alt="Romanian" aria-hidden="true" loading="lazy"><span lang="en">Romanian</span></label><label><input type="radio" name="language" value="sv"><img src="/pr/73/img/language-sv.avif" width="24" height="16" alt="Swedish" aria-hidden="true" loading="lazy"><span lang="en">Swedish</span></label><label><input type="radio" name="language" value="uk"><img src="/pr/73/img/language-uk.avif" width="24" height="16" alt="Ukrainian" aria-hidden="true" loading="lazy"><span lang="en">Ukrainian</span></label></form>
+        </dialog>
+      </div>
+    </nav>
+  </div>
+</header>
+  <main id="main-content">
+  <nav class="site-breadcrumb" aria-label="Percorso di navigazione"><div class="container"><ol><li><a href="/pr/73/it/">Home</a></li><li><a href="/pr/73/it/docs/">Documentazione</a></li><li aria-current="page">Componenti di G3W-SUITE</li></ol><a class="site-edit-link" href="https://github.com/g3w-suite/g3w-suite.github.io/edit/vanilla/src/docs/components-of-g3w-suite.md">Modifica</a></div></nav>
+  <div class="page-header"><div class="container"><h1 id="componenti-di-g3w-suite"><span id="components-of-g3w-suite"></span>Componenti di G3W-SUITE</h1></div></div>
+  <div class="docs-layout">
+    <div class="docs-content">
+      
+<h2 id="versioni-e-compatibilità"><a class="docs-heading-link" href="#versioni-e-compatibilità"><span id="versions-and-compatibility"></span>Versioni e compatibilità</a></h2>
+<p>Questo manuale fa riferimento a G3W-ADMIN 3.11.4, che include G3W-CLIENT 4.1.5. Per le installazioni Docker, usa il ramo <code>v3.11.x</code> di G3W-SUITE-DOCKER.</p>
+<p><a href="/pr/73/it/docs/versions-and-compatibility/">Confronta le versioni supportate e i relativi requisiti</a>.</p>
+<p>Per approfondire, consulta le pagine generate da DeepWiki per <a href="https://deepwiki.com/g3w-suite/g3w-client">G3W-CLIENT</a>, <a href="https://deepwiki.com/g3w-suite/g3w-admin">G3W-ADMIN</a> e <a href="https://deepwiki.com/g3w-suite/g3w-suite-docker">G3W-SUITE-DOCKER</a>. Potrebbero descrivere una revisione diversa: per la versione stabile fai riferimento a questo manuale.</p>
+<h2 id="infrastruttura-tecnologica"><a class="docs-heading-link" href="#infrastruttura-tecnologica"><span id="technological-infrastructure"></span>Infrastruttura tecnologica</a></h2>
+<p>Il sistema di pubblicazione si basa su una serie di strumenti e software per sistemi operativi.</p>
+<ul>
+<li><strong><code>PostgreSQL/PostGIS</code></strong>: per la gestione dei dati applicativi</li>
+<li><strong><code>PostgreSQL/PostGIS</code> o <code>SpatiaLite</code></strong>: per la gestione dei dati geografici</li>
+<li><strong><code>QGIS Server LTR</code></strong> come server per i servizi OGC</li>
+<li><strong><code>G3W-ADMIN</code> - il componente di amministrazione</strong>: sviluppato in <strong><code>Python</code></strong> con <strong><code>Django</code></strong></li>
+<li><strong><code>G3W-CLIENT</code> - il client cartografico</strong>: realizzato con <strong>OpenLayers 10</strong> e <strong>Vue 2</strong></li>
+<li>Le principali librerie utilizzate per gestire e visualizzare la componente geografica e per l&#39;interazione con l&#39;utente sono: <strong><code>OpenLayers, Bootstrap, jQuery, Lodash</code> e <code>Vue.js</code></strong>.</li>
+<li><strong><code>Gulp.js</code></strong> come task runner</li>
+</ul>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="G3W-CLIENT scambia richieste REST e OGC con G3W-ADMIN, che usa PostgreSQL, PostGIS e QGIS Server"><pre class="mermaid" aria-hidden="true">flowchart TB
+  client[&quot;G3W-CLIENT&lt;br/&gt;OpenLayers + Vue.js&quot;]
+  admin[&quot;G3W-ADMIN&lt;br/&gt;Django&quot;]
+  app[(&quot;PostgreSQL&lt;br/&gt;Dati applicativi&quot;)]
+  geo[(&quot;PostgreSQL + PostGIS&lt;br/&gt;Dati geografici&quot;)]
+  server[&quot;QGIS Server&quot;]
+  client &lt;--&gt;|REST API| admin
+  client &lt;--&gt;|Servizi OGC| admin
+  admin &lt;--&gt; app
+  admin &lt;--&gt; geo
+  admin &lt;--&gt;|OWS proxy| server
+  server &lt;--&gt; geo</pre></figure>
+
+
+
+<p>Di seguito è riportato un diagramma del flusso di lavoro standard.</p>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="Chi pubblica carica un progetto QGIS e ne imposta i permessi; il client web si inizializza tramite G3W-ADMIN, che poi inoltra le richieste OGC a QGIS Server"><pre class="mermaid" aria-hidden="true">sequenceDiagram
+  actor Publisher as Chi pubblica
+  participant Client as G3W-CLIENT
+  participant Admin as G3W-ADMIN
+  participant Server as QGIS Server
+  Publisher-&gt;&gt;Admin: Carica il progetto QGIS e configura permessi e opzioni
+  Note right of Admin: Memorizza nel database le informazioni sul progetto e sui layer
+  Client-&gt;&gt;Admin: Richiede la configurazione iniziale del progetto
+  Admin-&gt;&gt;Server: GetProjectSettings
+  Server--&gt;&gt;Admin: Informazioni aggiuntive sul progetto
+  Admin--&gt;&gt;Client: Configurazione del progetto, memorizzata e integrata
+  Client-&gt;&gt;Admin: Richiede un servizio OGC
+  Admin-&gt;&gt;Server: Inoltra la richiesta OWS
+  Server--&gt;&gt;Admin: Risposta OWS
+  Admin--&gt;&gt;Client: Inoltra la risposta OWS</pre></figure>
+
+
+
+<h2 id="g3w-admin"><a class="docs-heading-link" href="#g3w-admin">G3W-ADMIN</a></h2>
+<p><img src="/pr/73/img/manual-english-g3wadmin-django-administration.avif" alt="Interfaccia di amministrazione G3W-ADMIN" loading="lazy"></p>
+<p>G3W-ADMIN è l&#39;applicazione server Django alla base di G3W-SUITE. Pubblica mappe web dai progetti QGIS e offre gli strumenti di amministrazione per gestirle.</p>
+<h3 id="pubblica-e-amministra"><a class="docs-heading-link" href="#pubblica-e-amministra"><span id="publish-and-administer"></span>Pubblica e amministra</a></h3>
+<p>Pubblica progetti QGIS tramite QGIS Server, organizzali in gruppi cartografici e gestisci utenti, gruppi, permessi e impostazioni dei progetti.</p>
+<h3 id="estendi-la-piattaforma"><a class="docs-heading-link" href="#estendi-la-piattaforma"><span id="extend-the-platform"></span>Estendi la piattaforma</a></h3>
+<p>I moduli opzionali aggiungono funzionalità come l&#39;integrazione con QGIS Processing e l&#39;autenticazione tramite servizi della Pubblica Amministrazione.</p>
+<p><a href="https://github.com/g3w-suite/g3w-admin">Visualizza il repository sorgente di G3W-ADMIN</a> · <a href="/pr/73/it/docs/publish-and-update-webgis-services/">Consulta la guida di amministrazione</a></p>
+<h2 id="g3w-client"><a class="docs-heading-link" href="#g3w-client">G3W-CLIENT</a></h2>
+<p><img src="/pr/73/img/manual-english-g3wclient-interface.avif" alt="Interfaccia cartografica web di G3W-CLIENT" loading="lazy"></p>
+<p>G3W-CLIENT è l&#39;applicazione cartografica basata su browser per esplorare e utilizzare i dati pubblicati da G3W-SUITE.</p>
+<h3 id="esplora-e-lavora-con-le-mappe"><a class="docs-heading-link" href="#esplora-e-lavora-con-le-mappe"><span id="explore-and-work-with-maps"></span>Esplora e lavora con le mappe</a></h3>
+<p>Usa gli strumenti di navigazione, ricerca, identificazione e interrogazione, i layout di stampa, i grafici e le tabelle dati. Se abilitata nel progetto, è possibile modificare feature e record correlati direttamente dal browser.</p>
+<h3 id="adattato-a-ogni-progetto"><a class="docs-heading-link" href="#adattato-a-ogni-progetto"><span id="adapted-to-each-project"></span>Adattato a ogni progetto</a></h3>
+<p>Il client utilizza la configurazione del progetto QGIS per layer, moduli, stili e contenuti cartografici, ed è fruibile da desktop e dispositivi mobili.</p>
+<p><a href="https://github.com/g3w-suite/g3w-client">Visualizza il repository sorgente di G3W-CLIENT</a> · <a href="/pr/73/it/docs/map-client/">Consulta la guida al client</a></p>
+<h2 id="g3w-admin-processing"><a class="docs-heading-link" href="#g3w-admin-processing">G3W-ADMIN-PROCESSING</a></h2>
+<p><img src="/pr/73/img/site-g3wsuite-processing.avif" alt="Model Builder di QGIS Processing" loading="lazy"></p>
+<p>G3W-ADMIN-PROCESSING integra i modelli QGIS Processing con G3W-SUITE e rende disponibili determinati flussi di geoprocessing tramite il client web.</p>
+<h3 id="esegui-modelli-di-processing"><a class="docs-heading-link" href="#esegui-modelli-di-processing"><span id="run-processing-models"></span>Esegui modelli di processing</a></h3>
+<p>Gli amministratori possono caricare file QGIS <code>.model3</code> e configurarli per l&#39;esecuzione. In base al modello e alla distribuzione, i processi possono essere eseguiti in modo sincrono o in batch.</p>
+<p>Il modulo è un&#39;estensione opzionale e richiede un&#39;installazione compatibile di G3W-SUITE e un ambiente QGIS Processing.</p>
+<p><a href="https://github.com/g3w-suite/g3w-admin-processing">Visualizza il repository sorgente di G3W-ADMIN-PROCESSING</a> · <a href="/pr/73/it/docs/">Consulta il manuale su Processing</a></p>
+<h2 id="g3w-suite-docker"><a class="docs-heading-link" href="#g3w-suite-docker">G3W-SUITE-DOCKER</a></h2>
+<figure class="mermaid-diagram" role="img" aria-busy="true" aria-label="Flusso di pubblicazione di G3W-SUITE: i progetti QGIS vengono caricati in G3W-ADMIN, che usa QGIS Server per fornire le mappe a G3W-CLIENT"><pre class="mermaid" aria-hidden="true">flowchart LR
+  project[&quot;Progetto QGIS&quot;] --&gt;|Carica e configura| admin[&quot;G3W-ADMIN&quot;]
+  admin &lt;--&gt;|GetProjectSettings / OWS| server[&quot;QGIS Server&quot;]
+  admin &lt;--&gt;|REST / OGC| client[&quot;G3W-CLIENT&quot;]</pre></figure>
+
+
+
+<p>G3W-SUITE-DOCKER fornisce uno stack basato su Docker per eseguire G3W-SUITE e i servizi di supporto.</p>
+<h3 id="esegui-la-piattaforma-con-i-container"><a class="docs-heading-link" href="#esegui-la-piattaforma-con-i-container"><span id="run-the-platform-with-containers"></span>Esegui la piattaforma con i container</a></h3>
+<p>Lo stack integra l&#39;applicazione, QGIS Server, NGINX e i servizi PostgreSQL/PostGIS. È un punto di partenza per installazioni autonome; gli ambienti di produzione devono essere configurati e gestiti in base ai propri requisiti operativi.</p>
+<p>Segui la <a href="/pr/73/it/docs/quick-start/">guida rapida</a> per pubblicare il primo progetto e consulta la <a href="/pr/73/it/docs/docker-installation/">documentazione Docker</a> per i dettagli di configurazione.</p>
+<p><a href="https://github.com/g3w-suite/g3w-suite-docker">Visualizza il repository sorgente di G3W-SUITE-DOCKER</a></p>
+<h2 id="g3w-admin-portal"><a class="docs-heading-link" href="#g3w-admin-portal">G3W-ADMIN-PORTAL</a></h2>
+<p><img src="/pr/73/img/manual-english-g3wsuite-portal-frontend.avif" alt="Portale pubblico G3W-SUITE" loading="lazy"></p>
+<p>G3W-ADMIN-PORTAL è un portale opzionale che presenta i gruppi cartografici pubblicati attraverso un&#39;interfaccia rivolta al pubblico.</p>
+<h3 id="un-portale-personalizzato"><a class="docs-heading-link" href="#un-portale-personalizzato"><span id="a-branded-entry-point"></span>Un portale personalizzato</a></h3>
+<p>Il frontend può offrire a un&#39;organizzazione una pagina di accesso dedicata, aiutando i visitatori a trovare e aprire i progetti WebGIS messi a loro disposizione.</p>
+<p>Completa gli strumenti di pubblicazione di G3W-ADMIN e può essere adattato all&#39;identità e alle esigenze di ogni installazione.</p>
+<p><a href="https://github.com/g3w-suite/g3w-admin-portal">Visualizza il repository sorgente di G3W-ADMIN-PORTAL</a></p>
+<h2 id="g3w-admin-pdnd"><a class="docs-heading-link" href="#g3w-admin-pdnd">G3W-ADMIN-PDND</a></h2>
+<p><img src="/pr/73/img/manual-english-socialauth-login-screen.avif" alt="Schermata di accesso a G3W-SUITE" loading="lazy"></p>
+<p>G3W-ADMIN-PDND è un&#39;integrazione opzionale per collegare G3W-SUITE ai servizi di autenticazione della Piattaforma Digitale Nazionale Dati (PDND).</p>
+<h3 id="autenticazione-per-i-servizi-pubblici"><a class="docs-heading-link" href="#autenticazione-per-i-servizi-pubblici"><span id="authentication-for-public-services"></span>Autenticazione per i servizi pubblici</a></h3>
+<p>L&#39;integrazione supporta l&#39;autenticazione tramite voucher token PDND. È pensata per le installazioni che devono collegare G3W-SUITE ai servizi della Pubblica Amministrazione.</p>
+<p>Questo componente è rilasciato con licenza MIT. Consulta il repository per i requisiti di installazione e i dettagli di configurazione.</p>
+<p><a href="https://github.com/g3w-suite/g3w-admin-pdnd">Visualizza il repository sorgente di G3W-ADMIN-PDND</a></p>
+<h2 id="modifica-collaborativa"><a class="docs-heading-link" href="#modifica-collaborativa"><span id="collaborative-editing"></span>Modifica collaborativa</a></h2>
+<p><img src="/pr/73/img/manual-english-editing-client-tool.avif" alt="Strumenti di modifica di G3W-CLIENT" loading="lazy"></p>
+<p>Gli strumenti di modifica di G3W-SUITE consentono agli utenti autorizzati di aggiornare feature geografiche e record correlati dal client web, utilizzando moduli e regole configurati in QGIS.</p>
+<h3 id="collabora-sui-dati-geografici"><a class="docs-heading-link" href="#collabora-sui-dati-geografici"><span id="work-together-on-geographic-data"></span>Collabora sui dati geografici</a></h3>
+<p>La modifica può essere abilitata per layer e gruppi di utenti selezionati. Geometrie, attributi e relazioni possono essere gestiti nel browser; il blocco delle feature aiuta a prevenire modifiche in conflitto tra più utenti.</p>
+<p>Le funzionalità di modifica sono mantenute nei progetti G3W-ADMIN e G3W-CLIENT, non in un repository di plugin separato.</p>
+<p><a href="/pr/73/it/docs/editing-tools/">Consulta la guida alla modifica</a></p>
+<h2 id="principali-contributori"><a class="docs-heading-link" href="#principali-contributori"><span id="main-contributors"></span>Principali contributori</a></h2>
+<ul>
+<li>Walter Lorenzetti - Gis3W (<a href="https://github.com/wlorenzetti">@Condividi su Twitter</a>)</li>
+<li>Leonardo Lami - Gis3W (<a href="https://github.com/leolami/">@Leolami</a>)</li>
+<li>Francesco Boccacci - Gis3W (<a href="https://github.com/volterra79">@volterra79</a>)</li>
+<li>Matteo Tosi - Gis3W (<a href="https://github.com/raruto">@Raruto</a>)</li>
+<li>Andrea Antonello - Idrologia (<a href="https://github.com/moovida">@Moovida</a>)</li>
+<li>Alessandro Pasotti - QCooperative (<a href="https://github.com/elpaso">@Elpaso</a>)</li>
+<li>Luigi Pirelli - QCooperative (<a href="https://github.com/luipir">@lui/lei</a>)</li>
+<li>Mazano - Kartoza (<a href="https://github.com/NyakudyaA">@NyakudyaA</a>) (Dockerization refactoring)</li>
+<li>Tudor Barascu - Ingegneria QTIBIA/QCooperative (<a href="https://github.com/tudorbarascu">@Tudorbara</a>)</li>
+<li>Alexander Bruy<a href="https://github.com/alexbruy">@Agricoltura</a>)</li>
+<li>David Mariscal Fernández (<a href="mailto:davidxmariscalxfernandez@gmail.com">davidxmariscalxfernandez@gmail.com</a>)</li>
+</ul>
+
+    </div>
+    <nav class="docs-nav" aria-label="Navigazione della documentazione">
+      <form class="docs-search" role="search" data-index-url="/pr/73/it/docs/search-index.json"
+        data-searching="Ricerca in corso..."
+        data-empty="Nessun risultato."
+        data-results="Risultati della ricerca"
+        data-error="Ricerca non disponibile. Riprova.">
+        <label for="docs-search-input" class="sr-only">Cerca nella documentazione</label>
+        <input id="docs-search-input" type="search" name="q" placeholder="Cerca nella documentazione" autocomplete="off" aria-controls="docs-search-results">
+      </form>
+      <div id="docs-search-results" class="docs-search-results" role="status" aria-live="polite" hidden></div>
+      <details class="docs-release-notes"><summary>Changelog</summary><a href="/pr/73/it/news/v3.11/">Versione 3.11</a><a href="/pr/73/it/news/v3.10/">Versione 3.10</a><a href="/pr/73/it/news/v3.9/">Versione 3.9</a><a href="/pr/73/it/news/v3.8/">Versione 3.8</a><a href="/pr/73/it/news/v3.7/">Versione 3.7</a><a href="/pr/73/it/news/v3.6/">Versione 3.6</a><a href="/pr/73/it/news/v3.5/">Versione 3.5</a><a href="/pr/73/it/news/v3.4/">Versione 3.4</a><a href="/pr/73/it/news/v3.3/">Versione 3.3</a><a href="/pr/73/it/news/v3.2/">Versione 3.2</a><a href="/pr/73/it/news/v3.1/">Versione 3.1</a><a href="/pr/73/it/news/v3.0/">Versione 3.0</a></details>
+      <section><details open><summary><h2>Per iniziare</h2></summary><a href="/pr/73/it/docs/">Manuale G3W-SUITE 3.11</a><a href="/pr/73/it/docs/quick-start/">Guida rapida</a><a href="/pr/73/it/docs/demo/">Demo</a><a href="/pr/73/it/docs/publish-a-webgis-service/">Pubblicare un servizio WebGIS</a><a href="/pr/73/it/docs/try-layer-tools-in-the-demo/">Provare gli strumenti dei layer nella demo</a><a href="/pr/73/it/docs/try-online-editing/">Provare la modifica online</a><a href="/pr/73/it/docs/components-of-g3w-suite/" aria-current="page">Componenti di G3W-SUITE</a><a href="/pr/73/it/docs/versions-and-compatibility/">Versioni e compatibilità</a></details></section><section><details><summary><h2>Installare e mantenere</h2></summary><a href="/pr/73/it/docs/docker-installation/">Installazione con Docker</a><a href="/pr/73/it/docs/manual-installation/">Installazione manuale</a><a href="/pr/73/it/docs/docker-environment-variables/">Variabili d&#39;ambiente di Docker</a><a href="/pr/73/it/docs/settings/">Impostazioni</a><a href="/pr/73/it/docs/social-login/">Accesso con account social</a><a href="/pr/73/it/docs/double-factor-authentication-2fa/">Autenticazione a due fattori (2FA)</a></details></section><section><details><summary><h2>Preparare e pubblicare un WebGIS</h2></summary><a href="/pr/73/it/docs/manage-qgis-data/">Gestire i dati QGIS</a><a href="/pr/73/it/docs/qgis-project-settings/">QGIS: impostazioni del progetto</a><a href="/pr/73/it/docs/project-properties/">Proprietà del progetto</a><a href="/pr/73/it/docs/layer-properties/">Proprietà dei layer</a><a href="/pr/73/it/docs/webgis-roles-and-organization/">Ruoli e organizzazione WebGIS</a><a href="/pr/73/it/docs/access-policy-examples/">Esempi di criteri di accesso</a><a href="/pr/73/it/docs/administration-panel/">Pannello di amministrazione</a><a href="/pr/73/it/docs/users-and-macro-groups/">Utenti e macrogruppi</a><a href="/pr/73/it/docs/cartographic-groups/">Gruppi cartografici</a><a href="/pr/73/it/docs/manage-cartographic-groups/">Gestire i gruppi cartografici</a><a href="/pr/73/it/docs/publish-and-update-webgis-services/">Pubblicare e aggiornare i servizi WebGIS</a><a href="/pr/73/it/docs/g3w-suite-base-layers/">Livelli di base di G3W-SUITE</a><a href="/pr/73/it/docs/group-base-layers-and-languages/">Layer di base e lingue dei gruppi</a><a href="/pr/73/it/docs/layer-tools/">Strumenti dei layer</a><a href="/pr/73/it/docs/layer-visibility-and-constraints/">Visibilità e vincoli dei layer</a><a href="/pr/73/it/docs/search-widgets/">Widget di ricerca</a><a href="/pr/73/it/docs/configure-charts/">Configurare i grafici</a></details></section><section><details><summary><h2>Usare e personalizzare il WebGIS</h2></summary><a href="/pr/73/it/docs/access-portal/">Portale di accesso</a><a href="/pr/73/it/docs/map-client/">Client cartografico</a><a href="/pr/73/it/docs/map-navigation-and-queries/">Navigazione e interrogazione della mappa</a><a href="/pr/73/it/docs/map-queries-and-results/">Interrogazioni e risultati della mappa</a><a href="/pr/73/it/docs/layers-and-attribute-table/">Layer e tabella degli attributi</a><a href="/pr/73/it/docs/map-tools/">Strumenti della mappa</a><a href="/pr/73/it/docs/bottom-panel-and-time-series/">Pannello inferiore e serie temporali</a><a href="/pr/73/it/docs/online-editing/">Modifica online</a><a href="/pr/73/it/docs/prepare-a-project-for-editing/">Preparare un progetto per la modifica</a><a href="/pr/73/it/docs/editing-permissions/">Permessi di modifica</a><a href="/pr/73/it/docs/editing-tools/">Strumenti di modifica</a><a href="/pr/73/it/docs/editing-related-records/">Modificare i record correlati</a><a href="/pr/73/it/docs/editing-constraints/">Vincoli per la modifica</a><a href="/pr/73/it/docs/geocoding/">Geocodifica</a><a href="/pr/73/it/docs/branding/">Personalizzazione del marchio</a></details></section><section><details><summary><h2>Integrare e contribuire</h2></summary><a href="/pr/73/it/docs/editing-via-iframe/">Modifica tramite IFRAME</a><a href="/pr/73/it/docs/elasticsearch-integration/">Integrazione Elasticsearch</a><a href="/pr/73/it/docs/translate-g3w-suite/">Tradurre G3W-SUITE</a></details></section>
+    </nav>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <section class="footer-help" aria-labelledby="footer-help-title">
+      <div class="section-intro">
+        <h2 id="footer-help-title">Hai bisogno di aiuto?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Forum della comunità</h3>
+          <p>Fai domande, segnala problemi e confrontati con altri utenti e sviluppatori: è gratuito.</p>
+          <a href="https://github.com/g3w-suite/community/discussions" target="_blank" rel="noopener" class="btn btn--outline btn--sm mt-2">Vai al forum →</a>
+        </div>
+        <div class="contact-info">
+          <h3>Assistenza professionale</h3>
+          <p>Installazione, formazione e sviluppo su misura. A cura di <a href="https://www.gis3w.it" target="_blank" rel="noopener">Gis3W</a>, main sponsor del progetto.</p>
+          <a href="mailto:info@gis3w.it?subject=Supporto G3W-SUITE" class="btn btn--outline btn--sm mt-2">Scrivi a info@gis3w.it →</a>
+        </div>
+      </div>
+    </section>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h5>Progetto</h5>
+        <nav class="footer-links" aria-label="Link progetto">
+          <a href="/pr/73/it/about/#open-source-ecosystem">Funzionalità</a>
+          <a href="/pr/73/it/about/#g3w-admin">Componenti</a>
+          <a href="/pr/73/it/news/">Novità</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Supporto</h5>
+        <nav class="footer-links" aria-label="Link supporto">
+          <a href="/pr/73/it/docs/">Documentazione</a>
+          <a href="/pr/73/it/docs/quick-start/">Guida rapida</a>
+          <a href="https://github.com/g3w-suite/g3w-client/issues" target="_blank" rel="noopener">Segnala un problema</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Community</h5>
+        <nav class="footer-links" aria-label="Link community">
+          <a href="/pr/73/it/docs/demo/#try-the-live-demo">Demo</a>
+          <a href="/pr/73/it/community/">Community</a>
+          <a href="/pr/73/it/sponsors/">Sponsor</a>
+          <a href="https://github.com/g3w-suite" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosistema</h5>
+        <nav class="footer-links" aria-label="Link ecosistema">
+          <a href="/pr/73/it/news/merginmaps/">Mergin Maps</a>
+          <a href="https://www.qgis.org/" target="_blank" rel="noopener">QGIS</a>
+          <a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">Licenza MPL 2.0</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <div class="footer-signature">
+        <a class="footer-logo" href="/pr/73/it/" aria-label="Home G3W-SUITE">
+          <img src="/pr/73/img/site-g3w-suite-logo.avif" alt="G3W-SUITE" loading="lazy">
+        </a>
+        <div class="footer-copy">
+          <p>Open source WebGIS per QGIS.</p>
+          <p><a href="https://www.mozilla.org/en-US/MPL/2.0/" target="_blank" rel="noopener">MPL 2.0</a></p>
+        </div>
+      </div>
+      <ul class="footer-social" aria-label="Link social">
+        <li><a href="https://mapstodon.space/@gis3w" target="_blank" rel="noopener" aria-label="Mastodon">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#mastodon"></use></svg></a></li>
+        <li><a href="https://twitter.com/_gis3w_" target="_blank" rel="noopener" aria-label="X">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#twitter"></use></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/gis3w" target="_blank" rel="noopener" aria-label="LinkedIn">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#linkedin"></use></svg></a></li>
+        <li><a href="https://github.com/g3w-suite" target="_blank" rel="noopener" aria-label="GitHub">        <svg class="icon" aria-hidden="true"><use href="/pr/73/icons.svg#github"></use></svg></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<template id="youtube-consent-dialog">
+  <div class="youtube-consent__dialog">
+    <h2>Avviso privacy</h2>
+    <p>Questo è un contenuto esterno ospitato su YouTube. Quando lo riproduci, può memorizzare cookie e trattare i tuoi dati. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Informativa privacy</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termini di servizio</a></p>
+    <div class="youtube-consent__actions">
+      <button type="button" data-youtube-consent="once">Accetta e riproduci</button>
+      <button type="button" data-youtube-consent="remember">Accetta e non chiedere più</button>
+    </div>
+  </div>
+</template>
+
+<script src="/pr/73/app.js"></script>
+
+</body>
+</html>
