@@ -5,39 +5,29 @@ description: Bring QGIS projects into everyday work with an open, modular WebGIS
 
 # Open Source Ecosystem
 
-G3W-SUITE is made of modular open source components, available on [GitHub](https://github.com/g3w-suite).
+**G3W-SUITE** is an open-source application framework, made of modular open source components, available under MPL license on [GitHub](https://github.com/g3w-suite), It's based on Django/Python and QGIS Server. It is designed to publish, manage, and share map projects created in **QGIS Desktop** directly as **WebGIS** services.
 
-- web map client
-- QGIS publishing
-- online editing
-- relational editing
-- multi-user feature-lock
-- query builder
-- joins & relations 1:N / N:M
-- DataPlotly
-- QGIS print layouts
-- atlases
-- OSM base maps
-- geolocation
-- tablet & smartphone
-- geographic constraints
-- alphanumeric constraints
-- permissions management
-- PostgreSQL / PostGIS
-- Oracle Spatial
-- SQLite / SpatiaLite
-- GeoPackage
-- Shapefile
-- raster
-- WMS / WFS
-- cadastre
-- CDU
-- civic address register
-- RNDT / INSPIRE
-- PDND
-- public administration
+The key strength of G3W-SUITE lies in its **native integration with QGIS**: desktop projects can be published directly from the suite, and the resulting WebGIS service faithfully inherits the original graphic styling, table relationships, editing forms, print layouts, and much more.
+
+Its various supplementary modules make it an ideal tool for **Public administrations** (such as local government bodies, parks, and land reclamation consortia), **Universities**, **Research centers**, **Multi-utility** companies, and **professional firms** operating across a wide range of sectors.
+
 
 [Features](/en/about/#open-source-ecosystem) · [Demo](/en/docs/demo/) · [Components](/en/about/#g3w-admin) · [People](/en/about/#governing-board) · [Versions and compatibility](/en/docs/versions-and-compatibility/)
+
+## The project
+
+![{{t 'G3W-SUITE client interface'}}](/img/g3wsuite_client.avif)
+
+**Main capabilities**
+
+ - **"One-Click" Instant Publishing**: Transforms QGIS projects into ready-to-use web mapping portals, preserving complex symbology, map themes, joins, relations, print layouts, and more.
+ - **Web-based Geometric and Alphanumeric Editing**: Enables the creation, modification, and deletion of geometries and attributes directly from a browser—including on tablets or smartphones, with GPS support—while inheriting the forms, widgets, and validation constraints defined in QGIS. Includes feature-locking functionality for secure multi-user editing, as well as an offline mode.
+ - **Granular Profiling and ACLs**: Allows for the management of users, groups, and roles (including authentication via SPID/CIE or corporate identity systems), defining who can view, query, or edit specific projects, individual layers, or even defined geographic areas (using geographic and alphanumeric constraints).
+ - **In-Browser Analysis and Geoprocessing**: Integrates models created with the QGIS Processing Model Designer (via the QProcessing module) to perform server-side spatial processing directly from the web interface; also supports interactive charts (DataPlotly) and time-series data.
+ - **Interoperability and OGC Standards**: Natively exposes standard WMS, WFS, and WCS services, and supports metadata compliant with **INSPIRE** directives and the **RNDT** (National Repository of Territorial Data).
+ - **Printing and Reporting**: Leverages print layouts configured within QGIS, including the automated generation of map atlases in PDF format.
+
+[g3w-suite](https://github.com/g3w-suite "github-button") [Manual](/en/docs/)
 
 ## [G3W-ADMIN](/en/docs/components-of-g3w-suite/#g3w-admin)
 
