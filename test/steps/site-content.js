@@ -46,7 +46,11 @@ Then('the board and contributors are shuffled independently on localized pages',
 Then('the governing board and team are listed separately and news credits link to the board', function () {
   const groups = {
     'governing-board': ['francesco-boccacci', 'leonardo-lami', 'matteo-tosi', 'walter-lorenzetti'],
-    contributors: ['alessandro-pasotti', 'andrea-antonello', 'matteo-ghetta', 'tudor-barascu'],
+    contributors: [
+      'admire-nyakudya', 'alessandro-pasotti', 'alexander-bruy', 'alexandre-gacon',
+      'andrea-antonello', 'giovanni-allegri', 'ivan-ivanov', 'luigi-pirelli',
+      'matteo-ghetta', 'tudor-barascu',
+    ],
   };
   const news = fs.readdirSync(path.resolve('src', 'news')).filter(file => /^\d{4}-\d{2}-\d{2}-.+\.md$/.test(file));
   for (const lang of languages) {
@@ -63,7 +67,7 @@ Then('the governing board and team are listed separately and news credits link t
         members.map(member => `/${lang}/about/${member}/`),
         `${lang}: ${id} members`
       );
-      assert.equal(section.find('li img[alt]').length, members.length, `${lang}: ${id} portraits`);
+      assert.equal(section.find('li img[alt]:not([alt=""])').length, members.length, `${lang}: ${id} portrait alt text`);
     }
     for (const file of news) {
       const article = readPage(path.join(staticDir, lang, 'news', newsSlug(file), 'index.html')).$;
