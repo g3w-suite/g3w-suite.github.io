@@ -120,14 +120,14 @@ Then('the build supports a project base path without broken internal links', fun
     assert.ok(llmsFull.includes(`](${prefix}/en/docs/`), 'llms-full.txt links must include the project base path');
     const robots = fs.readFileSync(path.join(staticDir, 'robots.txt'), 'utf8');
     const sitemap = fs.readFileSync(path.join(staticDir, 'sitemap.xml'), 'utf8');
-    assert.ok(robots.includes(`Sitemap: https://www.g3wsuite.it${prefix}/sitemap.xml`), 'robots.txt must link to the prefixed sitemap');
+    assert.ok(robots.includes(`Sitemap: https://g3wsuite.it${prefix}/sitemap.xml`), 'robots.txt must link to the prefixed sitemap');
     for (const lang of languages) {
       for (const file of htmlFiles(path.join(staticDir, lang))) {
         if (path.relative(path.join(staticDir, lang), file) === path.join('404', 'index.html')) continue;
         const route = path.relative(staticDir, file).split(path.sep).join('/').replace(/index\.html$/, '');
-        assert.ok(sitemap.includes(`<loc>https://www.g3wsuite.it${prefix}/${route}</loc>`), `${file}: missing from sitemap`);
+        assert.ok(sitemap.includes(`<loc>https://g3wsuite.it${prefix}/${route}</loc>`), `${file}: missing from sitemap`);
       }
-      assert.ok(!sitemap.includes(`<loc>https://www.g3wsuite.it${prefix}/${lang}/404/</loc>`), `${lang}: 404 page must not be in sitemap`);
+      assert.ok(!sitemap.includes(`<loc>https://g3wsuite.it${prefix}/${lang}/404/</loc>`), `${lang}: 404 page must not be in sitemap`);
     }
     const italianDocs = readPage(path.join(staticDir, 'it', 'docs', 'index.html')).$;
     assert.equal(italianDocs('html').attr('lang'), 'it');
@@ -161,14 +161,17 @@ Then('all language-specific not-found pages have the shared header and footer', 
     assert.equal(form.attr('action'), 'https://www.google.com/search', `${lang}: missing Google search form`);
     assert.equal(form.attr('method'), 'get');
     assert.equal(form.find('input[type="search"][name="q"][required]').length, 1);
-    assert.equal(form.find('input[name="as_sitesearch"]').attr('value'), 'www.g3wsuite.it');
+    assert.equal(form.find('input[name="as_sitesearch"]').attr('value'), 'g3wsuite.it');
     assert.equal(form.find('button[type="submit"]').text(), expectedSearch);
     assert.equal(form.find('input[type="search"]').attr('placeholder'), expectedSearch);
     assert.equal(form.find('label').attr('for'), form.find('input[type="search"]').attr('id'));
     assert.equal(page('.docs-search, #docs-search-results').length, 0);
   }
   const sitemap = fs.readFileSync(path.join(staticDir, 'sitemap.xml'), 'utf8');
-  assert.ok(languages.every(lang => !sitemap.includes(`<loc>https://www.g3wsuite.it/${lang}/404/</loc>`)));
+  const locations = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1]);
+  assert.ok(locations.length > 0 && locations.every(url => new URL(url).origin === 'https://g3wsuite.it'));
+  assert.ok(languages.every(lang => !locations.includes(`https://g3wsuite.it/${lang}/404/`)));
+  assert.match(fs.readFileSync(path.join(staticDir, 'robots.txt'), 'utf8'), /^Sitemap: https:\/\/g3wsuite\.it\/sitemap\.xml$/m);
 });
 
 Then('missing routes preserve their address and select the appropriate language', async function () {
@@ -194,7 +197,7 @@ Then('missing routes preserve their address and select the appropriate language'
       location: { pathname, search: '?example=1', hash: '#details', replace: url => { redirected = url; } },
       document: {
         currentScript: { src: 'https://example.test/app.js' },
-        body: { classList: { contains: () => true } },
+        body: { classList: { contains: name => name === 'page-404' } },
         documentElement: element,
         querySelector: () => null,
         querySelectorAll: selector => selector.startsWith('link[') ? alternates : [],
