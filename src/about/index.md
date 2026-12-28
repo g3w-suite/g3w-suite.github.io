@@ -118,7 +118,7 @@ Check out the public roadmap, join the community discussions or sponsor G3W-SUIT
 ### {{t 'Governing board'}}
 
 - [![Francesco Boccacci](https://github.com/volterra79.png?size=240) Francesco Boccacci (@volterra79)](/en/about/francesco-boccacci/)
-- [![Leonardo Lami](https://github.com/leolami.png?size=240) Leonardo Lami](/en/about/leonardo-lami/)
+- [![Leonardo Lami](https://github.com/leonardo-lami.png?size=240) Leonardo Lami](/en/about/leonardo-lami/)
 - [![Matteo Tosi](https://github.com/Raruto.png?size=240) Matteo Tosi (@Raruto)](/en/about/matteo-tosi/)
 - [![Walter Lorenzetti](https://github.com/wlorenzetti.png?size=240) Walter Lorenzetti (@wlorenzetti)](/en/about/walter-lorenzetti/)
 
