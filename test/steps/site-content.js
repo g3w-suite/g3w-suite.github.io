@@ -7,7 +7,31 @@ const { runInNewContext } = require('node:vm');
 const { Then } = require('@cucumber/cucumber');
 const { load } = require('cheerio');
 const { staticDir, languages, filesIn, htmlFiles, pageSourceFiles, newsSlug, readPage } = require('../support/site');
+const { languages: siteLanguages } = require('../../utils/config');
 const { extractPageMetadata } = require('../../utils/translations');
+
+Then('contributor portraits and profile titles preserve their identifiers', function () {
+  const profiles = ['admire-nyakudya', 'alexander-bruy', 'alexandre-gacon', 'giovanni-allegri', 'ivan-ivanov', 'luigi-pirelli'];
+  for (const lang of siteLanguages) {
+    const about = readPage(path.join(staticDir, lang, 'about', 'index.html')).$;
+    for (const id of ['governing-board', 'contributors']) {
+      const portraits = about(`#${id}`).closest('h3').next('ul').find('li img');
+      assert.ok(portraits.length, `${lang}: missing ${id} portraits`);
+      portraits.each((_, image) => {
+        const handle = new URL(about(image).attr('src')).pathname.split('/').pop().replace(/\.png$/, '');
+        assert.equal(about(image).attr('alt'), handle, `${lang}: ${handle} portrait`);
+      });
+    }
+    for (const profile of profiles) {
+      const $ = readPage(path.join(staticDir, lang, 'about', profile, 'index.html')).$;
+      assert.match($('head title').text(), /G3W-Suite$/, `${lang}: ${profile} title`);
+    }
+    if (lang !== 'uk') {
+      const admire = readPage(path.join(staticDir, lang, 'about', 'admire-nyakudya', 'index.html')).$;
+      assert.equal(admire('main h1').text().trim(), 'Admire Nyakudya', `${lang}: contributor name`);
+    }
+  }
+});
 
 Then('the board and contributors are shuffled independently on localized pages', async function () {
   const script = fs.readFileSync(path.join(staticDir, 'app.js'), 'utf8');
