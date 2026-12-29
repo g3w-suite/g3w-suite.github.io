@@ -1,15 +1,15 @@
 ---
 title: Alexander Bruy - G3W-Suite
-description: Alexander Bruy contributed Ukrainian localization to G3W-CLIENT and develops open-source GIS tools, including GDAL-Pascal.
+description: Alexander Bruy added Ukrainian localization to G3W-CLIENT and works on QGIS, plugins, and other open-source GIS.
 ---
 
 # Alexander Bruy
 
 ![Alexander Bruy](https://github.com/alexbruy.png?size=400)
 
-**I contribute to open-source GIS through GDAL-related tools, QGIS plugins and web map localization.**
+**I work on open-source GIS, focusing on QGIS and QGIS plugin development, with occasional contributions to GDAL, SAGA GIS, and other GIS projects.**
 
-[GitHub profile](https://github.com/alexbruy)
+[GitHub](https://github.com/alexbruy) · [Codeberg](https://codeberg.org/alexbruy) · [LinkedIn](https://www.linkedin.com/in/alexander-bruy/) · [Website](https://bruy.me/)
 
 ## In G3W-SUITE
 
@@ -17,6 +17,8 @@ I brought Ukrainian to G3W-CLIENT by adding its language catalog and registering
 
 ## Beyond G3W-SUITE
 
-My public repositories include [GDAL-Pascal](https://github.com/alexbruy/gdal-pascal), which provides Pascal bindings for GDAL so Pascal applications can use its geospatial tools, and [MergeShapes](https://github.com/alexbruy/mergeshapes), a QGIS plugin for merging shapefiles. MergeShapes is deprecated; its repository points users to QGIS Processing as an alternative.
+I am a QGIS core developer and plugin author. My projects include [Photo2Shape](https://bruy.me/plugins/photo2shape/) and [QConsolidate](https://bruy.me/plugins/qconsolidate/), as well as QGIS Processing providers for TauDEM, SAGA, and WhiteboxTools, alongside [other plugins](https://bruy.me/plugins/).
+
+Besides code, I have co-authored *QGIS By Example* and *QGIS 2 Cookbook* for Packt Publishing, and served as a technical reviewer for other GIS books.
 
 [Back to the project](/en/about/ "outline-button")
