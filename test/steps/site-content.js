@@ -7,7 +7,31 @@ const { runInNewContext } = require('node:vm');
 const { Then } = require('@cucumber/cucumber');
 const { load } = require('cheerio');
 const { staticDir, languages, filesIn, htmlFiles, pageSourceFiles, newsSlug, readPage } = require('../support/site');
+const { languages: siteLanguages } = require('../../utils/config');
 const { extractPageMetadata } = require('../../utils/translations');
+
+Then('contributor portraits and profile titles preserve their identifiers', function () {
+  const profiles = ['admire-nyakudya', 'alexander-bruy', 'alexandre-gacon', 'giovanni-allegri', 'ivan-ivanov', 'luigi-pirelli'];
+  for (const lang of siteLanguages) {
+    const about = readPage(path.join(staticDir, lang, 'about', 'index.html')).$;
+    for (const id of ['governing-board', 'contributors']) {
+      const portraits = about(`#${id}`).closest('h3').next('ul').find('li img');
+      assert.ok(portraits.length, `${lang}: missing ${id} portraits`);
+      portraits.each((_, image) => {
+        const handle = new URL(about(image).attr('src')).pathname.split('/').pop().replace(/\.png$/, '');
+        assert.equal(about(image).attr('alt'), handle, `${lang}: ${handle} portrait`);
+      });
+    }
+    for (const profile of profiles) {
+      const $ = readPage(path.join(staticDir, lang, 'about', profile, 'index.html')).$;
+      assert.match($('head title').text(), /G3W-Suite$/, `${lang}: ${profile} title`);
+    }
+    if (lang !== 'uk') {
+      const admire = readPage(path.join(staticDir, lang, 'about', 'admire-nyakudya', 'index.html')).$;
+      assert.equal(admire('main h1').text().trim(), 'Admire Nyakudya', `${lang}: contributor name`);
+    }
+  }
+});
 
 Then('the board and contributors are shuffled independently on localized pages', async function () {
   const script = fs.readFileSync(path.join(staticDir, 'app.js'), 'utf8');
@@ -46,7 +70,11 @@ Then('the board and contributors are shuffled independently on localized pages',
 Then('the governing board and team are listed separately and news credits link to the board', function () {
   const groups = {
     'governing-board': ['francesco-boccacci', 'leonardo-lami', 'matteo-tosi', 'walter-lorenzetti'],
-    contributors: ['alessandro-pasotti', 'andrea-antonello', 'matteo-ghetta', 'tudor-barascu'],
+    contributors: [
+      'admire-nyakudya', 'alessandro-pasotti', 'alexander-bruy', 'alexandre-gacon',
+      'andrea-antonello', 'giovanni-allegri', 'ivan-ivanov', 'luigi-pirelli',
+      'matteo-ghetta', 'tudor-barascu',
+    ],
   };
   const news = fs.readdirSync(path.resolve('src', 'news')).filter(file => /^\d{4}-\d{2}-\d{2}-.+\.md$/.test(file));
   for (const lang of languages) {
@@ -63,7 +91,7 @@ Then('the governing board and team are listed separately and news credits link t
         members.map(member => `/${lang}/about/${member}/`),
         `${lang}: ${id} members`
       );
-      assert.equal(section.find('li img[alt]').length, members.length, `${lang}: ${id} portraits`);
+      assert.equal(section.find('li img[alt]:not([alt=""])').length, members.length, `${lang}: ${id} portrait alt text`);
     }
     for (const file of news) {
       const article = readPage(path.join(staticDir, lang, 'news', newsSlug(file), 'index.html')).$;

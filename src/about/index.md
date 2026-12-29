@@ -117,14 +117,20 @@ Check out the public roadmap, join the community discussions or sponsor G3W-SUIT
 
 ### {{t 'Governing board'}}
 
-- [![Francesco Boccacci](https://github.com/volterra79.png?size=240) Francesco Boccacci (@volterra79)](/en/about/francesco-boccacci/)
-- [![Leonardo Lami](https://github.com/leolami.png?size=240) Leonardo Lami](/en/about/leonardo-lami/)
-- [![Matteo Tosi](https://github.com/Raruto.png?size=240) Matteo Tosi (@Raruto)](/en/about/matteo-tosi/)
-- [![Walter Lorenzetti](https://github.com/wlorenzetti.png?size=240) Walter Lorenzetti (@wlorenzetti)](/en/about/walter-lorenzetti/)
+- [![volterra79](https://github.com/volterra79.png?size=240) Francesco Boccacci](/en/about/francesco-boccacci/)
+- [![leonardolami](https://github.com/leonardolami.png?size=240) Leonardo Lami](/en/about/leonardo-lami/)
+- [![Raruto](https://github.com/Raruto.png?size=240) Matteo Tosi](/en/about/matteo-tosi/)
+- [![wlorenzetti](https://github.com/wlorenzetti.png?size=240) Walter Lorenzetti](/en/about/walter-lorenzetti/)
 
 ### Contributors
 
-- [![Alessandro Pasotti](https://github.com/elpaso.png?size=240) Alessandro Pasotti (@elpaso)](/en/about/alessandro-pasotti/)
-- [![Andrea Antonello](https://github.com/moovida.png?size=240) Andrea Antonello (@moovida)](/en/about/andrea-antonello/)
-- [![Matteo Ghetta](https://github.com/ghtmtt.png?size=240) Matteo Ghetta (@ghtmtt)](/en/about/matteo-ghetta/)
-- [![Tudor Barascu](https://github.com/tudorbarascu.png?size=240) Tudor Barascu (@tudorbarascu)](/en/about/tudor-barascu/)
+- [![NyakudyaA](https://github.com/NyakudyaA.png?size=240) Admire Nyakudya](/en/about/admire-nyakudya/)
+- [![elpaso](https://github.com/elpaso.png?size=240) Alessandro Pasotti](/en/about/alessandro-pasotti/)
+- [![alexbruy](https://github.com/alexbruy.png?size=240) Alexander Bruy](/en/about/alexander-bruy/)
+- [![AlexGacon](https://github.com/AlexGacon.png?size=240) Alexandre Gacon](/en/about/alexandre-gacon/)
+- [![moovida](https://github.com/moovida.png?size=240) Andrea Antonello](/en/about/andrea-antonello/)
+- [![giohappy](https://github.com/giohappy.png?size=240) Giovanni Allegri](/en/about/giovanni-allegri/)
+- [![suricactus](https://github.com/suricactus.png?size=240) Ivan Ivanov](/en/about/ivan-ivanov/)
+- [![luipir](https://github.com/luipir.png?size=240) Luigi Pirelli](/en/about/luigi-pirelli/)
+- [![ghtmtt](https://github.com/ghtmtt.png?size=240) Matteo Ghetta](/en/about/matteo-ghetta/)
+- [![tudorbarascu](https://github.com/tudorbarascu.png?size=240) Tudor Barascu](/en/about/tudor-barascu/)
